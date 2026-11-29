@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-11-29T22:10:52+09:00",
+ "updatedAt": "2026-11-30T07:42:59+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "연준은 AI 붐으로 심각한 문제를 드러냈습니다. 이것은 월스트리트가 두려워하는 녹아웃 펀치입니까?",
-   "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared?",
+   "summary": "\"빅쇼트\" 투자자 Steve Eisman은 S&P 500 조정을 탐색하기 위해 다음 4가지 유형의 투자를 권장합니다.",
+   "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnNmR0dVdHhzblNfR1pLQXd3bFY5azBva0NGcDZZbWpPNUl3RjRPOC1HS2Npdmgwb2djZE9ZcF9hcmoxZUl4QjFTX0p3a0NtaXBGR29ac0xmaTMzUVRrTmhqVmppQm5kUXF1Y3NJRWJoZjluUERzMklXYkxGeWFFQTl1VFFTd3NmaDNhdUNHOXNJejRXU0c0cVg5NEFwTDg?oc=5",
-   "published": "2026-11-29T19:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc21ZTW1hbHJndkplU2UtckRLSTF4S19ucURhd3B1TFV3MHVpXzB6WGJFNy03X0tBMWtlNzVVclozQ1JIYUV3UnJLNWstX1FCelN6X0FxOEU0cVdoZ3c0WmwxZDl1T2w1WDBwdFFOTkotUjJFTnN1ZDFTX1VZb0Vjcl8wQ1cwT2V6NXJtSU02dUIyMmxwYXVyeEw1YTk?oc=5",
+   "published": "2026-11-30T07:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,80 +24,74 @@
   },
   {
    "category": "미국 지수",
-   "summary": "11월 아마존 주식은 6% 상승한 반면 나스닥은 5% 하락했습니다. 역사는 나머지 7번의 일이 뒤따랐음을 말해줍니다.",
-   "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
+   "summary": "주식시장은 이번 세기에 두 번째로 뭔가를 했고, 다음에 무슨 일이 일어날지에 대한 역사는 분명합니다.",
+   "title": "The Stock Market Just Did Something For Only the Second Time This Century, and History Is Clear on What Happens Next",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOWJUWG9BTHJ1eTEtRzl3N0Z6elNNUDg5YTFOOTJhS3FwN2J0c3hrMmlqS1VneS1kcFZoZVI5Q1doRHdNMkR6QkJKNHNVYklhbHhzeVBIRXJnWkcyVzl1TXpvOENXNHRCQkYxRnRrZEFLU0xDZEt5VkFPXzRRaXFhN2hrdTM3OUVkcElrcHpLSlNZenpvd0RtX0hR?oc=5",
-   "published": "2026-11-29T18:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkpkVzJZQkd3NGtIOUpURzhMYi1EMEswdTRZclJKWVZuMDZqSkJGcUVfaDQ3c0JKcjNHVDZZX2VKNzB0WTRmS1lzVXdYbVVDcm9DSTMtRlcxT3VKTXRnVUdWLVZyRGlodHJQTEV2dHpadk01eGJ1Xy1YNEdrRXJYdjBtOEZUdXRiaTUwcUt3N1pnTUsxMXMteVlFZm4?oc=5",
+   "published": "2026-11-30T04:35+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "AMZN",
-     "name": "아마존",
-     "chgPct": 3.96,
-     "asOf": "2026-11-27"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 2.31,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.6,
      "asOf": "2026-11-27"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "SOU NASDAQ USD-A-AC (25524842.IR) 계절별 수익률 차트",
-   "title": "SOU NASDAQ USD-A-AC (25524842.IR) Seasonal returns chart",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QZnJBVkJnem9YMUNTdjlrek9Wam5sWExVSkVyWWVwbjF6WVlFbWdXaW42bGhzTENLcDFPbnZuQmhOOElUQjVMYzU4cnNUVWpRcmdEOXBIdUV4eXF6amROZ0Ziekx2LWpyVEw4?oc=5",
-   "published": "2026-11-29T13:51+09:00",
+   "summary": "S&P 500은 2025년 이후 처음으로 조정을 받았습니다. 역사에 따르면 당황하지 마세요.",
+   "title": "The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkFIcWJxbWxDcFFKOE1DRUVtVmZsZ0l6V1cwcmtPOHV1ZGo4Z0VUeExXM09XcWhaNXZXQ2hrOGRvd1lmaU1Ea3lQMzFlaGFUX0pVQk1GWk1JOUtIOV9GYmVWcG5hUHZfNThhMFpWV09nSF9vTzBUZnoyMjJUbzRVOGxKSFJiX2I3eV9vcUN3?oc=5",
+   "published": "2026-11-30T01:09+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 2.31,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.6,
      "asOf": "2026-11-27"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "NASDAQ DM MEA Health Care NTR I (^NQDMMEA20N) 최신 주식 뉴스 및 헤드라인",
-   "title": "NASDAQ DM MEA Health Care NTR I (^NQDMMEA20N) latest stock news and headlines",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jN1g1STE0cGpqWW1jb3Q5TjRtU2ZVMUE1ZnZKVk5DcC01RUJtOVNnYllySXprdnI5TVBJNjl3bFBmNmVTaVc5VTBNVWdZMmFxbEE1UmQzclJUR1cxT0kzSDJPeDI?oc=5",
-   "published": "2026-11-29T13:49+09:00",
+   "summary": "RBC Capital Markets는 향후 12개월 동안 S&P 500을 8,050으로 목표로 삼았습니다.",
+   "title": "RBC Capital Markets Targets S&P 500 at 8,050 Over the Next 12 Months",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnJzR0lJd3l3QlRLMDZYajRGM2M4VmFYNDRRUk9xWmRMQ1Y3aHRnZHFSYzRLeEhiSXlRcXlYR0JvSTZsUllRdjc0YVA2SVBKNkVsNlBKeVlCenRIcEdtQWtEX0ZJcHRWOFFRNFVYUndzSERGOFFVdVpwWlZUMHkwbFZidFEyT1NGWEN6R2I3VnBjdDBFc2F6OFl3?oc=5",
+   "published": "2026-11-30T00:52+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 2.31,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.6,
      "asOf": "2026-11-27"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "KSM Mutual Funds Ltd. - KSM ETF (주식시장) (KSM-F211.TA) 계절별 수익률 차트",
-   "title": "KSM Mutual Funds Ltd. - KSM ETF (Stock Market) (KSM-F211.TA) Seasonal returns chart",
+   "summary": "RBC, 금리 및 기술 부문 우려에도 불구하고 S&P 500 상승 여력 16.5% 예측",
+   "title": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns",
    "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sSndwem5hWWlkODVlMmpFY1JiLTRFVnRIQTB4dTc3YkVMV1RUdHpseGVZTllnTG84MkNmXzhmUGJCTnZTUV91MklKZWp5S3pMSWtxS1ZCanB2a2NCSTZmZmpSd09fd2xpNWRZ?oc=5",
-   "published": "2026-11-29T12:40+09:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oR0tKSzY5cVd2eDR0RmZ4MVB2MUJ3aUdjRHl3TGNJY2JSSENSbHJObHlYS2luRnB4TzhoeXcyNldKQzdwNkpRVU1GSzBrNmkwSE1NSE9oU2Q5VlJrUVpLS0YyejJiaG1yc1cxRFktZHp0RnNhWml0Xw?oc=5",
+   "published": "2026-11-30T00:52+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -114,11 +108,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia는 세대별 구매 기회입니까, 아니면 AI 거래의 가장 큰 함정입니까?",
-   "title": "Is Nvidia a generational buying opportunity — or the AI trade's biggest trap?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlpLQTVoaWpZMnJRZW9DeXR0eFZxY09DSHpocGlBQ19wcDNkZWZHQ0JjZ2NnQVdiMGVncDhpU1pyLXFhY2wzM01mMWZlTmRQZUt3c3RrUmVRRFk2d0FvbUNPWW9iV0VaekFDQjg1MXJDaEJNM2RjSkhuTVl1NmtsUTBWSmZvN2Y5V3ZmaEJfMzE5dC1UWHpzWmRFN1ZuS3RzQWFNTkVlX1B0VTh3aGxyM2NsQ08zQl95Vmg3Z25oSk4yTHhDWkVMUTFwZ3ZxVHM?oc=5",
-   "published": "2026-11-29T20:00+09:00",
+   "summary": "크레이머: 엔비디아까지 끌어올린 금요일의 시장 랠리가 전환점처럼 보이는 이유",
+   "title": "Cramer: Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSzBmVkNrNV9ja2Rfb05pNk1meG1FbWd4Y3huRFMxQVQ2alJYaFBMdUNIQnJVd1RxZ1BRRVVJOC0yakxVMWdhem1uZTR1b1VONnczcmZSWVkwMnBKX0hxb3VKSS1uWjRnT21VWEF3ZWY1ZG9FLWlRLVBkQS1NWHlfUFNxYVZoMnFvcXRxcmVqcWszcTlvejhiTVlveGg3X3Vxd3pOa1NacUtlUENMUHhwV0xvdWpPUVVZSHZZRVpiSWNfYlpXeUNyQ29aWWprRkhsUXlRNA?oc=5",
+   "published": "2026-11-30T06:33+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,38 +127,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "억만장자 Stanley Druckenmiller는 알파벳 주식을 매도하고 112% 상승할 수 있는 AI 스토리지 주식을 매입합니다(힌트: Micron이 아님)",
-   "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+   "summary": "Jensen Huang의 복귀가 Nvidia 투자자에게 의미하는 것",
+   "title": "What Jensen Huang's Return Means for Nvidia Investors",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzZWTzRpT2hqY0V0dzRQaUxuMG9mTEs2dl84cFc5dzhpOHBfWUtGTkE2Wi1uaU55bFc1QUdhVUdnbjd1OTk2QjZoTXhFS29MaUlkdXI3bm91d2x3Wk56UVVVUFcyQ3hDNENaZTAxRGo3Ql9wbGREbUl3VHZqZnNaY0pIdmZsUTc2aXdsY2JYcVUxQ2c1a08xd0c3QWJleGlLYlpvNUlaUC1pWUJGVFRGaHZXdw?oc=5",
-   "published": "2026-11-29T18:32+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.6,
-     "asOf": "2026-11-27"
-    },
-    {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": 0.68,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Arthur Hayes는 Trump의 Nvidia 움직임을 구제 금융 신호로 보고 '말도 안 될 정도로 놀라운' 암호화폐 강세장을 열 수 있다고 말합니다.",
-   "title": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWG1ncVNBa2tGSy1lUGFraFlFMDRiaWhKcE45Ung4ZWpacVFsOUNQd0UtTWxQbURuUUtrOE9BejV2OGpvSmNxSHNBU2Z3RE9UWjA4QUJmV3dmaDNsSmZhYzhuSEM1T19WRlAxRWJVanJxS2FGajlyRy1SZEk1RWo0Y3I0RlFfdWtWdHBMVWpBX19LREh4Z2dHNUNiczk?oc=5",
-   "published": "2026-11-29T17:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZW0tMnphdXVKODk0Nzg1engxYjZzUERzbVgtYWJZZkFQczdxN1Jzd1JxdXRJUVpUVXJmM3J6bE5OUzR2VGEzQ2pPYmF3SG81SkhkREVCeUNRMHVoTDRlMXJUQTBRWE1CMEdMZURFb3NZSWF5eGtsTWRRcWhhQmhxX2JSem5MQ3hkVzRtdHFobEFvajkzMW1pSU5KV0J1V2c?oc=5",
+   "published": "2026-11-30T05:25+09:00",
    "holdings": [
     "soxl"
    ],
@@ -179,11 +146,49 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "AMD 대 NVDA 주식: AMD가 2027년에 Nvidia의 AI 왕관을 차지할 것이라고 Beth Kindig가 말했습니다. 분석가는 두 칩 제조업체가 대결을 향하고 있다고 봅니다.",
-   "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
+   "summary": "엔비디아 주가는 Jensen Huang 없이 거의 33% 하락했다가 복귀 후 35% 급등했습니다.",
+   "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZNSU9GU1pCRTU4cDBnNDJ0M3R4V3BodlFUbnlEbUhyamlURXp3dVFrZVVWUlhDZTdsYnRHZHlsZXdKSHoxTEpIWEd2MjExVVV1WlBBaENrbkZ0TUVEMTFleEpMLVJReU9uX3YzcDdSZm1UQmxEZFhKR21OZEVlVXJTWWdfUTlCZ1A4U2hOU29BdlVt?oc=5",
-   "published": "2026-11-29T16:33+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUN2TWNqM0s1X1dpVkpYbnVlS2EzTGZzQ0p4c2thZmdiSkhnMU4xaFpxR3hJdG55aHgtdWV6LU15NnR0cDlnVTQ4VEdZcWlEaEhHeVdjMDJHTi1TZEZveEU2dGFrMmpSQmxfYjEzQzJDbTFRME5Va0M3emk3amRwelNvMTVpdFhfWkVaal9IbWtLbzYxa3J3?oc=5",
+   "published": "2026-11-30T01:43+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "xETF 국제 반도체 ETF(ISMH) 최신 주식 뉴스 및 헤드라인",
+   "title": "xETFs International Semiconductor ETF (ISMH) latest stock news and headlines",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OcXNFc0ltT05GTWtjMUFjbmlJX1VnUGhOQWdmUFdUeWE3QXlhVUVoRVN3RHJHRXRSVTFTVktVcGF4emQ1TjJzWk5QMnBzUGtjM2ZGcjlPX1I?oc=5",
+   "published": "2026-11-30T01:03+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 4.76,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아가 아닙니다. AMD가 아닙니다. 이것이 내가 2027년 이전에 구매할 인공지능(AI) 칩 주식입니다.",
+   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
+   "published": "2026-11-29T23:32+09:00",
    "holdings": [
     "soxl"
    ],
@@ -198,27 +203,6 @@
      "symbol": "AMD",
      "name": "AMD",
      "chgPct": 4.56,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "마이크론의 12월 17일 보고서는 다음 분기 예측보다 중요하지 않습니다",
-   "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWIzRHVjck9nSnNQQVF0am1kT0JOUnN2YVYwb2NWdVJIUUJQYnM0a0xJU1BkRnVCR3dQM1F0NE14emF2Zkl6NGhVY296Y3B3dWdEVmJEaTZqc05YRi1vVVl4NzdZY2M4NnBKcjRreEprQzZmdG5jUV9SY0VXR2RsZVVYaldHV2dab2wyUzJzcEwwbnF1TzcyTldB?oc=5",
-   "published": "2026-11-29T09:57+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.6,
      "asOf": "2026-11-27"
     }
    ]
