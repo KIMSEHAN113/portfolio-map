@@ -18402,9 +18402,9 @@
   },
   {
    "date": "2026-11-30",
-   "updatedAt": "2026-11-30T07:42:52+09:00",
+   "updatedAt": "2026-11-30T09:32:28+09:00",
    "fx": {
-    "usdkrw": 1333.09,
+    "usdkrw": 1338.58,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -18418,9 +18418,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 770,
-     "price": 23690.0,
-     "chgPct": 1.91,
-     "asOf": "2026-11-27",
+     "price": 23800.0,
+     "chgPct": 0.46,
+     "asOf": "2026-11-30",
      "dca": "매주 월 +2"
     },
     {
@@ -18433,9 +18433,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 607,
-     "price": 21215.0,
-     "chgPct": 1.02,
-     "asOf": "2026-11-27",
+     "price": 21260.0,
+     "chgPct": 0.21,
+     "asOf": "2026-11-30",
      "dca": "매주 월 +2"
     },
     {
@@ -18448,9 +18448,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 179500.0,
-     "chgPct": 4.79,
-     "asOf": "2026-11-27"
+     "price": 184400.0,
+     "chgPct": 2.96,
+     "asOf": "2026-11-30"
     },
     {
      "id": "lgdisplay",
@@ -18462,9 +18462,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 6780.0,
-     "chgPct": 4.79,
-     "asOf": "2026-11-27"
+     "price": 6820.0,
+     "chgPct": 0.89,
+     "asOf": "2026-11-30"
     },
     {
      "id": "qqqm",
@@ -18616,9 +18616,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11165.0,
-     "chgPct": 2.86,
-     "asOf": "2026-11-27"
+     "price": 11440.0,
+     "chgPct": 2.46,
+     "asOf": "2026-11-30"
     },
     {
      "id": "irp-kodex-sp500",
@@ -18630,9 +18630,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 140,
-     "price": 21990.0,
-     "chgPct": 1.08,
-     "asOf": "2026-11-27"
+     "price": 22045.0,
+     "chgPct": 0.25,
+     "asOf": "2026-11-30"
     },
     {
      "id": "irp-kodex-nasdaq100",
@@ -18644,9 +18644,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 23690.0,
-     "chgPct": 1.91,
-     "asOf": "2026-11-27"
+     "price": 23800.0,
+     "chgPct": 0.46,
+     "asOf": "2026-11-30"
     },
     {
      "id": "irp-ace-nasdaq-bond",
@@ -18658,9 +18658,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 14120.0,
-     "chgPct": 0.61,
-     "asOf": "2026-11-27"
+     "price": 14140.0,
+     "chgPct": 0.14,
+     "asOf": "2026-11-30"
     }
    ]
   }
