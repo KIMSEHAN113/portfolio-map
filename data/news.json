@@ -1,13 +1,34 @@
 {
- "updatedAt": "2026-11-30T11:44:46+09:00",
+ "updatedAt": "2026-11-30T22:10:54+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "금융회사들이 증시안정기금 출연을 확대하기로 합의했다.",
-   "title": "Financial firms agree to jack up contributions for stock market stabilization fund.",
-   "source": "Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUVhBN1ppeEpvSGQ4ajFOcW5KczdvN3VmdnUtWEU0ajR0RFBzZk1YYVREZzZfdzhsN0p6d29KWUpHMTVWNUNtQXRVZWUtcmYxOHlVc3BTSTdMQQ?oc=5",
-   "published": "2026-11-30T11:22+09:00",
+   "summary": "월스트리트가 지난주 반등을 바탕으로 나스닥 선물 상승",
+   "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ211OGVJTi1NUk9zZUs3VFY1bDU1N3ExNnNFUVNyU1d3MkpDUW8xUTdIemlOeXRWSmdUT2hpMmNkdzVrMFhVZWFreVcwdnIwNkxMN2VFQ1FGRlpDbktReWduZ2RENXBKNHdqQ0pnOFoyNHN1V2RsZUdzb2tDWTVnNFd6SXJUUGJfTWNhRHdTSVBNVG1kVHl0M2xGSzdtNG80c1FEYUY4QllHTjNNeEJtLW9WWQ?oc=5",
+   "published": "2026-11-30T21:09+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 2.31,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Fundstrat의 Tom Lee는 2027년이 S&P 500이 20% 상승할 수 있는 가장 좋은 해 중 하나가 될 것이라고 말했습니다.",
+   "title": "2027 could be one of the best years for a 20% gain in the S&P 500, says Fundstrat's Tom Lee",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbk5NRUtqV2lMWGwyRi1uaUhvMXVxOVNsemdEci1RcEtObGJUeTlNVnI4Q1VzZ3Z5NDl0bVFram9laTZCdlg1b1VyenF5ZWNLTTNkZ19HV2hqN1FCajZBNGdqT2dHc09MMVQ0dTY3eE4zQU01M2RfRVhHMS14NTNmTDIxVmViOEdhbExQRGc0emZzWU9QZFB6dkJKdTViYW5ReFBFTUpvc054b0k2MXdaT2N3cTFSSFJPLTB1d01tMGJkYjZwRHBzNDRXQkY1YXJCT29mZA?oc=5",
+   "published": "2026-11-30T20:47+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,11 +45,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Dow, S&P 500, Nasdaq 선물은 Nvidia의 청문회에서 추수감사절 랠리를 이어가고 있습니다. Jobs 보고서 Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA 주식에 집중",
-   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+   "summary": "Nvidia Hearings, Anthropic IPO, Bitcoin의 기록적인 연속 손실: 월스트리트의 반등이 이번 주에 3가지 테스트에 직면함",
+   "title": "Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
-   "published": "2026-11-30T10:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTkxcmZrN2lNclRZaWRmVUlEcThhWUxaaWFiSUxndEdITDdoc0ZEVnFCX1ktbUJfVmFQQUZzUlZ2RVFkUWptb21VdDhsMU1heXNaNi1IYlY0VmVnQURpZWNiN0hxNDdIcUd2ZXc2ZmlDT3JyWDZUQ1pjZXFXYnN5YlFqd1VGU0xoQ2hmU0pLRVd5UmlITXNJaE91cVIwVEZaRjZVTG1B?oc=5",
+   "published": "2026-11-30T20:28+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "AI 주식이 회복되면서 나스닥 선물은 1.1% 상승하고 Nvidia는 의회 조사에 직면하며 SpaceX-Tesla 합병 논의는 계속됩니다: Dow Jones, S&P, Wall Street",
+   "title": "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&P, Wall Street",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05UHR4Sng1NUxCclk0TkdhdFdtX09abW84clNiU2FIOGEyRmFqa25LYTM0U3g4UzNhTU41RER4aGg3bjlDRG1qd1B5WjlGMHBHaHFlZ3gxaXZXTlctS3BfeTVwQmMyZmMxeUxETlNYQU9BNS1jVW9RMEpYWmQ?oc=5",
+   "published": "2026-11-30T19:22+09:00",
    "holdings": [
     "soxl",
     "kodex-nasdaq100",
@@ -42,161 +84,24 @@
      "asOf": "2026-11-27"
     },
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 2.31,
+     "symbol": "TSLA",
+     "name": "테슬라",
+     "chgPct": 5.22,
      "asOf": "2026-11-27"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "서울 증시, 미 증시 상승세, 시장 안정 기대에 상승 출발",
-   "title": "Seoul stocks open higher on Wall Street gains, market stabilization hopes",
-   "source": "Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RR3p6TXM1cWwwb0dMUkZGMVVtQU1MQVk5ZEs3RUdpOVNPOU5GNGZMdTRvMGZCa1lxQkIwWDF2RzJFMEJTanFBeUhRUW84a1ZlUEdVQnpTY3M2Zw?oc=5",
-   "published": "2026-11-30T09:02+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.6,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "\"빅쇼트\" 투자자 Steve Eisman은 S&P 500 조정을 탐색하기 위해 다음 4가지 유형의 투자를 권장합니다.",
-   "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
+   "summary": "AI 정서 개선으로 미국 주식 선물 상승, Nvidia CEO, 의회 청문회 준비 및 SpaceX-Tesla 합병 논의 진행: Dow Jones, S&P, Nasdaq, Wall Street",
+   "title": "US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc21ZTW1hbHJndkplU2UtckRLSTF4S19ucURhd3B1TFV3MHVpXzB6WGJFNy03X0tBMWtlNzVVclozQ1JIYUV3UnJLNWstX1FCelN6X0FxOEU0cVdoZ3c0WmwxZDl1T2w1WDBwdFFOTkotUjJFTnN1ZDFTX1VZb0Vjcl8wQ1cwT2V6NXJtSU02dUIyMmxwYXVyeEw1YTk?oc=5",
-   "published": "2026-11-30T07:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTkM3cC1adnBaWnU5NjRONTRSdU9mdDIxalcxVGhEdURWSTdnNzlhMnkyQlhDV0tjLWhLU3p4ZHFDa1E2ckRiUWZfbmtSSnpGZ0g4bEdXN1FIdmRSSjY0MVE5YmxYSzh5ekJKdnBOTzBaTWlvQ2tkSUlkRlZFUFZUOWI3WG9DODlhX1dtY1lRZ0dxNG8?oc=5",
+   "published": "2026-11-30T19:21+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.6,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500은 2025년 이후 처음으로 조정을 받았습니다. 역사에 따르면 당황하지 마세요.",
-   "title": "The S&P 500 Just Had Its First Correction Since 2025. History Says Don't Panic.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkFIcWJxbWxDcFFKOE1DRUVtVmZsZ0l6V1cwcmtPOHV1ZGo4Z0VUeExXM09XcWhaNXZXQ2hrOGRvd1lmaU1Ea3lQMzFlaGFUX0pVQk1GWk1JOUtIOV9GYmVWcG5hUHZfNThhMFpWV09nSF9vTzBUZnoyMjJUbzRVOGxKSFJiX2I3eV9vcUN3?oc=5",
-   "published": "2026-11-30T01:09+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.6,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "서둘러 Nvidia를 매수하는 대신 50% 이상 하락한 인공지능(AI) 주식 3개를 대신 매수하세요",
-   "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmdja1NJSDl0RTh1Tlh6UnVkWGhEVWhoNDV1bHBBZmh0QUd3ZHpQS29TOGpHRnhIX2UtbjBGa1NLMmRFVVlaN1N6X2dMTHBnMktKejdGQks0enpDdlBQX3Y2bGl6U3BqckdQU1VlODJ2NExHLWRvNGFndjdZR0RFd19IOWNDcmtTZlR6UDB6anVTaS0taHBF?oc=5",
-   "published": "2026-11-30T07:44+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.8,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "크레이머: 엔비디아까지 끌어올린 금요일의 시장 랠리가 전환점처럼 보이는 이유",
-   "title": "Cramer: Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSzBmVkNrNV9ja2Rfb05pNk1meG1FbWd4Y3huRFMxQVQ2alJYaFBMdUNIQnJVd1RxZ1BRRVVJOC0yakxVMWdhem1uZTR1b1VONnczcmZSWVkwMnBKX0hxb3VKSS1uWjRnT21VWEF3ZWY1ZG9FLWlRLVBkQS1NWHlfUFNxYVZoMnFvcXRxcmVqcWszcTlvejhiTVlveGg3X3Vxd3pOa1NacUtlUENMUHhwV0xvdWpPUVVZSHZZRVpiSWNfYlpXeUNyQ29aWWprRkhsUXlRNA?oc=5",
-   "published": "2026-11-30T06:33+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.8,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jensen Huang의 복귀가 Nvidia 투자자에게 의미하는 것",
-   "title": "What Jensen Huang's Return Means for Nvidia Investors",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZW0tMnphdXVKODk0Nzg1engxYjZzUERzbVgtYWJZZkFQczdxN1Jzd1JxdXRJUVpUVXJmM3J6bE5OUzR2VGEzQ2pPYmF3SG81SkhkREVCeUNRMHVoTDRlMXJUQTBRWE1CMEdMZURFb3NZSWF5eGtsTWRRcWhhQmhxX2JSem5MQ3hkVzRtdHFobEFvajkzMW1pSU5KV0J1V2c?oc=5",
-   "published": "2026-11-30T05:25+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.8,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가는 Jensen Huang 없이 거의 33% 하락했다가 복귀 후 35% 급등했습니다.",
-   "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUN2TWNqM0s1X1dpVkpYbnVlS2EzTGZzQ0p4c2thZmdiSkhnMU4xaFpxR3hJdG55aHgtdWV6LU15NnR0cDlnVTQ4VEdZcWlEaEhHeVdjMDJHTi1TZEZveEU2dGFrMmpSQmxfYjEzQzJDbTFRME5Va0M3emk3amRwelNvMTVpdFhfWkVaal9IbWtLbzYxa3J3?oc=5",
-   "published": "2026-11-30T01:43+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.8,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아가 아닙니다. AMD가 아닙니다. 이것이 내가 2027년 이전에 구매할 인공지능(AI) 칩 주식입니다.",
-   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
-   "published": "2026-11-29T23:32+09:00",
-   "holdings": [
-    "soxl"
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
    ],
    "moves": [
     {
@@ -206,9 +111,104 @@
      "asOf": "2026-11-27"
     },
     {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 4.56,
+     "symbol": "TSLA",
+     "name": "테슬라",
+     "chgPct": 5.22,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Yaki: Jensen이 5번째로 주장하면 Nvidia의 주가가 영향을 받을 것입니다.",
+   "title": "Yaki: Nvidia's stock will be impacted, if Jensen pleads the 5th",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRTFoZ05SeEFMbU9mdFRBdGNHOE5KS00tb0dsLTI2eUIzQVZ1d3lXSW1jbnJrLU5tNmd3RnMyNFc4MnR2dVhwWnprd0hFYkl3ZmlFVUY0cV80UEpXNnZ0QVN3dTVKODZwdmJSLWpreEVGemd4U3NZd2tuczRscDIyMnd3d0NnanpFb3pXYVJlSTUzTlJQakw3SlUtcE50RVJzU0JsdjBR?oc=5",
+   "published": "2026-11-30T21:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아 주식: 이번 주 의회와 GTC가 충돌합니다",
+   "title": "Nvidia Stock: Congress and GTC Collide This Week",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb080bVE3Wm1EUkZfSHlFQmczTzFvN0dlLUN0U2ptZ2pUTlAyWS1WWUxiLUU3RzNFRm1UMHQ3WFdNOUVnWWRWcEtLa2s3X0ZGQkN6ZkJTWVR6RjliaDQwLUlCRHVmZnVIX19vWEwzZU55MjlFU3h6SVVMQ19UN1UtUWY3U1NJQWZpb0dGTFJ4UEhxamZBNlA1bFE3bXhBaU0?oc=5",
+   "published": "2026-11-30T19:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia/Jensen Huang Saga는 잊어버리세요: 채권 시장은 몇 달 동안 AI 거래에 대한 경고를 울려 왔습니다.",
+   "title": "Forget the Nvidia/Jensen Huang Saga: The Bond Market Has Been Sounding a Warning About the AI Trade for Months",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUZ6eGptVU9Kd2ZLOS1vbDVRNnZ2dlM4TmNhc1NVYWRfYmxRczVxSnNFQ1pxUm54SzVmcVo0NEtSWXJFLTZNQkJ1Qlc3UHF0cmZUQUlfTUdjR2VPNkpMbno4SHVxNzlwQUZRb19Yc1RWV0tzV05uMkRfOWhzZVB5WVZ2ek5fQmN5ZXp5cjgwTGtCVE50MWhDNVlOUQ?oc=5",
+   "published": "2026-11-30T18:26+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Jensen Huang이 Nvidia CEO로 복귀한 후 Nebius와 CoreWeave가 급등했습니다. 이유는 다음과 같습니다.",
+   "title": "Nebius and CoreWeave Soared After Jensen Huang Was Reinstated as Nvidia CEO. Here’s Why.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUJ2TEhHRFJEUDlCYWgxRk1SVTN6elROS2U2NjVGTW9QY21uSjFhazRjWmJlN0tFUDRyRGNXcVlaTFNielk1Q29BbU0zSXk1MGlUa1o2eEkwalR0RXdyVzlDbS1QUEJPSUN3THBYdVNyRW4wem4tVVd1ajNJSS0zTmNWRW50aFpxOUpmREVfRkpHVkl0ZmQ2SkotYTA5OVBxdnFN?oc=5",
+   "published": "2026-11-30T18:05+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "투자자들이 주목해야 할 수출 통제에 직면한 미국 칩 주식 3개",
+   "title": "3 US Chip Stocks Facing Export Controls Investors Should Watch",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkRvdV9TZ2puQmJxalRYU1ExNkxfaE5PaHowR0U2SVlXNWU3STdDdkhxSmNFbEVuYnVJaHU2dHZaS29TVG5Yb0puT25SOERvQ2ZKSmVFY21YREh1RG96RURNWFdnSWpGOVJRbWNyMGFnTWVlOElVNEwxTGZ1T09TMS1YRi1oVDVOY2NHQw?oc=5",
+   "published": "2026-11-30T15:10+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 4.76,
      "asOf": "2026-11-27"
     }
    ]
