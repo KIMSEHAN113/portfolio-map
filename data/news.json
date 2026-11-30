@@ -1,9 +1,57 @@
 {
- "updatedAt": "2026-11-30T10:32:36+09:00",
+ "updatedAt": "2026-11-30T11:44:46+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "서울증시, 미 증시 상승세, 시장 안정 기대에 상승 출발",
+   "summary": "금융회사들이 증시안정기금 출연을 확대하기로 합의했다.",
+   "title": "Financial firms agree to jack up contributions for stock market stabilization fund.",
+   "source": "Yonhap News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUVhBN1ppeEpvSGQ4ajFOcW5KczdvN3VmdnUtWEU0ajR0RFBzZk1YYVREZzZfdzhsN0p6d29KWUpHMTVWNUNtQXRVZWUtcmYxOHlVc3BTSTdMQQ?oc=5",
+   "published": "2026-11-30T11:22+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.6,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Dow, S&P 500, Nasdaq 선물은 Nvidia의 청문회에서 추수감사절 랠리를 이어가고 있습니다. Jobs 보고서 Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA 주식에 집중",
+   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+   "published": "2026-11-30T10:51+09:00",
+   "holdings": [
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 2.31,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "서울 증시, 미 증시 상승세, 시장 안정 기대에 상승 출발",
    "title": "Seoul stocks open higher on Wall Street gains, market stabilization hopes",
    "source": "Yonhap News Agency",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RR3p6TXM1cWwwb0dMUkZGMVVtQU1MQVk5ZEs3RUdpOVNPOU5GNGZMdTRvMGZCa1lxQkIwWDF2RzJFMEJTanFBeUhRUW84a1ZlUEdVQnpTY3M2Zw?oc=5",
@@ -65,48 +113,6 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "나스닥이 10% 더 하락하더라도 계속 매수하고 싶은 소비재 2종을 만나보세요",
-   "title": "Meet the 2 Consumer Stocks I'd Keep Buying Even if the Nasdaq Fell Another 10%",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZldkV3l5VlFRQXdZalYyTjNYOWhqM1gxdXQ3QUgyc2ZHYUItSEl6dk02WGRTczh6RWp3MlJ5eTQtTDFtdFNrQUlZQllZdkd0M1ZYUHlPVl96TGVMZzhoU3FfY056dUM2aDNpeEl4OW5xS21YUnFNU3pTZXBuSFl6ZzBkOVRlOXVJeUFzZnRIOVJpdG94?oc=5",
-   "published": "2026-11-30T00:50+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 2.31,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "앞으로 일주일 동안 주식 시장에서 주목해야 할 4가지 주요 사항",
-   "title": "4 big things we're watching in the stock market in the week ahead",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVFxZ19PZFpzR1RzcVVaZUZKM2FxZnZRYTV0M3NtcnhhN05iR3pRTi1vaFh3OFI3TDQ5dG1tUHYxVVFzWGVlVGZHMVNBTGFucnp0MV9Oc2RPMllHYTZhVU80dTJqWEJqS3haMFRaTGIxVTlhcFZZV0tkdDdrc1RKV2NIR0FjTWZZdW9MMGR3cnR6ZDF1TTFRRmc0RkdUYzU0TFJ6SVNmbWhocWpudGd6ZlZmM2pGZw?oc=5",
-   "published": "2026-11-30T00:49+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.6,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
    "summary": "서둘러 Nvidia를 매수하는 대신 50% 이상 하락한 인공지능(AI) 주식 3개를 대신 매수하세요",
    "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead",
@@ -146,6 +152,25 @@
   },
   {
    "category": "반도체 · 메모리",
+   "summary": "Jensen Huang의 복귀가 Nvidia 투자자에게 의미하는 것",
+   "title": "What Jensen Huang's Return Means for Nvidia Investors",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZW0tMnphdXVKODk0Nzg1engxYjZzUERzbVgtYWJZZkFQczdxN1Jzd1JxdXRJUVpUVXJmM3J6bE5OUzR2VGEzQ2pPYmF3SG81SkhkREVCeUNRMHVoTDRlMXJUQTBRWE1CMEdMZURFb3NZSWF5eGtsTWRRcWhhQmhxX2JSem5MQ3hkVzRtdHFobEFvajkzMW1pSU5KV0J1V2c?oc=5",
+   "published": "2026-11-30T05:25+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
    "summary": "엔비디아 주가는 Jensen Huang 없이 거의 33% 하락했다가 복귀 후 35% 급등했습니다.",
    "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return",
    "source": "Yahoo Finance",
@@ -165,38 +190,25 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "xETF 국제 반도체 ETF(ISMH) 최신 주식 뉴스 및 헤드라인",
-   "title": "xETFs International Semiconductor ETF (ISMH) latest stock news and headlines",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OcXNFc0ltT05GTWtjMUFjbmlJX1VnUGhOQWdmUFdUeWE3QXlhVUVoRVN3RHJHRXRSVTFTVktVcGF4emQ1TjJzWk5QMnBzUGtjM2ZGcjlPX1I?oc=5",
-   "published": "2026-11-30T01:03+09:00",
+   "summary": "엔비디아가 아닙니다. AMD가 아닙니다. 이것이 내가 2027년 이전에 구매할 인공지능(AI) 칩 주식입니다.",
+   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
+   "published": "2026-11-29T23:32+09:00",
    "holdings": [
     "soxl"
    ],
    "moves": [
     {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 4.76,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.8,
      "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Lattice Semiconductor Corp(LTT.HA) 인터랙티브 주식 차트",
-   "title": "Lattice Semiconductor Corp (LTT.HA) interactive stock chart",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HMFpZVXNYNy1EQ0tjOHdVeld6bEtEbG12X1hpWW8xa3YwNjJZaDRNTF9sTU1ZRHFTanRVdWJlcVR3UmU3T2ZTcTZKQ29KcTktN0tnREZZemNfVUdI?oc=5",
-   "published": "2026-11-30T00:44+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
+    },
     {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 4.76,
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 4.56,
      "asOf": "2026-11-27"
     }
    ]
