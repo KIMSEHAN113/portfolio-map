@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-11-30T09:32:34+09:00",
+ "updatedAt": "2026-11-30T10:32:36+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "서울증시, 미 증시 상승세, 시장 안정 기대에 상승 출발",
+   "title": "Seoul stocks open higher on Wall Street gains, market stabilization hopes",
+   "source": "Yonhap News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RR3p6TXM1cWwwb0dMUkZGMVVtQU1MQVk5ZEs3RUdpOVNPOU5GNGZMdTRvMGZCa1lxQkIwWDF2RzJFMEJTanFBeUhRUW84a1ZlUEdVQnpTY3M2Zw?oc=5",
+   "published": "2026-11-30T09:02+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.6,
+     "asOf": "2026-11-27"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "\"빅쇼트\" 투자자 Steve Eisman은 S&P 500 조정을 탐색하기 위해 다음 4가지 유형의 투자를 권장합니다.",
@@ -45,42 +66,21 @@
   },
   {
    "category": "미국 지수",
-   "summary": "RBC Capital Markets는 향후 12개월 동안 S&P 500을 8,050으로 목표로 삼았습니다.",
-   "title": "RBC Capital Markets Targets S&P 500 at 8,050 Over the Next 12 Months",
+   "summary": "나스닥이 10% 더 하락하더라도 계속 매수하고 싶은 소비재 2종을 만나보세요",
+   "title": "Meet the 2 Consumer Stocks I'd Keep Buying Even if the Nasdaq Fell Another 10%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnJzR0lJd3l3QlRLMDZYajRGM2M4VmFYNDRRUk9xWmRMQ1Y3aHRnZHFSYzRLeEhiSXlRcXlYR0JvSTZsUllRdjc0YVA2SVBKNkVsNlBKeVlCenRIcEdtQWtEX0ZJcHRWOFFRNFVYUndzSERGOFFVdVpwWlZUMHkwbFZidFEyT1NGWEN6R2I3VnBjdDBFc2F6OFl3?oc=5",
-   "published": "2026-11-30T00:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZldkV3l5VlFRQXdZalYyTjNYOWhqM1gxdXQ3QUgyc2ZHYUItSEl6dk02WGRTczh6RWp3MlJ5eTQtTDFtdFNrQUlZQllZdkd0M1ZYUHlPVl96TGVMZzhoU3FfY056dUM2aDNpeEl4OW5xS21YUnFNU3pTZXBuSFl6ZzBkOVRlOXVJeUFzZnRIOVJpdG94?oc=5",
+   "published": "2026-11-30T00:50+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.6,
-     "asOf": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "RBC, 금리 및 기술 부문 우려에도 불구하고 S&P 500 상승 여력 16.5% 예측",
-   "title": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oR0tKSzY5cVd2eDR0RmZ4MVB2MUJ3aUdjRHl3TGNJY2JSSENSbHJObHlYS2luRnB4TzhoeXcyNldKQzdwNkpRVU1GSzBrNmkwSE1NSE9oU2Q5VlJrUVpLS0YyejJiaG1yc1cxRFktZHp0RnNhWml0Xw?oc=5",
-   "published": "2026-11-30T00:52+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.6,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 2.31,
      "asOf": "2026-11-27"
     }
    ]
@@ -165,44 +165,38 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아가 아닙니다. AMD가 아닙니다. 이것이 내가 2027년 이전에 구매할 인공지능(AI) 칩 주식입니다.",
-   "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
-   "published": "2026-11-29T23:32+09:00",
+   "summary": "xETF 국제 반도체 ETF(ISMH) 최신 주식 뉴스 및 헤드라인",
+   "title": "xETFs International Semiconductor ETF (ISMH) latest stock news and headlines",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OcXNFc0ltT05GTWtjMUFjbmlJX1VnUGhOQWdmUFdUeWE3QXlhVUVoRVN3RHJHRXRSVTFTVktVcGF4emQ1TjJzWk5QMnBzUGtjM2ZGcjlPX1I?oc=5",
+   "published": "2026-11-30T01:03+09:00",
    "holdings": [
     "soxl"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.8,
-     "asOf": "2026-11-27"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 4.56,
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 4.76,
      "asOf": "2026-11-27"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia(NVDA)가 440억 달러 규모의 우주 AI 빌드에 묶여 있는 이유는 무엇입니까?",
-   "title": "Why Is Nvidia (NVDA) Tied To A $44 Billion Space AI Build?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g?oc=5",
-   "published": "2026-11-29T23:05+09:00",
+   "summary": "Lattice Semiconductor Corp(LTT.HA) 인터랙티브 주식 차트",
+   "title": "Lattice Semiconductor Corp (LTT.HA) interactive stock chart",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HMFpZVXNYNy1EQ0tjOHdVeld6bEtEbG12X1hpWW8xa3YwNjJZaDRNTF9sTU1ZRHFTanRVdWJlcVR3UmU3T2ZTcTZKQ29KcTktN0tnREZZemNfVUdI?oc=5",
+   "published": "2026-11-30T00:44+09:00",
    "holdings": [
     "soxl"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.8,
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 4.76,
      "asOf": "2026-11-27"
     }
    ]
