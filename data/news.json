@@ -1,76 +1,13 @@
 {
- "updatedAt": "2026-12-01T18:57:39+09:00",
+ "updatedAt": "2026-12-01T22:10:34+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Wall Street Says AI Will Kill Adobe—Yet Shares Trade at 12x Earnings",
-   "title": "Wall Street Says AI Will Kill Adobe—Yet Shares Trade at 12x Earnings",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xWmZDYjFKWmpsQ2dxSXVRZTl0LWEyTjhwd0tQWDV5UkJNVU1jX29FMEtFNEEydnZFUERFNDBQOWdFQms4MUdPTEZNY2pUSTY4c2dvR1E0T3RscW5MNTFVR29ydFRmYVlIVTFKRUs2QnlBYUlrYkxncDdva0RwUQ?oc=5",
-   "published": "2026-12-01T17:09+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’",
-   "title": "NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYXZGS1hUQ2lfbUoyV0VXcXZWVDljdFlCVE84MnFKRVhJTXJIX0RKbXJmSHJGXzFmUXluY0xNOTNsQ1hCYTlEV2hWTDduTnp1MU9hdWc2TXBGVXdBbGE5VjVUellVVWpsb2tOcENDQ0xCSmh5OHluY1lhbTE3OUM5Qm1HaFpfT0U2dTZtQk5KSmd3bHhWOWlSenNIdFJWMy14?oc=5",
-   "published": "2026-12-01T16:37+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.45,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "AI Stocks Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In S&P 500’s November Slide",
-   "title": "AI Stocks Flash 3 Red Flags, Deutsche Bank Warns — ‘Dean Of Valuation’ Sees ‘Relief’ In S&P 500’s November Slide",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3Vral9rVTFYVGVPeE5wVUZwRlluUGpmY0tmMDNlalA2bUcySFhvOG9lb0F3ZUx0cUF1ZzcxdGZQZUliVGJkSXI1XzdYMEM0VGwycHdNdjR5ekFiSm5UcXhGQjF4Q1d3N0J1aS1feXZGTmhjMjZVV2E4X2ZHaFIwTGdiVWFKY01kMFFpS1I3Zw?oc=5",
-   "published": "2026-12-01T16:31+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today",
-   "title": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbks4Q3JXV1N5SmJIM29uZ3h1WF9NekZNLW41S2pFOXg5TEx6a0MyZlV6YnhvQ1FwT2R0T09iTk1sdUtFOWNEeW1TWUllMkRWRUNJR2Z5RmZYazdRTmdld09YSVBkYWt4ZHY2bVFBZS12X1JQbEk5QkotakUtT05mMy16a2NBOE8xd2NB?oc=5",
-   "published": "2026-12-01T16:15+09:00",
+   "summary": "CappThesis’ Frank Cappelleri on key levels for the S&P 500, tech and Nvidia",
+   "title": "CappThesis’ Frank Cappelleri on key levels for the S&P 500, tech and Nvidia",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTk1oLWFQYkRGT3Q3TFlEXzFJaGduUElBTjlKVnZVakRxZUpUWVZ1NlVCM21FY2xTSzIzTUJsWWF0V1lBdUNQV0ZEcVYwWXhXNEhSbmdiSFFPRjF5ZE1wVGFEUnNQRy1DRUZHanRfTksyN1F3MzhsVjg3dk5xRC1CYnVDaUtSVnd4Tm12QWE3Vk5vcDNSblN6czctWkZ1U21ybWxDRnl2ZHdhUDJUSW84eW9CRjVRdw?oc=5",
+   "published": "2026-12-01T21:02+09:00",
    "holdings": [
     "soxl",
     "rise-sp500",
@@ -82,16 +19,85 @@
      "name": "엔비디아",
      "chgPct": 1.37,
      "asOf": "2026-11-30"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "The S&P 500 Just Flashed a Rare Signal for the 7th Time This Century. Could the Worst Be Behind Us?",
-   "title": "The S&P 500 Just Flashed a Rare Signal for the 7th Time This Century. Could the Worst Be Behind Us?",
+   "summary": "Stock futures rise after S&P 500 posts third straight monthly loss",
+   "title": "Stock futures rise after S&P 500 posts third straight monthly loss",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmp6ZEluYXhvVHU3VVU4RVRLSmhyQXdITlBBTUY0Rkt4LTJ5MFNDLTh1OW80amMwUlFwN3hKLW5HZVFWOXh3Qk81S3psMW1LTDdod2lzeUU0bDlrUk1ZdkE2ejRKVU12V1ZsRnJoQXBITTd6YjNUelBKbjFhaXI3TjFTb3FWazNuQ205VUZoN2VFRUhrb2NiN01sWGVLdHZfZHptcnNCNjlSOEVF?oc=5",
+   "published": "2026-12-01T20:44+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks",
+   "title": "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTHpfb3owSTRiVmoxLWRQVHF2Q05Rc1ZqTnpFV0p0aURkSVBfT0M1YTRrUGFSM1JIOUN6QWRjNmhsZ1pWSm5wX1hMM3RfcGpvUjUzS0JDVEpzcTBCMGhOTWhpVW5ORFEtSlhQd29Zd1plWUlCRE9QQV9veVRZS2UwNFZDN1pvcVkxd0NUankwQWthUQ?oc=5",
-   "published": "2026-12-01T15:03+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEV2cXJNSVYxZUFiaGdVSFU5eUJ6UU5FVzVVcmZEM0xtUUc2dVcyaGdNa1ZXY1Z6bnNaQ2tnd1lVSnFfS0Viam9vYmJtOERfdFFCckpfUkt4QmJLLWNTWEpaVHV1N25wUTlPdFFJOVpZbjZLa3Bsd0Q0V3BXVGM3bFNNM1dJTHJ2bFduLURKaXZsVG5FZzNXNHphOHdkOWdrSFE?oc=5",
+   "published": "2026-12-01T20:35+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
+   "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWpQTkpKMnpBUl9DOWd3NzZIX0ZJRW1sYmowSmF2Qzd2WlhqVV9lRU9Yd3pETDd6X2tXX2hnREt3ZGhnWXBWaTY4Q0lYdlNVdXE0bm1fOHBrRjFtc2RLOGpBV0E4YTE2elkyeklmN3VoTm5BYlduLWFLZlA3UHFrSVRuUlZtdzJLaFRfS1ZHT0Q0dWExSEVCX1Z0V0NMM3UwWkpfMi1aZVhubHFFZ2NVbF85MGFTTGl6SlROUDdFeWdScG5Ybk1JaDB3c2M3eWNwdmc?oc=5",
+   "published": "2026-12-01T20:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Should Invesco S&P 500 Top 50 ETF (XLG) Be on Your Investing Radar?",
+   "title": "Should Invesco S&P 500 Top 50 ETF (XLG) Be on Your Investing Radar?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaU5yRmpYS3lSMzg1bkVpbHVqVDRuQjE2d0xyQnB1ZngxZEptcVkyT1Vfc0RXV09YLU5KbjRMS1N5c1JkUzZEUGJhTXlBN0hMS1ZzQmRvQS1nRWdiZmstZm01b1JpSmZ0N3JQVFdiUE4wclY2YVNiTTMxQTA2eGhHMHJfNlJKUFJjeFBrdk1B?oc=5",
+   "published": "2026-12-01T19:20+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,14 +114,13 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
-   "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+   "summary": "Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25%",
+   "title": "Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXJXVWZZWG5jZ0MtUTBPV2d6S19teVB4LXNWNnZhTVhHNEZTckZEZzRzdEtVMzJYcVdYSFItRG91Tm8wRUhVcHB6cWhVVkVhV0pCeDlhV0JxRTZpOGFLTGZiT3E2MGRJSUhHaEZleDBFQldYbVlibndLQTRnMHI4WURWekJ6Z056dnA0a2FDTk1yUmtuMGNZQ1AwUi1xSVNRWFBXQmhn?oc=5",
-   "published": "2026-12-01T12:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeWY3UkxDVUY1SDVVX3hhc0VBck8wT1Ywem5Fdk52ZDQwc3d5aGRDc1Y3SnpxNDVoR25ZMC01b1Q1LS0xWWx4X1VLZVU1OXN4V3BJRTQ2SDhTSF9NeW1zNmN5MXVJVTRybEswcld4NkFJMmZNNXhJYkVwMVZrcUxVQzdkdGNfNEZtaG5yaC1Vd2ZpM2UyNTA3SlJ4bnJORVprSnFEOA?oc=5",
+   "published": "2026-12-01T21:38+09:00",
    "holdings": [
-    "soxl",
-    "googl"
+    "soxl"
    ],
    "moves": [
     {
@@ -125,20 +130,20 @@
      "asOf": "2026-11-30"
     },
     {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": 7.35,
+     "symbol": "AMZN",
+     "name": "아마존",
+     "chgPct": 1.82,
      "asOf": "2026-11-30"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do'",
-   "title": "Michael Burry Sees More Pain Ahead if Nvidia Chip Rental Rates Really Are Collapsing: 'Prices Have Some Catching Up to Do'",
+   "summary": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington",
+   "title": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3hSa3gyd0pTcGcyM1RxeVJ5SUpuRFlxLW81SXpCbEVKRXZOUjgtcXpVY09RSlBYVC05dUZGUFo1NW56MzI5NTZlSXVHNzFXNzE3MzZYXzd0VzU5WVZtV05Ccm1yazBqamVzNGJ1ZzF5eHRYTEpuRjBOTDlYeHlCbHVKbmxobW50c0JFdDZnakNuSXltV1ZrM0ZYNEV0UENGY05vSg?oc=5",
-   "published": "2026-12-01T12:07+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1UtTzl1M184RDAzZVVWVElFNmhvUXYyN3cyS2dDRVVBaHp2eFR6MVpnYy05VHNFc2RNS0tCNk1PbGxBYnZyZHFDZkpkSUtER0NxV09PdklSVDRZOGJZZUo2WUJHWXM0aEJiYjY5V3Q4V1B0NU1CMGRyWHp1WjA2Y1V3YXdpdHdaTmhwSmZ0M3o0SEVrSDRJ?oc=5",
+   "published": "2026-12-01T21:29+09:00",
    "holdings": [
     "soxl"
    ],
@@ -153,11 +158,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices",
-   "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices",
+   "summary": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes)",
+   "title": "Is Nvidia Stock a Buy After Its Latest Pullback? (Hint: The Valuation Says Yes)",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhMbV9FOW1RV3RWVFpLa2ZYMUZTU0NUS1hGb2tjc3phVDc1SzZmWExwaVhJNm5YVHQ1YzJqd2xkQlpVbVhqZzUtUW5TUTI4eUVkZ2VaRUUzR1JjeERNeVd0WG1oMXFsd0RycnNJWDIzQ3VzQnlSVnhNY0poUWlPMGhXeE1uUkVJVlNnZGxuZ3NWdDZWQjNVXzUtcGdqQQ?oc=5",
-   "published": "2026-12-01T11:41+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHlaVGh2R0hLRTRpR1lqSUJtZ2s4a3hTOFVMVkc1aDlUVVdmRjNMeTFqWmhkWlVxLTR4TGEwdExDSkp3elF6VFktMFUtV1Q3c29oN3JpNWhzTzZJa0l5RUU3aTlEN2wxZ3dLZ2J6WU5XX0xrRlZwc2JzY2ZtQU9lZ3d0UzBkRkVmdWhmNzZLeE5KQmNxQWhlSmtkTWNWUQ?oc=5",
+   "published": "2026-12-01T21:12+09:00",
    "holdings": [
     "soxl"
    ],
@@ -172,11 +177,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
-   "title": "3 Software Stocks Riding AI Demand Beyond Nvidia Stock",
+   "summary": "Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb",
+   "title": "Tom Lee's 2027 Outlook: Nvidia Echoes a 1990s Stock With Room to Climb",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONXhFZDN6T3g1VXc2VUJocFoweG5IemZ0ZXBBRzN4MHpSTUhPNjdLUkFDeDBEY1Jmbi12c05KRTJQN2ZZdU9pWGVPcGRzdENFZTVqeHhqd2FhOTBIWG1zM3dsbF9ZNk8zM05WYUhMU0pZVWhWQzdLbDE0VmV5SEx2TUJ2ZTZTUG9TYlUtREs1cGk4Wkc2dlE?oc=5",
-   "published": "2026-12-01T11:09+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV21TenZxWGNHampNVXE4MTNmU2hpZ2ZNa2tjV3duUXV1ZUxzZzFuNXZpSUg4UW56Zlo0bmNBUGprX0JKTy13LUw2NDM2bGQ2Vy1WWGkzMnAyVVk5WlYtNFNTTDVUbnVYdncxVy1VZ2JSbEZrYXJXUm1BZEFqSDlhdGYzMWEwclZBLUhpRTVqWUpBRllibTVKOQ?oc=5",
+   "published": "2026-12-01T19:24+09:00",
    "holdings": [
     "soxl"
    ],
@@ -191,11 +196,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-   "title": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
+   "summary": "The Zacks Analyst Blog Highlights Nvidia, Anthropic and Marvell Technology",
+   "title": "The Zacks Analyst Blog Highlights Nvidia, Anthropic and Marvell Technology",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1udXlUVTlBNGZsb2ZSMUpOUHlCaENqak9kNURqT3lSaG1MbmM2VDR6eGE1dGZ1WEFuVHk4cXFCb1JqUi1fQWlRVEg5SGNCR3FpZ3F1TXc5NDNaODdPaVR2dEwya0RRSzdlWWMwRUxJT0NXb25lMk8zaDVjQWlRWlN4YVRtMUY5UjhzUlF0LWRYbklKYUxEcHN3?oc=5",
-   "published": "2026-12-01T10:31+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHNOY2h2d3BpWEo5TjVTNm5zWmNOdWpGS3ZwUnlKOGZGY2tPMmhYWWJyeDZIT0xpckhlTngwQ0hZWDlUcFE5amJxQkVNUnY3X0ozdmhDNEwzZFpDdHVYVVBLNEpkaDJUNUpaa1FsX2FNaGxYNjBhdm1LZEJMdzJneW9GTDIwT09FSllLNnJfWVpqR2ozZzBmd1ZKUGd1eG5KU0dV?oc=5",
+   "published": "2026-12-01T17:05+09:00",
    "holdings": [
     "soxl"
    ],
@@ -204,6 +209,12 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 1.37,
+     "asOf": "2026-11-30"
+    },
+    {
+     "symbol": "MRVL",
+     "name": "마벨",
+     "chgPct": 3.12,
      "asOf": "2026-11-30"
     }
    ]
