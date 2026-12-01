@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:42:24+09:00",
+ "updatedAt": "2026-12-02T08:00:30+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -39,27 +39,6 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 0.81,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "AMD의 AI 성장은 월스트리트의 예측을 앞지를 수 있습니다.",
-   "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFk5LU9ZVlpjS2FrQlRKMnZfSzZjRmpJdFgyRnZ4RDlYSG9JUTN4VGZpa2lHV0luWTNJbFp0MlByV0pITlVxOWFkRlpseDA2V05ySTJRMGFCWWN5V01FQVcxck1ULUZ5WENhbFpBLTd1bG5ETTUtbW0yMDlBUUJiT1BxbTE1WjhYWXpRYlJPZHNQLU5v?oc=5",
-   "published": "2026-12-02T06:46+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 8.4,
      "asOf": "2026-12-01"
     }
    ]
@@ -108,6 +87,46 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "'직감': 2026년 주식시장은 어떻게 끝날 것인가? 분석가들은 무게를 두고 있다",
+   "title": "'Gut check': How will the stock market end 2026? Analysts weigh in",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkxWM29mUzFNa0hZYWFpTWpSV1RhYkpqenR4bHg5TW92V0JEdzdkQlNYNlBMLTJCdnpfODRGcmdVYkpneVRYS1dUSHlrenN0UEZXRHRaY21TZHBxZjRkZi1HQkg3ZExLTkxzWmVPZGdVOEdlYl9wLVdyUzA5eWs5ZVA1cmZIdXA4Q3J3V1Ayb2ZfWi0xYnptVVVB0gGfAUFVX3lxTE5vRFJ3aHpkMURETkdBaHlGc3M2bTI1VzZSbUJsQ2VmYnA2VW1OREgzVlFZNjhzLWtSei13S1VaVFdrOFNLRVpUXzl6eDZpWmV4ZmhBVzg1TmwtTGc3SVFKYnNRSHZ4dHlFMnRoV1ZCcHNoWXJKZTRRbjlEY0sya2dsRWtYS3ZiZ3BzZzhZcXJFWVNlMncxTVNpMk9VanhuUQ?oc=5",
+   "published": "2026-12-02T05:33+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "민주당 하원의원 Ro Khanna의 Nvidia 주식 거래 논란은 최대 15,000달러의 2개 판매에 집중되어 있습니다.",
+   "title": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2tFX2lUNU95NDVPVnFQdnhCZjNrbEJ5dnhTWHJraktrcEJqU3VIUHd4ZXJjd2YyMGVSQ2JBTWxlU2h5QVI5aVl0b2JBMmEzSG1pcXNOUndrRFBxRENsbldndmJkcHJPd0VyMDktTGRTVWZkdmZVa0k4dHAtYmx3NjBUeGNSZy1TYzY1V1pjcXRCbG1XakQ3Q2phaXFlVktHLXh3MlpMNjQ?oc=5",
+   "published": "2026-12-02T07:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
      "asOf": "2026-12-01"
     }
    ]
@@ -190,25 +209,6 @@
      "symbol": "AVGO",
      "name": "브로드컴",
      "chgPct": 5.41,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "지금이 Nvidia에 1,000달러를 투자할 때입니까? 여기 내 정직한 답변이 있습니다.",
-   "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREdabUxBeW9DVll3WjV3WGtWa0xhRnBTOTJ6c1NVLWhpME8zdUx6SWd1Q1FSZUhsR3FhMDN0YjRuaE1RTUhPanRNUVd0RGthQ2EwUEVyUmh4TW5CLVhMUnEtWXhsT2hyZVdfejBkMkJiNEFMZlhQTm5vZ0lEekRBc05tTHNnVUZLbkVHN2phdw?oc=5",
-   "published": "2026-12-02T05:15+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
      "asOf": "2026-12-01"
     }
    ]

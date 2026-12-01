@@ -18930,9 +18930,9 @@
   },
   {
    "date": "2026-12-02",
-   "updatedAt": "2026-12-02T07:42:17+09:00",
+   "updatedAt": "2026-12-02T08:00:23+09:00",
    "fx": {
-    "usdkrw": 1326.8,
+    "usdkrw": 1328.37,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -18947,8 +18947,8 @@
      "currency": "KRW",
      "qty": 772,
      "price": 23680.0,
-     "chgPct": -0.19,
-     "asOf": "2026-12-01",
+     "chgPct": 0.0,
+     "asOf": "2026-12-02",
      "dca": "매주 월 +2"
     },
     {
@@ -18962,8 +18962,8 @@
      "currency": "KRW",
      "qty": 609,
      "price": 21115.0,
-     "chgPct": -0.14,
-     "asOf": "2026-12-01",
+     "chgPct": 0.0,
+     "asOf": "2026-12-02",
      "dca": "매주 월 +2"
     },
     {
@@ -18977,8 +18977,8 @@
      "currency": "KRW",
      "qty": 2,
      "price": 194800.0,
-     "chgPct": 1.62,
-     "asOf": "2026-12-01"
+     "chgPct": 0.0,
+     "asOf": "2026-12-02"
     },
     {
      "id": "lgdisplay",
@@ -18991,8 +18991,8 @@
      "currency": "KRW",
      "qty": 50,
      "price": 6850.0,
-     "chgPct": -1.44,
-     "asOf": "2026-12-01"
+     "chgPct": 0.0,
+     "asOf": "2026-12-02"
     },
     {
      "id": "qqqm",
@@ -19145,8 +19145,8 @@
      "currency": "KRW",
      "qty": 110,
      "price": 11730.0,
-     "chgPct": 1.12,
-     "asOf": "2026-12-01"
+     "chgPct": 0.0,
+     "asOf": "2026-12-02"
     },
     {
      "id": "irp-kodex-sp500",
@@ -19159,8 +19159,8 @@
      "currency": "KRW",
      "qty": 140,
      "price": 21880.0,
-     "chgPct": -0.16,
-     "asOf": "2026-12-01"
+     "chgPct": 0.0,
+     "asOf": "2026-12-02"
     },
     {
      "id": "irp-kodex-nasdaq100",
@@ -19173,8 +19173,8 @@
      "currency": "KRW",
      "qty": 120,
      "price": 23680.0,
-     "chgPct": -0.19,
-     "asOf": "2026-12-01"
+     "chgPct": 0.0,
+     "asOf": "2026-12-02"
     },
     {
      "id": "irp-ace-nasdaq-bond",
@@ -19188,7 +19188,7 @@
      "qty": 100,
      "price": 14040.0,
      "chgPct": 0.0,
-     "asOf": "2026-12-01"
+     "asOf": "2026-12-02"
     }
    ]
   }
