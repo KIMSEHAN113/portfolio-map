@@ -1,55 +1,13 @@
 {
- "updatedAt": "2026-12-02T04:31:52+09:00",
+ "updatedAt": "2026-12-02T07:42:24+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "How Much Of The S&P 500's Gain Is AI?",
-   "title": "How Much Of The S&P 500's Gain Is AI?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQemN3UFU2eHBCYkp6X3BnQlZjV05PM21PNTdNTTJ4SDlxeFRBdnpVdEFXbkh2ODE0b2RyNGx3dGdtc3dQYlhyMVFfdjJqSXkySDY3eExzUERnR2F6RXNfY01CVlNGZGc0dTVLcWJTUWNRWVAzU1pIbkFmWnZZcDdEZl92YktwUklEaktvdA?oc=5",
-   "published": "2026-12-02T03:50+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
-   "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGtEa0NHYmtFc2FFTndpVGpVeDRNY0hxYmRWQTNjellIRmdBcWpkT0xHaXpCOVhNOTBOLW5VU2lYS1BBSlhsZGVQZlBZaS1SNFVSUlp2bUt3RmdkVTF1a0oyc0I4VE5OSmliVlpteDJMTVJIc3hSNGE2M2ctcERyanFVaWdqV2xNR0dqYjVnY0R0cVR5QjNiaUxqaw?oc=5",
-   "published": "2026-12-02T03:47+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.45,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off",
-   "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off",
+   "summary": "월스트리트의 연속 연승이 3일을 기록하면서 Nvidia 및 기타 AI 주식은 더 많은 손실을 회복합니다.",
+   "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
    "source": "AP News",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5",
-   "published": "2026-12-02T02:52+09:00",
+   "published": "2026-12-02T07:02+09:00",
    "holdings": [
     "soxl",
     "rise-sp500",
@@ -59,39 +17,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 1.37,
-     "asOf": "2026-11-30"
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
-   "title": "3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash",
+   "summary": "오늘, 12월 1일 주식 시장: 잔혹한 11월 이후 주식이 반등했습니다. 월스트리트가 12월 랠리를 준비하고 있나요?",
+   "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTzRYdDhabXVoTXNfSkJPZnRBLWh1NXNZTXk0LURKMVVVVjhqT1VOd3R5RnhiMUR5dVkwZml1aDFxcDRTTEtDZTNSRW12S3dTX2txQmp3aXhuTmhfbVFjaExjYXk2MW9NdHhRdWxVMXJBOVdaMVZmTXZNY0g3Y0QtbkNUek0weV96bENuY0VkYndlb1pUN2ZFOXUxNHVFcWNWQXU2X3RQRQ?oc=5",
-   "published": "2026-12-02T02:50+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.45,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008",
-   "title": "Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks Attempt Recovery From Worst November Since 2008",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWFvZGlCaUZidjVEczVkMk90VEZ2Ui00cmdNQzRsU1BjeUdIc3k3LWY1R1M2NmVMMHJIMkxzTjFnWi1QTl9iR1VjRkp2bXphYjRfaER0V1BNOWNzdXJJMk9wTklHTDJXVnc3UnFMQWZBSzNDSGtveS13QmRCbVl1VkloVnNxai1QeVNEN3RPTzRFbXRS?oc=5",
-   "published": "2026-12-02T02:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2FxbVJlQ012LURMem4xSTQxMmtoSHRFUlFrUlRLQ2lIclZmbDBGVjF1R1JsLUZRcGJiTHZ0anNUcnhYQmhnSVM1TU5UbnNEaGpUQkMwRlJnZElBcDM4V2s5RklFZ3ZrYUFnWFRUWTE4dEl5c0owRWtxNlBUbWQ1RXNhTGlNYjJtbEJtTjhGTEJWZHM?oc=5",
+   "published": "2026-12-02T07:01+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -101,113 +38,178 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
     }
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "SK Hynix Had a Negative November, but One Analyst Sees a Big Memory Price Rally Into 2028",
-   "title": "SK Hynix Had a Negative November, but One Analyst Sees a Big Memory Price Rally Into 2028",
+   "category": "미국 지수",
+   "summary": "AMD의 AI 성장은 월스트리트의 예측을 앞지를 수 있습니다.",
+   "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0JVeGc0MDhDVTdhQU16Q3dyaFpXaUpaeHAxNVZoaFFNaGc4SVhSMmhQNTdoRUkwcm9wMUl2amptTER4SGxVMGF3UjlMTEpwcEM5dDQtTUZPYTlKQlpWUDJwSElNVml5cllQVl91MUtjWXVTRENEZHh4aXpyV3hGT0tWeld5czFaZE1KYW54aWJjRVRxUnpTMXJSZw?oc=5",
-   "published": "2026-12-02T03:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFk5LU9ZVlpjS2FrQlRKMnZfSzZjRmpJdFgyRnZ4RDlYSG9JUTN4VGZpa2lHV0luWTNJbFp0MlByV0pITlVxOWFkRlpseDA2V05ySTJRMGFCWWN5V01FQVcxck1ULUZ5WENhbFpBLTd1bG5ETTUtbW0yMDlBUUJiT1BxbTE1WjhYWXpRYlJPZHNQLU5v?oc=5",
+   "published": "2026-12-02T06:46+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 11.44,
-     "asOf": "2026-11-30"
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 8.4,
+     "asOf": "2026-12-01"
     }
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "Cerebras stock soars 19% on Nvidia AI inference partnership",
-   "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R30gF_QVVfeXFMTkZ4bnFwM0d1NW9QYlRFeldnRUJQUFdqOHEwc3VsZDVOb1BxMWJBVEw1RmRrMUFUcU04NU5QQzFPb2xBWTA5X3NETDRIOGJockwtMkFRa3hwRUNibnVjRU41SnZ2OGU5WWsyaEZjeWg1ZUpiZVBQOXlta3ptWDNrMA?oc=5",
-   "published": "2026-12-02T03:23+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.37,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers",
-   "title": "Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers",
+   "category": "미국 지수",
+   "summary": "공식적으로: S&P 500 지수는 2008년 이후 최악의 11월을 보냈습니다.",
+   "title": "It’s Official: The S&P 500 Just Had Its Worst November Since 2008",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUS14QlVzWm5BOWN4RVhobENvLUd4UUU2Tzl5V3JPUzB2T3dudmxqZ3Z4YVcyYkVFOFNaNDJpTEhfRzBlaXZ2ZjJMc2FVSGRwaVU4blZ4RjdRR2FsLXJxeXZ4RmNDNUROQlo4QkxLaDY4Y2M3YmtidmlZeHBtSDQ2OG5iQlRyQ0pkX2VGNm1sbE1YVW0waTJ1LTR3eWZnc3ZaNEpVTWZLRnZWNEM5NzlTUEtkdTRCSnJRWXh5alJJVmxVbkpoc205SUl0VkhFTEJ2TUFjeHVudTFFblhJMkcxeTExUWFHdw?oc=5",
-   "published": "2026-12-02T03:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSEdWZDhHcDRNOGp4bUhHalpkUFRFTTgxZ2FIN09kcm4yOFNzQnBSQzljWFpnQ3BVNnJIQ1FoaVFmbjJuR3J4U0k0WHUzRUNZSlQ2Y1UxWU53aXpHVVJ3dDUzNmUteEFCQk1kVnpXcU04M3FhX1EyWktkaWVzdHFpckI3WE1mTTBMMTQzazBXWTEwUQ?oc=5",
+   "published": "2026-12-02T06:42+09:00",
    "holdings": [
-    "soxl"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.37,
-     "asOf": "2026-11-30"
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
     }
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst",
-   "title": "Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst",
+   "category": "미국 지수",
+   "summary": "나스닥과 S&P 500은 멍든 AI 거래가 안정되면서 상승",
+   "title": "Nasdaq and S&P 500 notch gains as bruised AI trade steadies",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWHJhWTdLTm4waGRNM0R5VWpsMVFRVGtNRW5JdXRQeXdSSDlfN29fOTBqdzJhYWNZX2VLaVUxalFlci1jUnBhcHJXYVRIejczb09oVFd0RGQ2N2kzMEtKVFliQW1oVXVaX2R4R2l2WXh3WlNuS3BneTFfZ3JsbVczbThqRnlicEFoYjJEb3JrZGM2T0o1MXpxSE9KeThrTUExWG03WWlVaGkya0hZYU1qRlhTUENzR3Z3akp3Q3luN2Rqd056SkRac0RmWFRBQmlDZXJmeU5BbmVYcmd6cXB4NkpRc01jY0NnZEtVNlJR?oc=5",
-   "published": "2026-12-02T02:44+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQy1HNEt6VVlpNVMtZ3J0TnItWV9NMngzVzhBUkQ0cktmMWNfSnZZVDRoRjdoQ2ZLTW94djdvd1ZxNzVsbWZ5ZDk5VzVOd2pGaVJHbXBkXzdxaU9fcG1IR1A0N0Z2MDdaeTZ0Nk1fQWtkaEtoLXFhMFJHLTRBNzNZVUtmcmJjeVhLWG15ejBzN3Iwdw?oc=5",
+   "published": "2026-12-02T06:00+09:00",
    "holdings": [
-    "soxl"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.37,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
-   "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3hheU93NXhBMlhzaU85WmdlaFRabnZCWUVkeUcwLXhrM25BNXJwaFBYZE1BWHg0RFdYNkYxLWFlUWExSnNJN1FKdkVGbVdUX2R1QnU3Y2Nad0tKVDFVSG9Yck54VXRTb250cVVnTjJvNGlMRjg0ZGJEb1ZxWXdsc2lHZXA5R3BUZVRWbXVBN2ZvM0V3RzE2emF4cmlWcnhHSi1fWlg5UkQ?oc=5",
-   "published": "2026-12-02T02:28+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 6.73,
-     "asOf": "2026-11-30"
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.31,
+     "asOf": "2026-12-01"
     },
     {
-     "symbol": "SNDK",
-     "name": "샌디스크",
-     "chgPct": 5.24,
-     "asOf": "2026-11-30"
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia와의 협력 소식에 Cerebras 주가가 17% 이상 급등했습니다.",
+   "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGdkVV9SSHJlX1V6MXhjVjFuRTFmRkp0WkJpbUxEdENQcWlPa21nakgxd1NuUVNUMmIzb2xwajZXbnZGUzZORWpyajdNSGY0SG9TdlZ5cU5fcnN6ZHRWUFVIZVB5dGlWMzBmZkNPVXRnMV9LY2dfOTBZTmVNZVhwLXVGTGRiMzRpd0dKZUVXelBNOUpBbDBsQ1huX200WnRJcjA1V0tybU0yVUtLZ1ZqV1ByMGN3YTFTUzB5WUJuMVFndw?oc=5",
+   "published": "2026-12-02T06:25+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "반도체 붕괴: 엔비디아 대신 사고 싶은 AI 칩 주식 3개",
+   "title": "Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVE1TmxEUkd0MzlMVlB1RWQ0cW5OQUhtWThEc0dDN3dkb0tNYUxyQW5NdGxaS0lURVQ2UTdwMGppUlRLMjJhRW5yZTlDUVp5Um9pR1o2bzkzWGpNNnE5V0l3ZlZJZ1VRNGJoREdUM3EyTDAtMzZ2dUFQY0E3ejgyWHBtQXJNcVdCUDVkRHY3M1hNemVjZE0xTg?oc=5",
+   "published": "2026-12-02T05:40+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "트럼프 대통령이 엔비디아 주식을 사야 할 또 다른 이유를 제시했나요?",
+   "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxDQVZqeEdIQzlLelVaQWRCbnVoMzdpZkEycjhMR0NGeWQyZm9RdDBGWkdOVU15aHNjTmFaMnR3YWxmQ3E2TDdxZ3RVMURKUFN3TUJvNldIY29qZTRUWFVHYURfTXc0R1JGRlhEY1pNRzhGVE45UUtXdWI4UDhMYzc5V2JJRnR0YTJ6LTJhSnlsYml0LUF3SnRjTTBQQQ?oc=5",
+   "published": "2026-12-02T05:30+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia, Broadcom, 칩이 거의 30년 만에 12월까지 최고의 시작을 향하면서 5000억 달러 랠리 주도",
+   "title": "Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcFl1bVd0NXh3XzdiQ2FLampJNUY1Vmt2bkVhS2pHb2ZtRzRLNGJMNjVfU21XTlZIMUZxbjBELVlyZDF4Zk9DQTQtMjExQXJ3TkZpSkp4RnNOSVR3LUxFSXpZZWFxa3huRW15Rnp3bFQ0cFR6N2dsa29ETHNaSEcwMEFBamxockZhUlk1NzJlV3pqVEh4WjdyOFdUeFgwa2gwR3RXSW5nazNPT01NQlYwMmN4cHVsWHlsMmlEdHVNRkIyRzRZTHZMVkVsdE9zRGVZUW9YOU0yN0dwYUx6b1NPNWJ5Nk9kUnpOcDRj?oc=5",
+   "published": "2026-12-02T05:23+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    },
+    {
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": 5.41,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "지금이 Nvidia에 1,000달러를 투자할 때입니까? 여기 내 정직한 답변이 있습니다.",
+   "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREdabUxBeW9DVll3WjV3WGtWa0xhRnBTOTJ6c1NVLWhpME8zdUx6SWd1Q1FSZUhsR3FhMDN0YjRuaE1RTUhPanRNUVd0RGthQ2EwUEVyUmh4TW5CLVhMUnEtWXhsT2hyZVdfejBkMkJiNEFMZlhQTm5vZ0lEekRBc05tTHNnVUZLbkVHN2phdw?oc=5",
+   "published": "2026-12-02T05:15+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
     }
    ]
   }
