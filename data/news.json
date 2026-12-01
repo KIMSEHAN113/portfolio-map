@@ -1,9 +1,93 @@
 {
- "updatedAt": "2026-12-01T08:18:54+09:00",
+ "updatedAt": "2026-12-01T11:32:04+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "월스트리트 기술주, 18년 만에 최악의 11월 하락",
+   "summary": "Netlist (NLST) Stock Looks Fairly Valued After Nasdaq Uplisting News",
+   "title": "Netlist (NLST) Stock Looks Fairly Valued After Nasdaq Uplisting News",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0tJdHlDTG5zUklKN1oyNGZvTy1NT0NYRlc4OEtyOUpFNFBrY3huVnNGaG1EWHhqR09wRzNhNVZEQWMxNldDMjdIRng2aUFsMFZGTXlrQlpLbkJDM1Uxb0FiTG01Q2RYUXRMUEM3YzJ3UVNsclVxbUcwbk1CMUFWUjJiQXBmcXBmNjI0bUcxUDlTWG03VTRXRFNqZEQ?oc=5",
+   "published": "2026-12-01T09:12+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.45,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
+   "title": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnQwSDB5ZU53cXE5cFhXMl83WmdySlJUSUcwdE45QzVrT0dwVkJNZ1FWNTNYQUdKR1lpcnA0VW0xYmZrV1RWR0lrS1Z3Rm11WlBYaG4xV3hId1paZzdSYWJqSEV4cmNDVWdMQnNyUEVKTGd1Ym5nZFZGTmNGS1hkUGt2MHAweksxb2N6MVVpeUhWR2VQOVYxdA?oc=5",
+   "published": "2026-12-01T08:29+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Stock Market Today, Nov. 30: Summit Therapeutics Just Delivered a Major Cancer Drug Breakthrough. Is the Stock a Buy?",
+   "title": "Stock Market Today, Nov. 30: Summit Therapeutics Just Delivered a Major Cancer Drug Breakthrough. Is the Stock a Buy?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNV80YkF1c0VSaVE2ZTRveEMxRGw2UWpOelFubVU5SW80RklqaTh5bU9sMHVkV1dzeFZWSmpMb3l1TnQ1OG9rOUh2Ri1LZ19TSDV2TmtlLVliZHU5bHJYZmE4NVBZTGVxZmNYZXczVkZVaVcyeVVXcFpKcV9tU0dORW1RdE56djNaV3EwM1hwWUVrUkJ3?oc=5",
+   "published": "2026-12-01T07:54+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Why Synopsys (SNPS) Outpaced the Stock Market Today",
+   "title": "Why Synopsys (SNPS) Outpaced the Stock Market Today",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQzBhSEQ4Um1XMjBod3VObmV4RHNOT293a3dnT3dJZ0RPV195VWJtZEpqUWhBV21QSmNhbjlsTVNNRjgwcnJUMzNQZ3FqVHNsVGcxV2tNellHV0xOenc5U0gtN3pENEg5X2RXcTRSNGc5STBjMDF4WGF5Ql9ZWERpZE9RYUFUQUJ2NHB3Q0dUZHZ3dVRqeEpiV0U5UzZmQQ?oc=5",
+   "published": "2026-12-01T06:45+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.65,
+     "asOf": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street tech stocks suffer worst November in 18 years",
    "title": "Wall Street tech stocks suffer worst November in 18 years",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjVEeHEyM0FHdllGLTdkRjJ3SE9FbXhxcW9Da2FmclN3MXpPVmpLcmV3MTRIVHpMdUtCWlVKOTlRTzVJRnl3ZjJDZFRfOUtKRXBiYVE4YXNOaE1OYzRFLUV6a1FyZ1N3T3BoLWh5anpLX0djZWszazF5WDdwZlNDN3lDT1RhRDU4M1RKU3FKcmlqSjUtRU85MWpDaw?oc=5",
@@ -23,99 +107,14 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Nu Holdings(NU)는 빠르게 확장하고 있으며 월스트리트는 이를 과소평가할 수 있습니다.",
-   "title": "Nu Holdings (NU) Is Expanding Fast and Wall Street May Underestimate It",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFFnY3NnQkFZV1J5RTVSSzNlZVNGMWhaODlfWlhPbFlRRHA4NmJlUG9wbm5MbDFCM2VnZFZQNDBnTXJQcFlmX1B5bG5oUS15c1cxWnNhaFRSeXlDa3Bkbm5VZFJ0VEwxdE5uVlFWLXhqVEtiOFozTFJwelFEbFZxdFkzTE4yTHcwTFpaTGczZ29vOTNPcWkzMzhn?oc=5",
-   "published": "2026-12-01T05:39+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식시장은 조정에서 강력한 반등을 보였습니다. 차트 분석가들은 그것을 신뢰하지 않습니다",
-   "title": "The stock market has made a powerful bounce out of a correction. Chart analysts don’t trust it",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOVdoSzhfc0dxXzNuNFVOcUNwekpOMkdfUmRvaGVaQVl0YXdKWkstT2lvR2prclRMb01jMERPNE9sazl0c3QzMHZyLVRtSlhJQXd0LWlNQk1kT3AxVUNoSGh2UHUtaDdnNjRNNHN0RkJydzYwdWpuVlZvc3YyZU9YeDRkTDJoTXNzaDhKRkJkc0VDMVlZaHNBZTEyeFROQnNEaXBCdFRvOEI1Q0Z6ZkNtaExxTzhWeFhIak5qOEMtd3ZJZlZWRDZPcQ?oc=5",
-   "published": "2026-12-01T05:08+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "역사에 따르면 12월에는 Vanguard S&P 500 ETF가 탄생할 것이라고 합니다.",
-   "title": "Here's What History Says December Will Bring for the Vanguard S&P 500 ETF",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQndmbHhEbmFEUmo3M3lqTUxGeEM0aGsycXFUQVlpQml1MjRQVEZsVlR6UzNLbFVZbWtpT0dPYjRtRUtrV291TFA4SUV1VzE1MHNXY0RlZUFVQmFnNXlCeFFFLWtlWlAtWHNqYi1yN3A2ZVIwOG9mWlpKd1dWa1FueUpJQ2ZHMzZ1Um91Z01jVWtydWotY3FGazlidFJQLW8?oc=5",
-   "published": "2026-12-01T04:58+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 2008년 이후 최악의 11월에서 회복하고 있지만 AI 버블과 연준의 우려는 사라지지 않고 있습니다.",
-   "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZjRSNnk3UnRmWVlncW1UY3lYSmRFa3I5LTVscGZvemNzZmRWMWZ3R0JackdoZTNsUi1jZ1pGSXlSRE1MeGJTd3d3U2VHS2ZCWktObzYySUtTS19IU1lhaG83Y1gzbFYweEpMaHp3ZHhuZXI2eGhjRFFuamZ2eE53NmdUaG9SQWstX1NnZFNzaF9TSElJbnMzWnpJd0xNRFUtYVlJY2w4MC1lUzJuU2QxTUVtZjBLaVRsODlIa1NrRFJndkh3S3hGcXMxNDZBNkU4V3JsUnZUSlZmN2hzaTkySFI2eDJPLUREclZfeDlQaXZULXl4QnU1NmFHcEtqZw?oc=5",
-   "published": "2026-12-01T04:39+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.65,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아가 아닙니다. 알파벳이 아닙니다. 이것은 Anthropic의 성공에 가장 많이 노출된 인공지능(AI) 주식입니다.",
-   "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUFHZWhJLVRSQlNXa19vT3FUZlRZaDlwaDJfNEhpWEMtbUZLY0xNMU83Z2pHLUliY2V2QTNCNGc2OE8tN1U3ZGlPbk15V0xQSy1wSWRMaVJqYzBXRDcwbzhlTVRoUVBELVg5cVBSN0tzejk4Vkk3REZHV0hNMjNWTkVLZkhkamNkcS05OWxyaTZieEllUzh4X3UzbWcySE0?oc=5",
-   "published": "2026-12-01T07:25+09:00",
+   "summary": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+   "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JNFJhNGJNanN6OHZ3TlU4MHJiQ3ZXUHBKcllXY2Z0d3pEemRmQkFCaEprX3MtUlJvekFPQXEwLTljREYzU0haNldHZUEtLURJT2EteUdVZFlteV9ia1V0bEVrZk1GT045U1pyMlNEbWhXMUFBSVF5bXZyT1gzc28?oc=5",
+   "published": "2026-12-01T09:26+09:00",
    "holdings": [
-    "soxl",
-    "googl"
+    "soxl"
    ],
    "moves": [
     {
@@ -123,18 +122,31 @@
      "name": "엔비디아",
      "chgPct": 1.37,
      "asOf": "2026-11-30"
-    },
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Ro Khanna denies knowing about Jensen Huang allegations before selling Nvidia stock",
+   "title": "Ro Khanna denies knowing about Jensen Huang allegations before selling Nvidia stock",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZcWtxUFowTlZCSjZncF9kamZtYk9UM0ZndlR5X3piUDBlTDVtNUJ3cS12RU00ellxelZuckFiQ1JOZzBxV3JoRHFhMW1heHhvUDhhS2haT2VNdDg?oc=5",
+   "published": "2026-12-01T08:42+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
     {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": 7.35,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.37,
      "asOf": "2026-11-30"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "이것은 Micron Technology의 주식에 나쁜 소식입니다",
+   "summary": "This Is Bad News for Micron Technology's Stock",
    "title": "This Is Bad News for Micron Technology's Stock",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzRocmFRTjJ5V0Y4Q21zeUhFa1FuZTJ2bU9jR3dGSVBiaDJfdmxIMkhzTEwzT0FyOTlzTmhQZTZqZ2pkTzc0OFFYYl9tOWNWQnk1MHg1MmZ2QnExLXRZVXVZVVJxUkdUOVMwT0ZTWHlDYTFXWUI3ZTJMbGxFYjlpUm5kb2kwaHp5RHlRRTQ4dVBTMEpiX3VmaFJPdERWaEk?oc=5",
@@ -155,7 +167,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "시장 전문가가 Nvidia, Anthropic 주식 실적을 분석합니다.",
+   "summary": "Market expert analyzes Nvidia, Anthropic stock performance",
    "title": "Market expert analyzes Nvidia, Anthropic stock performance",
    "source": "Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wZ1dlbmRTNS1KLWFDdUVNWGE3dmJkLXlmXzJ4MzN5a3hYWXM4WUl4enJKdV9vVzBsYWltR0hnVVFRUVpnRjRWSXdEcl81Y01Sa2FaVks4OTVYTWM?oc=5",
@@ -174,26 +186,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아, 황이 의회에 출석하기 전에 수출 제한 강화",
-   "title": "Nvidia tightens export restrictions before Huang faces Congress",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlgzUzlxSlloSXRJWXNiR0JKcDBWRUI5cTgxdzZKWUR3ajh4a3FVRFJIX1hZZmc1cC04QU1jbXRuUWJBMFplcGE2bkdHNkR2Q3VpaXdxWUJobTByZmduR3o1VEpDVWpkaWZuYWVUWGU5R2o3YkdXNm52dXRGUTRFeW1MMmFUV0FCSDJiOGRjYzRqU1hFd0V4MnJodzdHdVRLMmUza2pXOXI?oc=5",
-   "published": "2026-12-01T05:03+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.37,
-     "asOf": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아는 150달러 미만으로 특가 구매를 할 수 있나요? 여기 내 솔직한 의견이 있습니다.",
+   "summary": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take.",
    "title": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take.",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFXRExyQkk5aFlGcGlDbTgxcDlENVJyaWxCTndXcDVYZTEyWTZzdkppZ3BBeUZmcGROOEZaeXVjOFRGdU5lM1RQdTBCQjZkSnFJaFlaMll6M21NLV9MZzhuSzJxYUcyYTJETk5Fb2EyVGxBWTRrTHQ4a2pFbEI0Ui1hS0doWVR5M2dfYjNwdnhydDRXRktF?oc=5",
