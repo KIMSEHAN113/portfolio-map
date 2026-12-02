@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-03T00:31:41+09:00",
+ "updatedAt": "2026-12-03T01:50:37+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
+   "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnZERnoyYThpWmFlYTRBS09yelpNNUc1S04wZE90TjlQVnY4SDFRUXFES1JScFNyaUk4NXl6YnBMWllEbzVvT1B5MjFGRTB5cnhCLTE3UFZOckVaaDFUNEI0cGFUWDItYnJkMXdLU0lNWFQ5MzhmWmp5RE1uQ2ZjVkNXeUthQ29Nd3RkNzN4VGRfYnZ5SUk2NGIyU25ockpaNU9wcUo5Z0wxRFBXaEpseDlaOXRJYkRYMjF5dXlJa2pNalFIMTl0OFhqczg0elhRTlhWWmI5LTRnUQ?oc=5",
+   "published": "2026-12-03T00:52+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Stock Market Correction: Here's the Simple Investing Plan I'm Following Right Now",
+   "title": "Stock Market Correction: Here's the Simple Investing Plan I'm Following Right Now",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnNsODFBVWU1OUhFQmxqWFFqamVLeWdBaUpWTGNHdU05S0kxLV9HdXhyeVhsb3Vod09sQVJvOTVPMmlLbnpBVXNzWXVFYXowMXl4RUZyVmpfVEttTG1kaGNkTnk0UjFud0lwRjk0NFgxeWNYWkF6MHhDREptRFQ3SXA2VDY0Q21QQlBFbzg0NktiZGlwSjYtMmdXQzBSWkZsNnJB?oc=5",
+   "published": "2026-12-03T00:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.",
+   "title": "The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmRfVU53MTNfUTRldGUzWTdlOWplcjRvb1FSbGh4U0dZbE9QaWhjdEtlVUxqakQ4MTFPbC1zUm9BdTZMTUhJb1NZYWhYYmRNWTI0c3o1Z3NmSVI3bHFZYnBzcWt3WnZlOENwVjUzUHZXdEpuaS1EYlpkYmJiSG1tUnltdTlYLUJsdERTaERoVHh6Q284X2k5SGZR?oc=5",
+   "published": "2026-12-03T00:16+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
@@ -44,43 +107,14 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Dow and S&P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq",
-   "title": "Dow and S&P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nYXZFcDFub3JUcWtpSFc3VFBZTVBPZERaWnJxMkNnbkdvOGhGT040MS1adnVMMzE4RjJROEVQb1MyT3l2RUZYam5fd1dhdnJTUGJpcmhRTW9NaFBTeWp6SEZhUmdRYWpVZzF5X2NYTHFtNERLSlpWMEZZNElJUGc?oc=5",
-   "published": "2026-12-02T23:16+09:00",
-   "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.31,
-     "asOf": "2026-12-01"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq",
+   "category": "반도체 · 메모리",
+   "summary": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
+   "title": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzNKcXg0N1FfS1ZoWTBPd1YtMnVmY1hJaWR6NDVDUXhCQU90dHBFOGhJSHY0XzQtLUhabk5WUDN3YW83a3lFQmpvTjMtMHY4N3FKaDRKZGtBb19QeGY1ZmYwVF9TbmllZlphY1FMS1VURGZDWENIbkNYLUk1WHNiaHN5QXVwTE96NkI1OE1fOFZlUktqWm92WmNxclY?oc=5",
-   "published": "2026-12-02T23:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1Itc1VMcU14RkJHUUI3andrLUlJX2F5MlM4SUJaS2t6LUItTWRPOGFaZnNHNmVCR3ItdTNnakdiRXNhRW1tWlNpYXhBVWlvSDJWeWpHRU9DbEM5bG5IWkpQT0hVYkZlT2MtbzBFbW8wOUlXdzBfd1pOM2JtNDI4V2NGRUlZQjRtTEFfMURtemg3akJGajBCRHg5SQ?oc=5",
+   "published": "2026-12-03T00:48+09:00",
    "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
+    "soxl"
    ],
    "moves": [
     {
@@ -88,33 +122,33 @@
      "name": "엔비디아",
      "chgPct": 2.7,
      "asOf": "2026-12-01"
-    },
-    {
-     "symbol": "MRVL",
-     "name": "마벨",
-     "chgPct": 6.03,
-     "asOf": "2026-12-01"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
-   "title": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzk1MmNlUDBsM2w0N3Bndk8zSGVoSlhYYTBsN1gwdXR5X3F1eHduMXBxNG5IcVhaSXBVcWJ4akIzeG95dnE1OWNvN2FpNFdvcGpITTBhcnpERDBHX3k3dVljT3VJN1htOERYSWdKb0hhRVJZUmhGOXVBNFQwM0N3eTdzYk1ubnlid3pYLXV3akVJdE93N3hmZW9ucFlZNjVqMXRr0gGoAUFVX3lxTE8tMVVIVXl6Ym1yZ1MzbEdPZVlGZnZrNDhpcFlsU0FoZENKN1dlbncwNFl1UXRLV0xGTDgzSjk0QUFMaHRBb1M2Zl91WkltRmc4VG8xSjlxRWo1VkhzQk9RX1R5bDRfOFFHaVdkUTF2QnhnQW9OSVpET2hITmQ4dV9iMFA2Zm1JX1FEdUt2cmdiaDkyYnFMbDFPNWJhNjZQbk9oUTh1RDlacw?oc=5",
-   "published": "2026-12-02T23:11+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
+   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVThyWmdjUEZlT2dITW9qaGFaVFlWYlVUZ1FkREFEbUx1d3hXZHBtQ1lCRUM1OEtPaXhLSC1CQVVTZVFUZmh2ZnNhX24tZFVuZTBpNjFXMzBsd2hHcVlNbHo4QV9Wek9vZndsUmpnUFhwTHphT1N0N0tJT0pUcVFsTWhSbWhyNXVXazNJT19uVUZyLW8yektGN05aS3R6dw?oc=5",
+   "published": "2026-12-02T23:59+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.31,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 5.96,
      "asOf": "2026-12-01"
+    },
+    {
+     "symbol": "SNDK",
+     "name": "샌디스크",
+     "chgPct": -2.71,
+     "asOf": "2026-11-19"
     }
    ]
   },
@@ -166,30 +200,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
-   "title": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
+   "summary": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
+   "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1pZVzdiZlV1NnRoaDJ5MmFpZUdqRkFMUmViTmtXdkpQMkhVWWdROTBLRW5nRlJjZXd3YUszc3p3aGt1NEdYTE5Edk84dF9QZV9NQ1ZydlpfeEpzMnJDd1poeTctVXNlOHd1NUZORklYTHhLdnZFSWR6SXJDLXhfZk9HUTRiQUVGaEZPUXNvTVJKZENLRDk2OHhJNDFDRW5fQVlQaHlB?oc=5",
-   "published": "2026-12-02T23:20+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Own AMD? Watch Chip Stocks, Not Nvidia",
-   "title": "Own AMD? Watch Chip Stocks, Not Nvidia",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1UwV18xVS1CS2E2b09jVXBqN25Wc09vei1PNU01Nks0M2xxX1NDT05Ocjh2ZGF3VHhLVmhlOVkzZ2VaRjdYREE2VFpNTjBWaHdYWnYxeElLZEhMTzVZNDcxT1lmcS1EdEk2ek84UnF3anZOdjRHVWZYUHYwRWRJUm8wenNiZUlRR01DQV9SS0xSa1RM?oc=5",
-   "published": "2026-12-02T22:55+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzM1LXYzMkRzVElpbmZqWVYxSEMwTS1qWVp5VnZaQTFlUjd1cEx3OVg3cThiZkpON25RUmJDYktJVk9uNFNIWFgxaDRkM3N3dEVpUjNycnZkXzE5VXZGTi1ST0twMjNSdXpTeHpXTzBZcmd4Y3Z6Y1hSTkhZRVpXdGtUV044WGpLX0hGTVVRbGxOdzZla3FsRnNNc3NQYTVUMndv?oc=5",
+   "published": "2026-12-02T23:34+09:00",
    "holdings": [
     "soxl"
    ],
@@ -201,28 +216,9 @@
      "asOf": "2026-12-01"
     },
     {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 8.4,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
-   "title": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVdwRkVucWJud0g2d3g4UVprOWRJbm5Ddl9yR243NXplTWNMbzU1WjBIMXBnRlE1WV9FM1JJX3U0Vml6YXI4RG5DeWsyQ2xkVjE1MjBOQkFNSHBaSjA0UFNyYVZ1cUNSY0dUVE9JZG43NUhqTWFMRTNxR081NGFVR2Qyb0NpTWdQdmZTcTdEcm1mYkFG?oc=5",
-   "published": "2026-12-02T20:15+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
+     "symbol": "INTC",
+     "name": "인텔",
+     "chgPct": 5.64,
      "asOf": "2026-12-01"
     }
    ]
