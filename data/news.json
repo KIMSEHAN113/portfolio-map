@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T07:42:32+09:00",
+ "updatedAt": "2026-12-03T08:00:34+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -18,6 +18,27 @@
      "symbol": "^IXIC",
      "name": "나스닥",
      "chgPct": -0.45,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check",
+   "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
+   "published": "2026-12-03T06:49+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.16,
      "asOf": "2026-12-02"
     }
    ]
@@ -45,48 +66,6 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
-   "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWd1VXJCSmk5b1paVVRMRkVDMzVMUnpwQXczMUZRQkJ0aHA0NnBSQW5FZ3d5S2NZeV9CYkk5TDRpdWJjeGF1bG1yTnVtTTFqRVYxbDFpVlZZQVRlUmwzeTJOdzM4bXJJNDYwQkpoUjUyOGJHVzFIN1J2M05Nb3h5MkpCZXNQbnhKT3htdXZyaFZzUU1pamdleFdJQW9sZjUxYTVr?oc=5",
-   "published": "2026-12-03T06:16+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.04,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Amdocs CFO Tal Rozenfeld to Speak at the Nasdaq London Conference",
-   "title": "Amdocs CFO Tal Rozenfeld to Speak at the Nasdaq London Conference",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXJvWHVjd3QzX3RwN29CY1lBOGwyYl9waXg1YkxTbDR2WUhJYmctcWRrbGlYUEt0LUk5NVpmYjhNYnNjZXhKa2t1bXU2Vk9ORUNRcnE1WG9Ha1loUGJEM2RINVFucFdRaGxxcWxIUkt2WGRFMmFNbWFaQ3ctWXBPY0tPTU1tUWZNajcyaXdEbU1ZTklwUkVHTnVXSQ?oc=5",
-   "published": "2026-12-03T06:10+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
    "summary": "SPS Commerce to Present at the Nasdaq 55th Investor Conference",
    "title": "SPS Commerce to Present at the Nasdaq 55th Investor Conference",
    "source": "Yahoo Finance",
@@ -102,6 +81,27 @@
      "symbol": "^IXIC",
      "name": "나스닥",
      "chgPct": -0.45,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2 S&P 500 Stocks That Doubled in 2026 and Could Do It Again Next Year",
+   "title": "2 S&P 500 Stocks That Doubled in 2026 and Could Do It Again Next Year",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzJRVUJodXRYTS1PdFdzc2NGVU52dWEycU94OTJqWktVbTBqQUU0M1VDM3dDRGh0dTJINTI2aE9pNks4dUtkbjRJNkhDbmJiQ2JLZFd5N1RaaWl5VmEyeEprZFBoSE1wTmRNZFNsblpZS0VrY0lZVm1vVVRjdE1TVTFxNmRfdkNRMUpvb2N4aS0?oc=5",
+   "published": "2026-12-03T05:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.04,
      "asOf": "2026-12-02"
     }
    ]
@@ -127,11 +127,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Is Nvidia the AI stock still worth 'betting the farm' on?",
-   "title": "Is Nvidia the AI stock still worth 'betting the farm' on?",
+   "summary": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other",
+   "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaF9zeER5eklLTlJGLTFVSDBNaGk5bFpmMkEtNUdRNzFfcTZuWS1vaUhRN25YSjFnT2YyNVhLd0dLS2QtMnhiZ2JqcDhTclAzUHQtcGVhNVktLXUxcXZrTVh6dndyNktPc3V4bjFmX3Z1YTItV2diWUZJYWJIMGRBN0FhLWE5YTF3YnFFVDc4cUhHUTZNeTdsMGc4SVdza1BWYWJ3?oc=5",
-   "published": "2026-12-03T03:06+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjNNZzdrNlhSOXNENjY1MjlORjNfblJfOFg0bFdtRWJlS2dMYWtwUXdYLWZhSXJtcHpyWkF6M2JWRWxfY3ZLcHQtVjY3ZGwxZjhVbVlLRzdQOVlGZHJZNkV5VkRLdElQMnlKTjdLd09PTy0xYVRzUjdSWWtWRUs3aE1RX282LTNfMXZRckQ4ZW13eEU?oc=5",
+   "published": "2026-12-03T03:14+09:00",
    "holdings": [
     "soxl"
    ],
@@ -184,11 +184,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
-   "title": "Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price",
+   "summary": "Cerebras stock soars as Nvidia turns rival into AI partner",
+   "title": "Cerebras stock soars as Nvidia turns rival into AI partner",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM1Itc1VMcU14RkJHUUI3andrLUlJX2F5MlM4SUJaS2t6LUItTWRPOGFaZnNHNmVCR3ItdTNnakdiRXNhRW1tWlNpYXhBVWlvSDJWeWpHRU9DbEM5bG5IWkpQT0hVYkZlT2MtbzBFbW8wOUlXdzBfd1pOM2JtNDI4V2NGRUlZQjRtTEFfMURtemg3akJGajBCRHg5SQ?oc=5",
-   "published": "2026-12-03T00:48+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlY5LThZR3F3QVJqMW9hRXF4aFQ5dllwUk1uVUYwamlHM05hUmNLLWNmVjR0NTFSREVBNGFSTUpSZWNVRnlVRkc1VFZvZ25yZk9lREx0RXM0aUx1cF9yb2NHTGFZMEFPWFJhbUd4U2g2UEhudHNTb2NDZ3pyMl9ZTHV6alhzeU9MNEd6TXhBWjBIWHE1MWs3V19lUlhVQQ?oc=5",
+   "published": "2026-12-03T02:33+09:00",
    "holdings": [
     "soxl"
    ],
