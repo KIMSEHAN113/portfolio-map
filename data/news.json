@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-02T22:10:00+09:00",
+ "updatedAt": "2026-12-03T00:31:41+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "MRVL 주식은 수익 증가 전망에도 불구하고 여러 차례 목표 가격 인하를 기록했습니다. 월스트리트, Lumentum 거래 분석",
-   "title": "MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street Analyzes Lumentum Deal",
+   "summary": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
+   "title": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGZEaUxHZ3BHeVZiNEFtVFp5bDRFZmRaMHUtLWRLNVoyY3lhTjVVZEVZZFloRnhYTXBKdDA0cmxsaXlkc2VDT0lneml0UTBkUFgyVFhfM1VQdXZ6TkJpcktzcjM2Vlh4QW1Ud2dwYlo3RFU1VG5fSFBfd2t3RVpzZnljRXM1WWRHaWdodVBlOFExS3F4cUJObEoybFA?oc=5",
-   "published": "2026-12-02T21:59+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmRTd0s5azFPT2xWdGtrdGozNWZ1STFRaENpVzRpNG5qaDlQOXZaMG04VGVDck9oMk5nWkIxQVYtMkpmMWdBVHdjRmNJcHVMS05GNlBGWUJlS3ZqQnlwZWlWb3lVbmx5TnZsTkpnczI5Mms0cUM3QnhTdlptNWFLUlVuTXpNaG5lM2tScDlKN0lfTkVtYXVpazZ2OTBxQWpHeEhNTg?oc=5",
+   "published": "2026-12-02T23:42+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,11 +24,86 @@
   },
   {
    "category": "미국 지수",
-   "summary": "AI 반등이 힘을 잃으면서 나스닥 선물 하락",
-   "title": "Nasdaq futures fall as AI rebound loses steam",
+   "summary": "Cronus Market Intelligence's RegimeSignal: First Stock Market Prediction Model to Forecast Every Cycle Turn: Pullbacks, Corrections, Bear Markets and Recoveries; Its Correction Signal Called the November 20 Correction",
+   "title": "Cronus Market Intelligence's RegimeSignal: First Stock Market Prediction Model to Forecast Every Cycle Turn: Pullbacks, Corrections, Bear Markets and Recoveries; Its Correction Signal Called the November 20 Correction",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
-   "published": "2026-12-02T21:44+09:00",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSURQVTRsMjhCQ1hMZmo3bnQ1aXhQcHJ2YjJsamJPMEtTQ3NfbmVPT2JRM1QxT0l3cnRhY0NfZXJqUzNwLWUxTlNvRS1nYUFhMGpxa2V5bGI4bU84RGdxbFRwUHdnbzlQdERwMWZ6QWY4Nk13ZDhFMDVFb01RUEFoMDl6N0xJZU5mSlY0ei1kdlFMODZNS09PdGdyZ2JvYjhWczlBRXd5M2h2UUFGc0k3cA?oc=5",
+   "published": "2026-12-02T23:31+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Dow and S&P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq",
+   "title": "Dow and S&P 500 Futures Advance as Semiconductor Weakness Pressures Nasdaq",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nYXZFcDFub3JUcWtpSFc3VFBZTVBPZERaWnJxMkNnbkdvOGhGT040MS1adnVMMzE4RjJROEVQb1MyT3l2RUZYam5fd1dhdnJTUGJpcmhRTW9NaFBTeWp6SEZhUmdRYWpVZzF5X2NYTHFtNERLSlpWMEZZNElJUGc?oc=5",
+   "published": "2026-12-02T23:16+09:00",
+   "holdings": [
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.31,
+     "asOf": "2026-12-01"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzNKcXg0N1FfS1ZoWTBPd1YtMnVmY1hJaWR6NDVDUXhCQU90dHBFOGhJSHY0XzQtLUhabk5WUDN3YW83a3lFQmpvTjMtMHY4N3FKaDRKZGtBb19QeGY1ZmYwVF9TbmllZlphY1FMS1VURGZDWENIbkNYLUk1WHNiaHN5QXVwTE96NkI1OE1fOFZlUktqWm92WmNxclY?oc=5",
+   "published": "2026-12-02T23:15+09:00",
+   "holdings": [
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    },
+    {
+     "symbol": "MRVL",
+     "name": "마벨",
+     "chgPct": 6.03,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
+   "title": "CNBC and Nasdaq Renew Partnership Across Programming and Events",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVzk1MmNlUDBsM2w0N3Bndk8zSGVoSlhYYTBsN1gwdXR5X3F1eHduMXBxNG5IcVhaSXBVcWJ4akIzeG95dnE1OWNvN2FpNFdvcGpITTBhcnpERDBHX3k3dVljT3VJN1htOERYSWdKb0hhRVJZUmhGOXVBNFQwM0N3eTdzYk1ubnlid3pYLXV3akVJdE93N3hmZW9ucFlZNjVqMXRr0gGoAUFVX3lxTE8tMVVIVXl6Ym1yZ1MzbEdPZVlGZnZrNDhpcFlsU0FoZENKN1dlbncwNFl1UXRLV0xGTDgzSjk0QUFMaHRBb1M2Zl91WkltRmc4VG8xSjlxRWo1VkhzQk9RX1R5bDRfOFFHaVdkUTF2QnhnQW9OSVpET2hITmQ4dV9iMFA2Zm1JX1FEdUt2cmdiaDkyYnFMbDFPNWJhNjZQbk9oUTh1RDlacw?oc=5",
+   "published": "2026-12-02T23:11+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -44,135 +119,14 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "S&P 500 선물은 긍정적인 분위기로 12월 주식이 시작된 후 하락세를 보였습니다.",
-   "title": "S&P 500 futures edge lower after stocks begin December on a positive note",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUp5YjhyazZId3ZpeWlxTjdrcUN3b2gxRjFMZklEM3BhdDVyZDBXV3BpN2pNb3FpU2JzSXhTUHB1YjAxcF9KMk1KWjZCc3dTSXd1T1laaHNwQ3FEMkZvOWFyY0hfbU9hWmhKNWZ2OFBOMUhobHRrU2pMY0hCeVZaMURIZnVFaUpKYXNTSl8xS1o2NkNld1E0NWtqUDJwNzR3aGVNUGh6dHdGaXNTaHB1SlBydEhWUQ?oc=5",
-   "published": "2026-12-02T20:49+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 11월 11일로 12월을 시작했습니다: 오늘의 차트",
-   "title": "Wall Street just got a December start that's 11 for 11: Chart of the Day",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUxFVUoyQmlSSnJtb1JSY2E0WmozTFdVdzR1RmJBUXBBZmRINW13dklyWENkMmNveVBuN3RpbzZiR29UYlFHM3lfOE5abzk4eEhtQU80WlNLbl83QzhmSWFDRWtSbHpsZ1lpdGt6aUVSRDl0RVhabDdYTHNqc1R6SkFpNk5jWUpwR3lQT05iYVUwbmZCaEt2VWc3T0U3QklMSmlKOU9NVTd2STJydzZZZnJqNHRfRU9ZQkhjZWxIdFhCcy0xV3c?oc=5",
-   "published": "2026-12-02T20:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 AI 붐이 사라지면서 2027년 미국 성장이 둔화될 것으로 보고 있습니다.",
-   "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU1odS14ZnFSOGJSNEZndXU5YjVkZEpxemJ6bHYzUTdmTkxWcDVvdGZMOUtoaFVuem5FTDRyZFg5aFJINzcyQTZiWVdzLWtSX2J3Vl9lRy03OXEtYk1KUEtrNEZGYlJUMF9lSFhuaUpGWks4MUttRVR2TDBpcHF1eS1WMTc2eVMwZklwVQ?oc=5",
-   "published": "2026-12-02T20:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "국회의원들이 광범위한 칩 수출 조사를 준비함에 따라 엔비디아 주가는 법무부 소환장 보고 후 하락",
-   "title": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+   "summary": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
+   "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVdwRkVucWJud0g2d3g4UVprOWRJbm5Ddl9yR243NXplTWNMbzU1WjBIMXBnRlE1WV9FM1JJX3U0Vml6YXI4RG5DeWsyQ2xkVjE1MjBOQkFNSHBaSjA0UFNyYVZ1cUNSY0dUVE9JZG43NUhqTWFMRTNxR081NGFVR2Qyb0NpTWdQdmZTcTdEcm1mYkFG?oc=5",
-   "published": "2026-12-02T20:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1dBd0syMFlHUG9hbVNHbDBGQnVpLTRYUTRWSjRmdkhQNE1BYzlPek11Ynd3eDJDXzVTcHJxYmRkR2NwR2tncEpnWDlreG5zaFN1RzhKbGdINGlDMnY1OU9HZGF1QkdzOHU0OVNOUkhqQ2ZBYjJ4M21rN09aSzg0SzF5SUgydTRtdTR0SzUxMFplUFI2ODhDWQ?oc=5",
+   "published": "2026-12-02T23:58+09:00",
    "holdings": [
     "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jim Cramer에 따르면 이 인공 지능(AI) 주식은 AI 거래의 핵심입니다(힌트: Nvidia가 아닙니다).",
-   "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5",
-   "published": "2026-12-02T19:35+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아(NVDA) 주가가 다시 하락했으며 지난 3개월 동안 34% 하락했습니다. 드디어 특가인가요?",
-   "title": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmk4dUkzdzhiRWlXSDRwMFI4ZDJBS3p0Tkg1MzNmaWJVeW5KcFFOQW1kVDJDRy1tUWc0V3RrRTJMazd1WjBJQS03TEs2eW9qMTJFczBJdVh0aHJ0X1FMZGxxOTNGS0c0cnMwbzdWTlF3N2tuX0tkSzlJdkFaZ0ZzMDhJVzR6NF9TcWJlM0prV1g5RUxQd1BRZA?oc=5",
-   "published": "2026-12-02T19:29+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Zacks 분석가 블로그에서는 NVIDIA, BILL, Unity 소프트웨어, Alphabet 및 Ubiquiti를 강조합니다.",
-   "title": "The Zacks Analyst Blog Highlights NVIDIA, BILL, Unity Software, Alphabet and Ubiquiti",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnlXMXV0ZjZFc08ycXJha1NDejhSTVo5c1RydGlzdGstZVgzdnlhNUYtUmlIclFJbVY2WkhraEhrMXBzLTRyWnJ3S3BTUFZlb1A2ZDR3VTJaLXRhWFVxS0h1QTg5YWtucHBOWFBvZTUtU0trYVg2N2JMNG5zRkQ1dUJyOTY5OGhWU011dnRGRlRKM25GSnJuWHYteHpwdHlxRlNF?oc=5",
-   "published": "2026-12-02T17:15+09:00",
-   "holdings": [
-    "soxl",
-    "googl"
    ],
    "moves": [
     {
@@ -182,20 +136,85 @@
      "asOf": "2026-12-01"
     },
     {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": 1.63,
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 8.4,
      "asOf": "2026-12-01"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NOK 주식이 12월을 팝으로 시작합니다 — Nokia, Nvidia는 실제 물리적 AI 시험을 통해 AI-RAN을 추진합니다",
-   "title": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
+   "summary": "Tech stock rebound stalls after US lawmakers grill Nvidia chief",
+   "title": "Tech stock rebound stalls after US lawmakers grill Nvidia chief",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2ZFOFdyRlExMHNmZERaQ1BFNXhRVno1bDN5MzVCTHFlNzh0ZlZVX09pWWV0R2tqb3B0SzgxdEcwM3NLRXYwZXR4TjFESlJUeXZFMHVuRkZORm1ILTdaYk0xWE9Tbkw3WEl4aExfQlZaSjRIdTNDaVVrNk1Od1d1b0hHN0h3MUxJTXBSSHoyWkZmWEw5cVNR?oc=5",
-   "published": "2026-12-02T13:34+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYkVSR004MDlTSlE2Uzc3YVdnTnY4VzZJV2N6aERUWF95Vk14Y0E4V3ZLTUZKS3JTdWdXVUVhVUJlSF9YSmpqWjB3YjlwY0FKckFNQ3dlWGtlZHVUak5xX043T2J0cEFLR1BkTHZDVFhNc0lyMHMtRURGUFBZVDRrTThkSEo1bng1Q2l6cGZfWG1mVXM3?oc=5",
+   "published": "2026-12-02T23:46+09:00",
+   "holdings": [
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
+   "title": "Colette Kress Just Delivered Fantastic News for Nvidia Investors",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS1pZVzdiZlV1NnRoaDJ5MmFpZUdqRkFMUmViTmtXdkpQMkhVWWdROTBLRW5nRlJjZXd3YUszc3p3aGt1NEdYTE5Edk84dF9QZV9NQ1ZydlpfeEpzMnJDd1poeTctVXNlOHd1NUZORklYTHhLdnZFSWR6SXJDLXhfZk9HUTRiQUVGaEZPUXNvTVJKZENLRDk2OHhJNDFDRW5fQVlQaHlB?oc=5",
+   "published": "2026-12-02T23:20+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Own AMD? Watch Chip Stocks, Not Nvidia",
+   "title": "Own AMD? Watch Chip Stocks, Not Nvidia",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1UwV18xVS1CS2E2b09jVXBqN25Wc09vei1PNU01Nks0M2xxX1NDT05Ocjh2ZGF3VHhLVmhlOVkzZ2VaRjdYREE2VFpNTjBWaHdYWnYxeElLZEhMTzVZNDcxT1lmcS1EdEk2ek84UnF3anZOdjRHVWZYUHYwRWRJUm8wenNiZUlRR01DQV9SS0xSa1RM?oc=5",
+   "published": "2026-12-02T22:55+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    },
+    {
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 8.4,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+   "title": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVdwRkVucWJud0g2d3g4UVprOWRJbm5Ddl9yR243NXplTWNMbzU1WjBIMXBnRlE1WV9FM1JJX3U0Vml6YXI4RG5DeWsyQ2xkVjE1MjBOQkFNSHBaSjA0UFNyYVZ1cUNSY0dUVE9JZG43NUhqTWFMRTNxR081NGFVR2Qyb0NpTWdQdmZTcTdEcm1mYkFG?oc=5",
+   "published": "2026-12-02T20:15+09:00",
    "holdings": [
     "soxl"
    ],
