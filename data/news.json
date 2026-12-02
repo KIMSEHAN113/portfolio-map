@@ -1,34 +1,34 @@
 {
- "updatedAt": "2026-12-03T01:50:37+09:00",
+ "updatedAt": "2026-12-03T07:42:32+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
-   "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
+   "summary": "Sprott Focus Trust, Inc. (Nasdaq-FUND) Declares Fourth Quarter Common Stock Distribution of $0.7843 Per Share",
+   "title": "Sprott Focus Trust, Inc. (Nasdaq-FUND) Declares Fourth Quarter Common Stock Distribution of $0.7843 Per Share",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnZERnoyYThpWmFlYTRBS09yelpNNUc1S04wZE90TjlQVnY4SDFRUXFES1JScFNyaUk4NXl6YnBMWllEbzVvT1B5MjFGRTB5cnhCLTE3UFZOckVaaDFUNEI0cGFUWDItYnJkMXdLU0lNWFQ5MzhmWmp5RE1uQ2ZjVkNXeUthQ29Nd3RkNzN4VGRfYnZ5SUk2NGIyU25ockpaNU9wcUo5Z0wxRFBXaEpseDlaOXRJYkRYMjF5dXlJa2pNalFIMTl0OFhqczg0elhRTlhWWmI5LTRnUQ?oc=5",
-   "published": "2026-12-03T00:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzdFdHNCa3lkY3gwcVE3ellObGNpR1VVQjJ5UHRweGR6aDV1cXhsdHhCNm1pSGg3bUNGTms4WlYtdVNxckNTQUtKR2JYRkZEM1dHNXhJSFM5VHFyMFo5WnZOQ0I1R3hYd3hod2lQUDVBUnZvMERZWTlReUkzaG52NndDbTlJdWNDUXFOUDhTS0tRNm0xdXNmVTVn?oc=5",
+   "published": "2026-12-03T07:00+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.45,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Stock Market Correction: Here's the Simple Investing Plan I'm Following Right Now",
-   "title": "Stock Market Correction: Here's the Simple Investing Plan I'm Following Right Now",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnNsODFBVWU1OUhFQmxqWFFqamVLeWdBaUpWTGNHdU05S0kxLV9HdXhyeVhsb3Vod09sQVJvOTVPMmlLbnpBVXNzWXVFYXowMXl4RUZyVmpfVEttTG1kaGNkTnk0UjFud0lwRjk0NFgxeWNYWkF6MHhDREptRFQ3SXA2VDY0Q21QQlBFbzg0NktiZGlwSjYtMmdXQzBSWkZsNnJB?oc=5",
-   "published": "2026-12-03T00:50+09:00",
+   "summary": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska",
+   "title": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnFxS0Vvb2MtU2hWdE93MjQ0aXUyUklsUVFHT3V2UEZrOXBZYllucXlPYTI3YzFTVDBFOC1DWEk2T2pTdkNPUHJZSTFvZWRZNXV1XzUwc1RYNTNhd3FXSWhLMnZOQmVEb0pUMWJiZzdMNVJQc3RhOHUyVGoyeWxmWXlKeWtsdlRoNk9VTnVDbGh2dk9MME56QdIBngFBVV95cUxOQkZFOEhkazFQSXI2SVpJNnJEd2RrUC1vT1JmWmt4Vmt2UHFtcWI4T3FtQy00UHI5MFI0UFNsQ0Q4ZlJ4eWM4bVJlYTNfZVQ4R0o3LVdwa0RPUTh4M1g4OGhfVzJiNk1USUdVZWFnMDJsSEJBSkZOblZVRVdhZWg3Mm1WdU1aOERTaV8tRDNKa2xkelVteW5OU3VSY3hjUQ?oc=5",
+   "published": "2026-12-03T06:31+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -38,18 +38,18 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
+     "chgPct": -0.04,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.",
-   "title": "The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.",
+   "summary": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
+   "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmRfVU53MTNfUTRldGUzWTdlOWplcjRvb1FSbGh4U0dZbE9QaWhjdEtlVUxqakQ4MTFPbC1zUm9BdTZMTUhJb1NZYWhYYmRNWTI0c3o1Z3NmSVI3bHFZYnBzcWt3WnZlOENwVjUzUHZXdEpuaS1EYlpkYmJiSG1tUnltdTlYLUJsdERTaERoVHh6Q284X2k5SGZR?oc=5",
-   "published": "2026-12-03T00:16+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWd1VXJCSmk5b1paVVRMRkVDMzVMUnpwQXczMUZRQkJ0aHA0NnBSQW5FZ3d5S2NZeV9CYkk5TDRpdWJjeGF1bG1yTnVtTTFqRVYxbDFpVlZZQVRlUmwzeTJOdzM4bXJJNDYwQkpoUjUyOGJHVzFIN1J2M05Nb3h5MkpCZXNQbnhKT3htdXZyaFZzUU1pamdleFdJQW9sZjUxYTVr?oc=5",
+   "published": "2026-12-03T06:16+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -59,50 +59,126 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
+     "chgPct": -0.04,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
-   "title": "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
+   "summary": "Amdocs CFO Tal Rozenfeld to Speak at the Nasdaq London Conference",
+   "title": "Amdocs CFO Tal Rozenfeld to Speak at the Nasdaq London Conference",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmRTd0s5azFPT2xWdGtrdGozNWZ1STFRaENpVzRpNG5qaDlQOXZaMG04VGVDck9oMk5nWkIxQVYtMkpmMWdBVHdjRmNJcHVMS05GNlBGWUJlS3ZqQnlwZWlWb3lVbmx5TnZsTkpnczI5Mms0cUM3QnhTdlptNWFLUlVuTXpNaG5lM2tScDlKN0lfTkVtYXVpazZ2OTBxQWpHeEhNTg?oc=5",
-   "published": "2026-12-02T23:42+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXJvWHVjd3QzX3RwN29CY1lBOGwyYl9waXg1YkxTbDR2WUhJYmctcWRrbGlYUEt0LUk5NVpmYjhNYnNjZXhKa2t1bXU2Vk9ORUNRcnE1WG9Ha1loUGJEM2RINVFucFdRaGxxcWxIUkt2WGRFMmFNbWFaQ3ctWXBPY0tPTU1tUWZNajcyaXdEbU1ZTklwUkVHTnVXSQ?oc=5",
+   "published": "2026-12-03T06:10+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.45,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Cronus Market Intelligence's RegimeSignal: First Stock Market Prediction Model to Forecast Every Cycle Turn: Pullbacks, Corrections, Bear Markets and Recoveries; Its Correction Signal Called the November 20 Correction",
-   "title": "Cronus Market Intelligence's RegimeSignal: First Stock Market Prediction Model to Forecast Every Cycle Turn: Pullbacks, Corrections, Bear Markets and Recoveries; Its Correction Signal Called the November 20 Correction",
+   "summary": "SPS Commerce to Present at the Nasdaq 55th Investor Conference",
+   "title": "SPS Commerce to Present at the Nasdaq 55th Investor Conference",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSURQVTRsMjhCQ1hMZmo3bnQ1aXhQcHJ2YjJsamJPMEtTQ3NfbmVPT2JRM1QxT0l3cnRhY0NfZXJqUzNwLWUxTlNvRS1nYUFhMGpxa2V5bGI4bU84RGdxbFRwUHdnbzlQdERwMWZ6QWY4Nk13ZDhFMDVFb01RUEFoMDl6N0xJZU5mSlY0ei1kdlFMODZNS09PdGdyZ2JvYjhWczlBRXd5M2h2UUFGc0k3cA?oc=5",
-   "published": "2026-12-02T23:31+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEl0cnBxaFlhRExXU1JEYXNLZ3hZQ2pSaUYyVlFUY1FWWkpPZXNMSDByU2RoeDlucFU4UGtRSHc2bDdTMmh3V29Tc3AxLWpEUmFzQ2FhbVRueXZjRTBmNEV0ZVBXbFpSVTk4TWwwVlUtTmhyOGNIT3Q2NnFBMHlQRU93Nl9zUDJGZEE2MXo2eUE3bWRSaFRqNVZBZUVKQQ?oc=5",
+   "published": "2026-12-03T06:05+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.81,
-     "asOf": "2026-12-01"
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.45,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry?",
+   "title": "Jensen Huang Admitted There's \"Turmoil\" at Nvidia. Should Investors Worry?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXB5cFlGaWNOcGhwclVNU3lfYXV4OUxXR0RxYXFtOWVtX05XUDVidHJCUkc2M19QRXlzUDJZdUE5MmNnbWFMOTBhaU5NOXo2V2w2My1FNFpVZXZfdW40cnVfMXJEQXJ2RWNzcHVFTzZ6MWNqMTV1ektpaUZWclVEMUVlQlVmd0JuZDZjTjJuRWdUSkt6NDVPRVBlNE1RSm5IZXdr?oc=5",
+   "published": "2026-12-03T04:29+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.16,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Is Nvidia the AI stock still worth 'betting the farm' on?",
+   "title": "Is Nvidia the AI stock still worth 'betting the farm' on?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaF9zeER5eklLTlJGLTFVSDBNaGk5bFpmMkEtNUdRNzFfcTZuWS1vaUhRN25YSjFnT2YyNVhLd0dLS2QtMnhiZ2JqcDhTclAzUHQtcGVhNVktLXUxcXZrTVh6dndyNktPc3V4bjFmX3Z1YTItV2diWUZJYWJIMGRBN0FhLWE5YTF3YnFFVDc4cUhHUTZNeTdsMGc4SVdza1BWYWJ3?oc=5",
+   "published": "2026-12-03T03:06+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.16,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia subpoenaed by DOJ in chip investigation",
+   "title": "Nvidia subpoenaed by DOJ in chip investigation",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM3NyM0twT2NNZVcwNl9KUDE4OU1qM3V2bnptcllFbi1rZUYwZ1NrVlhmY1RIdmRHN2ozUExmX0xDWHRkSFdxbng2TklYdTI2NTlhM3Z1SlVuU3pwc0RaVmZOaWdZcWM5a0M4eUh3bXhyM3MzWVRieGQyQzJMeUc3VWk3N0xzNnc1czllN3VacTZEeVpXeWlfMDVWR3pVWlVxMVozVGwtV0pzdw?oc=5",
+   "published": "2026-12-03T03:05+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.16,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Why Nvidia Stock Is Down Today",
+   "title": "Why Nvidia Stock Is Down Today",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckRKTlBRNmJMc3U0b2J2dlE0RlJ4alE2bjhHZTNsdUFJUG9ZQlNrWmhyQVV5VzYzWUNIbkhwSVNrMjVWVFFyYk5FZTZKOWVJcjEzNDVzdkZFRXRpZFdqRllhYXRKMmlSZXd2d0FKM0dKZm5wRldzakV0ZjIzV2V5VUs4OUhzdkhaaXVCRnVFUGNLRThjM1BF?oc=5",
+   "published": "2026-12-03T02:37+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.16,
+     "asOf": "2026-12-02"
     }
    ]
   },
@@ -120,106 +196,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
-   "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVThyWmdjUEZlT2dITW9qaGFaVFlWYlVUZ1FkREFEbUx1d3hXZHBtQ1lCRUM1OEtPaXhLSC1CQVVTZVFUZmh2ZnNhX24tZFVuZTBpNjFXMzBsd2hHcVlNbHo4QV9Wek9vZndsUmpnUFhwTHphT1N0N0tJT0pUcVFsTWhSbWhyNXVXazNJT19uVUZyLW8yektGN05aS3R6dw?oc=5",
-   "published": "2026-12-02T23:59+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 5.96,
-     "asOf": "2026-12-01"
-    },
-    {
-     "symbol": "SNDK",
-     "name": "샌디스크",
-     "chgPct": -2.71,
-     "asOf": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
-   "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1dBd0syMFlHUG9hbVNHbDBGQnVpLTRYUTRWSjRmdkhQNE1BYzlPek11Ynd3eDJDXzVTcHJxYmRkR2NwR2tncEpnWDlreG5zaFN1RzhKbGdINGlDMnY1OU9HZGF1QkdzOHU0OVNOUkhqQ2ZBYjJ4M21rN09aSzg0SzF5SUgydTRtdTR0SzUxMFplUFI2ODhDWQ?oc=5",
-   "published": "2026-12-02T23:58+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 8.4,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Tech stock rebound stalls after US lawmakers grill Nvidia chief",
-   "title": "Tech stock rebound stalls after US lawmakers grill Nvidia chief",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYkVSR004MDlTSlE2Uzc3YVdnTnY4VzZJV2N6aERUWF95Vk14Y0E4V3ZLTUZKS3JTdWdXVUVhVUJlSF9YSmpqWjB3YjlwY0FKckFNQ3dlWGtlZHVUak5xX043T2J0cEFLR1BkTHZDVFhNc0lyMHMtRURGUFBZVDRrTThkSEo1bng1Q2l6cGZfWG1mVXM3?oc=5",
-   "published": "2026-12-02T23:46+09:00",
-   "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
-   "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzM1LXYzMkRzVElpbmZqWVYxSEMwTS1qWVp5VnZaQTFlUjd1cEx3OVg3cThiZkpON25RUmJDYktJVk9uNFNIWFgxaDRkM3N3dEVpUjNycnZkXzE5VXZGTi1ST0twMjNSdXpTeHpXTzBZcmd4Y3Z6Y1hSTkhZRVpXdGtUV044WGpLX0hGTVVRbGxOdzZla3FsRnNNc3NQYTVUMndv?oc=5",
-   "published": "2026-12-02T23:34+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    },
-    {
-     "symbol": "INTC",
-     "name": "인텔",
-     "chgPct": 5.64,
-     "asOf": "2026-12-01"
+     "chgPct": -3.16,
+     "asOf": "2026-12-02"
     }
    ]
   }
