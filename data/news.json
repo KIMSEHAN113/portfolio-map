@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-02T09:31:36+09:00",
+ "updatedAt": "2026-12-02T22:10:00+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "MRVL 주가는 4분기 판매 전망이 월스트리트의 높은 희망을 놓치면서 영업 시간 외 5% 하락",
-   "title": "MRVL Stock Drops 5% After-Hours As Q4 Sales Outlook Misses Lofty Wall Street Hopes",
+   "summary": "MRVL 주식은 수익 증가 전망에도 불구하고 여러 차례 목표 가격 인하를 기록했습니다. 월스트리트, Lumentum 거래 분석",
+   "title": "MRVL Stock Draws Multiple Price-Target Cuts Despite Raised Revenue Outlook – Wall Street Analyzes Lumentum Deal",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTkgxTEFYRU13RU5ObzBZTXZsVlVLdWc0Ymk3bFI3ZmJuYndWU0hXUktLaHMyd3BIbTRwdTF0MWxIa0FlaG9Oay0tdUo4SFdGZmFvOUJYcmlfME5HZDdYVHJ1eXlndlk4b1ZRUURvYVVad24yQ3FLY0R1TGlPT2x1NUJ5b0lHbEl0SENlMXJ6WnpEaUk?oc=5",
-   "published": "2026-12-02T08:04+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGZEaUxHZ3BHeVZiNEFtVFp5bDRFZmRaMHUtLWRLNVoyY3lhTjVVZEVZZFloRnhYTXBKdDA0cmxsaXlkc2VDT0lneml0UTBkUFgyVFhfM1VQdXZ6TkJpcktzcjM2Vlh4QW1Ud2dwYlo3RFU1VG5fSFBfd2t3RVpzZnljRXM1WWRHaWdodVBlOFExS3F4cUJObEoybFA?oc=5",
+   "published": "2026-12-02T21:59+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,23 +24,17 @@
   },
   {
    "category": "미국 지수",
-   "summary": "S&P 500, Nasdaq, AI 거래 부활로 지지 확보 — AMD, NVDA, TSLA, CBRS In Focus",
-   "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
+   "summary": "AI 반등이 힘을 잃으면서 나스닥 선물 하락",
+   "title": "Nasdaq futures fall as AI rebound loses steam",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVFhSll2R0tGWGhPZ1BUTDYyOXFuOHBOdU4yQ3EzejJFdEdUVXkzRVA4QXlURlp0SGg4eG4xZlVyQ1VHVjYtb2g4SmJ4ekJ2U0MtNE56SFplS1pqaldTWF9vc0pXT2Y2LVUwei1iemc1ZUw0ajFENEo5amx3Nms4OEFfbFJ2c09GLVV2Q1FQaFlJV0RF?oc=5",
-   "published": "2026-12-02T07:54+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
+   "published": "2026-12-02T21:44+09:00",
    "holdings": [
-    "soxl",
     "kodex-nasdaq100",
-    "qqqm"
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 8.4,
-     "asOf": "2026-12-01"
-    },
     {
      "symbol": "^IXIC",
      "name": "나스닥",
@@ -51,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "AeroVironment(AVAV)가 주식 시장 상승세를 이겼습니다: 투자자가 알아야 할 사항",
-   "title": "AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVFvNUhhQnBCMWFhX2Vra0s2aUMwTW9HSTRZTjRxTk5hcVc0ZmZPTzdWU2RrSmxZRlc5QXQ0ajR5aFpJemhJaExYTWpoWDRaaVpROTZ6dUNqX0Z1VTd0YU5QLXhPSGNaejd0a3Q3enluZGZncm1HMnVCM0pqcXFiS2t3N3hxUTQ1OHNqQ3djQQ?oc=5",
-   "published": "2026-12-02T07:15+09:00",
+   "summary": "S&P 500 선물은 긍정적인 분위기로 12월 주식이 시작된 후 하락세를 보였습니다.",
+   "title": "S&P 500 futures edge lower after stocks begin December on a positive note",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYUp5YjhyazZId3ZpeWlxTjdrcUN3b2gxRjFMZklEM3BhdDVyZDBXV3BpN2pNb3FpU2JzSXhTUHB1YjAxcF9KMk1KWjZCc3dTSXd1T1laaHNwQ3FEMkZvOWFyY0hfbU9hWmhKNWZ2OFBOMUhobHRrU2pMY0hCeVZaMURIZnVFaUpKYXNTSl8xS1o2NkNld1E0NWtqUDJwNzR3aGVNUGh6dHdGaXNTaHB1SlBydEhWUQ?oc=5",
+   "published": "2026-12-02T20:49+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -72,32 +66,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트의 연속 연승이 3일을 기록하면서 Nvidia 및 기타 AI 주식은 더 많은 손실을 회복합니다.",
-   "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5",
-   "published": "2026-12-02T07:02+09:00",
+   "summary": "월스트리트는 11월 11일로 12월을 시작했습니다: 오늘의 차트",
+   "title": "Wall Street just got a December start that's 11 for 11: Chart of the Day",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUxFVUoyQmlSSnJtb1JSY2E0WmozTFdVdzR1RmJBUXBBZmRINW13dklyWENkMmNveVBuN3RpbzZiR29UYlFHM3lfOE5abzk4eEhtQU80WlNLbl83QzhmSWFDRWtSbHpsZ1lpdGt6aUVSRDl0RVhabDdYTHNqc1R6SkFpNk5jWUpwR3lQT05iYVUwbmZCaEt2VWc3T0U3QklMSmlKOU9NVTd2STJydzZZZnJqNHRfRU9ZQkhjZWxIdFhCcy0xV3c?oc=5",
+   "published": "2026-12-02T20:00+09:00",
    "holdings": [
-    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500"
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.81,
      "asOf": "2026-12-01"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 1일 주식 시장: 잔혹한 11월 이후 주식이 반등했습니다. 월스트리트가 12월 랠리를 준비하고 있나요?",
-   "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
+   "summary": "월스트리트는 AI 붐이 사라지면서 2027년 미국 성장이 둔화될 것으로 보고 있습니다.",
+   "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2FxbVJlQ012LURMem4xSTQxMmtoSHRFUlFrUlRLQ2lIclZmbDBGVjF1R1JsLUZRcGJiTHZ0anNUcnhYQmhnSVM1TU5UbnNEaGpUQkMwRlJnZElBcDM4V2s5RklFZ3ZrYUFnWFRUWTE4dEl5c0owRWtxNlBUbWQ1RXNhTGlNYjJtbEJtTjhGTEJWZHM?oc=5",
-   "published": "2026-12-02T07:01+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU1odS14ZnFSOGJSNEZndXU5YjVkZEpxemJ6bHYzUTdmTkxWcDVvdGZMOUtoaFVuem5FTDRyZFg5aFJINzcyQTZiWVdzLWtSX2J3Vl9lRy03OXEtYk1KUEtrNEZGYlJUMF9lSFhuaUpGWks4MUttRVR2TDBpcHF1eS1WMTc2eVMwZklwVQ?oc=5",
+   "published": "2026-12-02T20:00+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -114,13 +108,71 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "인텔은 11월 대패 이후 칩 주가 반등하고 트럼프가 엔비디아 지분을 주목하면서 6% 급등",
-   "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
+   "summary": "국회의원들이 광범위한 칩 수출 조사를 준비함에 따라 엔비디아 주가는 법무부 소환장 보고 후 하락",
+   "title": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSG9UVHdCQW81ZzRHRXpLVkl5NWNMaWpNVUFSRUM3ZVZqYUNGdW5hS051NjE0WEhyVjVnaTNPUV9JRmNvRXlLQ3VwTDRqRXRMNHhpcG5FQlJkdmQxZnFQMU03QmI3bXoxY1VXbUQ1V3NtdWRpM1VudTB5dG1vb3pVQ3NtSWViU3V5SlpqS0R4ZFU0dnZ5?oc=5",
-   "published": "2026-12-02T07:18+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVdwRkVucWJud0g2d3g4UVprOWRJbm5Ddl9yR243NXplTWNMbzU1WjBIMXBnRlE1WV9FM1JJX3U0Vml6YXI4RG5DeWsyQ2xkVjE1MjBOQkFNSHBaSjA0UFNyYVZ1cUNSY0dUVE9JZG43NUhqTWFMRTNxR081NGFVR2Qyb0NpTWdQdmZTcTdEcm1mYkFG?oc=5",
+   "published": "2026-12-02T20:15+09:00",
    "holdings": [
     "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Jim Cramer에 따르면 이 인공 지능(AI) 주식은 AI 거래의 핵심입니다(힌트: Nvidia가 아닙니다).",
+   "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFlLVlNVTBWWHpveV9zRXJ1X0RtVXlTZF92elB5cENRU1l1a0NHSDI0YS10aGRVaWh4TGswdllxMGhLM2ZvbWJBVEN0aGM5ZXFPZFNfZFJKNlMwY0xwd21BeEdfSHU2ak50UkJVRjVyZEdIaElrSjJSOHAycHRzdTNwbG9jWlpMckszNWFkZzh5bUUwbUZyelBXbkg3QTdIQ2c?oc=5",
+   "published": "2026-12-02T19:35+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아(NVDA) 주가가 다시 하락했으며 지난 3개월 동안 34% 하락했습니다. 드디어 특가인가요?",
+   "title": "Nvidia (NVDA) Stock Fell Again — and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmk4dUkzdzhiRWlXSDRwMFI4ZDJBS3p0Tkg1MzNmaWJVeW5KcFFOQW1kVDJDRy1tUWc0V3RrRTJMazd1WjBJQS03TEs2eW9qMTJFczBJdVh0aHJ0X1FMZGxxOTNGS0c0cnMwbzdWTlF3N2tuX0tkSzlJdkFaZ0ZzMDhJVzR6NF9TcWJlM0prV1g5RUxQd1BRZA?oc=5",
+   "published": "2026-12-02T19:29+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.7,
+     "asOf": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Zacks 분석가 블로그에서는 NVIDIA, BILL, Unity 소프트웨어, Alphabet 및 Ubiquiti를 강조합니다.",
+   "title": "The Zacks Analyst Blog Highlights NVIDIA, BILL, Unity Software, Alphabet and Ubiquiti",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnlXMXV0ZjZFc08ycXJha1NDejhSTVo5c1RydGlzdGstZVgzdnlhNUYtUmlIclFJbVY2WkhraEhrMXBzLTRyWnJ3S3BTUFZlb1A2ZDR3VTJaLXRhWFVxS0h1QTg5YWtucHBOWFBvZTUtU0trYVg2N2JMNG5zRkQ1dUJyOTY5OGhWU011dnRGRlRKM25GSnJuWHYteHpwdHlxRlNF?oc=5",
+   "published": "2026-12-02T17:15+09:00",
+   "holdings": [
+    "soxl",
+    "googl"
    ],
    "moves": [
     {
@@ -130,77 +182,20 @@
      "asOf": "2026-12-01"
     },
     {
-     "symbol": "INTC",
-     "name": "인텔",
-     "chgPct": 5.64,
+     "symbol": "GOOGL",
+     "name": "알파벳",
+     "chgPct": 1.63,
      "asOf": "2026-12-01"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "민주당 하원의원 Ro Khanna의 Nvidia 주식 거래 논란은 최대 15,000달러의 2개 판매에 집중되어 있습니다.",
-   "title": "Democratic Congressman Ro Khanna's Nvidia stock trading controversy centers on 2 sales of $15,000 each, at most",
+   "summary": "NOK 주식이 12월을 팝으로 시작합니다 — Nokia, Nvidia는 실제 물리적 AI 시험을 통해 AI-RAN을 추진합니다",
+   "title": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2tFX2lUNU95NDVPVnFQdnhCZjNrbEJ5dnhTWHJraktrcEJqU3VIUHd4ZXJjd2YyMGVSQ2JBTWxlU2h5QVI5aVl0b2JBMmEzSG1pcXNOUndrRFBxRENsbldndmJkcHJPd0VyMDktTGRTVWZkdmZVa0k4dHAtYmx3NjBUeGNSZy1TYzY1V1pjcXRCbG1XakQ3Q2phaXFlVktHLXh3MlpMNjQ?oc=5",
-   "published": "2026-12-02T07:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia와의 협력 소식에 Cerebras 주가가 17% 이상 급등했습니다.",
-   "title": "Cerebras stock soars more than 17% on news of team-up with Nvidia",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbGdkVV9SSHJlX1V6MXhjVjFuRTFmRkp0WkJpbUxEdENQcWlPa21nakgxd1NuUVNUMmIzb2xwajZXbnZGUzZORWpyajdNSGY0SG9TdlZ5cU5fcnN6ZHRWUFVIZVB5dGlWMzBmZkNPVXRnMV9LY2dfOTBZTmVNZVhwLXVGTGRiMzRpd0dKZUVXelBNOUpBbDBsQ1huX200WnRJcjA1V0tybU0yVUtLZ1ZqV1ByMGN3YTFTUzB5WUJuMVFndw?oc=5",
-   "published": "2026-12-02T06:25+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "반도체 붕괴: 엔비디아 대신 사고 싶은 AI 칩 주식 3개",
-   "title": "Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVE1TmxEUkd0MzlMVlB1RWQ0cW5OQUhtWThEc0dDN3dkb0tNYUxyQW5NdGxaS0lURVQ2UTdwMGppUlRLMjJhRW5yZTlDUVp5Um9pR1o2bzkzWGpNNnE5V0l3ZlZJZ1VRNGJoREdUM3EyTDAtMzZ2dUFQY0E3ejgyWHBtQXJNcVdCUDVkRHY3M1hNemVjZE0xTg?oc=5",
-   "published": "2026-12-02T05:40+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "트럼프 대통령이 엔비디아 주식을 사야 할 또 다른 이유를 제시했나요?",
-   "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNkxDQVZqeEdIQzlLelVaQWRCbnVoMzdpZkEycjhMR0NGeWQyZm9RdDBGWkdOVU15aHNjTmFaMnR3YWxmQ3E2TDdxZ3RVMURKUFN3TUJvNldIY29qZTRUWFVHYURfTXc0R1JGRlhEY1pNRzhGVE45UUtXdWI4UDhMYzc5V2JJRnR0YTJ6LTJhSnlsYml0LUF3SnRjTTBQQQ?oc=5",
-   "published": "2026-12-02T05:30+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2ZFOFdyRlExMHNmZERaQ1BFNXhRVno1bDN5MzVCTHFlNzh0ZlZVX09pWWV0R2tqb3B0SzgxdEcwM3NLRXYwZXR4TjFESlJUeXZFMHVuRkZORm1ILTdaYk0xWE9Tbkw3WEl4aExfQlZaSjRIdTNDaVVrNk1Od1d1b0hHN0h3MUxJTXBSSHoyWkZmWEw5cVNR?oc=5",
+   "published": "2026-12-02T13:34+09:00",
    "holdings": [
     "soxl"
    ],
