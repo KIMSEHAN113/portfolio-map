@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-03T23:32:06+09:00",
+ "updatedAt": "2026-12-04T01:02:01+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Snowflake Earnings Countdown Begins: Wall Street Has Big Expectations",
+   "title": "Snowflake Earnings Countdown Begins: Wall Street Has Big Expectations",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFM3YVFZMTZ3Y1pmZEhVamJ0ZFlLZmc3OWswcVB3VW1iTXA5SFJBUnJ6azJ5cjI5OGhzRUdIQkFTT0dtcElKbGRPNlk1N1hiYzlJcnRZYTVfbHlPTXJCMDVVQlpXcGE5NXUwTHVRZEVjYXh5b3dLVTZVMTJzbm9EMmdCWWlFVnBiazVfS0IxMmY3RU9NSW00SlFHSXFzS25LZUlOcHYyRFQ?oc=5",
+   "published": "2026-12-04T00:30+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.04,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+   "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDZiaVpRQzlQYVFaV095RjBJMlY4YnN5andXektQSEVHUkVfczQ3SzlwbE5CQjg3cWhCZDgtNzN3SlV3WHQ1c0dkb0FrNnJyN29NZ215eUM2Z0dXNk81X1docGR2WHBvRkFINHJyQ0UwMWt0c3Q2UFY4c0l5YU0wREdtMExzODhBR1RPZ19QMm0xcmMxSjVzN1REY1RVX3R3eVRCZmhQOHdDZw?oc=5",
+   "published": "2026-12-03T23:37+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.65,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Futures Fall as Renewed Technology Concerns Weigh on Investor Sentiment: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Fall as Renewed Technology Concerns Weigh on Investor Sentiment: Dow Jones, S&P, Nasdaq",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1lIbUgyRDBzQTVfYlpxVGNPeTA3dVhvNkx4R1FpeHg5MEdRc1BJNWpaUk9zWF92YjRfcDcyWVcxZDlrZEhCX2tXSWo2VmxRM05BeFI3SzZONUNLTkxBTDJUenVJaTE2SWxmQVhHMlpRdG1xaW1LLUtvdnk2Zm1qQnhBemxMRU1uQ1M0dFdlYVJsVXZfTC1YZ0dmTmRKdw?oc=5",
+   "published": "2026-12-03T23:19+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.45,
+     "asOf": "2026-12-02"
+    },
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": 0.63,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Mizuho Trust & Banking Corporation and Nasdaq Announce Strategic Partnership to Strengthen Global Investor Engagement for Japanese Listed Companies",
+   "title": "Mizuho Trust & Banking Corporation and Nasdaq Announce Strategic Partnership to Strengthen Global Investor Engagement for Japanese Listed Companies",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDNYZGk1dldBblRCQ2hMV2FTYzNoMnZDRUxDTmM3R3l4LXNxNlFpWTNadzE1dHpsVHpXSGdGQVZHMlV6dzFDN25ERXd4STQ1b2txQ0RnUl9pcEJCOTh5OU5IcDBYVm1kSTdONWNBai1aa2VvbzdTQndWQVoydF81VmhfZl9vdkx0T3ZSblhZMzZWUDhncnZIZXZtazJTY2dGQnlsd2dudw?oc=5",
+   "published": "2026-12-03T23:15+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.45,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "LOBO TECHNOLOGIES LTD. Regains Compliance with Nasdaq Minimum Closing Bid Price Rule",
@@ -23,85 +113,84 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Webull's Overnight Trading Gets More Liquidity with Nasdaq's Launch of 23/5 Trading",
-   "title": "Webull's Overnight Trading Gets More Liquidity with Nasdaq's Launch of 23/5 Trading",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGROSlFUZ0NEd3A1c3JYcnoyT1lheGRTZ3ZHVWxPTTBPOVVlNUxBT3NFSmtJVXh4Y2VydFVjbldhSG5Vbi1LWWFwRkhacU8yQVlLYlFNSGdvSFo1SFlYV3pfYVNOZjFRNTRRQ1FhRWxydUxMQy1kLXNTUW1vZ3RmOGhzZ2NVZ2dwUEQ5eXBrckdNdWl5TlJwSVdiVWpKa3Z0dXc?oc=5",
-   "published": "2026-12-03T23:00+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Kenny Polcari says there's a 'fair amount of risk' tied to Nvidia stock",
+   "title": "Kenny Polcari says there's a 'fair amount of risk' tied to Nvidia stock",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyYzlGbjU4Q1ZNR0JOc193UXprSXlKSXpQejBiS0NMOFM3Q0dyTXZCNE9SOExwZEItenBCakwzTUZzV1lVbUpqT21xYzhfMlk5UjR6SWRHN3pxdVU?oc=5",
+   "published": "2026-12-04T00:36+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
      "asOf": "2026-12-02"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "The Stock Market Just Did Something for Only the 13th Time Since 1950. History Says It's Clear What Comes Next.",
-   "title": "The Stock Market Just Did Something for Only the 13th Time Since 1950. History Says It's Clear What Comes Next.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSTdxWmozd1k2UUotWFBhaENIN0ZySkFMSnJNaU45MFFTRS0tYWhVelhQUXJHNVZCNnVraHpTZnpqaWNNZUVTbnJ3SmpLLVhBSTd5TDFJSFBod25GRVlFUnJyX3JCSDlVN1RkZ3dpUk95ZkJWWWZYWVBsTDI0OG9jaURjVlJOcmtUR25tOGlHUHMzdzhSZWZFZjNtZ1M?oc=5",
-   "published": "2026-12-03T22:50+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia CEO Jensen Huang testifies on Capitol Hill as Daniel Newman analyzes AI stock outlook",
+   "title": "Nvidia CEO Jensen Huang testifies on Capitol Hill as Daniel Newman analyzes AI stock outlook",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UUp3UFk0b25vbG1VTDZuV1h3TWdfZ2R6aHhpNUp0eFVicXZYMncycTFLUGs3aFljMmdrS0d2VjlsWGl1SEhrYm9CcXNtSEZ6U3QweUdBZDJfYXc?oc=5",
+   "published": "2026-12-04T00:30+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.04,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
      "asOf": "2026-12-02"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion",
-   "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+   "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
-   "published": "2026-12-03T22:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+   "published": "2026-12-04T00:05+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.04,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
      "asOf": "2026-12-02"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Why the stock market frets over 5%",
-   "title": "Why the stock market frets over 5%",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
-   "published": "2026-12-03T21:32+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
+   "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5RSUh0SW1UNEJGMnpoUVZiSnpmelY5T0hYVGx5V3dOZnIzX3cxdi02TW5OTG14RE5xQWlpSE55WTZBZ1VVb19YS2lTY1VMb3lPdDVfQzZaQnVfRnNwSDJQc2xBSHVrcGJQckdQc0xDX21rRU1DTE9lalo0eEZyVC1TbVdTNWdLNUR1SzNGUW1RVUNJVVBv?oc=5",
+   "published": "2026-12-03T23:52+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl",
+    "googl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.04,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
+    },
+    {
+     "symbol": "GOOGL",
+     "name": "알파벳",
+     "chgPct": -2.78,
      "asOf": "2026-12-02"
     }
    ]
@@ -113,98 +202,6 @@
    "source": "Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRWxJVFhFbjYwaHU5aC01YVJZaWwtQzB5MUlucEp0aloycWUxM3I4SVZqRjZueWN2cFlndEUtRVJUeU1rVnpSVFZPZ0dxNnZTUEVqUTcwQVp3UDA?oc=5",
    "published": "2026-12-03T23:20+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed",
-   "title": "NVIDIA Falls 3% Ahead of Jensen Huang’s Senate Hearing as Cathie Wood Trims Stake; Broadcom Holds Steady, AMD Little Changed",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNGVDb2NySkFjYjR2UFM2bGhXX01EWG5oRTJqQ1Jub0p6SXZfYVFyZ2hOYWRZVElYdmpuYXluVDBkb1R3bDIyenZjWHJxS3FoT19LaXNEMXJ0TWtVMTlNallpa0YxM25FTHhScXpOeko3RFFibGZiWVZjWkJqbXJKMG1nMHBfZjdsTDVxRENmQllmMGZvbTJJ?oc=5",
-   "published": "2026-12-03T23:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": -0.44,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Sell Micron’s Rebound Near $780—Here’s Your Exit Plan Before Oversupply Fears Return",
-   "title": "Sell Micron’s Rebound Near $780—Here’s Your Exit Plan Before Oversupply Fears Return",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0ZwRlJLbEpUYTZNZ3NiUEFaTXotX2sxTjhiMUN0QXBGWFNSeVkzQVFadDNsS1IzWW9OVVluNjNYN2pqSUZOclRyZ3F0TFBoR1MyajRPUjk5bXFFNGZxZFZFN1RxYXB2QllpV2k0U0drRmh0RnN3V3hWU0JVTGNkTktJSTh3SWtXSjlLTWZINUhjZ1ROandZUQ?oc=5",
-   "published": "2026-12-03T22:45+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.65,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory “a Strategic Asset”",
-   "title": "Micron Soars 20% in a Week, SK hynix Up 18%, as Its CEO Calls Memory “a Strategic Asset”",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0NfUDJGdDhyX1FqQjVTT2R1NVZFdnNlaGNvZmk3OTI3SDFJMWh0Zlo2RHNEUFVBMmNqMGxzeVlWOGpGTENqYTJ0OHBhdmNfbnotS1J2R0tHdGdJZjFVMldEYUt3UnVhS2J0SVBFYV91N0w4S0xkWjdFSGk0QmVPNGxadjc4S25fMGVFSTRQeGFHQQ?oc=5",
-   "published": "2026-12-03T22:35+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.65,
-     "asOf": "2026-12-02"
-    },
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 3.56,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
-   "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVmdHV2FGQ0M4SmRnaFo1b2p4NTlVdzE5Ym9pY0hGRU5oSzBIN2I3RXczWFNlb2tiYWVRZ3NvSi1QdS12aHlEa3h4Y1gwVm4xUnBmSWROWTlvWC03YWxYcmhRWVZ1b2ZsU3BTdlhKU2Z4Nkk3YTUzZWdMUnFKS3YtclZIWGpaOUxrYkZPVkM2U3ZFSG1WQXVmeGhUQVFkU0EzV29XeElPdFJWUzViSU9BVWlCSDRIMkprcUxESWhCRzJPTGFSS01TWFoyVXZrekMyLWtZYVZ0eVZQQUFWYU1R?oc=5",
-   "published": "2026-12-03T22:00+09:00",
    "holdings": [
     "soxl"
    ],
