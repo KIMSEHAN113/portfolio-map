@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-03T11:32:09+09:00",
+ "updatedAt": "2026-12-03T22:11:38+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "워렌 버핏은 마지막 인터뷰에서 '카지노' 주식 시장에 대해 경고했습니다.",
-   "title": "Warren Buffett warned of 'casino' stock market in some of his final interviews",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWx1ZmhUYUdDUmVRT2JGcHppWHpPTnRWWEMwUGFsb1J6OG1oWmNHV2xDbWVtWlpDQ3RnVnFDeWpBNFBHVFNhalRPYXRnT0dZSWR6WV9uZmhtdmt6SF9fQURvMGlBcmJEbGplTkNRbkdkNkxlWXlkOFlkTmJCNUZUWkMyRTRSYi1iVVZIYmZZenpad2M2eE9vTXp2NFc5bndXODRIMXpaNTBENlktX0hRWEowNkRfSnljc3hz?oc=5",
-   "published": "2026-12-03T09:31+09:00",
+   "summary": "CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28",
+   "title": "CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTnpzbVpZU011UUZWeGdaYUhDU19xR0p5YkwwQmlqdkdDbzEyVHh3d1JHOFh1NDdSMHBkNVV2YUd2OHVFbk1uSjlvQVQ0T3BxTUVFWFBpTzJEaTV4T29oc25rckRoVGtzQTU2Mlo4NW9OeU1rVm5wRWFlQk9TMGZkMlRxTmJlUU8tdi0yZ2NrR0o?oc=5",
+   "published": "2026-12-03T21:48+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,53 +24,53 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Travere Therapeutics는 나스닥 상장 규칙 5635(c)(4)에 따른 유도 보조금을 보고합니다.",
-   "title": "Travere Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWNvbW40Q2NuZUNUbThhVkRIQ3hoTmgzSTV5UTZkWFh2VnN2Qy1rUDhKSURxMVVYUXRTNm5pQWFqNGxNczQxby1aNndGZENFczV0RVVYLXEzbXVOdkRaRWhYLXVhZGFlZmU2NTNNdHBLN09xaWVnd0ExakM4SjViNGlpamtCSjJQTlE1SzJoanVlRXBMYWhTbWZaY05UZDI4alQwbVpUcGtsSUk?oc=5",
-   "published": "2026-12-03T08:31+09:00",
+   "summary": "Why the stock market frets over 5%",
+   "title": "Why the stock market frets over 5%",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
+   "published": "2026-12-03T21:32+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.04,
      "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Sprott Focus Trust, Inc.(Nasdaq-FUND)는 4분기 보통주 배분을 주당 $0.7843로 발표했습니다.",
-   "title": "Sprott Focus Trust, Inc. (Nasdaq-FUND) Declares Fourth Quarter Common Stock Distribution of $0.7843 Per Share",
+   "summary": "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
+   "title": "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzdFdHNCa3lkY3gwcVE3ellObGNpR1VVQjJ5UHRweGR6aDV1cXhsdHhCNm1pSGg3bUNGTms4WlYtdVNxckNTQUtKR2JYRkZEM1dHNXhJSFM5VHFyMFo5WnZOQ0I1R3hYd3hod2lQUDVBUnZvMERZWTlReUkzaG52NndDbTlJdWNDUXFOUDhTS0tRNm0xdXNmVTVn?oc=5",
-   "published": "2026-12-03T07:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemVvb091UkJVYmlBV3FRbi1DcTNYSTh5eWZiZGFJcDl2elp5SUV6eXdleWFNdHJYWVdFM0p1dGxkazIyTWpKNHpMdnZneXFfdG1EN2hMV3RibGxxQTZ3eXlTRmRxb05EWWVPSzR4TFB1SHNndDIyTU13a2xzVXNNS093UHJPQVZWdWZmajRzSDEtT0UwZlBYWmd3LWpjOGhDWG9r?oc=5",
+   "published": "2026-12-03T21:15+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": -2.04,
      "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트의 대부분이 상승했지만 Nvidia의 하락으로 미국 주식 시장이 견제되었습니다.",
-   "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
-   "published": "2026-12-03T06:49+09:00",
+   "summary": "Wall Street would rather own Uncrustables than Nvidia right now",
+   "title": "Wall Street would rather own Uncrustables than Nvidia right now",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzhyMnFhd2p5UmNVNmVickRYYTVwVGhxQ2I0ZldJVC15S0ZZSHFjdFVIYWZIaG9LZE8wSC1yMThmXzJEdTB6ZWs1WkdPeFk5emxqY09FeWtkUXloVXB2S1hDYW1LU2xyTHBfTWFMS0Z6dUJPYlJhcm9rMHJ2czRYYXQ5c2FsTGd3blJHTVRyWTNnajFPM2xCaUM5Qjc4ZTJadktTd21FRllQX0QyYW5fMTh0bURCNy1jMlBxRQ?oc=5",
+   "published": "2026-12-03T21:12+09:00",
    "holdings": [
     "soxl",
     "rise-sp500",
@@ -80,18 +80,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "버핏은 월스트리트의 아이콘이었지만 네브래스카주 오마하에서 그의 마음과 집을 지켰습니다.",
-   "title": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnFxS0Vvb2MtU2hWdE93MjQ0aXUyUklsUVFHT3V2UEZrOXBZYllucXlPYTI3YzFTVDBFOC1DWEk2T2pTdkNPUHJZSTFvZWRZNXV1XzUwc1RYNTNhd3FXSWhLMnZOQmVEb0pUMWJiZzdMNVJQc3RhOHUyVGoyeWxmWXlKeWtsdlRoNk9VTnVDbGh2dk9MME56QdIBngFBVV95cUxOQkZFOEhkazFQSXI2SVpJNnJEd2RrUC1vT1JmWmt4Vmt2UHFtcWI4T3FtQy00UHI5MFI0UFNsQ0Q4ZlJ4eWM4bVJlYTNfZVQ4R0o3LVdwa0RPUTh4M1g4OGhfVzJiNk1USUdVZWFnMDJsSEJBSkZOblZVRVdhZWg3Mm1WdU1aOERTaV8tRDNKa2xkelVteW5OU3VSY3hjUQ?oc=5",
-   "published": "2026-12-03T06:31+09:00",
+   "summary": "SharkNinja (SN) Stock Looks Fairly Priced Following S&P 500 Entry",
+   "title": "SharkNinja (SN) Stock Looks Fairly Priced Following S&P 500 Entry",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEdBZzJ6REVkOGNZZkU1WW5aa0JiTDJCdmlqRW5vMy03cjdYNlFGa2ozb2JFd0pQRXJvRi1OdWREMVE5QmlUdy1mSzJDcHE5SDJGdDBSTHVUYmo4Q080c3Njd1VJUlRLd1VLNW9ZWXNJNlpiQmZTbWs0U2dUY1RrNzBFdm16Zk1YeGNGQ3NvMF9TWjFVX2VxZkVrazJjZw?oc=5",
+   "published": "2026-12-03T20:08+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,30 +108,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "AI 칩 3개 주식도 같은 경고를 발했다. 투자자가 해야 할 일은 다음과 같습니다.",
-   "title": "3 AI Chip Stocks Just Flashed the Same Warning. Here's What Investors Should Do",
+   "summary": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
+   "title": "Nvidia stock leads chip sector lower ahead of Jensen Huang's testimony before Congress",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHhVdkRrR2pISlNDbkFxZFJ2MVVVYlFrNDA0R2pTS3JpYVVabFlJeEc0cnFHUVhEMGNzOFIydF8yVm15WFdKaS1vUjhmUHlaQjRIZFdwQmtpVERvd1B0TjlNc2RRQXFXaG5GbUlsWExYd1psUWM2TUtGTHpJQU5KZEJoakdKaDBZeEhnd3lR?oc=5",
-   "published": "2026-12-03T07:56+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 5.04,
-     "asOf": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "친애하는 Nvidia 주식 팬 여러분: Rocky를 위한 준비 12월 3일",
-   "title": "Dear Nvidia Stock Fans: Brace for a Rocky December 3",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWV94Z1UzcFZwMXV0Z2tXUm1NamFJY3dCdzJKTnBNWnM3ZmoxeVFhVE05YVdIdVVTZ3JwS2E3UzVzNVlYZTNjTmFaYXROWWNlOUpHT0tiZUtqWlpNaWUxVjNSRXJxb0RQVGR0STBTVmNoSDNyME55am5Va2VxUGFuSTlJNll3a0ljSDMzemNZeGhIMy11cmtKRw?oc=5",
-   "published": "2026-12-03T04:08+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVmdHV2FGQ0M4SmRnaFo1b2p4NTlVdzE5Ym9pY0hGRU5oSzBIN2I3RXczWFNlb2tiYWVRZ3NvSi1QdS12aHlEa3h4Y1gwVm4xUnBmSWROWTlvWC03YWxYcmhRWVZ1b2ZsU3BTdlhKU2Z4Nkk3YTUzZWdMUnFKS3YtclZIWGpaOUxrYkZPVkM2U3ZFSG1WQXVmeGhUQVFkU0EzV29XeElPdFJWUzViSU9BVWlCSDRIMkprcUxESWhCRzJPTGFSS01TWFoyVXZrekMyLWtZYVZ0eVZQQUFWYU1R?oc=5",
+   "published": "2026-12-03T22:00+09:00",
    "holdings": [
     "soxl"
    ],
@@ -139,18 +120,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 주가 예측: NVDA가 2028년까지 300달러에 도달할 수 있을까요?",
-   "title": "Nvidia Stock Price Prediction: Could NVDA Reach $300 By 2028?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMW1iRkw5NzEwLVRhal9XSkZwdGcyM2NjWExoWjlTY2xnUnNld0NYazVEWTdDSVJRZEt3VjZZUjc4aDBFblYtbW1udDFha29KMmQybU5ZV2ZWeEFRcTFUSWNpUmRaNFUtU1BWZGtwTnNqM0pxOHdlajhOaUNUdEp6M3ZDTkdEZzRvWFRUNlEyXzZoQU5QNTRqclRnMHRSY1VHUGc?oc=5",
-   "published": "2026-12-03T03:18+09:00",
+   "summary": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
+   "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5",
+   "published": "2026-12-03T21:33+09:00",
    "holdings": [
     "soxl"
    ],
@@ -158,18 +139,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia vs. Anthropic: 5성급 분석가가 한 AI 주식의 상승 여력이 60%이고 다른 AI 주식의 상승 여력은 8%에 불과한 이유",
-   "title": "Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjNNZzdrNlhSOXNENjY1MjlORjNfblJfOFg0bFdtRWJlS2dMYWtwUXdYLWZhSXJtcHpyWkF6M2JWRWxfY3ZLcHQtVjY3ZGwxZjhVbVlLRzdQOVlGZHJZNkV5VkRLdElQMnlKTjdLd09PTy0xYVRzUjdSWWtWRUs3aE1RX282LTNfMXZRckQ4ZW13eEU?oc=5",
-   "published": "2026-12-03T03:14+09:00",
+   "summary": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock",
+   "title": "Kenny Polcari warns of valuation and regulatory risk for Nvidia stock",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNC1yb2tZTDRmWHdhdHoyLWpaTU5QdGs3RldHaENwYklRSnVMYkFmSFNBZk45aGNDR1hMNXFFbjQ1d2VsanMxMFJwMGd3NC00RnNXT2dqVDQycTA?oc=5",
+   "published": "2026-12-03T21:27+09:00",
    "holdings": [
     "soxl"
    ],
@@ -177,18 +158,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "DOJ가 칩 조사에 엔비디아 소환장을 발부",
-   "title": "Nvidia subpoenaed by DOJ in chip investigation",
+   "summary": "Why Is NVIDIA Stock Sliding Today?",
+   "title": "Why Is NVIDIA Stock Sliding Today?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM3NyM0twT2NNZVcwNl9KUDE4OU1qM3V2bnptcllFbi1rZUYwZ1NrVlhmY1RIdmRHN2ozUExmX0xDWHRkSFdxbng2TklYdTI2NTlhM3Z1SlVuU3pwc0RaVmZOaWdZcWM5a0M4eUh3bXhyM3MzWVRieGQyQzJMeUc3VWk3N0xzNnc1czllN3VacTZEeVpXeWlfMDVWR3pVWlVxMVozVGwtV0pzdw?oc=5",
-   "published": "2026-12-03T03:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWo0YmxlWmZnNzZpQmZUVGVUSEhYX0hCZjBncXNOMV82YXVwLWZUUWdwTXpZMmpVNHE4dGxYbkhaTkc4SWlJRTdiVG9RdEpDX2Z1QzVMQ2hmejhMN19sbFl5LXQ3OEJJM0dhZUtuOXdOd3F3Um9NS0RWT1VPVHFEUGduM004Mnk3dTZ0T2N5WkxGRmlCWndjMHl6UQ?oc=5",
+   "published": "2026-12-03T21:03+09:00",
    "holdings": [
     "soxl"
    ],
@@ -196,8 +177,27 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 2.7,
-     "asOf": "2026-12-01"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
+   "title": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGR1TzlaTXVjSDZRcEVNdVdkSUlUS1hyZ3A4UjBkdW1YM3FKVzJoZnhWQzQ5NFg0YmRqTDlPQ25pMUMybnB5NmpqNjhTRnF6QkR0ZFB1aktqN0pBUFVaNHczc0NCWDdnN1c3TEtnV3c3a0wzNE1kU3huMDVZY0xNU1A1UEF3U3J4TU1tclhPTzNpdGM?oc=5",
+   "published": "2026-12-03T20:44+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   }
