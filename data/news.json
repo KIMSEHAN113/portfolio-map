@@ -1,47 +1,13 @@
 {
- "updatedAt": "2026-12-04T06:00:45+09:00",
+ "updatedAt": "2026-12-04T07:42:47+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "비트코인의 대패로 인해 주식에 압력이 가해지면서 자산 시장의 리스크 오프가 촉발되었습니다",
-   "title": "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
+   "summary": "오늘, 12월 3일 주식 시장: IonQ, 더 빠른 양자 암호화 업그레이드를 위한 미국 기관의 추진에 힘입어",
+   "title": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZrWDdWbS1QTEhDZGF2ZWk1U1VlSjY5aXNPWmllcFdzWjJ6Vzk1Uzh2Mnk2S2lyY3dyRmtyMklpRHRuLXdPNmhBMXpsM1dHME1JOXpyQ21ISUN5cmtvQjdFTERWSHd5NTJReVU5ZnhZSVQxOGhBYlBZWVd6NjR3d1dJUnNzanREU3hPYXhxdw?oc=5",
-   "published": "2026-12-04T05:16+09:00",
-   "holdings": [],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.04,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "AI 위험 경고가 주식에 부담을 준다",
-   "title": "AI Risk Warnings Weigh on Stocks",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wdGFIa1RsZFRGWUJ3Y1lXRlJ0bWFSQVVxbFVkY2M0b2k0THdVc0FEOTFTMXhlVEYyZjcyT3hFc0tCb3RZU2d6MnRRS25XT0RSbG4wNEJFOHRLb1czMFVxdzlocnZ0Uk9yNUFLZndB?oc=5",
-   "published": "2026-12-04T05:09+09:00",
-   "holdings": [],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.04,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식 시장 매도: 1 멈출 수 없는 S&P 500 주식 60% 하락, 2026년 말 이전에 매수",
-   "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONi1PVnNZdzc1RVY5UFY3enhLdkVwRm5mS0JRTVpkZGQtUGt5WTlBdVNaSFBtZlNja1pzbmtSZ1gzS3FWdEJBRVhrMHF6TUtTRlVqbFg2MmlSU2lyX1V1bzRBOVdiXzNzMmJBTXkyblRNLUtmVmYxTThuWFE1cUhTbmM4aXAtQnpHdjJhN01mTlFWc2JBNkY2eUNsU1lWczVSS2FoSUdHZFZhWG1SRnMwSXF6SElEcEZ0WWlic1JuOFZZQ1ZBZjY0Szc4b0Z2b3c?oc=5",
-   "published": "2026-12-04T04:55+09:00",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakNpX1BIaDZWdHpGZkphdkFiU3BkMHJ2dkxQLWxYS1JoMXFUU0EzVWwxemtSVDk0ME94UHFZYzQtSEc3M1pXZ0lwOHU3ZWNLQXZiYXBmYzZmZ29UQW5FOWNDSlBrOU1PTDNjR0xXWHBFSnRwX2dXYXgwTjdyNDlmYl9MOUxxZXFEM0lKb3BtNkI3S1gzXzlVcW5rSzdpMWFjLWhoWEVHZUxLZmdlTmNLMEJFc0FvNG1hbTJYRk1pRQ?oc=5",
+   "published": "2026-12-04T07:29+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -51,29 +17,71 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -0.04,
-     "asOf": "2026-12-02"
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "로보 기술 LTD. Nasdaq 최소 마감 입찰가 규칙 준수 회복",
-   "title": "LOBO TECHNOLOGIES LTD. Regains Compliance with Nasdaq Minimum Closing Bid Price Rule",
+   "summary": "S&P 500 평균 주식은 이번 분기에 6% 상승했습니다. 지수가 다운되었습니다. 이들은 최고의 성과와 최악의 성과입니다",
+   "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2dBNTd4cGItRktKdDJvbjdVcEo4OHZ1QkxLem9GUndnWjJJMV84U1ZUbEs3c3VCNE0tTVNpbWZ1N2NnS0FFanRxXy1xdmlnbXptU1otQU1tNXlYV1ZkZjk1SVpmQi1POHNCNUJTYUpaM0JrQ19sbnc4NHF0NDVteFpRbWlkRmxCYlhybC01aWlnN3lKek9MVXloOHBjdjN1ZnZLRW1RZXBlRi1tNktN?oc=5",
-   "published": "2026-12-04T04:38+09:00",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2FiM2xsWVpPSzZDZXQyZFlEWmNmTjdFYmMxbWdKUC04TzI1czdlZUdWNzRZOF8yS3dJcnB6U3VoLVpVM1hxeHI1YjN6TlFOSWlDalFzbU5NMjd1elNwb1ZLTndJekR1cHJvUnFjWE9kSjNWRFA2dHlxeFdqUjk1QzNvcl9pbTRZMWVMSkVUVDNrQ3lEd19BYWlSMnBya0JGd01tdVdWVU1KekFlYWc?oc=5",
+   "published": "2026-12-04T07:23+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
-     "asOf": "2026-12-02"
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "미국 상원의원이 Nvidia CEO를 비난한 후 월스트리트가 혼미하게 끝났습니다.",
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkpWVi1FbV9ycExfa3piUkYxTnpPOUVTaE5PTnBUS3JnZTNwbEVLckFydUdDWmQtZ2l1eHBubmtacGRtWHVLVDBpdDJQcFNZbTlxWUdwTlluNzNaTWRSM1FXMTFsc1NuUTlad1k1Y0ZWZkFrLWxPYlQybjRGYWR6U05QMEJmbFIwblpfbWxVc1BfWnhEbVBpLXNMYw?oc=5",
+   "published": "2026-12-04T06:00+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "주식 시장 매도: 1 멈출 수 없는 S&P 500 주식 60% 하락, 2026년 말 이전에 매수",
+   "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajBWaFhVcldPSkdQRGxObXl3LTlNZW1HOFNqbXFKdngtU0JtcmkwODVNT2E1T1NyS1JRZ213RVB1YUhLT3I4N0RnT2w2eDRIekxXWGhTaFZyWnFtNkF1TURVYWNGRE1NME1iOGRRcFZSUVBfSFZXalZ5c0FxNHFDZ2RYZjctUmFWamtmeU5XaThtdw?oc=5",
+   "published": "2026-12-04T05:15+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
     }
    ]
   },
@@ -93,8 +101,48 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -0.04,
-     "asOf": "2026-12-02"
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "'Fast Money' 거래자들은 Jensen Huang의 청문회가 Nvidia 주식에 미치는 영향에 대해 이야기합니다.",
+   "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
+   "published": "2026-12-04T07:19+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "월스트리트가 Nvidia의 주식을 지그재그로 움직이면서 비트코인은 2년 만에 최저치로 떨어졌습니다.",
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
+   "published": "2026-12-04T06:22+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
     }
    ]
   },
@@ -104,7 +152,7 @@
    "title": "What to know about Nvidia, its chips and US export policy",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRld5ZkdfSWdxMk9GRjVxY3VDa19mNklraXMwdVNXakUycGRyZVk1RTJadUlIVm1ya2ZyYUpyaUhkcGx6R2NONjJzYWdzTE1NS09nTF96amFqeGVmZnN2ZWhzRnFjdV9TbHRzMWxhWUkzOGliajdTbE9ValkyQTd1R1VHTdIBiAFBVV95cUxObzVGYjJKeVRIUEZBd0FRMEhOLUpnU0FiOGdqdkU2V3RuLUNBRERBQ0IxdG9Vd0RCV1lPNDNpeExNRXR1dUp4QWRJeXBPTDdPNnNsb2pTVmItdVp5dDJkSEJpRDlSUUwxSDVNTWJ5YzEzelE0NXRnTEwyeVI3QlNZdVRyVHdGWmxE?oc=5",
-   "published": "2026-12-04T05:48+09:00",
+   "published": "2026-12-04T05:58+09:00",
    "holdings": [
     "soxl"
    ],
@@ -112,8 +160,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
     }
    ]
   },
@@ -131,8 +179,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
     }
    ]
   },
@@ -152,52 +200,14 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -1.65,
-     "asOf": "2026-12-02"
+     "chgPct": 5.78,
+     "asOf": "2026-12-03"
     },
     {
      "symbol": "SNDK",
      "name": "샌디스크",
-     "chgPct": -4.05,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jensen의 대략적인 상원 청문회: Nvidia 주식에 대한 의미",
-   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHBOWVY5Y3A3bVN1aGxGeFNub05jSlowa3ZnVS1UbEVWdGgxZVQ4V0FIUUVoYXlsSklicV83MnNWbVg5bXVfYXlra0lfck5CeDBNeHlYTlJqZmVFM2h3UFNNZjRQeVJyVVZDT0dXMjdKSS14SkNjTDFZNk83eHhaRkc1dEdJNE1HazR4RjU5WFlvb0oybUxJMWhRQTVFcGtLcmxDbVJxQkdodw?oc=5",
-   "published": "2026-12-04T05:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jensen Huang은 \"충분히 명확하게 보지 못했다\"고 말했습니다. 엔비디아 주식은 여전히 ​​매수인가요?",
-   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlFoa3VwOHhXeU4yUTNuTnBjcHhvc084RFlvanYwbGxDODRmdFlXS2gwaktXYlE0M1B2bEsydlNpYUV2YXBGeUJfMDE0SnpTYWdiUVJ2aFU3QlN5Q2ZpaGtsRFNfR24xNkRzVUtPU21nNF80RU80ZzNFOGFEZTA4QjI0MGpiZ3p4NXd6S0l2QlZoN2Jj?oc=5",
-   "published": "2026-12-04T04:18+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
+     "chgPct": 7.12,
+     "asOf": "2026-12-03"
     }
    ]
   }
