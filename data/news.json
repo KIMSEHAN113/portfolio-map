@@ -1,13 +1,47 @@
 {
- "updatedAt": "2026-12-04T01:02:01+09:00",
+ "updatedAt": "2026-12-04T06:00:45+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Snowflake Earnings Countdown Begins: Wall Street Has Big Expectations",
-   "title": "Snowflake Earnings Countdown Begins: Wall Street Has Big Expectations",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFM3YVFZMTZ3Y1pmZEhVamJ0ZFlLZmc3OWswcVB3VW1iTXA5SFJBUnJ6azJ5cjI5OGhzRUdIQkFTT0dtcElKbGRPNlk1N1hiYzlJcnRZYTVfbHlPTXJCMDVVQlpXcGE5NXUwTHVRZEVjYXh5b3dLVTZVMTJzbm9EMmdCWWlFVnBiazVfS0IxMmY3RU9NSW00SlFHSXFzS25LZUlOcHYyRFQ?oc=5",
-   "published": "2026-12-04T00:30+09:00",
+   "summary": "비트코인의 대패로 인해 주식에 압력이 가해지면서 자산 시장의 리스크 오프가 촉발되었습니다",
+   "title": "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZrWDdWbS1QTEhDZGF2ZWk1U1VlSjY5aXNPWmllcFdzWjJ6Vzk1Uzh2Mnk2S2lyY3dyRmtyMklpRHRuLXdPNmhBMXpsM1dHME1JOXpyQ21ISUN5cmtvQjdFTERWSHd5NTJReVU5ZnhZSVQxOGhBYlBZWVd6NjR3d1dJUnNzanREU3hPYXhxdw?oc=5",
+   "published": "2026-12-04T05:16+09:00",
+   "holdings": [],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.04,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "AI 위험 경고가 주식에 부담을 준다",
+   "title": "AI Risk Warnings Weigh on Stocks",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wdGFIa1RsZFRGWUJ3Y1lXRlJ0bWFSQVVxbFVkY2M0b2k0THdVc0FEOTFTMXhlVEYyZjcyT3hFc0tCb3RZU2d6MnRRS25XT0RSbG4wNEJFOHRLb1czMFVxdzlocnZ0Uk9yNUFLZndB?oc=5",
+   "published": "2026-12-04T05:09+09:00",
+   "holdings": [],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.04,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "주식 시장 매도: 1 멈출 수 없는 S&P 500 주식 60% 하락, 2026년 말 이전에 매수",
+   "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONi1PVnNZdzc1RVY5UFY3enhLdkVwRm5mS0JRTVpkZGQtUGt5WTlBdVNaSFBtZlNja1pzbmtSZ1gzS3FWdEJBRVhrMHF6TUtTRlVqbFg2MmlSU2lyX1V1bzRBOVdiXzNzMmJBTXkyblRNLUtmVmYxTThuWFE1cUhTbmM4aXAtQnpHdjJhN01mTlFWc2JBNkY2eUNsU1lWczVSS2FoSUdHZFZhWG1SRnMwSXF6SElEcEZ0WWlic1JuOFZZQ1ZBZjY0Szc4b0Z2b3c?oc=5",
+   "published": "2026-12-04T04:55+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,11 +58,91 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
-   "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+   "summary": "로보 기술 LTD. Nasdaq 최소 마감 입찰가 규칙 준수 회복",
+   "title": "LOBO TECHNOLOGIES LTD. Regains Compliance with Nasdaq Minimum Closing Bid Price Rule",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY2dBNTd4cGItRktKdDJvbjdVcEo4OHZ1QkxLem9GUndnWjJJMV84U1ZUbEs3c3VCNE0tTVNpbWZ1N2NnS0FFanRxXy1xdmlnbXptU1otQU1tNXlYV1ZkZjk1SVpmQi1POHNCNUJTYUpaM0JrQ19sbnc4NHF0NDVteFpRbWlkRmxCYlhybC01aWlnN3lKek9MVXloOHBjdjN1ZnZLRW1RZXBlRi1tNktN?oc=5",
+   "published": "2026-12-04T04:38+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.45,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "목요일 주식시장에서 주목해야 할 10가지",
+   "title": "Our top 10 things to watch in the stock market Thursday",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlUybWVKbmtaU09SVGlmY2M4LUpic05TZF80Mld3QVhYVUd4bDMwTjlla1RLanFhRHU2VEN0dWZrWGVkbkVSV254NE4xRk02a0FvdXQ0TGc5bG5Sc3NHanh2aWthNDY5Q2Zxa2puUHJlT2FIRzByQU9NcTJyLXdxWFN0bDlCcDNtdHNMTGlhYjc5ajBuRi1OMDMyVGpTZEd3YnRaRl9tS2xJZw?oc=5",
+   "published": "2026-12-03T23:05+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.04,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia, 칩 및 미국 수출 정책에 대해 알아야 할 사항",
+   "title": "What to know about Nvidia, its chips and US export policy",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRld5ZkdfSWdxMk9GRjVxY3VDa19mNklraXMwdVNXakUycGRyZVk1RTJadUlIVm1ya2ZyYUpyaUhkcGx6R2NONjJzYWdzTE1NS09nTF96amFqeGVmZnN2ZWhzRnFjdV9TbHRzMWxhWUkzOGliajdTbE9ValkyQTd1R1VHTdIBiAFBVV95cUxObzVGYjJKeVRIUEZBd0FRMEhOLUpnU0FiOGdqdkU2V3RuLUNBRERBQ0IxdG9Vd0RCV1lPNDNpeExNRXR1dUp4QWRJeXBPTDdPNnNsb2pTVmItdVp5dDJkSEJpRDlSUUwxSDVNTWJ5YzEzelE0NXRnTEwyeVI3QlNZdVRyVHdGWmxE?oc=5",
+   "published": "2026-12-04T05:48+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Requite의 Bryn Talkington은 Nvidia 주식이 2분기 동안 '죽은 돈'이 될 것이라고 말했습니다.",
+   "title": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFIxMWwyYi1wcmNVdnVid2w3T3lDaF9hVlRaQWtLVXN5M3YyTVBWQ3FIMDIzeExrNTFMNjJxMUVNdVA0bXlKZlkxQ3pEVnByYkV3M0lnUUJZWDdQWVZJUER5THdKRW9WdUZLeklnMWZSWDRSWWNhWDdlUlRwY0t3bnZENThleXlTMks3ekYwQmRQZWtMUUNkYUdTUEJfUXl3emVhSEFCWE9zcWR6YWRnRFJFcHRnSnJHRldPNDhB?oc=5",
+   "published": "2026-12-04T05:46+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Jim Cramer, SK 하이닉스보다 Micron을 선택해 둘 다 5% 상승; SanDisk 급증 11%",
+   "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDZiaVpRQzlQYVFaV095RjBJMlY4YnN5andXektQSEVHUkVfczQ3SzlwbE5CQjg3cWhCZDgtNzN3SlV3WHQ1c0dkb0FrNnJyN29NZ215eUM2Z0dXNk81X1docGR2WHBvRkFINHJyQ0UwMWt0c3Q2UFY4c0l5YU0wREdtMExzODhBR1RPZ19QMm0xcmMxSjVzN1REY1RVX3R3eVRCZmhQOHdDZw?oc=5",
-   "published": "2026-12-03T23:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzhlOUNVeVNsNzNocjBjTjVwZ2ZIVkVGUW5NbXVKbjQtS2NiMmtRNDljbXBZcHRveEdUM2lpeUVqN0V0TjRWOHQ0TzNQa3ZnN082SGVCT3hwc2FFYTgydFJUTzZvaVk1ajdxdV9wRXVtdzc0OVFhVEtWZjB2SUlOUXh3alRRUXNPaHNvT3BFVTU3N1RVX3pOOQ?oc=5",
+   "published": "2026-12-04T05:11+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -40,85 +154,22 @@
      "name": "마이크론",
      "chgPct": -1.65,
      "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Futures Fall as Renewed Technology Concerns Weigh on Investor Sentiment: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Fall as Renewed Technology Concerns Weigh on Investor Sentiment: Dow Jones, S&P, Nasdaq",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1lIbUgyRDBzQTVfYlpxVGNPeTA3dVhvNkx4R1FpeHg5MEdRc1BJNWpaUk9zWF92YjRfcDcyWVcxZDlrZEhCX2tXSWo2VmxRM05BeFI3SzZONUNLTkxBTDJUenVJaTE2SWxmQVhHMlpRdG1xaW1LLUtvdnk2Zm1qQnhBemxMRU1uQ1M0dFdlYVJsVXZfTC1YZ0dmTmRKdw?oc=5",
-   "published": "2026-12-03T23:19+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
-     "asOf": "2026-12-02"
     },
     {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": 0.63,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Mizuho Trust & Banking Corporation and Nasdaq Announce Strategic Partnership to Strengthen Global Investor Engagement for Japanese Listed Companies",
-   "title": "Mizuho Trust & Banking Corporation and Nasdaq Announce Strategic Partnership to Strengthen Global Investor Engagement for Japanese Listed Companies",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDNYZGk1dldBblRCQ2hMV2FTYzNoMnZDRUxDTmM3R3l4LXNxNlFpWTNadzE1dHpsVHpXSGdGQVZHMlV6dzFDN25ERXd4STQ1b2txQ0RnUl9pcEJCOTh5OU5IcDBYVm1kSTdONWNBai1aa2VvbzdTQndWQVoydF81VmhfZl9vdkx0T3ZSblhZMzZWUDhncnZIZXZtazJTY2dGQnlsd2dudw?oc=5",
-   "published": "2026-12-03T23:15+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "LOBO TECHNOLOGIES LTD. Regains Compliance with Nasdaq Minimum Closing Bid Price Rule",
-   "title": "LOBO TECHNOLOGIES LTD. Regains Compliance with Nasdaq Minimum Closing Bid Price Rule",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWG5Sb1g4STFfbUJkNWtNU3kxR29NSGpfZVdjOEk2YmJOc2dYRlgwT0Y3aVVYUUlGRUFabWFnTjVaU3o5N3FURDNOczlnNjRXQUFteUlhTXhKdFNYcEFqeHgyM0NLdkdlY2xsVWJWeURkOGhPbXBhQkU5SUVfZWhyNm55MDk3Y0JNMjM3NVpYUkR6VTFBR1VMWUtvNGtCRURQLWQ5eGRSWS0?oc=5",
-   "published": "2026-12-03T23:00+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.45,
+     "symbol": "SNDK",
+     "name": "샌디스크",
+     "chgPct": -4.05,
      "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Kenny Polcari says there's a 'fair amount of risk' tied to Nvidia stock",
-   "title": "Kenny Polcari says there's a 'fair amount of risk' tied to Nvidia stock",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyYzlGbjU4Q1ZNR0JOc193UXprSXlKSXpQejBiS0NMOFM3Q0dyTXZCNE9SOExwZEItenBCakwzTUZzV1lVbUpqT21xYzhfMlk5UjR6SWRHN3pxdVU?oc=5",
-   "published": "2026-12-04T00:36+09:00",
+   "summary": "Jensen의 대략적인 상원 청문회: Nvidia 주식에 대한 의미",
+   "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHBOWVY5Y3A3bVN1aGxGeFNub05jSlowa3ZnVS1UbEVWdGgxZVQ4V0FIUUVoYXlsSklicV83MnNWbVg5bXVfYXlra0lfck5CeDBNeHlYTlJqZmVFM2h3UFNNZjRQeVJyVVZDT0dXMjdKSS14SkNjTDFZNk83eHhaRkc1dEdJNE1HazR4RjU5WFlvb0oybUxJMWhRQTVFcGtLcmxDbVJxQkdodw?oc=5",
+   "published": "2026-12-04T05:11+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,75 +184,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia CEO Jensen Huang testifies on Capitol Hill as Daniel Newman analyzes AI stock outlook",
-   "title": "Nvidia CEO Jensen Huang testifies on Capitol Hill as Daniel Newman analyzes AI stock outlook",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UUp3UFk0b25vbG1VTDZuV1h3TWdfZ2R6aHhpNUp0eFVicXZYMncycTFLUGs3aFljMmdrS0d2VjlsWGl1SEhrYm9CcXNtSEZ6U3QweUdBZDJfYXc?oc=5",
-   "published": "2026-12-04T00:30+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
-   "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+   "summary": "Jensen Huang은 \"충분히 명확하게 보지 못했다\"고 말했습니다. 엔비디아 주식은 여전히 ​​매수인가요?",
+   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
-   "published": "2026-12-04T00:05+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
-   "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5RSUh0SW1UNEJGMnpoUVZiSnpmelY5T0hYVGx5V3dOZnIzX3cxdi02TW5OTG14RE5xQWlpSE55WTZBZ1VVb19YS2lTY1VMb3lPdDVfQzZaQnVfRnNwSDJQc2xBSHVrcGJQckdQc0xDX21rRU1DTE9lalo0eEZyVC1TbVdTNWdLNUR1SzNGUW1RVUNJVVBv?oc=5",
-   "published": "2026-12-03T23:52+09:00",
-   "holdings": [
-    "soxl",
-    "googl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    },
-    {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": -2.78,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock slide, Fed rate decisions analyzed by market expert",
-   "title": "Nvidia stock slide, Fed rate decisions analyzed by market expert",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRWxJVFhFbjYwaHU5aC01YVJZaWwtQzB5MUlucEp0aloycWUxM3I4SVZqRjZueWN2cFlndEUtRVJUeU1rVnpSVFZPZ0dxNnZTUEVqUTcwQVp3UDA?oc=5",
-   "published": "2026-12-03T23:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlFoa3VwOHhXeU4yUTNuTnBjcHhvc084RFlvanYwbGxDODRmdFlXS2gwaktXYlE0M1B2bEsydlNpYUV2YXBGeUJfMDE0SnpTYWdiUVJ2aFU3QlN5Q2ZpaGtsRFNfR24xNkRzVUtPU21nNF80RU80ZzNFOGFEZTA4QjI0MGpiZ3p4NXd6S0l2QlZoN2Jj?oc=5",
+   "published": "2026-12-04T04:18+09:00",
    "holdings": [
     "soxl"
    ],
