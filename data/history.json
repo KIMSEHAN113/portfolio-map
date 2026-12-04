@@ -19458,9 +19458,9 @@
   },
   {
    "date": "2026-12-04",
-   "updatedAt": "2026-12-04T14:31:55+09:00",
+   "updatedAt": "2026-12-04T15:01:53+09:00",
    "fx": {
-    "usdkrw": 1318.05,
+    "usdkrw": 1318.72,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -19474,8 +19474,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 772,
-     "price": 23545.0,
-     "chgPct": -1.9,
+     "price": 23460.0,
+     "chgPct": -2.25,
      "asOf": "2026-12-04",
      "dca": "매주 월 +2"
     },
@@ -19489,8 +19489,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 609,
-     "price": 20940.0,
-     "chgPct": -1.2,
+     "price": 20900.0,
+     "chgPct": -1.39,
      "asOf": "2026-12-04",
      "dca": "매주 월 +2"
     },
@@ -19504,8 +19504,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 190400.0,
-     "chgPct": -5.27,
+     "price": 188500.0,
+     "chgPct": -6.22,
      "asOf": "2026-12-04"
     },
     {
@@ -19518,8 +19518,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 6760.0,
-     "chgPct": -6.63,
+     "price": 6720.0,
+     "chgPct": -7.18,
      "asOf": "2026-12-04"
     },
     {
@@ -19672,8 +19672,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11715.0,
-     "chgPct": -2.66,
+     "price": 11655.0,
+     "chgPct": -3.16,
      "asOf": "2026-12-04"
     },
     {
@@ -19686,8 +19686,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 140,
-     "price": 21725.0,
-     "chgPct": -1.14,
+     "price": 21675.0,
+     "chgPct": -1.37,
      "asOf": "2026-12-04"
     },
     {
@@ -19700,8 +19700,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 23545.0,
-     "chgPct": -1.9,
+     "price": 23460.0,
+     "chgPct": -2.25,
      "asOf": "2026-12-04"
     },
     {
@@ -19714,8 +19714,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 13970.0,
-     "chgPct": -1.13,
+     "price": 13950.0,
+     "chgPct": -1.27,
      "asOf": "2026-12-04"
     }
    ]

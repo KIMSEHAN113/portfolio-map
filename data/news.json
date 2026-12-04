@@ -1,9 +1,30 @@
 {
- "updatedAt": "2026-12-04T14:32:02+09:00",
+ "updatedAt": "2026-12-04T15:02:00+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+   "summary": "Anthropic, Nasdaq-100에 합류 — 시장 ​​거대 기업과 비교하여 비교하는 방법은 다음과 같습니다.",
+   "title": "Anthropic To Join Nasdaq-100 — Here’s How It Stacks Up Against Market Giants",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2RYcW84SjU2TnV5aWpySF9zQ2RJczhaRGdmRG1GdzhnekNab05ILXE0Njdjd3FUOUkxell5WkFRSE14R0pKaGNZeUlEUmV1bFRPR0psZm9HVzNnMldnUldOM1c4NHR5b1pHc3pZdE9tSEdleVE1NDR4dmE4dm9IaFNjdmFfYlF2S0hkSFoxQ2daeklWRGNjZGd1SjVxZw?oc=5",
+   "published": "2026-12-04T14:01+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Susquehanna는 트레이더들이 연말 주식 시장 붕괴에 수백만 달러를 베팅하고 있다고 말했습니다.",
    "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUllUMEpzNWU1SVRyWnpiSzR2RkUyY1ZUVG9DZ09sR091M2N6VlBoT3RVN2Z5V2VvYTRuZHc0MHFHZHNwVFpoOUNBY19jQ25RdW4xY0NUU2ZYWjg2dVlJNURMbjJwS09pemQ4RmJfa096NmJxYlM4ZW5hd1dma1NTNHpneWxzMEXSAYwBQVVfeXFMT1JqUkMwdDJYTk5acHg4V29IeE5IQmlSRFFrV0pCbUp0ZElLdXBxZmg1bllxalB3UXJoNzBGamI3N0JMNXQzaG9UNWcyVkhZaDA3cmt4V0hHWFFZRlRNakFvN1hwVlVSSUFxQnNpT0R3bDU5UHhRMDU5X1hrLXVMT09wWHIxeHphSzJpdmQ?oc=5",
@@ -24,7 +45,28 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic to Join Nasdaq 100 at Annual Index Review",
+   "summary": "Strategy Inc.(MSTR)는 월스트리트의 신뢰를 잃고 있습니다.",
+   "title": "Strategy Inc. (MSTR) is Losing Wall Street Confidence",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3g1Wm53SGpIVUZReGFSaWUxNFEyZ0M0Rm5rd2JvYVhTdDgtZjAyQnZSOFNZV3hsMFUtN184ZF92OXg2RGZrMENLM29DUFJ5NlhMR0lpSnJidkRySkgzM293UVRxb0xUeGJiRlNRN3FhUzZYcW9LTDVuaDZ6aTNPMDVwNVFLcVJRZ0F5c0dKVUVidkdFeHJKM09n?oc=5",
+   "published": "2026-12-04T11:39+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic, 연례 지수 검토에서 Nasdaq 100에 합류",
    "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5",
@@ -45,7 +87,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "summary": "Anthropic은 새로 상장된 회사에 대한 빠른 진입 규칙에 따라 Nasdaq-100 지수에 합류합니다",
    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
@@ -65,50 +107,27 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
-   "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
+   "category": "반도체 · 메모리",
+   "summary": "NVIDIA 파트너십은 Corsair Stock(CRSR)의 게임 체인저가 될 수 있습니다.",
+   "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkN5RXBLMDJnRHAwMVdfNE55MnBiV29vbEFUbWt1WFVOdzZZMUJ4ZFFwMGFGREZJTjRGNXhuLWtGVFM0U3BwYWkzWnVRN3cwbmxFS1kwSmVzdno1dG5fYVY3NlNkRy15SG5CYnAyVFdhdHFjN0NqVHViUGstYXZramhZamJ5SmVWSU5NMTBhLXloeUhCZmdOR2lB?oc=5",
-   "published": "2026-12-04T10:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjJyaXV5VXhmMnF4WGE2UEhZbWxYX1JuQldka0J5WGtwbnJTR0NlRHFpUlZTNzFoU0ZRSk1sYkpYZGwyRHRpTUc3UF9Ycm1VZFllTGp6eDlHWjdqNjFodl9SRHhHZU9DOU5PUkc2aDJWQk1FU2M4M0hBQkhMMGZ2UElkVklHdnpCQ1RKcV9sVVJnSjNvNjJnVnNDNzh2bk5ZbHB2Nw?oc=5",
+   "published": "2026-12-04T14:14+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.34,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts",
-   "title": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUW9BbmdzQkpfdHo5WW1LcDcyUEtINWJzMGNGWHRqeTZiNkwwNVhPM2lsYWZTX2YyNWJKYkdiZHNqYzBYQkdFcEsxckFzX00ySGhaQTlLTS1DaW4xa2dfOVJBbFAwNzZTYnQ1LWxqWHNDRkYtYkxlc283dmo0TTBQZ05pX0ZYRENuUkJhRjNwekNKQlk?oc=5",
-   "published": "2026-12-04T07:35+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
      "asOf": "2026-12-03"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
+   "summary": "월스트리트가 Nvidia의 주식을 지그재그로 움직이면서 비트코인은 2년 만에 최저치로 떨어졌습니다.",
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
    "source": "AP News",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlFMMTVVSGV5TVVrSG9FYzF5RGtQRllFYkRQbHNQRGg2SW14bEsxenY0ellUTmtJc2VnenB0T1lWU3VhU1dNS0xOWGNDU0o0aElaMVlCNXIyRVJEVURNM3J1M25WNlBXb0VTeDBGY3ZyTDFPWDhLeHJuZkZYcXl3Sl9QSEh2ZHVySXNEaVc0U1JvWFk2c1pZSHk2TzlYRkFDTDhRMDZ6WElnRWowMjF1SDZ1WTR5NEpIck1KZ2JlQmxYbnI3aVp5bHpNWQ?oc=5",
@@ -129,7 +148,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
+   "summary": "Nvidia는 Huang 스캔들 속에서 인재 유출을 방지하기 위해 빠른 베스팅 주식 보조금을 출시한 것으로 알려졌습니다.",
    "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHRaSmZIWExNSlg0cEl5TXFwc0VjMlZHQ0MzUS05MFlvQ1JZb3BoNy1pXzdRQ1owMXpGclM4aDhGSVJ5aGJfOHRZdHBVd2FjRGpBdlI4dkRKTGFtQUNITVgxVWRuOVFLcGlha3dGZnhsRGx1TXBMdXhPcGF1X3lpRG1xTEw4WHpFTE5JVFdUbko3MkhidmNFT1dBc1dpSVpmQkFr?oc=5",
@@ -148,26 +167,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
-   "title": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXFSZFFPRnVGSWIySlJCbmtMTDByMURJVVBNUENGTWNUVXhVYnJNb25lWUxBNDhaNVlyYmRLclVYRnNxS0JTRXhZSzg0eVA0SWJQMEVhenRfSTVMY3RIX1htQ1ZZRDdBaTVLY1NTVXRaV1E5aC15Mk9NVGZ0cnRpQUxWVEtfOXQ0M29jdE42Y0pyTXJSVVcwUl9lek0wdw?oc=5",
-   "published": "2026-12-04T08:18+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Market experts examine Nvidia's stock outlook following Huang hearings",
+   "summary": "시장 전문가들은 황 청문회 이후 엔비디아의 주식 전망을 조사합니다.",
    "title": "Market experts examine Nvidia's stock outlook following Huang hearings",
    "source": "Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMHExUk5aQ0RWVl9KbXl2anVKR2hXX0RyZ1JYU1lEc2tsOF9JUkczM1E0SEJORk56R0wwQksyVU9SWmNuSjdwbEJLMVVwV3R2TkR1Z3pwNm0waEE?oc=5",
@@ -186,7 +186,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
+   "summary": "'Fast Money' 거래자들은 Jensen Huang의 청문회가 Nvidia 주식에 미치는 영향에 대해 이야기합니다.",
    "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
