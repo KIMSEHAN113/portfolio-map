@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-05T05:31:27+09:00",
+ "updatedAt": "2026-12-05T07:41:59+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "베테랑 경제학자는 주식 시장 투자자들에게 엄중한 경고를 보낸다",
-   "title": "Veteran Economist Sends Stark Warning to Stock Market Investors",
+   "summary": "버크셔는 \"오늘보다 99% 하락\"할 수 있으며 1965년 이후 여전히 S&P 500과 일치할 것이라고 Josh Brown은 말합니다. 여기에 아벨의 문제가 있습니다",
+   "title": "Berkshire Could “Fall 99% From Today” and Still Match the S&P 500 Since 1965, Says Josh Brown. Here’s Abel’s Problem",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnoxdlRjbDVUNzRpX0lIczZsNFZxaGhUVnBid1lHNV9SU2ZuT0w3MkpMQ2p4a1V0Y1RDS1Ntamh4aE1lNXZ0UEJGdXFuMVFqLUFmdWtaZTEyVVFlMXBBYUJ1VVZPTy1aTVVsblQzRThIQzVYS250Rk1nN000RVFUS0RZRmVNdkRwcXpiUjd6T2NIWkFIeGkzamIwSlRlXzgweTJfaA?oc=5",
-   "published": "2026-12-05T03:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnUyblVoeHZSWUhsSkFCY2stVTYxSEhHczdFXzlPcE91ZUVreWozb0hGTWp4WDZxTjFrSXBtR1QtcEZabjJfd3FOQS1INTIyS2dwTzhKTXdwRm9zcHR6bU5Lb2dIOW5RanROSXBpdm40UGdzdm84MUpsMEZWWUdVX0JBaUMwbzVtZHJFNlhxLTFEQS1kSE56cHlB?oc=5",
+   "published": "2026-12-05T06:54+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -17,18 +17,18 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Fidelity 전문가의 말: 이번 S&P 500 조정은 \"가든 다양성\"입니다.",
-   "title": "Fidelity Expert Says: This S&P 500 Correction Is \"Garden Variety\"",
+   "summary": "주식시장이 1928년 이후 한 번도 해본 적이 없는 일을 하기 앞으로 한 달이 남았다.",
+   "title": "The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHRqRzJkTWFQeXpHOHc2VzZWRUVJYnJEdFhvd0NzVXhtSzR1NWpuREVUQ3RqcW1pMUk2TllJMEJnRzlnR2JDb1JKMWM4c0Jibjl6S0lxNWFJd0U2TjlpWHFCazEyNDdtTGhKc1dudVI3c29qTWIzMDVTR2Q2Ql9tVHVwVnhmWjgtY3N5RFFCdkVxS0VUc3c?oc=5",
-   "published": "2026-12-05T03:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmtqMzljNlFBLXBmVDJoUDJBY2pBOVdpZmFGX2xMUkVtV2w5RWtuclNvYzRmdmhzeGdKaXdMaFVvNDhRZ0tfbUhEMlVPYjVNcTlTZmpTU0FObjdGbnFFNjdEUFZfTEc0TzNUYTlTREM4c3lOU0I4clNVc2dscVlDVHJXNGE3OTdCanNWQ19yaHN6UWdZ?oc=5",
+   "published": "2026-12-05T06:50+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -38,60 +38,18 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "OpenAI의 수익 목표에 대한 두려움이 나스닥 선물에 부담을 주고 있습니다",
-   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
-   "published": "2026-12-05T00:19+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.34,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "나스닥은 마이크로캡 IPO에 대한 미국 SEC의 혐의를 해결하기 위해 800만 달러를 지불할 예정입니다.",
-   "title": "Nasdaq to pay $8 million to settle US SEC charges over microcap IPOs",
+   "summary": "OpenAI가 월스트리트에 AI의 집중력 문제를 상기시킨 방법",
+   "title": "How OpenAI reminded Wall Street about AI's concentration problem",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON05YeVJNMVFuSTZfdUZCVGEyamk2dWliaXNsbFg0aFRnX0FQQ0hpZnJKdlZDUU1CaTdpZ2IycTRJRGtOeGZQN0h0Q2ZyM3JyZGpNeXhyVUx6R2NjcW5Gb05Ic1p5dmJ3SmRYQ3VlZUxCWDZjRWNVSk9HUGlxeHdyb2hTOVljdXI4VFlsZkx5U0dkQWhvLXlwVkhB?oc=5",
-   "published": "2026-12-04T23:22+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.34,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "금요일 주식시장에서 주목해야 할 10가지",
-   "title": "Our top 10 things to watch in the stock market Friday",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFJwUTVIVzhqR010TjdEZ2lRU3k1bWYweUhja21tQktNbWY2eGMzSTNjam9vVGhsUVBuUWRJdkhhXzJrb3MzdThkWW1sTWduRVlkb25GRy1yRHJYOVVhbkU0T2NHZHEtX0xLbkNMSTBmcWhjbVNWNzF3ekhNZFRBV0xNdWlSRU5nZGRkQnFLZDR3S0tEWXdQczVLVVFQQjJULThjWk1CSQ?oc=5",
-   "published": "2026-12-04T23:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkJsVENLUWFsZjRvaXFuOUdLeGpyenlBSU9NdTJ3Zkk5MEV4Wmw4N04tdEJBLXJrSHZiNHRkRGNYeE5XYmJMOUQwUV9KTWlGal9oU0laaTVJOFl2S1lUcUlZMWplNnJPV3ZVeWw5Vkk5d0tpS25PaktEZmN0ZWlpX0pkalVoZkRqQWFNeExhZUdzVDhTRjdWMVdKWExlN0x1eUViaVFBeDF2V3daMGZR?oc=5",
+   "published": "2026-12-05T06:41+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -101,18 +59,98 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "주식시장은 56년 만에 13번째 이런 일을 했습니다. 역사가 말하는 내용은 다음과 같습니다.",
+   "title": "The Stock Market Just Did This for Only the 13th Time in 56 Years. Here's What History Says Comes Next.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUwteFdkYnVhNzFLTDN5d1oya3ZQUnFUazFZVUFuVVBWdmExZDRMdmNVWnNVaTk2amJKYWptVHJmOUtvMURpRkx1RnM4bEU0bU1BcmhOcTJiV1ZGZW5JT2xsN2cxeWk1S3ZScUlRT21kRnlsSFJmUThsLW9BQ1NmSTJlMTBlMEZhbWxzcktGNnlBSlFSd3c?oc=5",
+   "published": "2026-12-05T06:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nvidia 및 기타 AI 주식의 급격한 하락으로 이번 주 월스트리트의 이익이 사라졌습니다.",
+   "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
+   "published": "2026-12-05T06:15+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "234달러에 마이크론 주식 1,000주를 구입한 64세 노인이 방금 OpenAI 수익 보고서를 보고 5% 하락했습니다. $493,000의 수익 중 남은 금액은 다음과 같습니다.",
-   "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
+   "summary": "엔비디아 주식이 폭락함에 따라 Jensen Huang에 대한 조사가 계속되고 있습니다.",
+   "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+   "published": "2026-12-05T07:24+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Lam Research 주식을 포함하여 TSMC 애리조나 지출을 타고 있는 3개 반도체 주식",
+   "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdk9MdjlTaExXUlhGY2Y4UkJYQkNrUjlBOXVmeTJsem43MDVTNWNQSV9RcFN2OEZyNTJwVGhQNEVsWmFWNjJPNldoRnprM2lUNEpwdEVuWTlIMmtXTXVJcGZ6Zkh3VnloNDBTS1NzVlQxUFRqSlB5Y3FsMEJ2Wnk5S2Q4aUlyOVMtMmtGSg?oc=5",
-   "published": "2026-12-05T03:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5",
+   "published": "2026-12-05T07:11+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": -4.69,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "트럼프 팀은 SK 하이닉스의 450억 달러 뉴욕 공장에 대해 \"경로를 정리할 수 없었다\". 마이크론의 미국 확장은 홀로 서 있다",
+   "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3J2em1yT2YtRS1xVnpza25zRThpVkFLaF9mOW1STElQYU52dkEyeHhWT1RZblFLeDV0MFlzT0hnUERBazZnYW8zZW54czA3M2NjZV91SkVRdEprRC05bWlCQUx0dFRRX0FqWW9BaFNZTnNNeUZYN3d2UkxnRUdmMGR6VlUxc25Jc2d6ODJoUGFUTDVONmc?oc=5",
+   "published": "2026-12-05T07:05+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -122,94 +160,52 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": 5.78,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "투자자가 주목해야 할 새로운 규칙에 직면한 Nvidia 주식 및 AI 플랫폼 리더",
-   "title": "Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUMwemJMQ0JmNnlVSkNfX1RwVVBHUG5qYkxzM0tXcXZwT3ZiUmxmT2lZRkJKMjFiMnE5Y0JXQXJEVTRlckhaeWF4OG9VaWJSYVVqczUwd09JSTNrM20xYkZrRzBwYWk2eUhwZUtPTHp2MUNGRC1GRV9vRC1uTW5zcXZhMnc5eHFS?oc=5",
-   "published": "2026-12-05T03:14+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식이 다시 하락한 이유",
-   "title": "Why Nvidia Stock Just Dropped Again",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMk92NVdoTWNMeTBSWnpSTlk3N09PX3l5bWhLYnpwdzJYbldRR1VMQk1fYTRXTHIzQWUyRzN3OWxBcFh2VFFzZ0Vtei11VnVHZEhuOU85bl9ybWtkZkVsY3Y3LWVsSWR6TTJ4SzFpYUc2UG9PQ2ZOTzNmVnI3VENHWmlGWmJEUXdkQ2tZWk53QmMtaUVaa0xkXy13?oc=5",
-   "published": "2026-12-05T02:45+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Micron이 앞서 나가면서 2026년 최악의 칩 주식입니다",
-   "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
-   "published": "2026-12-05T02:28+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 5.78,
-     "asOf": "2026-12-03"
+     "chgPct": -4.47,
+     "asOf": "2026-12-04"
     },
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": -6.28,
+     "asOf": "2026-12-04"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "금요일에 마이크론 주식이 하락한 이유는 무엇입니까?",
-   "title": "Why Did Micron Stock Drop on Friday?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcndFTzlrWFJxYndadkROdjhPWWdNSUdhQ3hXZlNDdDE1bGI2MmtTRXlOcTdwVmd1V1lQWXZrTkpoamZYRmh6bC11bXlaSHhPUFFqQTYta0pJYzJwVmh4aHpBSTlYNGNfREM0R1UzRWplYnlBYl9URjJKd3Q3VXJzMVowSUdMZ1BLUUxUeXhHLXNqZ2l1?oc=5",
-   "published": "2026-12-05T01:41+09:00",
+   "summary": "엔비디아는 분기별 수익 보고가 지연될 것이라고 밝혔습니다.",
+   "title": "Nvidia says quarterly earnings filing will be delayed",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5",
+   "published": "2026-12-05T06:50+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 5.78,
-     "asOf": "2026-12-03"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주식을 사지 않고 AI 칩에 투자하는 3가지 방법",
+   "title": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWJwWF82cklfZko0dUQzOFp5QktNdDM2cVpMeUNEcjFBM0w1TWJwZzVBMEpGTWQ3dWMwOXRORGREaGpUSFR5bXN0RTN3Q3hBYjhEN2pjY0ktN2tnSF9tdWw3R2I3bFVnNHZZQUp3emFlNW5hVWQwdDBpbHJ3QkFUd25BNjFvczU1RjV1QzhnRQ?oc=5",
+   "published": "2026-12-05T06:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
     }
    ]
   }
