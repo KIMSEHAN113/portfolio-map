@@ -1,13 +1,40 @@
 {
- "updatedAt": "2026-12-04T15:02:00+09:00",
+ "updatedAt": "2026-12-04T19:41:19+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Anthropic, Nasdaq-100에 합류 — 시장 ​​거대 기업과 비교하여 비교하는 방법은 다음과 같습니다.",
-   "title": "Anthropic To Join Nasdaq-100 — Here’s How It Stacks Up Against Market Giants",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2RYcW84SjU2TnV5aWpySF9zQ2RJczhaRGdmRG1GdzhnekNab05ILXE0Njdjd3FUOUkxell5WkFRSE14R0pKaGNZeUlEUmV1bFRPR0psZm9HVzNnMldnUldOM1c4NHR5b1pHc3pZdE9tSEdleVE1NDR4dmE4dm9IaFNjdmFfYlF2S0hkSFoxQ2daeklWRGNjZGd1SjVxZw?oc=5",
-   "published": "2026-12-04T14:01+09:00",
+   "summary": "OpenAI 수익 보고서에서 AI에 대한 우려가 다시 제기되고 비트코인이 50,000달러로 하락함에 따라 나스닥 선물은 2.4% 하락: Dow Jones, S&P, Wall Street",
+   "title": "Nasdaq Futures Drop 2.4% as OpenAI Revenue Report Renews AI Concerns and Bitcoin Falls Towards $50,000: Dow Jones, S&P, Wall Street",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aWFRsaUptZWxuaDJweEo2cGJrVTZuWC03UVduTFdaS3dkN0JxcnM2MHNKTk82RmtlTjhxbm05Ri1jMnRDTkUyeExvMEp2cUVTZHAyVnVOOVh6Q3RJemFKRDhLZWgwWDM4TERDSXZHWl91Tk1ZeUZqM1h0VTM?oc=5",
+   "published": "2026-12-04T18:42+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    },
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": -0.2,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥 선물, OpenAI 보고서에 하락해 내부 수익 목표 달성 실패",
+   "title": "Nasdaq futures slide on report OpenAI to miss internal revenue targets",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHQ0dHY0NjlrUlVUYUk0RDBuYUE5VmdoNHVVRWd3eGY5YWdYYUZTdXFFeE12YjVjcS16YmtzZUhnM3JsZ3hmWVNSMEk5LUJST21zY1pxTTlVam9oeEkyeFpGWV8xeU5TQm45T0kwdzlCUDBZb0tidGRlcVl4cVVfNFdMZ1h1ZEpsUU5PajNxRVh6OE02NElkYnYzRVB6QlhzWkV1THFQSkh4REV4dXBpdDJOdw?oc=5",
+   "published": "2026-12-04T16:44+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -24,53 +51,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Susquehanna는 트레이더들이 연말 주식 시장 붕괴에 수백만 달러를 베팅하고 있다고 말했습니다.",
-   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUllUMEpzNWU1SVRyWnpiSzR2RkUyY1ZUVG9DZ09sR091M2N6VlBoT3RVN2Z5V2VvYTRuZHc0MHFHZHNwVFpoOUNBY19jQ25RdW4xY0NUU2ZYWjg2dVlJNURMbjJwS09pemQ4RmJfa096NmJxYlM4ZW5hd1dma1NTNHpneWxzMEXSAYwBQVVfeXFMT1JqUkMwdDJYTk5acHg4V29IeE5IQmlSRFFrV0pCbUp0ZElLdXBxZmg1bllxalB3UXJoNzBGamI3N0JMNXQzaG9UNWcyVkhZaDA3cmt4V0hHWFFZRlRNakFvN1hwVlVSSUFxQnNpT0R3bDU5UHhRMDU5X1hrLXVMT09wWHIxeHphSzJpdmQ?oc=5",
-   "published": "2026-12-04T13:57+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Strategy Inc.(MSTR)는 월스트리트의 신뢰를 잃고 있습니다.",
-   "title": "Strategy Inc. (MSTR) is Losing Wall Street Confidence",
+   "summary": "Anthropic, 12월 21일 나스닥 100 지수에 편입",
+   "title": "Anthropic to join Nasdaq 100 index on December 21",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3g1Wm53SGpIVUZReGFSaWUxNFEyZ0M0Rm5rd2JvYVhTdDgtZjAyQnZSOFNZV3hsMFUtN184ZF92OXg2RGZrMENLM29DUFJ5NlhMR0lpSnJidkRySkgzM293UVRxb0xUeGJiRlNRN3FhUzZYcW9LTDVuaDZ6aTNPMDVwNVFLcVJRZ0F5c0dKVUVidkdFeHJKM09n?oc=5",
-   "published": "2026-12-04T11:39+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Anthropic, 연례 지수 검토에서 Nasdaq 100에 합류",
-   "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5",
-   "published": "2026-12-04T10:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHdxTi1BN1ZGd1pOTnc3VFNrcld3dk5TVnZVZTFEMWRmcjZaYWVrRGs0cHh6Mktfam5CLVlLMnZIdjNnM2VNTDRTN3d5WTVOeXdLQlVSV0JhcG9tVnE5STZXOUpmWVFEMlpQdlFwN2RNVjdMRWtQSl8wUlNhai1zeHdwRzZKTm83V3pqZzhTR2xHYVNhdGlLTlVuSHY?oc=5",
+   "published": "2026-12-04T16:18+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -87,11 +72,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic은 새로 상장된 회사에 대한 빠른 진입 규칙에 따라 Nasdaq-100 지수에 합류합니다",
-   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
-   "published": "2026-12-04T10:18+09:00",
+   "summary": "23시간 거래가 나스닥(NDAQ)의 투자 내러티브를 바꾸었나요?",
+   "title": "Did 23 Hour Trading Just Shift Nasdaq's (NDAQ) Investment Narrative?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0lHVU92QnJKdmlFSl83allnS2ZDLXhGWHgyZTdxMk9yclVQN1FWRXp6M3JnR2Z5RV9wTWtEQmdNMFF2TjNJb1A4ckh0TGpuOG5hci0weWpVNEZZX01mbGRIblp2Njg1MFNkbl9XTWVTaXNDR3dnRU1tdlpiZzh6cEI5ZDZwek9fQy1zbFF1dUhYbHM?oc=5",
+   "published": "2026-12-04T15:24+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic이 Nasdaq-100 현물을 획득했습니다. 그러면 ANT 주식이 야간 시장에서 하락하는 이유는 무엇입니까?",
+   "title": "Anthropic Wins Nasdaq-100 Spot: So Why Is ANT Stock Falling on Overnight Markets?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWhvTzMtbk5pZVcwZGl6dFpWLUZ6dzVZSFZHZFU5Wno3THVBNGhhM3NWa2ZjSjVTazk2dTE2Q05RRmZ4c1hwWTRYTG9tRGM1YS14WFM2S08tZ3hodTEwajJROHg0b2padHRpNmRaZDBWVXpfZ3VUVm91UFJ1VUhUQkwySG1YdldSZzlIcDdibWhUS3p2THBGNUI3cw?oc=5",
+   "published": "2026-12-04T15:04+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -108,11 +114,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NVIDIA 파트너십은 Corsair Stock(CRSR)의 게임 체인저가 될 수 있습니다.",
-   "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjJyaXV5VXhmMnF4WGE2UEhZbWxYX1JuQldka0J5WGtwbnJTR0NlRHFpUlZTNzFoU0ZRSk1sYkpYZGwyRHRpTUc3UF9Ycm1VZFllTGp6eDlHWjdqNjFodl9SRHhHZU9DOU5PUkc2aDJWQk1FU2M4M0hBQkhMMGZ2UElkVklHdnpCQ1RKcV9sVVJnSjNvNjJnVnNDNzh2bk5ZbHB2Nw?oc=5",
-   "published": "2026-12-04T14:14+09:00",
+   "summary": "저는 ChatGPT에 질문했습니다. 2027년에 Nvidia 주가가 100달러 아래로 떨어질 확률은 얼마나 됩니까? 그리고 그것은 말했다…",
+   "title": "I asked ChatGPT: what’s the probability of Nvidia stock falling below $100 in 2027? And it said…",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWNMM0pPeEVwSmY0cS1nR1k3UVRLN0N1T2ZPZmFnZXBfR3FSa28zQ1JHQldDV2VZX3dESFcxUVJkVDIwa1VrTHcxajdWeU1oUXJjMFltbjlrZVZIblM0Q2dBZzM1c1FvYzg5d0hDd1VObmRjRU85WDIyQ3pLMGZBZS14UnVnSUREYXNnR3N1Vks?oc=5",
+   "published": "2026-12-04T17:00+09:00",
    "holdings": [
     "soxl"
    ],
@@ -127,11 +133,49 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "월스트리트가 Nvidia의 주식을 지그재그로 움직이면서 비트코인은 2년 만에 최저치로 떨어졌습니다.",
-   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlFMMTVVSGV5TVVrSG9FYzF5RGtQRllFYkRQbHNQRGg2SW14bEsxenY0ellUTmtJc2VnenB0T1lWU3VhU1dNS0xOWGNDU0o0aElaMVlCNXIyRVJEVURNM3J1M25WNlBXb0VTeDBGY3ZyTDFPWDhLeHJuZkZYcXl3Sl9QSEh2ZHVySXNEaVc0U1JvWFk2c1pZSHk2TzlYRkFDTDhRMDZ6WElnRWowMjF1SDZ1WTR5NEpIck1KZ2JlQmxYbnI3aVp5bHpNWQ?oc=5",
-   "published": "2026-12-04T10:24+09:00",
+   "summary": "'적어도 50% 이하': Futurum CEO는 엔비디아 주가가 중국 혼란을 뒤처지게 할 수 있다면 300달러를 넘게 급등할 것으로 보고 있습니다.",
+   "title": "‘At Least 50% Below Where It Should Be’: Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDhqQTYtVVVxVHRVZEJyaVl2YlBGVDJoUzYwcXM2alpRRVoySi1YdXp1ckZVMEhQUThWN0MwdnhHMTRUZFlqeU9UMmN0Nk9ydkRWNDlmRTFfTm1neEZvdG5hNzZmVXdTS3hOdFZvOFVRSzJlV01pVWw4a0ctYjIzTENxZDR3OWdxb3BlenM3U0I3MFJqMXBwXw?oc=5",
+   "published": "2026-12-04T16:41+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "NVDA 주식이 밤새 폭락했습니다: Morningstar는 Nvidia의 11월 매도가 ETF를 통해 충격파를 보냈다고 말합니다.",
+   "title": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWpwcmNlaGs4TW4xN1R3OVhXN0VBcU0tQURqbTdvc3Q2SlhnT255ZEotVDFTbjZ5U3dxaFNKSjJkVE1NUlBRZTBORS1YdUlWdUZqWjB1RXNiTW9LX0hRdHF4bGxNdmFSQlQyQVlJLXNRU2NUVmdtc0U1VWE2dG1rdkZrSTh4Y21qUWh3MVRYVEVHZENFMUtlZmktSXMxVGRPV3Rnc3RvRXo?oc=5",
+   "published": "2026-12-04T16:20+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "여권 포트폴리오: 월스트리트는 AI 열풍 속에서 한국 주식이 아시아 동종 기업을 주도함에 따라 이번 주 Nvidia 낙진을 극복했습니다.",
+   "title": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM0VaR3lncFJnd193b0o1MDNRYUc3ZnhBbmxLTzdYMEdLQWF4SGFnYWM2eTRPMmZuR2JncG1makVrcUw5ZFFJMXc1V0V3WWNYeFlwc0dBZEt6ME9xX1o5U3JoTzZhUjM2Unp1Umt2QWYtdnUxcUpLRmFaQ1JxenJhZDVFNmNkdVNuUzVub25peW93UU1DNXFfZDVkd01qMko1SDl6cVRrNTh0SXFJVVBxdw?oc=5",
+   "published": "2026-12-04T15:54+09:00",
    "holdings": [
     "soxl",
     "rise-sp500",
@@ -148,49 +192,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Huang 스캔들 속에서 인재 유출을 방지하기 위해 빠른 베스팅 주식 보조금을 출시한 것으로 알려졌습니다.",
-   "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
+   "summary": "NVIDIA 파트너십은 Corsair Stock(CRSR)의 게임 체인저가 될 수 있습니다.",
+   "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHRaSmZIWExNSlg0cEl5TXFwc0VjMlZHQ0MzUS05MFlvQ1JZb3BoNy1pXzdRQ1owMXpGclM4aDhGSVJ5aGJfOHRZdHBVd2FjRGpBdlI4dkRKTGFtQUNITVgxVWRuOVFLcGlha3dGZnhsRGx1TXBMdXhPcGF1X3lpRG1xTEw4WHpFTE5JVFdUbko3MkhidmNFT1dBc1dpSVpmQkFr?oc=5",
-   "published": "2026-12-04T08:46+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "시장 전문가들은 황 청문회 이후 엔비디아의 주식 전망을 조사합니다.",
-   "title": "Market experts examine Nvidia's stock outlook following Huang hearings",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMHExUk5aQ0RWVl9KbXl2anVKR2hXX0RyZ1JYU1lEc2tsOF9JUkczM1E0SEJORk56R0wwQksyVU9SWmNuSjdwbEJLMVVwV3R2TkR1Z3pwNm0waEE?oc=5",
-   "published": "2026-12-04T08:14+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "'Fast Money' 거래자들은 Jensen Huang의 청문회가 Nvidia 주식에 미치는 영향에 대해 이야기합니다.",
-   "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
-   "published": "2026-12-04T07:19+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjJyaXV5VXhmMnF4WGE2UEhZbWxYX1JuQldka0J5WGtwbnJTR0NlRHFpUlZTNzFoU0ZRSk1sYkpYZGwyRHRpTUc3UF9Ycm1VZFllTGp6eDlHWjdqNjFodl9SRHhHZU9DOU5PUkc2aDJWQk1FU2M4M0hBQkhMMGZ2UElkVklHdnpCQ1RKcV9sVVJnSjNvNjJnVnNDNzh2bk5ZbHB2Nw?oc=5",
+   "published": "2026-12-04T14:14+09:00",
    "holdings": [
     "soxl"
    ],
