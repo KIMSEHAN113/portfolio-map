@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-04T10:16:55+09:00",
+ "updatedAt": "2026-12-04T13:02:06+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Strategy Inc. (MSTR) is Losing Wall Street Confidence",
+   "title": "Strategy Inc. (MSTR) is Losing Wall Street Confidence",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3g1Wm53SGpIVUZReGFSaWUxNFEyZ0M0Rm5rd2JvYVhTdDgtZjAyQnZSOFNZV3hsMFUtN184ZF92OXg2RGZrMENLM29DUFJ5NlhMR0lpSnJidkRySkgzM293UVRxb0xUeGJiRlNRN3FhUzZYcW9LTDVuaDZ6aTNPMDVwNVFLcVJRZ0F5c0dKVUVidkdFeHJKM09n?oc=5",
+   "published": "2026-12-04T11:39+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic to Join Nasdaq 100 at Annual Index Review",
+   "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODdCT2lWd185b011dlhmVFRXQ3RUaFdvbGFTOUxST3hpdWVjMUpMUXJTSl92Qmd4MWhDT3Ridmc1OHRiYXlqUk9JSHE5RmlZZWUxd2Z6bmdPZjRKOG5RRXRpVzJWclJGZHpuS25qb1Qwb19zeTdHUld4eXZBMmxXeUdXdGRaRHp3QnR5N2ROelFnWS1lN3VCSmFQUHRNQQ?oc=5",
+   "published": "2026-12-04T10:22+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic will join the Nasdaq-100 on Dec. 21",
+   "title": "Anthropic will join the Nasdaq-100 on Dec. 21",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
+   "published": "2026-12-04T10:18+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
@@ -19,27 +82,6 @@
      "name": "나스닥",
      "chgPct": 0.34,
      "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-   "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0RPTmo0VjUxSkM1MnhUVFprT3N3cWxqcXg3NVdUdEExVXYtTUZNT3Z5ZjFDWjFQT24xbnNsanRPYm1PYU1yZnlnd044a1BLbEN2dXVIMFFLOERjSFlFazVMb0RXWHVzY2RZQWlXdjBUWTFWZTFvc0ZLZEhHa3huRy1XX3ItZ2NnYjhaa2FPN1NnX21RM0JxdUw2aUZPZEV6UnFV?oc=5",
-   "published": "2026-12-04T08:08+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.65,
-     "asOf": "2026-12-02"
     }
    ]
   },
@@ -65,43 +107,60 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
-   "title": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGpqUUZLOFRHVkhjZUJsRldpX0RnOEhlem1BX2hhUjdrMFVCenJnYUY0SEJBekd6MmZEckwwak9nOWpRaGpab1JKaFFYRVlRWHAxRkZJV1U0VE9UTERZNUNubi0xUjBlYkdVYzZmU3NJN1VLdkZQX1NGUnNROXRYWnA4eElGUEdZd3hmcFBsOWtDM28?oc=5",
-   "published": "2026-12-04T07:29+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
+   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlFMMTVVSGV5TVVrSG9FYzF5RGtQRllFYkRQbHNQRGg2SW14bEsxenY0ellUTmtJc2VnenB0T1lWU3VhU1dNS0xOWGNDU0o0aElaMVlCNXIyRVJEVURNM3J1M25WNlBXb0VTeDBGY3ZyTDFPWDhLeHJuZkZYcXl3Sl9QSEh2ZHVySXNEaVc0U1JvWFk2c1pZSHk2TzlYRkFDTDhRMDZ6WElnRWowMjF1SDZ1WTR5NEpIck1KZ2JlQmxYbnI3aVp5bHpNWQ?oc=5",
+   "published": "2026-12-04T10:24+09:00",
    "holdings": [
+    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
      "asOf": "2026-12-03"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
-   "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
+   "title": "Nvidia Reportedly Rolls Out Fast-Vesting Stock Grants To Prevent Talent Drain Amid Huang Scandal",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVTVtbm5RcFRVc3Z1SHhSU1l6bTNFS3hpYk81Y09mWWxXdEJkR1p0aHlTdC1qZzZlOTNTYzdHSmRhQTV2UjJ3SWJBaTNmX0xaNE50a3hUbnNzOUEtQ29SZnFqUF8wdzRwVlFuR1YyUkhNOGl3UFB3WjBKcE4yc3FkTzd1bmJvNUlqbzBNUDctVQ?oc=5",
-   "published": "2026-12-04T07:23+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHRaSmZIWExNSlg0cEl5TXFwc0VjMlZHQ0MzUS05MFlvQ1JZb3BoNy1pXzdRQ1owMXpGclM4aDhGSVJ5aGJfOHRZdHBVd2FjRGpBdlI4dkRKTGFtQUNITVgxVWRuOVFLcGlha3dGZnhsRGx1TXBMdXhPcGF1X3lpRG1xTEw4WHpFTE5JVFdUbko3MkhidmNFT1dBc1dpSVpmQkFr?oc=5",
+   "published": "2026-12-04T08:46+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
+   "title": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXFSZFFPRnVGSWIySlJCbmtMTDByMURJVVBNUENGTWNUVXhVYnJNb25lWUxBNDhaNVlyYmRLclVYRnNxS0JTRXhZSzg0eVA0SWJQMEVhenRfSTVMY3RIX1htQ1ZZRDdBaTVLY1NTVXRaV1E5aC15Mk9NVGZ0cnRpQUxWVEtfOXQ0M29jdE42Y0pyTXJSVVcwUl9lek0wdw?oc=5",
+   "published": "2026-12-04T08:18+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
      "asOf": "2026-12-03"
     }
    ]
@@ -120,8 +179,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
     }
    ]
   },
@@ -131,7 +190,7 @@
    "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
-   "published": "2026-12-04T07:19+09:00",
+   "published": "2026-12-04T06:58+09:00",
    "holdings": [
     "soxl"
    ],
@@ -139,67 +198,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
-   "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
-   "published": "2026-12-04T06:22+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "What to know about Nvidia, its chips and US export policy",
-   "title": "What to know about Nvidia, its chips and US export policy",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRld5ZkdfSWdxMk9GRjVxY3VDa19mNklraXMwdVNXakUycGRyZVk1RTJadUlIVm1ya2ZyYUpyaUhkcGx6R2NONjJzYWdzTE1NS09nTF96amFqeGVmZnN2ZWhzRnFjdV9TbHRzMWxhWUkzOGliajdTbE9ValkyQTd1R1VHTdIBiAFBVV95cUxObzVGYjJKeVRIUEZBd0FRMEhOLUpnU0FiOGdqdkU2V3RuLUNBRERBQ0IxdG9Vd0RCV1lPNDNpeExNRXR1dUp4QWRJeXBPTDdPNnNsb2pTVmItdVp5dDJkSEJpRDlSUUwxSDVNTWJ5YzEzelE0NXRnTEwyeVI3QlNZdVRyVHdGWmxE?oc=5",
-   "published": "2026-12-04T05:58+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington",
-   "title": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFIxMWwyYi1wcmNVdnVid2w3T3lDaF9hVlRaQWtLVXN5M3YyTVBWQ3FIMDIzeExrNTFMNjJxMUVNdVA0bXlKZlkxQ3pEVnByYkV3M0lnUUJZWDdQWVZJUER5THdKRW9WdUZLeklnMWZSWDRSWWNhWDdlUlRwY0t3bnZENThleXlTMks3ekYwQmRQZWtMUUNkYUdTUEJfUXl3emVhSEFCWE9zcWR6YWRnRFJFcHRnSnJHRldPNDhB?oc=5",
-   "published": "2026-12-04T05:40+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.0,
-     "asOf": "2026-12-02"
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
     }
    ]
   }
