@@ -1,40 +1,13 @@
 {
- "updatedAt": "2026-12-04T23:35:43+09:00",
+ "updatedAt": "2026-12-05T00:02:04+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing",
-   "title": "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5",
-   "published": "2026-12-04T23:15+09:00",
-   "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.34,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
-   "title": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5",
-   "published": "2026-12-04T23:03+09:00",
+   "summary": "Watch live: Stock market reacts amid labor market slowdown",
+   "title": "Watch live: Stock market reacts amid labor market slowdown",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFJvSm5VTm1QSTk4dzNlbWY5R1UxWmlvd1RLbWxLdGZPaXMybXI2RnFlWHY2QWVubkJMeDJxX3BYOXV1bUNJczIwUUtjS2I5TGdyQXhoZ3h2amNiUGxZN2UxbHMzSjFxREN0OFVacHo3bnpyRkNJTFlIYzBfLWFfNXNieXVERnV4c0Jsd2pOVlJrWmVzYkVCSjhUY0YyUlRWN2c?oc=5",
+   "published": "2026-12-04T23:34+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -51,11 +24,59 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic stock to join Nasdaq-100 on Dec. 21",
-   "title": "Anthropic stock to join Nasdaq-100 on Dec. 21",
+   "summary": "Our top 10 things to watch in the stock market Friday",
+   "title": "Our top 10 things to watch in the stock market Friday",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFJwUTVIVzhqR010TjdEZ2lRU3k1bWYweUhja21tQktNbWY2eGMzSTNjam9vVGhsUVBuUWRJdkhhXzJrb3MzdThkWW1sTWduRVlkb25GRy1yRHJYOVVhbkU0T2NHZHEtX0xLbkNMSTBmcWhjbVNWNzF3ekhNZFRBV0xNdWlSRU5nZGRkQnFLZDR3S0tEWXdQczVLVVFQQjJULThjWk1CSQ?oc=5",
+   "published": "2026-12-04T23:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
+   "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXQ2LVlSZ1lieDRQMExzUUZSOFRVOVJCTHhyWXI1ZS1ldVJIRVVWaXNRaklzeTdHeFFwY2x3S2l6VVh0Q2VNUTRYaE55b0pZOHl2enc5Uk1YbjRUbmlDdHRQM0F1XzhrbnNwRnlrZG9jdU16bkJXaHBpT3JOWFk1b0dsVjd6R3N1dVNDMVJpeWRCOXlyM2F5dzBPaWpCbl9WbDhn?oc=5",
-   "published": "2026-12-04T22:54+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamFBX2xXREgzX0hRNEdzdFRoMTN3eTZIRi03bHhBMVF2R09yMmNROWp1OFd2SDNmOUFJQTcycXREaThvZDA1WTd6NXY3OUZKeTNabHR1SWQzVVFwVmlXX3BEUHlWMlJMUURHZG5VekR6dUpya3BMOXlBS2Y4SXh3SUlEOFRPVE5IYzBxemgtV19jbXlycGc?oc=5",
+   "published": "2026-12-04T23:20+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
+   "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkdyeWoxZ0JvT0pRYnlYZm9oV3AtS2JnenRYRVRFb0FGb2VaMmxmODh4bVJBRURUblgtbmVzZTFkc2tQci0yQTcyejBlc1BYcUNjZnFvRnZrekpCQmxKS3YzTzAzQWJLaFZRSVpxTUR0LU1RQ29KS09icUdYRkV6Yy1PcWVENDJkcWNzdV9OS3NPaFRaZVRrVUdkZzd5NzhLTWc?oc=5",
+   "published": "2026-12-04T23:17+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -72,15 +93,15 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Wall Street to launch all-night share trading",
-   "title": "Wall Street to launch all-night share trading",
+   "summary": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
+   "title": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnl2WWNBSTBVUGhUcXJOV0RKbE5KRUczazNVa2NBdHYwWndOTy1PMHpOb19rNEJaUmEzWUtkNG5GUXRBZEEzbjVPSmxSM2ZITjRBTzd3QWV2TlI1bGxrS040c19FUmgxVVFDTVFJekYtcEdJYU1lZGZ0YzRpN041RjFqMVEzUUlyUDJZWmpUQmdKbllZNnFlQktqNA?oc=5",
-   "published": "2026-12-04T22:40+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0hlaUY2a3djWjR0X0NqRm1jWnBvU0dYbDFYYklicGtreEtTcm9nWTVETnNPUHM4SUQ3UWwyd09UX0xsVS1mRk9iYVl5WnAtUDZSSkRweDJVaEFqbkZzZVNIUHBZVEd0THkwSU45Ulh3OFpldzFnRkhuRGQyeEYtSUp6TlMzdEtJMHhydWFTMkgtUENiU0pGUmtn?oc=5",
+   "published": "2026-12-04T23:15+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
@@ -92,22 +113,20 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Stock Market News for Dec 4, 2026",
-   "title": "Stock Market News for Dec 4, 2026",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXJkQ2NlNHgxbGVmTHJDUUh5azlzdldwMVJId09FNjUyalFoVjVPcDBzTnRzZTZFNTk5M2Mtcl9STENIWTljQzY1VEY1X1FvMVFoeFl2Y2QtMm4xMXdDeFR3ZktIOUNvbjhJRGhkdG1xZlR0UmZmQ0hpX1BRbEdQVlJVRllzRTZXdGxsMGNQRGZFZw?oc=5",
-   "published": "2026-12-04T22:23+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia is Reportedly Set to Delay a Key Filing. Its Shares Are Plunging.",
+   "title": "Nvidia is Reportedly Set to Delay a Key Filing. Its Shares Are Plunging.",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVE04LVVMSjU2WVA4UXRZWFF3ZUxyU0d4MzY4OG1rNDF6QU1CQ0R3M21tNUt5MG9EcTAyaGNnbHdFSHA4OTVhcjB2MlllTzI3MDA1cGNwZktFZmNLOS02QWJoUmxUSW4wbURYaENGUHN5YS1lRVo2LVhrQnpxUjdoZ2piY2JMMGc?oc=5",
+   "published": "2026-12-04T23:34+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
      "asOf": "2026-12-03"
     }
    ]
@@ -133,70 +152,49 @@
   },
   {
    "category": "반도체 · 메모리",
+   "summary": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+   "title": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEQ4M3lZOUJIZzBjRTJKSThWUFRvcmxXbzUwNUo1RUN0N0dOdUVEV1NpSXl2aHVNeGtkdXJid1ppbmprMGcyTDFkSE5TakIwUGJGZWlLTmNxYmxhYm9kUzlXZTFYcWFSSHVCT2dEY21oVDVweldrYnRLWDE3NmVRMU9QQ2RzazRkUGlhZQ?oc=5",
+   "published": "2026-12-04T23:03+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now?",
+   "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVC1rTWs1RWQ1U1N2RFhad1dSLWJQTENHa1ZVdmc0MF9vc1BPTjAtTFhYMUZpOGh1M09Nb185ZUR1bkIxb1F2S1p5LXBsTEwzQ2V3aGJrYnk0MXBwMlhZRlEwNTFsLXdaNEJoQjgwRnZIRkRCSXBtNV9pM1FFal9HVGdwUXpYQ1RZY2E4X0M4aWZHUGpabWRR?oc=5",
+   "published": "2026-12-04T22:35+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
    "summary": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
    "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhXbmYtTGM3TDN1NkpmUklCWGFWNDRtTEFWOWIzampRaHc2Y0VrVHdTNWlQZ2FZQXFEdGVTY0VmQjh0OGk2WFlrQVg5ci0tMmFVeWhBSUNQaXI0ZUE5OTM3Rmg3OHZ2NHd5eW9vM09kam1nVGJyZkN5U3A2Szl6aUdBcjh6Q3BYT2JjVjdneTJRd2UwMmc1V2FQYk1UdTA?oc=5",
    "published": "2026-12-04T22:04+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Here is What to Know Beyond Why Micron Technology, Inc. (MU) is a Trending Stock",
-   "title": "Here is What to Know Beyond Why Micron Technology, Inc. (MU) is a Trending Stock",
-   "source": "Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHh4VW9oUWlSUGYwZy0yb09oVWFQUF9aeGVnZ3U5dU51TmFDTHRQOG4zcWRmR1VoUF9falhDU2xmV3RMam04NDQtNTRVSjJhNnF2c2tyN1VXMmRyMnczeFlDVG53X1RoR1Bkbk1FallBRmlkbEt3LUQ3Q1ZVR2Q5TE9vTy1rRjZzalE?oc=5",
-   "published": "2026-12-04T22:00+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 5.78,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVIDIA Corporation (NVDA) is Attracting Investor Attention: Here is What You Should Know",
-   "title": "NVIDIA Corporation (NVDA) is Attracting Investor Attention: Here is What You Should Know",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQejN2NnVSWlFmOC1ZeUFzVTFicERaZFJjS25hSUUzUGFzX3l5M21nbHNjaEEyZUlncENoMk9WYkFPRTdON0MzdWVqY1A5STh2ejl6UnR0ejBSX3Z4aGRKZHVLV2VSRUVGbEVjNVcxcWdzUlJoaW0yR2tROFVzbTlzbmt2aWpXWkVVM0dfWUdqN0Mzelh5S0FqYWE5Q05MV0QyTVNqUHloWXBfNmtx?oc=5",
-   "published": "2026-12-04T22:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Senators Grill Jensen Huang on How Nvidia’s Singapore Sales Hit $23 Billion",
-   "title": "Senators Grill Jensen Huang on How Nvidia’s Singapore Sales Hit $23 Billion",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkJGUzUtZ0E3Mi1iTWo1NTJQOE1IZFdQaktXVzB2QkVrbnVubjNJVTZMX0F2bXRJbTFYTUJURl9DNFZ2Q1Rla0twcFBhM1BjWTJxUW9hdzR3UEpmbkMxNW9FVDFSbGptdXg1Ql9scWpyX0Jqd0xrc1VVOU90TDdxM0ZEeDBuRjNOUmlzb1pKMXBpclE4M045WXlwRmoxSUhJ?oc=5",
-   "published": "2026-12-04T21:22+09:00",
    "holdings": [
     "soxl"
    ],
