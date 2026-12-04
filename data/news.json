@@ -1,9 +1,51 @@
 {
- "updatedAt": "2026-12-04T08:00:42+09:00",
+ "updatedAt": "2026-12-04T10:16:55+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 3일 주식 시장: Stellantis는 UBS의 현금 흐름 의심으로 인한 다운그레이드로 인해 하락했습니다.",
+   "summary": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
+   "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkN5RXBLMDJnRHAwMVdfNE55MnBiV29vbEFUbWt1WFVOdzZZMUJ4ZFFwMGFGREZJTjRGNXhuLWtGVFM0U3BwYWkzWnVRN3cwbmxFS1kwSmVzdno1dG5fYVY3NlNkRy15SG5CYnAyVFdhdHFjN0NqVHViUGstYXZramhZamJ5SmVWSU5NMTBhLXloeUhCZmdOR2lB?oc=5",
+   "published": "2026-12-04T10:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
+   "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc0RPTmo0VjUxSkM1MnhUVFprT3N3cWxqcXg3NVdUdEExVXYtTUZNT3Z5ZjFDWjFQT24xbnNsanRPYm1PYU1yZnlnd044a1BLbEN2dXVIMFFLOERjSFlFazVMb0RXWHVzY2RZQWlXdjBUWTFWZTFvc0ZLZEhHa3huRy1XX3ItZ2NnYjhaa2FPN1NnX21RM0JxdUw2aUZPZEV6UnFV?oc=5",
+   "published": "2026-12-04T08:08+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.65,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts",
    "title": "Stock Market Today, Dec. 3: Stellantis Slides as UBS Downgrades to Sell on Cash Flow Doubts",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUW9BbmdzQkpfdHo5WW1LcDcyUEtINWJzMGNGWHRqeTZiNkwwNVhPM2lsYWZTX2YyNWJKYkdiZHNqYzBYQkdFcEsxckFzX00ySGhaQTlLTS1DaW4xa2dfOVJBbFAwNzZTYnQ1LWxqWHNDRkYtYkxlc283dmo0TTBQZ05pX0ZYRENuUkJhRjNwekNKQlk?oc=5",
@@ -24,7 +66,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 3일 주식 시장: IonQ, 더 빠른 양자 암호화 업그레이드를 위한 미국 기관의 추진에 힘입어",
+   "summary": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
    "title": "Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGpqUUZLOFRHVkhjZUJsRldpX0RnOEhlem1BX2hhUjdrMFVCenJnYUY0SEJBekd6MmZEckwwak9nOWpRaGpab1JKaFFYRVlRWHAxRkZJV1U0VE9UTERZNUNubi0xUjBlYkdVYzZmU3NJN1VLdkZQX1NGUnNROXRYWnA4eElGUEdZd3hmcFBsOWtDM28?oc=5",
@@ -45,7 +87,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "S&P 500 평균 주식은 이번 분기에 6% 상승했습니다. 지수가 다운되었습니다. 이들은 최고의 성과와 최악의 성과입니다",
+   "summary": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
    "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVTVtbm5RcFRVc3Z1SHhSU1l6bTNFS3hpYk81Y09mWWxXdEJkR1p0aHlTdC1qZzZlOTNTYzdHSmRhQTV2UjJ3SWJBaTNmX0xaNE50a3hUbnNzOUEtQ29SZnFqUF8wdzRwVlFuR1YyUkhNOGl3UFB3WjBKcE4yc3FkTzd1bmJvNUlqbzBNUDctVQ?oc=5",
@@ -65,54 +107,12 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "미국 상원의원이 Nvidia CEO를 비난한 후 월스트리트가 혼미하게 끝났습니다.",
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkpWVi1FbV9ycExfa3piUkYxTnpPOUVTaE5PTnBUS3JnZTNwbEVLckFydUdDWmQtZ2l1eHBubmtacGRtWHVLVDBpdDJQcFNZbTlxWUdwTlluNzNaTWRSM1FXMTFsc1NuUTlad1k1Y0ZWZkFrLWxPYlQybjRGYWR6U05QMEJmbFIwblpfbWxVc1BfWnhEbVBpLXNMYw?oc=5",
-   "published": "2026-12-04T06:00+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식 시장 매도: 1 멈출 수 없는 S&P 500 주식 60% 하락, 2026년 말 이전에 매수",
-   "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajBWaFhVcldPSkdQRGxObXl3LTlNZW1HOFNqbXFKdngtU0JtcmkwODVNT2E1T1NyS1JRZ213RVB1YUhLT3I4N0RnT2w2eDRIekxXWGhTaFZyWnFtNkF1TURVYWNGRE1NME1iOGRRcFZSUVBfSFZXalZ5c0FxNHFDZ2RYZjctUmFWamtmeU5XaThtdw?oc=5",
-   "published": "2026-12-04T05:15+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "'Fast Money' 거래자들은 Jensen Huang의 청문회가 Nvidia 주식에 미치는 영향에 대해 이야기합니다.",
-   "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
-   "published": "2026-12-04T07:20+09:00",
+   "summary": "Market experts examine Nvidia's stock outlook following Huang hearings",
+   "title": "Market experts examine Nvidia's stock outlook following Huang hearings",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zMHExUk5aQ0RWVl9KbXl2anVKR2hXX0RyZ1JYU1lEc2tsOF9JUkczM1E0SEJORk56R0wwQksyVU9SWmNuSjdwbEJLMVVwV3R2TkR1Z3pwNm0waEE?oc=5",
+   "published": "2026-12-04T08:14+09:00",
    "holdings": [
     "soxl"
    ],
@@ -120,14 +120,33 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "월스트리트가 Nvidia의 주식을 지그재그로 움직이면서 비트코인은 2년 만에 최저치로 떨어졌습니다.",
+   "summary": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
+   "title": "'Fast Money' traders talk impact of Jensen Huang's hearing on Nvidia's stock",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNnRpTFNwczFIRU5DQ3VTZDFkbkpmNjdHdDdGTTA1cm9QU3pLWTBFNG9KT2ZtYVdQSVowWjJFUjl3emVrRFlMVVhMeUpuWWZPSHFXMTE5Nnd0djdEanlRcThjUWtReVM3MHcyaHZTVlJFUFNzNWl5aENGSVd4V1BBWFBWclFrVWc2WjJBRzdzZ2QyVUdiZmJXZmhnMGZVNURWNDhWRTRubTVGNVBDLVR0TmNvMkUydw?oc=5",
+   "published": "2026-12-04T07:19+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
    "source": "AP News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1hUa19SaHBnMWYzSFVqZW5uSTZqX1AyTVVkLXlLbVZwVXZjNVB6bkliaFZMdF9ieHpabDJLTkJ4THV4czZZeEQtWGdaVDhGZ19xWk1VVHE2clh1d3dPUVNvWTBHaFhGZnV3Y1BENmtFdHA3NkpVU2lOLVhGeWNjbjZfTHAyelBDenBuQWtZREJlbGstOWgwV1pn?oc=5",
@@ -141,14 +160,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia, 칩 및 미국 수출 정책에 대해 알아야 할 사항",
+   "summary": "What to know about Nvidia, its chips and US export policy",
    "title": "What to know about Nvidia, its chips and US export policy",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRld5ZkdfSWdxMk9GRjVxY3VDa19mNklraXMwdVNXakUycGRyZVk1RTJadUlIVm1ya2ZyYUpyaUhkcGx6R2NONjJzYWdzTE1NS09nTF96amFqeGVmZnN2ZWhzRnFjdV9TbHRzMWxhWUkzOGliajdTbE9ValkyQTd1R1VHTdIBiAFBVV95cUxObzVGYjJKeVRIUEZBd0FRMEhOLUpnU0FiOGdqdkU2V3RuLUNBRERBQ0IxdG9Vd0RCV1lPNDNpeExNRXR1dUp4QWRJeXBPTDdPNnNsb2pTVmItdVp5dDJkSEJpRDlSUUwxSDVNTWJ5YzEzelE0NXRnTEwyeVI3QlNZdVRyVHdGWmxE?oc=5",
@@ -160,18 +179,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Requite의 Bryn Talkington은 Nvidia 주식이 2분기 동안 '죽은 돈'이 될 것이라고 말했습니다.",
+   "summary": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington",
    "title": "Nvidia stock will be 'dead money' for two quarters, says Requite's Bryn Talkington",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOFIxMWwyYi1wcmNVdnVid2w3T3lDaF9hVlRaQWtLVXN5M3YyTVBWQ3FIMDIzeExrNTFMNjJxMUVNdVA0bXlKZlkxQ3pEVnByYkV3M0lnUUJZWDdQWVZJUER5THdKRW9WdUZLeklnMWZSWDRSWWNhWDdlUlRwY0t3bnZENThleXlTMks3ekYwQmRQZWtMUUNkYUdTUEJfUXl3emVhSEFCWE9zcWR6YWRnRFJFcHRnSnJHRldPNDhB?oc=5",
-   "published": "2026-12-04T05:46+09:00",
+   "published": "2026-12-04T05:40+09:00",
    "holdings": [
     "soxl"
    ],
@@ -179,35 +198,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jim Cramer, SK 하이닉스보다 Micron을 선택해 둘 다 5% 상승; SanDisk 급증 11%",
-   "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNXzhlOUNVeVNsNzNocjBjTjVwZ2ZIVkVGUW5NbXVKbjQtS2NiMmtRNDljbXBZcHRveEdUM2lpeUVqN0V0TjRWOHQ0TzNQa3ZnN082SGVCT3hwc2FFYTgydFJUTzZvaVk1ajdxdV9wRXVtdzc0OVFhVEtWZjB2SUlOUXh3alRRUXNPaHNvT3BFVTU3N1RVX3pOOQ?oc=5",
-   "published": "2026-12-04T05:11+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 5.78,
-     "asOf": "2026-12-03"
-    },
-    {
-     "symbol": "SNDK",
-     "name": "샌디스크",
-     "chgPct": 12.27,
-     "asOf": "2026-12-03"
+     "chgPct": -3.0,
+     "asOf": "2026-12-02"
     }
    ]
   }
