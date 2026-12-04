@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-05T00:02:04+09:00",
+ "updatedAt": "2026-12-05T05:31:27+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Watch live: Stock market reacts amid labor market slowdown",
-   "title": "Watch live: Stock market reacts amid labor market slowdown",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFJvSm5VTm1QSTk4dzNlbWY5R1UxWmlvd1RLbWxLdGZPaXMybXI2RnFlWHY2QWVubkJMeDJxX3BYOXV1bUNJczIwUUtjS2I5TGdyQXhoZ3h2amNiUGxZN2UxbHMzSjFxREN0OFVacHo3bnpyRkNJTFlIYzBfLWFfNXNieXVERnV4c0Jsd2pOVlJrWmVzYkVCSjhUY0YyUlRWN2c?oc=5",
-   "published": "2026-12-04T23:34+09:00",
+   "summary": "베테랑 경제학자는 주식 시장 투자자들에게 엄중한 경고를 보낸다",
+   "title": "Veteran Economist Sends Stark Warning to Stock Market Investors",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnoxdlRjbDVUNzRpX0lIczZsNFZxaGhUVnBid1lHNV9SU2ZuT0w3MkpMQ2p4a1V0Y1RDS1Ntamh4aE1lNXZ0UEJGdXFuMVFqLUFmdWtaZTEyVVFlMXBBYUJ1VVZPTy1aTVVsblQzRThIQzVYS250Rk1nN000RVFUS0RZRmVNdkRwcXpiUjd6T2NIWkFIeGkzamIwSlRlXzgweTJfaA?oc=5",
+   "published": "2026-12-05T03:51+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,7 +24,70 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Our top 10 things to watch in the stock market Friday",
+   "summary": "Fidelity 전문가의 말: 이번 S&P 500 조정은 \"가든 다양성\"입니다.",
+   "title": "Fidelity Expert Says: This S&P 500 Correction Is \"Garden Variety\"",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHRqRzJkTWFQeXpHOHc2VzZWRUVJYnJEdFhvd0NzVXhtSzR1NWpuREVUQ3RqcW1pMUk2TllJMEJnRzlnR2JDb1JKMWM4c0Jibjl6S0lxNWFJd0U2TjlpWHFCazEyNDdtTGhKc1dudVI3c29qTWIzMDVTR2Q2Ql9tVHVwVnhmWjgtY3N5RFFCdkVxS0VUc3c?oc=5",
+   "published": "2026-12-05T03:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.06,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "OpenAI의 수익 목표에 대한 두려움이 나스닥 선물에 부담을 주고 있습니다",
+   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
+   "published": "2026-12-05T00:19+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥은 마이크로캡 IPO에 대한 미국 SEC의 혐의를 해결하기 위해 800만 달러를 지불할 예정입니다.",
+   "title": "Nasdaq to pay $8 million to settle US SEC charges over microcap IPOs",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON05YeVJNMVFuSTZfdUZCVGEyamk2dWliaXNsbFg0aFRnX0FQQ0hpZnJKdlZDUU1CaTdpZ2IycTRJRGtOeGZQN0h0Q2ZyM3JyZGpNeXhyVUx6R2NjcW5Gb05Ic1p5dmJ3SmRYQ3VlZUxCWDZjRWNVSk9HUGlxeHdyb2hTOVljdXI4VFlsZkx5U0dkQWhvLXlwVkhB?oc=5",
+   "published": "2026-12-04T23:22+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.34,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "금요일 주식시장에서 주목해야 할 10가지",
    "title": "Our top 10 things to watch in the stock market Friday",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFJwUTVIVzhqR010TjdEZ2lRU3k1bWYweUhja21tQktNbWY2eGMzSTNjam9vVGhsUVBuUWRJdkhhXzJrb3MzdThkWW1sTWduRVlkb25GRy1yRHJYOVVhbkU0T2NHZHEtX0xLbkNMSTBmcWhjbVNWNzF3ekhNZFRBV0xNdWlSRU5nZGRkQnFLZDR3S0tEWXdQczVLVVFQQjJULThjWk1CSQ?oc=5",
@@ -44,86 +107,84 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
-   "title": "S&P 500 Today: NVIDIA Getting Hit By OpenAI Miss, Washington Scrutiny",
+   "category": "반도체 · 메모리",
+   "summary": "234달러에 마이크론 주식 1,000주를 구입한 64세 노인이 방금 OpenAI 수익 보고서를 보고 5% 하락했습니다. $493,000의 수익 중 남은 금액은 다음과 같습니다.",
+   "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamFBX2xXREgzX0hRNEdzdFRoMTN3eTZIRi03bHhBMVF2R09yMmNROWp1OFd2SDNmOUFJQTcycXREaThvZDA1WTd6NXY3OUZKeTNabHR1SWQzVVFwVmlXX3BEUHlWMlJMUURHZG5VekR6dUpya3BMOXlBS2Y4SXh3SUlEOFRPVE5IYzBxemgtV19jbXlycGc?oc=5",
-   "published": "2026-12-04T23:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdk9MdjlTaExXUlhGY2Y4UkJYQkNrUjlBOXVmeTJsem43MDVTNWNQSV9RcFN2OEZyNTJwVGhQNEVsWmFWNjJPNldoRnprM2lUNEpwdEVuWTlIMmtXTXVJcGZ6Zkh3VnloNDBTS1NzVlQxUFRqSlB5Y3FsMEJ2Wnk5S2Q4aUlyOVMtMmtGSg?oc=5",
+   "published": "2026-12-05T03:52+09:00",
    "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 5.78,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "투자자가 주목해야 할 새로운 규칙에 직면한 Nvidia 주식 및 AI 플랫폼 리더",
+   "title": "Nvidia Stock And AI Platform Leaders Facing New Rules Investors Should Watch",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUMwemJMQ0JmNnlVSkNfX1RwVVBHUG5qYkxzM0tXcXZwT3ZiUmxmT2lZRkJKMjFiMnE5Y0JXQXJEVTRlckhaeWF4OG9VaWJSYVVqczUwd09JSTNrM20xYkZrRzBwYWk2eUhwZUtPTHp2MUNGRC1GRV9vRC1uTW5zcXZhMnc5eHFS?oc=5",
+   "published": "2026-12-05T03:14+09:00",
+   "holdings": [
+    "soxl"
    ],
    "moves": [
     {
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주식이 다시 하락한 이유",
+   "title": "Why Nvidia Stock Just Dropped Again",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMk92NVdoTWNMeTBSWnpSTlk3N09PX3l5bWhLYnpwdzJYbldRR1VMQk1fYTRXTHIzQWUyRzN3OWxBcFh2VFFzZ0Vtei11VnVHZEhuOU85bl9ybWtkZkVsY3Y3LWVsSWR6TTJ4SzFpYUc2UG9PQ2ZOTzNmVnI3VENHWmlGWmJEUXdkQ2tZWk53QmMtaUVaa0xkXy13?oc=5",
+   "published": "2026-12-05T02:45+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.76,
+     "asOf": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia는 Micron이 앞서 나가면서 2026년 최악의 칩 주식입니다",
+   "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
+   "published": "2026-12-05T02:28+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 5.78,
      "asOf": "2026-12-03"
     },
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
-   "title": "Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkdyeWoxZ0JvT0pRYnlYZm9oV3AtS2JnenRYRVRFb0FGb2VaMmxmODh4bVJBRURUblgtbmVzZTFkc2tQci0yQTcyejBlc1BYcUNjZnFvRnZrekpCQmxKS3YzTzAzQWJLaFZRSVpxTUR0LU1RQ29KS09icUdYRkV6Yy1PcWVENDJkcWNzdV9OS3NPaFRaZVRrVUdkZzd5NzhLTWc?oc=5",
-   "published": "2026-12-04T23:17+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.34,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
-   "title": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0hlaUY2a3djWjR0X0NqRm1jWnBvU0dYbDFYYklicGtreEtTcm9nWTVETnNPUHM4SUQ3UWwyd09UX0xsVS1mRk9iYVl5WnAtUDZSSkRweDJVaEFqbkZzZVNIUHBZVEd0THkwSU45Ulh3OFpldzFnRkhuRGQyeEYtSUp6TlMzdEtJMHhydWFTMkgtUENiU0pGUmtn?oc=5",
-   "published": "2026-12-04T23:15+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.06,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia is Reportedly Set to Delay a Key Filing. Its Shares Are Plunging.",
-   "title": "Nvidia is Reportedly Set to Delay a Key Filing. Its Shares Are Plunging.",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVE04LVVMSjU2WVA4UXRZWFF3ZUxyU0d4MzY4OG1rNDF6QU1CQ0R3M21tNUt5MG9EcTAyaGNnbHdFSHA4OTVhcjB2MlllTzI3MDA1cGNwZktFZmNLOS02QWJoUmxUSW4wbURYaENGUHN5YS1lRVo2LVhrQnpxUjdoZ2piY2JMMGc?oc=5",
-   "published": "2026-12-04T23:34+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -0.76,
@@ -133,76 +194,21 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
-   "title": "Nvidia stock got stronger throughout the Jensen Huang hearing: Michael Lee",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SNEE2czlESG4xRnc2NDZfRkJLUkh2NmUyU1h6S1dSLVQzQWJWU01iaHN4eFlET1h1VUJya0ZZVG1yNXNaTjRFdHB2eE91cEUzWnlnNndCcmpOcWs?oc=5",
-   "published": "2026-12-04T23:12+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
-   "title": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+   "summary": "금요일에 마이크론 주식이 하락한 이유는 무엇입니까?",
+   "title": "Why Did Micron Stock Drop on Friday?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEQ4M3lZOUJIZzBjRTJKSThWUFRvcmxXbzUwNUo1RUN0N0dOdUVEV1NpSXl2aHVNeGtkdXJid1ppbmprMGcyTDFkSE5TakIwUGJGZWlLTmNxYmxhYm9kUzlXZTFYcWFSSHVCT2dEY21oVDVweldrYnRLWDE3NmVRMU9QQ2RzazRkUGlhZQ?oc=5",
-   "published": "2026-12-04T23:03+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcndFTzlrWFJxYndadkROdjhPWWdNSUdhQ3hXZlNDdDE1bGI2MmtTRXlOcTdwVmd1V1lQWXZrTkpoamZYRmh6bC11bXlaSHhPUFFqQTYta0pJYzJwVmh4aHpBSTlYNGNfREM0R1UzRWplYnlBYl9URjJKd3Q3VXJzMVowSUdMZ1BLUUxUeXhHLXNqZ2l1?oc=5",
+   "published": "2026-12-05T01:41+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now?",
-   "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVC1rTWs1RWQ1U1N2RFhad1dSLWJQTENHa1ZVdmc0MF9vc1BPTjAtTFhYMUZpOGh1M09Nb185ZUR1bkIxb1F2S1p5LXBsTEwzQ2V3aGJrYnk0MXBwMlhZRlEwNTFsLXdaNEJoQjgwRnZIRkRCSXBtNV9pM1FFal9HVGdwUXpYQ1RZY2E4X0M4aWZHUGpabWRR?oc=5",
-   "published": "2026-12-04T22:35+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
-     "asOf": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
-   "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONVhXbmYtTGM3TDN1NkpmUklCWGFWNDRtTEFWOWIzampRaHc2Y0VrVHdTNWlQZ2FZQXFEdGVTY0VmQjh0OGk2WFlrQVg5ci0tMmFVeWhBSUNQaXI0ZUE5OTM3Rmg3OHZ2NHd5eW9vM09kam1nVGJyZkN5U3A2Szl6aUdBcjh6Q3BYT2JjVjdneTJRd2UwMmc1V2FQYk1UdTA?oc=5",
-   "published": "2026-12-04T22:04+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.76,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 5.78,
      "asOf": "2026-12-03"
     }
    ]
