@@ -1,13 +1,34 @@
 {
- "updatedAt": "2026-12-05T11:56:06+09:00",
+ "updatedAt": "2026-12-05T22:09:47+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "씨티, 2027년 S&P 500 목표 재설정, 하반기 연준 피벗 예측",
-   "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSWlVvdGNLTlFXbUJJVEp3bHVFVThhQlFrTkMxSmZZWjctLXRXVmhrYXdHM0ZXc0FZbE40N29LYW1yR0NsMld6clZmendNaUN3ZzZ0MUZCaFZzVjVLZFVTNURidnNzZVlXNm04aGVCUU5CWUs5X0NoNGNqaw?oc=5",
-   "published": "2026-12-05T10:03+09:00",
+   "summary": "Cheniere Energy(LNG)가 S&P 500 지수에 합류",
+   "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTYxUlhVQjRIekl3VUY2RlhSZ05uQ0FUcnFwV1NsUTRLTmctVlQ2N2xKMjlQQ3g5UVRUYXR0Y0hnN3ZlcFV6UzhITmpYMFN5ZVk2QjRhOGY5M194MmRpS2V4UDBuczhSSk9nU3N4akFkQWo5bk82czluanpIOWNZTkRQOEFIVVZNQk5VVWhaanRPYlZMdnIw?oc=5",
+   "published": "2026-12-05T11:17+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "CoreWeave(CRWV), 월스트리트 현실 점검에 직면",
+   "title": "CoreWeave (CRWV) Faces Wall Street Reality Check",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTW5SS1NjU1F5M3FYekpZNGhGOG0tNkl3TVFzaldDcDJSSzQzeTJUVFNTd2lieVkydXZZTl9FZzlYZHJudlViaGRLNXVYX0tpVUNfWVBMa3Bfb0d2SUlXaVFQS0NqdlN3cEwtM3FYWGo0Z3I5cXdITzRiRzhZUGJlbkVJNFh4UnJMc3VZWkI1a2YxRjVmNlYzNktSZHA4UQ?oc=5",
+   "published": "2026-12-05T10:47+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -86,39 +107,12 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "나스닥, S&P 500은 Nvidia가 분기별 신고 지연 보고서에 하락하면서 하락세로 출발했습니다.",
-   "title": "Nasdaq, S&P 500 open lower as Nvidia falls on report of delayed quarterly filing",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjN2Q2EybGF6TE0tMFdlRk96amRSOEh4ekEzUG5qVVhqc3pqM2FyZEg2VFM0SWdnQXdqTjdUNXdReEhlRUViOXQyOHNabGhZSnlyUnNTdk9ZaGQ1U2phM1RqYjJpWnBvZ3R1VDJjQW1tSnh1UE05WmlEUExHYkNMb0xMdTF3alhrRVpZUlNsd1pTdw?oc=5",
-   "published": "2026-12-04T23:36+09:00",
-   "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -2.37,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "NVDA 주식은 영업 시간 외 하락: Nvidia의 Jensen Huang이 다음 주 또 다른 국회의사당 뜨거운 자리에 올랐습니다.",
-   "title": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+   "summary": "Nvidia 주식은 Polymarket 퇴출 확률이 40%에 달하면서 Jensen Huang 수익의 대부분을 지웁니다.",
+   "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVdBQVNkdG5VczdTVkdTUEF2eEFlZmdNZG1RSTVsZi1CMWZndFpIMmIwbExRNUdDbTZ0TF85bEd2dC02TjJvQU44VFN6ek5iX0VXVWdZWkpFSHJmQXdsYUFfQW1BODBhWWNBdmFnbE9FNnd6OTRpV1M4WWp3NjlObV9pUUFMWW9Ob2F0aWpJaE9fMVR5OGxMc3VB?oc=5",
-   "published": "2026-12-05T09:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkFvTC1QZjlBQWtucnJGbVR5T1VWdDVUdnB5OHpFMlFmUWVKT1R5b2x3cHA5WVV6Uk9PbVZwUHVyajBBYzUySUdsUjZBWk5XcVdMRUxvZnF0LUl6ZGxGZFlFLWQ2Q3M5ZEJlMHdCV0wzRXF2YV9HYmRsNWhLT2VqTzBhQVVVUGJCS3JQNzRTdTNpcGN3TXBSOEJsWFVNSDkxY2lFRnVjMjdHYklVOVhEdkRCRVNzUENHdTM2VjZvN1hmM0ZFQWpmcmFUNUZuS3dPMnFxeFJ0b1U?oc=5",
+   "published": "2026-12-05T21:27+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,11 +127,32 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아는 오래된 수익 보고서에는 문제가 없다고 밝혔지만 '중요한 약점'으로 인해 3분기 신고가 지연되고 있습니다",
-   "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+   "summary": "마이크론 주가가 최고치보다 42% 낮기 때문에 키옥시아가 미국 상장을 신청했다.",
+   "title": "Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXhQc3F2MUJTcEdCdklXYnFqNHdEcUtaT3ZnQmktNWZDRUNzaGloenQ2WFlEaU9YLTJGZV80eXZyeXN5SnBYaVBEN3NYTm1kd0FYR3FHT2dtM1ExTlRQQnhudlZxdTJXSndjMzV3YUt2RHl4RktuQkJYWkNGeEd4UkhDcml2bndITjJKRng5b1NKR1lmd3BN?oc=5",
-   "published": "2026-12-05T09:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE4yelRsTzZlcE14RGRZTi1TTV9vdkVRTi1DTUdHT0V1VnZ4OVlzSlY0TzNpd2hhVHd5ZEpkUHd5YXlUUm1EUlBWS0FzMkhFSjEyc0g4Q3hkdHJBZWV6RVl4dnNvRHIzaEItR01WNll0aHJ3MjdTYV9pWk5TNmVtSHBsSHN3VjR2NDlpRzhkbHA4N3FfdGsxV05n?oc=5",
+   "published": "2026-12-05T21:07+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -4.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아 주식은 140달러 이하에서 매수할 수 있나요?",
+   "title": "Is Nvidia Stock a Buy Below $140?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXRFdFMxS3RNbVlJR1VibEJQcVAwTk9iQUtFaS02ZTgwUFYxTjJQTG92NXUzRnFXNkstRHJQRktuSlJvanotQ01hN2xreUlhcjRtbWxtZTNoSk5zQl9oc3dOZTh4VnNLMkJ0R056amVhS1dHMElsdnROWDRpLXJKSnZSVEJUanNabU1YRFhVMjBuOTN3Smc?oc=5",
+   "published": "2026-12-05T18:46+09:00",
    "holdings": [
     "soxl"
    ],
@@ -152,11 +167,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia는 내부 보호 장치의 고장을 공개한 후 10-Q 보고서를 연기했습니다. 투자자들이 또 모르는 것은 무엇입니까?",
-   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+   "summary": "Dan Ives는 Nvidia가 '5등급 폭풍'에 직면해 있지만 구매 기회를 보고 있다고 말했습니다.",
+   "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5",
-   "published": "2026-12-05T08:29+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVAwRFRYaXpNeHR4NWtoNHllUEhNOEtJS0FvV01UZWFQZ1lRRXltOHBkdWJfMXpPTUNwMDdVamtwbU9BcnktZGFzM3VMNlduYWQ3cUEyVkhEMHpGSEp0S2hYTGwwb1lYbWNHTEhuWjU5bWc3VWRFSWpPWl9TQmZqdFlaLUtrQzVCU2QtTGtFQUU1QUU4Z0o2TWRCb29lZHM?oc=5",
+   "published": "2026-12-05T18:36+09:00",
    "holdings": [
     "soxl"
    ],
@@ -171,11 +186,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Jensen Huang의 사건을 조사하면서 SEC의 분기별 보고서 마감일을 놓쳤습니다.",
-   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+   "summary": "Nvidia 주식의 대안을 찾는 투자자를 위한 3가지 AI 인프라 주식",
+   "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnhhVHlZakdEdUFCUl9fSFJtSU1fVkdrQ0pSaHRhWEt5M05ia3QzUEVpMzZya1dYSzBLcFplVnlSU2VzMzlVRE4wYi1NVEgzemJEVld1WWdqZTM4Sk81UTJPY3d3aDRvMTZuWVlEREVva19OOUpwNzhKR20tOVhoWDVKVlh5OEpmMTJyVUVSS2syb1NCWGVVSHlfOFBxV28?oc=5",
-   "published": "2026-12-05T08:19+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWQ3aDc3T3JlWTQwNDFzUjd2SG1jRHR5S0VORzBGb25qU0VmLWpWNzZmNmlMejF1ZjRiRl8zUHV3SUJub29fNEY3VS1lNGRkaGZveWdsNUlTMGdyMkV2Q2ktM0p0TkQzaXNjaTlOYmJ1VlVST2dHM0I5V0dhZFNud1VXV0FCMFEtZXVIaEpIVDg3LVNoeF9GcGxIYnRCZXNtRWc?oc=5",
+   "published": "2026-12-05T16:14+09:00",
    "holdings": [
     "soxl"
    ],
@@ -184,25 +199,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Lam Research 주식을 포함하여 TSMC 애리조나 지출을 타고 있는 3개 반도체 주식",
-   "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5",
-   "published": "2026-12-05T07:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": -4.69,
      "asOf": "2026-12-04"
     }
    ]
