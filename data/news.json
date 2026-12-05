@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-05T22:09:47+09:00",
+ "updatedAt": "2026-12-06T07:41:42+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Cheniere Energy(LNG)가 S&P 500 지수에 합류",
-   "title": "Cheniere Energy (LNG) Joins The S&P 500 Index",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTYxUlhVQjRIekl3VUY2RlhSZ05uQ0FUcnFwV1NsUTRLTmctVlQ2N2xKMjlQQ3g5UVRUYXR0Y0hnN3ZlcFV6UzhITmpYMFN5ZVk2QjRhOGY5M194MmRpS2V4UDBuczhSSk9nU3N4akFkQWo5bk82czluanpIOWNZTkRQOEFIVVZNQk5VVWhaanRPYlZMdnIw?oc=5",
-   "published": "2026-12-05T11:17+09:00",
+   "summary": "주식 시장의 혼란: 시장이 하락할 때마다 제가 취하는 2가지 포트폴리오 움직임은 다음과 같습니다.",
+   "title": "Stock Market Turbulence: Here Are the 2 Portfolio Moves I Make Every Time the Market Falls",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzk1ckNBclBzQjU5T0pWcXZpYkE0UFMtOEhqY3REZ2dKOEpSdjRWQ09WQVVmS256ZlVLWUNNRVV1cmhiby15c3FyWHJyd1BMbE1idEVjMHhVemhCUjE0c3pDSU9ESkRmc3RwX1ZBOTVTRW9VTW55bUFZT3RicklFc1pYMXJVdVFlbHl4LW9tMFdCUXV2YWtKVjV6OHQ3OGljcmdCdlpXa2tiZDBUaV9EYUxfRmhtbFNpR2JDdjNJX3l4NlFDZTFHV3BtLXg?oc=5",
+   "published": "2026-12-06T04:17+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,74 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "CoreWeave(CRWV), 월스트리트 현실 점검에 직면",
-   "title": "CoreWeave (CRWV) Faces Wall Street Reality Check",
+   "summary": "나스닥 조정이 악화되더라도 2,500달러로 사고 싶은 배당왕 1명을 만나보세요",
+   "title": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTW5SS1NjU1F5M3FYekpZNGhGOG0tNkl3TVFzaldDcDJSSzQzeTJUVFNTd2lieVkydXZZTl9FZzlYZHJudlViaGRLNXVYX0tpVUNfWVBMa3Bfb0d2SUlXaVFQS0NqdlN3cEwtM3FYWGo0Z3I5cXdITzRiRzhZUGJlbkVJNFh4UnJMc3VZWkI1a2YxRjVmNlYzNktSZHA4UQ?oc=5",
-   "published": "2026-12-05T10:47+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.47,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Cheniere Energy, Roivant Sciences, 분기별 재조정을 통해 S&P 500에 합류",
-   "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2h6WnlUMTRNbkktMkdkRXJNN3RUSFpGSGluYUYzVVRSMExNbzJSWEQxSmVuVlpVLXJoQmsyVGtleDlUd21JS2FtdEFuZURyVWxwQkpvdGl6cDdPb3ZCTHVoWmRNZFNGS0JPNVVJVlJsQURSMUJsTVJfNkwxSl9MNnlGU01nUXBTcUtEU1I3LTFzV3VJdzNzR25OX0ZaRHJya09N?oc=5",
-   "published": "2026-12-05T08:19+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.47,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Cheniere Energy와 Roivant Sciences가 S&P 500에 합류할 예정입니다. 기타 S&P MidCap 400 및 S&P SmallCap 600 편입",
-   "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcTc4Q2FUclNMdjFYVlZSYUdWRjNxZW5wQUduMHU1cXZ4LVhyUGQ5SmZRTW1aSUVxZ0dNdEN2bTVXSUxuUW5EUUZGeXRsWlhiUWpLLXIzcTlPWHZVRDZtRC1fMnQ2Rk9vVURrWTFKU0lMTl9MNnFJNFpMUkc1dzcwYmNneVpPYzVVYVN2NnlrT2tKcnZ2Y0VfOE1TNHpBRUNQQ3Y0?oc=5",
-   "published": "2026-12-05T07:59+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.47,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "OpenAI의 수익 목표에 대한 두려움이 나스닥 선물에 부담을 주고 있습니다",
-   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
-   "published": "2026-12-05T00:19+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk4teGRHU3phNFYyRFhveHZGWWJxM2JyQ0JDRnBvaFpTYmFYQmI4SFFVeVcxWEsyMHVGU3J1MGJUNi0tTFZiR0JyS0xHcGhxOEhFWEdCWmcyUG4tVGZEY1VNTU5YNW9GVGY4V2dkb0FtMzVDLUdmV2JhNnZHcmd5RnEycW5QUXhTUV9MbE9WQmxEQQ?oc=5",
+   "published": "2026-12-06T00:16+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -107,12 +44,106 @@
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 Polymarket 퇴출 확률이 40%에 달하면서 Jensen Huang 수익의 대부분을 지웁니다.",
-   "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+   "category": "미국 지수",
+   "summary": "S&P 500 ETF 대신 Tesla에 10,000달러를 투자했다면 현재 얼마를 투자하시겠습니까?",
+   "title": "If You Had Invested $10,000 in Tesla Instead of an S&P 500 ETF, How Much Would You Have Today?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkFvTC1QZjlBQWtucnJGbVR5T1VWdDVUdnB5OHpFMlFmUWVKT1R5b2x3cHA5WVV6Uk9PbVZwUHVyajBBYzUySUdsUjZBWk5XcVdMRUxvZnF0LUl6ZGxGZFlFLWQ2Q3M5ZEJlMHdCV0wzRXF2YV9HYmRsNWhLT2VqTzBhQVVVUGJCS3JQNzRTdTNpcGN3TXBSOEJsWFVNSDkxY2lFRnVjMjdHYklVOVhEdkRCRVNzUENHdTM2VjZvN1hmM0ZFQWpmcmFUNUZuS3dPMnFxeFJ0b1U?oc=5",
-   "published": "2026-12-05T21:27+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2N5TWVxQW0zaTBSM3EyYjVrY2hubjF6V2kzaUR1d3RNOF9KdWl1MHQ5Sldtb3hYTVliQTZwUVVGN2drTl9QQU5mT3FUY3hwVm9XcElZRW5BWHZTeVkwWmdZSDhBWHFnblhzWHFWNGlOa2ZOby01a2ZGMHU1bGk2eU1aWHZ5SE83eWI5aEh3TnRqZ3Nz?oc=5",
+   "published": "2026-12-05T23:33+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "TSLA",
+     "name": "테슬라",
+     "chgPct": -3.32,
+     "asOf": "2026-12-04"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "10년에 한 번뿐인 기회: S&P 500 배당주 1개가 68% 하락해 2027년에 매수",
+   "title": "A Once-in-a-Decade Opportunity: 1 S&P 500 Dividend Stock Down 68% to Buy in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzJpQjdNNFJfMVVyQl90eUNHTXI4M2hqUXM4a3JPdk5VZl9zakozV1BZbVdKbTV5QmFsNm9mdHdkaUdsbThJV2luRE9lR3FfLXNURUtSN1JBSEd1eTJhMEIyemVaUzg3aUxlT2U5SUFfMlVwSFk1OFdmdVY3OE9pRUdzT2JRTGlYZzBoS2J3dTNCTzd6VnRn?oc=5",
+   "published": "2026-12-05T23:05+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "워렌 버핏은 2026년 월스트리트에 최종 경고를 전달했습니다. 투자자가 다음에 해야 할 일은 다음과 같습니다.",
+   "title": "Warren Buffett Delivered a Final Warning to Wall Street in 2026. Here’s What Investors Should Do Next.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOVpBNzA0ZE9BYmhoY2JsbGdIbGJCU016d3ROSUxXUm4tTFpSMnFaVjl4dGpfVEo3NWhEY1Y2QmFvT29JNVBNNU40RG9xUVNLbU1GRnIxQ1RLR0x2VW1SZzc4M0stTGdVUmNyR1ZDem5oRWF1Q3ZnNzFEakxJT0ZDZ1hPazU3SmVtYlIxOEZQVlRJSjhDaGVvWGRPV01ka280YzBPN2dn?oc=5",
+   "published": "2026-12-05T18:22+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "마이크로소프트 주식은 일주일 만에 엔비디아보다 더 많은 3,200억 달러의 손실을 입었습니다. 투자자가 해야 할 일은 다음과 같습니다.",
+   "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVcxTFZncE5VYkIweDBCRmQzYWZQSnhIZ0kwSWdWaFVZTzBmOFp2WnpqUk0yc0RrbW01SzdNSnJkLXVxTXNkWFZBSGc2R3hfMGpHeVU0THJlalctM3RaSEY5MHJGT0VxREVneDhIeXZsWWNYd3BxRzdUMkRrX01qRTlPZDhFeVhrZmRPY081S3pIb3lNTmxiTWZR?oc=5",
+   "published": "2026-12-06T05:19+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    },
+    {
+     "symbol": "MSFT",
+     "name": "마이크로소프트",
+     "chgPct": -3.66,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "사이버 보안 주식은 급등하고 Nvidia는 하락하며 Salesforce는 인상적이지 않습니다.",
+   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
+   "published": "2026-12-06T04:16+09:00",
    "holdings": [
     "soxl"
    ],
@@ -127,32 +158,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "마이크론 주가가 최고치보다 42% 낮기 때문에 키옥시아가 미국 상장을 신청했다.",
-   "title": "Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High",
+   "summary": "버핏은 “바보도 운영할 수 있을 정도로 잘나가는 사업을 사세요. 조만간 사람이 그렇게 될 것이기 때문입니다.”라고 말했습니다. Nvidia 주식 1,000주로 무엇을 할지 결정하려는 62세 노인에게 의미하는 바는 다음과 같습니다.",
+   "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE4yelRsTzZlcE14RGRZTi1TTV9vdkVRTi1DTUdHT0V1VnZ4OVlzSlY0TzNpd2hhVHd5ZEpkUHd5YXlUUm1EUlBWS0FzMkhFSjEyc0g4Q3hkdHJBZWV6RVl4dnNvRHIzaEItR01WNll0aHJ3MjdTYV9pWk5TNmVtSHBsSHN3VjR2NDlpRzhkbHA4N3FfdGsxV05n?oc=5",
-   "published": "2026-12-05T21:07+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -4.47,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식은 140달러 이하에서 매수할 수 있나요?",
-   "title": "Is Nvidia Stock a Buy Below $140?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXRFdFMxS3RNbVlJR1VibEJQcVAwTk9iQUtFaS02ZTgwUFYxTjJQTG92NXUzRnFXNkstRHJQRktuSlJvanotQ01hN2xreUlhcjRtbWxtZTNoSk5zQl9oc3dOZTh4VnNLMkJ0R056amVhS1dHMElsdnROWDRpLXJKSnZSVEJUanNabU1YRFhVMjBuOTN3Smc?oc=5",
-   "published": "2026-12-05T18:46+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXFqaXc1ZTk5aVVnaHBaUWFyV3NnUVV5SlVCbnR0Y0ZzOEJ6WGJ0bGJJMWxqTVBqRmd6UFRYeF9wcUdvQUhyeHRENE95TW9BNi10YzZzNjdpWUtMc05jTmM3MUVIVF9RdVIxTGJKaXljeVRHa3hxSXc5MWl3Z3BPN0FoU3hFci1mUGlpal9KUHliNjdPUHhiMk5yN2o?oc=5",
+   "published": "2026-12-06T01:49+09:00",
    "holdings": [
     "soxl"
    ],
@@ -167,11 +177,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Dan Ives는 Nvidia가 '5등급 폭풍'에 직면해 있지만 구매 기회를 보고 있다고 말했습니다.",
-   "title": "Nvidia Is Facing A 'Category Five Storm,' Says Dan Ives — But He Sees A Buying Opportunity",
+   "summary": "Nvidia의 미국 정부 지분은 3000억 달러 이상의 비용이 들 것입니다: 오늘의 차트",
+   "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVAwRFRYaXpNeHR4NWtoNHllUEhNOEtJS0FvV01UZWFQZ1lRRXltOHBkdWJfMXpPTUNwMDdVamtwbU9BcnktZGFzM3VMNlduYWQ3cUEyVkhEMHpGSEp0S2hYTGwwb1lYbWNHTEhuWjU5bWc3VWRFSWpPWl9TQmZqdFlaLUtrQzVCU2QtTGtFQUU1QUU4Z0o2TWRCb29lZHM?oc=5",
-   "published": "2026-12-05T18:36+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
+   "published": "2026-12-06T01:27+09:00",
    "holdings": [
     "soxl"
    ],
@@ -186,11 +196,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식의 대안을 찾는 투자자를 위한 3가지 AI 인프라 주식",
-   "title": "3 AI Infrastructure Stocks for Investors Seeking Alternatives to Nvidia Stock",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWQ3aDc3T3JlWTQwNDFzUjd2SG1jRHR5S0VORzBGb25qU0VmLWpWNzZmNmlMejF1ZjRiRl8zUHV3SUJub29fNEY3VS1lNGRkaGZveWdsNUlTMGdyMkV2Q2ktM0p0TkQzaXNjaTlOYmJ1VlVST2dHM0I5V0dhZFNud1VXV0FCMFEtZXVIaEpIVDg3LVNoeF9GcGxIYnRCZXNtRWc?oc=5",
-   "published": "2026-12-05T16:14+09:00",
+   "summary": "엔비디아 주식이 폭락함에 따라 Jensen Huang에 대한 조사가 계속되고 있습니다.",
+   "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+   "published": "2026-12-06T00:15+09:00",
    "holdings": [
     "soxl"
    ],
