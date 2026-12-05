@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-05T08:00:37+09:00",
+ "updatedAt": "2026-12-05T11:56:06+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "주식 시장은 1871년 이후 두 번만 한 일을 하고 있습니다. 2027년에 대해 걱정해야 합니까?",
-   "title": "The Stock Market Is Doing Something It's Only Done Twice Since 1871. Should You Be Worried for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcGhkUDF0QjBHT1BxcDB0SnhmcGZKWlM3OF9uQ28zV3NlSERjYnpvaGZIbE5MZG9oYkVmckpxMURHdzFYdExlOEJRLW85R3RHRkVQTnZrd0UtVHZNMjdyVTNrTVdvRjNKNm5BSE5MS2ZaRWEyZDFnRjhkNEw5TDVDQ3Y0OF9VYUZLRWx6SVJsdWQxRnBmd0pKMUhldEFQZHM?oc=5",
-   "published": "2026-12-05T07:40+09:00",
+   "summary": "씨티, 2027년 S&P 500 목표 재설정, 하반기 연준 피벗 예측",
+   "title": "Citi resets 2027 S&P 500 target, predicts second-half Fed pivot",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSWlVvdGNLTlFXbUJJVEp3bHVFVThhQlFrTkMxSmZZWjctLXRXVmhrYXdHM0ZXc0FZbE40N29LYW1yR0NsMld6clZmendNaUN3ZzZ0MUZCaFZzVjVLZFVTNURidnNzZVlXNm04aGVCUU5CWUs5X0NoNGNqaw?oc=5",
+   "published": "2026-12-05T10:03+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,11 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "주식시장이 1928년 이후 한 번도 해본 적이 없는 일을 하기 앞으로 한 달이 남았다.",
-   "title": "The Stock Market Is 1 Month Away From Doing Something It Has Never Done Since 1928.",
+   "summary": "Cheniere Energy, Roivant Sciences, 분기별 재조정을 통해 S&P 500에 합류",
+   "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmtqMzljNlFBLXBmVDJoUDJBY2pBOVdpZmFGX2xMUkVtV2w5RWtuclNvYzRmdmhzeGdKaXdMaFVvNDhRZ0tfbUhEMlVPYjVNcTlTZmpTU0FObjdGbnFFNjdEUFZfTEc0TzNUYTlTREM4c3lOU0I4clNVc2dscVlDVHJXNGE3OTdCanNWQ19yaHN6UWdZ?oc=5",
-   "published": "2026-12-05T06:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2h6WnlUMTRNbkktMkdkRXJNN3RUSFpGSGluYUYzVVRSMExNbzJSWEQxSmVuVlpVLXJoQmsyVGtleDlUd21JS2FtdEFuZURyVWxwQkpvdGl6cDdPb3ZCTHVoWmRNZFNGS0JPNVVJVlJsQURSMUJsTVJfNkwxSl9MNnlGU01nUXBTcUtEU1I3LTFzV3VJdzNzR25OX0ZaRHJya09N?oc=5",
+   "published": "2026-12-05T08:19+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "OpenAI가 월스트리트에 AI의 집중력 문제를 상기시킨 방법",
-   "title": "How OpenAI reminded Wall Street about AI's concentration problem",
+   "summary": "Cheniere Energy와 Roivant Sciences가 S&P 500에 합류할 예정입니다. 기타 S&P MidCap 400 및 S&P SmallCap 600 편입",
+   "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkJsVENLUWFsZjRvaXFuOUdLeGpyenlBSU9NdTJ3Zkk5MEV4Wmw4N04tdEJBLXJrSHZiNHRkRGNYeE5XYmJMOUQwUV9KTWlGal9oU0laaTVJOFl2S1lUcUlZMWplNnJPV3ZVeWw5Vkk5d0tpS25PaktEZmN0ZWlpX0pkalVoZkRqQWFNeExhZUdzVDhTRjdWMVdKWExlN0x1eUViaVFBeDF2V3daMGZR?oc=5",
-   "published": "2026-12-05T06:41+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcTc4Q2FUclNMdjFYVlZSYUdWRjNxZW5wQUduMHU1cXZ4LVhyUGQ5SmZRTW1aSUVxZ0dNdEN2bTVXSUxuUW5EUUZGeXRsWlhiUWpLLXIzcTlPWHZVRDZtRC1fMnQ2Rk9vVURrWTFKU0lMTl9MNnFJNFpMUkc1dzcwYmNneVpPYzVVYVN2NnlrT2tKcnZ2Y0VfOE1TNHpBRUNQQ3Y0?oc=5",
+   "published": "2026-12-05T07:59+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,53 +66,116 @@
   },
   {
    "category": "미국 지수",
-   "summary": "12월에 주식이 반등할 것인가, 아니면 주식 시장 붕괴가 올 것인가? 역사가 말하는 것은 가장 가능성이 높습니다.",
-   "title": "Will Stocks Rally in December, or Is a Stock Market Crash Coming? What History Says Is Most Likely.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXZpckdydWlkeU1iRkhZZ0wtMXY0TEpEMHNfUzVPX00yWTQ3eURwNjdXb0F2bnV6V3VsakRtVTdrRm1jSzFwMnJGTkZKRXNCZDFrSzdlUDlEbFducmlleGJxaEFyMEgtRDY2RHp1MklBNjlxWms0Y1A3WnhWYVJxV1ZwekFGMVQzd2xDNFRtWTRIcEpXckVBNEdVX2VwQU5J?oc=5",
-   "published": "2026-12-05T06:40+09:00",
+   "summary": "OpenAI의 수익 목표에 대한 두려움이 나스닥 선물에 부담을 주고 있습니다",
+   "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjJoNURieUM0OG9CdG9renNiTWRWMGNnM0lBVWIySGd5YXhlV1ZLcTZzczZJLTBGYTZfazUzc2psTmhnQkhfTF82OVRhaVBqdFVpejM3dkY3RDFrVW9ZS3c0NGx4SXhBRDFaVUU2QUlwT3ozblItTlBoLTVDT1J2NzB5TTVnbV9vWm9zV2xjUS1NbWZrTnYyMnQwSdIBoAFBVV95cUxOQmwwTkVEWHgtdG5jUlZOS2VzYTZGa3NtU3RJOWxPbDBEc0I2bU43cjFPTE8yWDUwOVlSQlliZGkwVWFJR2syd1c0aFFSY1MzYTNwR2lTb2lBMXlkYzJKOEJLNU43d1pwdjZRUlRwWnlDdHpQcld3Sm93d0ptWFh4MEg2QzI4eF9UalJHNHppUW9UeXVvRjBpWlZHNUdxdnhx?oc=5",
+   "published": "2026-12-05T00:19+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.47,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -2.37,
      "asOf": "2026-12-04"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "베테랑 경제학자는 주식 시장 투자자들에게 엄중한 경고를 보낸다",
-   "title": "Veteran Economist Sends Stark Warning to Stock Market Investors",
+   "summary": "나스닥, S&P 500은 Nvidia가 분기별 신고 지연 보고서에 하락하면서 하락세로 출발했습니다.",
+   "title": "Nasdaq, S&P 500 open lower as Nvidia falls on report of delayed quarterly filing",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnoxdlRjbDVUNzRpX0lIczZsNFZxaGhUVnBid1lHNV9SU2ZuT0w3MkpMQ2p4a1V0Y1RDS1Ntamh4aE1lNXZ0UEJGdXFuMVFqLUFmdWtaZTEyVVFlMXBBYUJ1VVZPTy1aTVVsblQzRThIQzVYS250Rk1nN000RVFUS0RZRmVNdkRwcXpiUjd6T2NIWkFIeGkzamIwSlRlXzgweTJfaA?oc=5",
-   "published": "2026-12-05T03:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjN2Q2EybGF6TE0tMFdlRk96amRSOEh4ekEzUG5qVVhqc3pqM2FyZEg2VFM0SWdnQXdqTjdUNXdReEhlRUViOXQyOHNabGhZSnlyUnNTdk9ZaGQ1U2phM1RqYjJpWnBvZ3R1VDJjQW1tSnh1UE05WmlEUExHYkNMb0xMdTF3alhrRVpZUlNsd1pTdw?oc=5",
+   "published": "2026-12-04T23:36+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.47,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -2.37,
      "asOf": "2026-12-04"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식이 폭락함에 따라 Jensen Huang에 대한 조사가 계속되고 있습니다.",
-   "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
-   "published": "2026-12-05T07:26+09:00",
+   "summary": "NVDA 주식은 영업 시간 외 하락: Nvidia의 Jensen Huang이 다음 주 또 다른 국회의사당 뜨거운 자리에 올랐습니다.",
+   "title": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVdBQVNkdG5VczdTVkdTUEF2eEFlZmdNZG1RSTVsZi1CMWZndFpIMmIwbExRNUdDbTZ0TF85bEd2dC02TjJvQU44VFN6ek5iX0VXVWdZWkpFSHJmQXdsYUFfQW1BODBhWWNBdmFnbE9FNnd6OTRpV1M4WWp3NjlObV9pUUFMWW9Ob2F0aWpJaE9fMVR5OGxMc3VB?oc=5",
+   "published": "2026-12-05T09:51+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아는 오래된 수익 보고서에는 문제가 없다고 밝혔지만 '중요한 약점'으로 인해 3분기 신고가 지연되고 있습니다",
+   "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXhQc3F2MUJTcEdCdklXYnFqNHdEcUtaT3ZnQmktNWZDRUNzaGloenQ2WFlEaU9YLTJGZV80eXZyeXN5SnBYaVBEN3NYTm1kd0FYR3FHT2dtM1ExTlRQQnhudlZxdTJXSndjMzV3YUt2RHl4RktuQkJYWkNGeEd4UkhDcml2bndITjJKRng5b1NKR1lmd3BN?oc=5",
+   "published": "2026-12-05T09:37+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia는 내부 보호 장치의 고장을 공개한 후 10-Q 보고서를 연기했습니다. 투자자들이 또 모르는 것은 무엇입니까?",
+   "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5",
+   "published": "2026-12-05T08:29+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia는 Jensen Huang의 사건을 조사하면서 SEC의 분기별 보고서 마감일을 놓쳤습니다.",
+   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnhhVHlZakdEdUFCUl9fSFJtSU1fVkdrQ0pSaHRhWEt5M05ia3QzUEVpMzZya1dYSzBLcFplVnlSU2VzMzlVRE4wYi1NVEgzemJEVld1WWdqZTM4Sk81UTJPY3d3aDRvMTZuWVlEREVva19OOUpwNzhKR20tOVhoWDVKVlh5OEpmMTJyVUVSS2syb1NCWGVVSHlfOFBxV28?oc=5",
+   "published": "2026-12-05T08:19+09:00",
    "holdings": [
     "soxl"
    ],
@@ -140,79 +203,6 @@
      "symbol": "TSM",
      "name": "TSMC",
      "chgPct": -4.69,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "트럼프 팀은 SK 하이닉스의 450억 달러 뉴욕 공장에 대해 \"경로를 정리할 수 없었다\". 마이크론의 미국 확장은 홀로 서 있다",
-   "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3J2em1yT2YtRS1xVnpza25zRThpVkFLaF9mOW1STElQYU52dkEyeHhWT1RZblFLeDV0MFlzT0hnUERBazZnYW8zZW54czA3M2NjZV91SkVRdEprRC05bWlCQUx0dFRRX0FqWW9BaFNZTnNNeUZYN3d2UkxnRUdmMGR6VlUxc25Jc2d6ODJoUGFUTDVONmc?oc=5",
-   "published": "2026-12-05T07:05+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -4.47,
-     "asOf": "2026-12-04"
-    },
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": -6.28,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아, 10분기 보고서 연기, 고객과의 관계 전 영업 책임자 조사",
-   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5",
-   "published": "2026-12-05T06:50+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Micron이 앞서 나가면서 2026년 최악의 칩 주식입니다",
-   "title": "Nvidia is 2026's worst chip stock as Micron races ahead",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
-   "published": "2026-12-05T06:17+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -4.47,
-     "asOf": "2026-12-04"
-    },
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
      "asOf": "2026-12-04"
     }
    ]
