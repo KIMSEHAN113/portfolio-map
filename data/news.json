@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-06T07:41:42+09:00",
+ "updatedAt": "2026-12-06T11:23:06+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "주식 시장의 혼란: 시장이 하락할 때마다 제가 취하는 2가지 포트폴리오 움직임은 다음과 같습니다.",
-   "title": "Stock Market Turbulence: Here Are the 2 Portfolio Moves I Make Every Time the Market Falls",
+   "summary": "월스트리트는 잔인한 11월을 보냈습니다. 거의 100년에 가까운 주식 시장 역사에서 12월이 다가오고 있다고 말하는 내용은 다음과 같습니다.",
+   "title": "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December.",
    "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzk1ckNBclBzQjU5T0pWcXZpYkE0UFMtOEhqY3REZ2dKOEpSdjRWQ09WQVVmS256ZlVLWUNNRVV1cmhiby15c3FyWHJyd1BMbE1idEVjMHhVemhCUjE0c3pDSU9ESkRmc3RwX1ZBOTVTRW9VTW55bUFZT3RicklFc1pYMXJVdVFlbHl4LW9tMFdCUXV2YWtKVjV6OHQ3OGljcmdCdlpXa2tiZDBUaV9EYUxfRmhtbFNpR2JDdjNJX3l4NlFDZTFHV3BtLXg?oc=5",
-   "published": "2026-12-06T04:17+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaTJKWXNTeFBtQWlXV1ZqM25XcVZtV2tNWDhjUDJjZWJtWDB6UEdkdXc2Y2VmS29Scko1UDItREVOUWszaHd4ZnNMTlZ1RjQ5X2tPeXVZU01KcE93LUR3ckowd25pYlJFaU1ORUNKRzNib0o1U0h0cnpTM3NfQW9hY0NCa3Bqc2R0eHRDV2Z3YjlpSHhVX1dKVnRDVG1rUWprVlp6bVRNOVhCbDdfbllVRDRPdGZoUEJJcDd4bDVWdnN2NlNmZTJYWHR3aGRjVTBLMGljb3BVZGZSVVBkRFlnNzY5QUNYUHdzdkN2aw?oc=5",
+   "published": "2026-12-06T08:30+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,21 +24,21 @@
   },
   {
    "category": "미국 지수",
-   "summary": "나스닥 조정이 악화되더라도 2,500달러로 사고 싶은 배당왕 1명을 만나보세요",
-   "title": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
+   "summary": "Jim Cramer: FANG에서 4,000달러가 82,655달러로 증가한 반면 S&P 500에서는 19,400달러로 증가했습니다.",
+   "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk4teGRHU3phNFYyRFhveHZGWWJxM2JyQ0JDRnBvaFpTYmFYQmI4SFFVeVcxWEsyMHVGU3J1MGJUNi0tTFZiR0JyS0xHcGhxOEhFWEdCWmcyUG4tVGZEY1VNTU5YNW9GVGY4V2dkb0FtMzVDLUdmV2JhNnZHcmd5RnEycW5QUXhTUV9MbE9WQmxEQQ?oc=5",
-   "published": "2026-12-06T00:16+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU0pVRXJXcFBzQ2pkY1JDUFhNT2JBOTktbFBBOFlIUFdsM1JtNjMyeENyQUFpRnotaVIyajdDQUxJLWVBLXVVTFJ6OTNjdjhjdUJ6QU1XTmN3QnlJVF9pZEJNUXhWdUFTd3l1V2pjY0NVOEZZNlRoR3FtREVTME9Hbmo0UjIxeUhVUElXcHp5SQ?oc=5",
+   "published": "2026-12-06T07:07+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -2.37,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
      "asOf": "2026-12-04"
     }
    ]
@@ -93,7 +93,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "워렌 버핏은 2026년 월스트리트에 최종 경고를 전달했습니다. 투자자가 다음에 해야 할 일은 다음과 같습니다.",
+   "summary": "워렌 버핏은 2026년 월스트리트에 마지막 경고를 전달했습니다. 투자자가 다음에 해야 할 일은 다음과 같습니다.",
    "title": "Warren Buffett Delivered a Final Warning to Wall Street in 2026. Here’s What Investors Should Do Next.",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOVpBNzA0ZE9BYmhoY2JsbGdIbGJCU016d3ROSUxXUm4tTFpSMnFaVjl4dGpfVEo3NWhEY1Y2QmFvT29JNVBNNU40RG9xUVNLbU1GRnIxQ1RLR0x2VW1SZzc4M0stTGdVUmNyR1ZDem5oRWF1Q3ZnNzFEakxJT0ZDZ1hPazU3SmVtYlIxOEZQVlRJSjhDaGVvWGRPV01ka280YzBPN2dn?oc=5",
@@ -108,6 +108,63 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아 주식 외에 주목해야 할 3가지 AI 칩 주식",
+   "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
+   "published": "2026-12-06T08:11+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아 주식이 폭락하면서 Jensen Huang에 대한 조사가 계속되고 있습니다.",
+   "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+   "published": "2026-12-06T06:18+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아의 10분기 지연으로 황 증언에 대한 투자자 불안 가중",
+   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5",
+   "published": "2026-12-06T05:57+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
      "asOf": "2026-12-04"
     }
    ]
@@ -144,63 +201,6 @@
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
    "published": "2026-12-06T04:16+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "버핏은 “바보도 운영할 수 있을 정도로 잘나가는 사업을 사세요. 조만간 사람이 그렇게 될 것이기 때문입니다.”라고 말했습니다. Nvidia 주식 1,000주로 무엇을 할지 결정하려는 62세 노인에게 의미하는 바는 다음과 같습니다.",
-   "title": "Buffett Said “Buy Into A Business That’s Doing So Well An Idiot Could Run It, Because Sooner Or Later, One Will.” Here’s What It Means For A 62-Year-Old Trying To Decide What To Do With 1,000 Nvidia Shares",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcXFqaXc1ZTk5aVVnaHBaUWFyV3NnUVV5SlVCbnR0Y0ZzOEJ6WGJ0bGJJMWxqTVBqRmd6UFRYeF9wcUdvQUhyeHRENE95TW9BNi10YzZzNjdpWUtMc05jTmM3MUVIVF9RdVIxTGJKaXljeVRHa3hxSXc5MWl3Z3BPN0FoU3hFci1mUGlpal9KUHliNjdPUHhiMk5yN2o?oc=5",
-   "published": "2026-12-06T01:49+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia의 미국 정부 지분은 3000억 달러 이상의 비용이 들 것입니다: 오늘의 차트",
-   "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
-   "published": "2026-12-06T01:27+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식이 폭락함에 따라 Jensen Huang에 대한 조사가 계속되고 있습니다.",
-   "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
-   "published": "2026-12-06T00:15+09:00",
    "holdings": [
     "soxl"
    ],
