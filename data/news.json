@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-06T22:09:39+09:00",
+ "updatedAt": "2026-12-07T07:42:03+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "나는 45세이고 주식 시장의 변동성에 지쳤습니다. 은퇴할 때까지 현금을 고수익 저축에 넣어둘 수는 없나요?",
-   "title": "I’m 45 and tired of the volatility of the stock market. Can’t I just park my cash in high-yield savings until I retire?",
+   "summary": "월스트리트가 지켜보는 것을 멈출 수 없다는 워렌 버핏이 무시한 것",
+   "title": "What Warren Buffett Ignored That Wall Street Can't Stop Watching",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWnZteF9lQ0ZCbl80eE5EUm1Bdl92R1N5NU5lUmxqRHZtZ2tHSUs1MF9xelhRM0hxV2NLMDdheFR0eUxUcFFmdEFYQ3lVdDJMSVlSOGpsdHpSVnNIT0NGNzJTLVFiUzBua29rV2s5ekVZaVBoWl8tNW5LWDNIZ0QzZ3BYSmVLYTk3Zm53RVd6TVg4NmxzaFVz?oc=5",
-   "published": "2026-12-06T21:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmRyX2lvMFJEM2k5M2hrM1pRMEFCeHM2TERtYmxaRmRNQWN1bFpsQ2pGeU9fMkF0dnZTUDhSMTRrZkZNaGFPYXYxT0prMmpxakFOVGJFbWVFMXg0MjhjUVV0ampwV0RqbDFLcjc1VGQ5SEpSNXVSUWxUU0oycENiNnU4Wmd1VTdUTXhqZ1p1WkRpQVNaVDBz?oc=5",
+   "published": "2026-12-07T06:20+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,32 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "한 월스트리트 분석가가 Broadcom의 60% 상승 여력을 보는 이유",
-   "title": "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
+   "summary": "Anthropic의 주식은 1년 후에 어디에 있을까요? 월스트리트의 답변이 당신을 놀라게 할 수도 있습니다.",
+   "title": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWptSnZFTm9nejE4Z21lVk1MQ1VhUmpwODVZSFpSWThFLXR2ZjNlLU1uaUdYOTVlY0RzM0tVdEpBUTVQY1NQT0RzWEg4X3ctNVl5a1luYk44VnZ3UmRLb2pUOW1MNjJBa2lCSHlnOHNvQXZKRTV2aENJSEtka09IYzFKemV3cjhRSnA2WHYxbGhLT1ZmdjBN?oc=5",
-   "published": "2026-12-06T20:32+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": -7.82,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식시장의 '공포 게이지'가 급등했습니다. 역사에는 투자자에게 좋은 소식과 나쁜 소식이 있습니다.",
-   "title": "The Stock Market's \"Fear Gauge\" Just Spiked. History Has Good and Bad News for Investors.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTI3UW9LeU9MY1dNR3VkdlAyNGJ6OFpGWkFVejFUSlk2empMUmRKdEk5QVZZdDhJX09MUEZkS01nUm1oRE9qM2k5ak1lc01jSXhrQ3ppWVVnWVZmUXJTREtOZlNVZHl4Z2dwc1dMbkliZ2RaVnhOZm16bEZnU1ljWUZ6ZjA1azdzSTgydEpObGYzYUdqLVl0Q0VuZw?oc=5",
-   "published": "2026-12-06T19:13+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5",
+   "published": "2026-12-07T04:54+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "통계적으로, 도널드 트럼프 대통령의 관세는 미국 경제와 주식 시장에 실패하고 있습니다.",
-   "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXVsMVRiZHZ0Vnd5Slp1T0VuUE5sRHA4U283VGw4RmhYeGpNVlNNcWFjYkZEMGVZMHVsaGxyb18yeVlKbXJLRUg4YmMwWmtIY25lUktNNTNsVGtTWmlLRUdPdXpwQUpOeUdkejEtYVc0UW8xWXUxcFlvYnFzdVA0LXNaaHZSdEN6WFZCOUhQVGZQTnRPRFZDSnctSUNCT1ZOY0Qwd3Btb3pua0gtb3lF?oc=5",
-   "published": "2026-12-06T18:26+09:00",
+   "summary": "라이브 블로그: 소매, 레스토랑, 기술 및 주식 시장 뉴스(12월 6일)",
+   "title": "Live Blog: Retail, restaurant, tech, and stock market news (Dec. 6)",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjF0bE5qVUg0bFFyYTdYNloyUEt2WFhYOFhabkM4VGtCMUQwSHc0a2JUekpYQ1Nwc0YxeDdYYXZtdWdBYmhYTDNQUmlJd01fcmtEdFhKUFJoZHlRYnBFZFEtMGh4bS10OHRsZzVuUTdqLTVWcHgtSWhfbW9XRVViQUZNZFBKZHo3?oc=5",
+   "published": "2026-12-07T04:37+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -87,15 +66,36 @@
   },
   {
    "category": "미국 지수",
-   "summary": "MU, SNDK 가치는 분석가들이 메모리 붕괴에 베팅함에 따라 하락합니다 - Beth Kindig가 월스트리트가 틀릴 수 있는 이유를 설명합니다",
-   "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+   "summary": "주식시장은 76년 만에 8번째로 뭔가를 하고 있으며, 역사를 보면 주식의 다음 단계는 분명합니다.",
+   "title": "The Stock Market Is Doing Something for Only the 8th Time in 76 Years, and History Says It's Clear What Comes Next for Stocks",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGZGaHk2U3UxNXlweDBHekpNMWRZcFExUTI3NW5hOFNjZXF0Z0oxVEtnd21LZjJTY1lZN3dzLTBZclJYYWV5emNORWF3b2dyb1FLQjYtelV6UFdZWHd6LVE1OTZSd2RaUVgyeVBLSG5DSGt0OGhIMlV5UWxRdGRsbDFrVGk3UGJXMWFjN0VpZ0x3RkpaRkhpaVcybWg3QQ?oc=5",
-   "published": "2026-12-06T18:17+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTJQcF9ZckJDRVJMOHV5ZU1ubTkyQnpqYWQxMkpickRrSXk1dWVEWWk4NEh6SnNOdU9VYU1Sbmg3aENNUUlkeU5oQWRGdUI0dElDaUhYQlN4TWxMS1lwc0Q0SExKRXp6RVJ4ak9vUno1TDdzcWs1Uy1zNzJ0UzNoRFRiSThRcnRla1VNcHFXMTJsbDhlTlRNSlBtNU9KMjA?oc=5",
+   "published": "2026-12-07T04:20+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.47,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "'거품은 터지는 것이 아니라 줄어들고 있다': 월스트리트 전략가들은 불안정한 AI 거래에 무게를 두고 있다",
+   "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5",
+   "published": "2026-12-07T04:01+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
@@ -108,89 +108,87 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia의 대규모 투자 포트폴리오는 실제로 4개 회사에 대한 베팅입니다",
-   "title": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV1o2cmtwRFdTcnRtaG43Sm5Ya293RzJZLTdPR3E1b3JKNDlFSTFrbjYxbWJTUjdnMGdsaTZrNzJGencxN2cxemlmTkFSRUhlLWszTHNkcVJSaVhBRzFpQkc5XzlSS2JRZnFpY3ZMMFl1R21WeUVHNms3ZjByRzVkQUlWWVJxU2RUR3c3cHRQMDNtMGRVbEd1YW1hNE14RnpKTmlNUU5WeVFiMUE?oc=5",
-   "published": "2026-12-06T19:48+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Dan Ives는 Nvidia 수익의 \"15~20%\"를 없애겠다고 말했습니다. 당시 주식 거래는 다음과 같습니다.",
-   "title": "Dan Ives Says to Zero Out “15 to 20%” of Nvidia’s Revenue. Here’s What the Stock Trades at Then",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2RZWjItUldCSk9HOVJIbEpqQTlLd081SmhUeXVGR090aUFZNkdLVjBxMHRGTE1xUk5aZXhwc2NURFZGbE00RVlXSnN1b2RVU3ZKOG1sWS1qUzJmMnRYZkNlOVkzaFVWTzJlRno5VndJdXN2S005dDc0Yi0zTkFpVU9RWFlLYnlzVnpxYS03bw?oc=5",
-   "published": "2026-12-06T17:10+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron Technology, Inc.(MTE1.F) 대화형 주식 차트",
-   "title": "Micron Technology, Inc. (MTE1.F) interactive stock chart",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwd01EWko1UHkwelpEMllrUGFHbkY5VW9rajZOR2ZPVFVxRVZoT3kwb1dKVWlDZ2JIbC1YU21COHRPSHpXT09YRkRWQVV6ekRFTlBYNDlqV2hwVXpJ?oc=5",
-   "published": "2026-12-06T15:03+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -4.47,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식 외에 주목해야 할 3가지 AI 칩 주식",
-   "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
-   "published": "2026-12-06T08:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -7.81,
-     "asOf": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아의 10분기 지연으로 황 증언에 대한 투자자 불안 가중",
-   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "summary": "Jensen Huang의 의회 증언은 Nvidia의 난제를 심화시킵니다. 이것이 나의 주식 계획이다",
+   "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5",
-   "published": "2026-12-06T05:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUc0Q2NGOUFKcW9GNEVOU2JFY1cyTGRudHNrc0VMT3dVRURCMnByRzBpc3pXV2ZkOHA1cVM3U0tZU0NDU0xqcHJrX3g3UUcyTTZ5bzdua3loVzNJeE1oNnJpcXhhcTRNVG1uZUF1eGs3Q0dFS1UxWUVZQTIyeXAwRDB4MzBxVHM?oc=5",
+   "published": "2026-12-07T05:36+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "핵심 인물 위험에 대한 워렌 버핏의 규칙과 Nvidia 주식에 대해 말하는 내용",
+   "title": "Warren Buffett's Rule on Key-Person Risk and What It Says About Nvidia Stock",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPczU5Z01JRGx1c1hBYUZ3MlA0MU1rQWNzT1FxS3Z0bm1JMWhxNHkwZWlBajhBWTNmRDI3OGQzbGl3b0FKZlZPekV5dzB2M2xrMWtDdG1hSHRDaEZUUm5raXhLTjdNbjlib1NnLU1rSzBLRmY4cWNOTHRaS2VJRDJzcHJJbzBmUkVmREFUdmxjMHZkYmV4SDd5djZjcFg?oc=5",
+   "published": "2026-12-07T01:26+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "NVIDIA의 Vera Rubin 출시로 Jim Cramer의 주식 선정에 마진이 집중됩니다.",
+   "title": "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFIyNnRKTVg3RlhRM0lacGRSX1hDbkZjYktPbFFOOXdlSzJkZnVMek9NeEZZSHFiU284MDQwSFMzTURLa2p0a0FNZ2p2ZERsbkdlZDZaTWw5dmYwbUxCTDkwMEhRdDZNSXBvWVhjYkRVbnZzSjRGU1VMbFhtSVRTeEJMQ0d4enI3TVlMdjBoLV9aTzlQdExCUTJBdw?oc=5",
+   "published": "2026-12-07T00:56+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "NVIDIA(NVDA): 기록적인 수익, 리더십 혼란, 진입 가격 하락",
+   "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0t6MGZyTzNVUUlabTNEc0Q4NWxTd0ljaHQ3amxqd3ZPVjd3b1pDMmhwYnNDS3QzdTZfOEJXZWFZYTdnek5TNFo0dnJVN0RfbklmX29oMVRIY2FMSXJmelBDUFV1TVpqXzFlLU12dzdFcFpSYjQyNkRoQWxkRW9YZ21KMTg4Mkhha1hEbTVXdWxGRzJBZkN3NlMxbkJtNVdFRDRGZQ?oc=5",
+   "published": "2026-12-07T00:51+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -7.81,
+     "asOf": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Dan Ives는 Nvidia 조사를 Jensen Huang에게 '어두운 날'이라고 부르고 앞으로 리더십 변화를 예상합니다. Tech Bull은 이 주식이 그의 '단일 베스트 바이'라고 말합니다.",
+   "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzNrZ3ExYi1BOEFqNWJZZnlGdkQ4bzVVZFpzN3RvOWIyNWZSbFNyb2l6VGJrUXRzVGJKRElDWlVtUHlGTi1DWmVTT0hWQ0QtTHJNdHpmczd6anc0ZzQwTzh4dzNhVXVSSmZGTGtPSTlpc2ItNGdmUUh4eTJYeFRYLTU1bW1VZTNkVzBTUTJBZ0pFN2phWXAwN0pGRQ?oc=5",
+   "published": "2026-12-06T22:19+09:00",
    "holdings": [
     "soxl"
    ],
