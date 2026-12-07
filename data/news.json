@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:42:15+09:00",
+ "updatedAt": "2026-12-08T08:00:32+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -24,27 +24,21 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
-   "title": "Nasdaq Drops as Tesla and Nvidia Rout Deepens Tech Selloff",
+   "summary": "Opera's Ordinary Shares Begin Trading on Nasdaq, Replacing ADSs",
+   "title": "Opera's Ordinary Shares Begin Trading on Nasdaq, Replacing ADSs",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTdsUVpETnUtWXh5cF9xcEF0NGRpUXUxYjZVT2xKbGFPRzVzYlVtOENxanFuT19zX051VnNST2JwQjYzei1EOEVXaDB6OW1SNnZ1NFZPSkVrVGNWTDFQSXViRGczeGt4cVFZTmFHRXVvSHNxLVZicUdzYU4wV2MtM1M4YTI5VmVINDdLYWdqZ1dnLTVuYS1rbEJYbw?oc=5",
-   "published": "2026-12-08T04:06+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0VfNk40UXViWmRyR2I0YzJnODJjMkEwUW9fRnRQejBDWWJ2d1Q5T3VSYXdUMVVXZjJybXFQLWhKUDdoTy00RTZsSUd2d3VyT25iMG8yUnNPZlBBNXk4RjFUTFBzRjZ4ajV5TTNUVWNKUW5fUFVOM3o0NFpPMnV5Q1N1TzBubGJLN01DQ0xhZ0FZZXpfMFQ1X1RybVJjeHdfbVU0?oc=5",
+   "published": "2026-12-08T06:05+09:00",
    "holdings": [
-    "soxl",
     "kodex-nasdaq100",
-    "qqqm"
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.72,
-     "asOf": "2026-12-07"
-    },
-    {
-     "symbol": "TSLA",
-     "name": "테슬라",
-     "chgPct": -10.36,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.49,
      "asOf": "2026-12-07"
     }
    ]
