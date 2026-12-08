@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-08T22:10:04+09:00",
+ "updatedAt": "2026-12-09T07:42:09+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "The Federal Reserve could be the stock market's next big problem",
-   "title": "The Federal Reserve could be the stock market's next big problem",
+   "summary": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
+   "title": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
-   "published": "2026-12-08T21:56+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDlvSm9IYkZZcmZkendwcmo0aDJYWXdLNlFGbEtrZ3h0OWVlckZ3a1dKcTBjdDFoN18yakpoRVd2MExVV1hMRE1vNDdXRUlJZ1dVNFVsYkc4bzlyeWx1TjdhM0Joc2t4MENTSF9RRTNLNG9MbVpaVXpBLXg3aFdGLWtqXzhid1IxZGVfZ2ZIbTRxbXhLRk8xbVQ1SzQtUFk?oc=5",
+   "published": "2026-12-09T06:11+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -17,197 +17,193 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -1.02,
-     "asOf": "2026-12-07"
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "The S&P 500's Returns Are on Track to Be Lower for a 3rd Consecutive Year. Will That Pattern Continue in 2027?",
-   "title": "The S&P 500's Returns Are on Track to Be Lower for a 3rd Consecutive Year. Will That Pattern Continue in 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR0VlOE1qQXVCM2J2ckZvWmxhQ1l5WGJ6UFFtVDZraGZoWnd1WTdjb1ZidVEwZHBlanI4ZGdMTnluVVh5VnVVSktteGZDcG1CUGNPcHY5UDcyNVlDdzdFd09OQllYZnJRQXJTcm1YVFNPYnV5UzlFTnU2TERyMEdrcHJyS3hKRVFHelR5elBYX1JLTldVemc?oc=5",
-   "published": "2026-12-08T21:20+09:00",
+   "summary": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+   "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
+   "published": "2026-12-09T06:03+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.02,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Goes 23/5 and Turns to Crypto Because Banks Can't Keep Up",
-   "title": "Wall Street Goes 23/5 and Turns to Crypto Because Banks Can't Keep Up",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTd4QVhTdmZBeGd6eFV5Y3lMeFFrbjV2YWpJel9vZC12OEZQMDc1MXI0Q1RocWdqUG5MU01CVXd0dlFQU0dGZEZuaFBiTVdDYzB2RV9sOElEdVZmS1hkcHNYNXlCUElwZWowaldIVndLWC1vTHczb0dZRGF4emhWV1ZVOHJWeWczQXJiS1FuMA?oc=5",
-   "published": "2026-12-08T21:02+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.02,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off",
-   "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXVvWFNpdDZnU3VTbUVfRXBlZHVHckZYd0hmbjEyUEhOWnZnREpycEI5NTBPWG96WU83TXJ3SDNhNE5ES09wbExfWXdfVUg1ajRTWlpIWjFPU004TllzUmUyRm1fdXZ3TXNyRWdNcDR4bUNZQTYySnV3bTZjdHhNa2dUbkRnalhQbElLRVhMY0Ewa1FhZ3BxZ0lFSHd1OHpyNXBXWHhmaWVjWmk2bXF4Z2ZqemQ5RlplZlhtWGV3?oc=5",
-   "published": "2026-12-08T21:01+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.02,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Scott Galloway Says 2 a.m. Traders Are “Not Investing.” Wall Street’s 23-Hour Day Is Good News for Robinhood",
-   "title": "Scott Galloway Says 2 a.m. Traders Are “Not Investing.” Wall Street’s 23-Hour Day Is Good News for Robinhood",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb19wMjhZZXRXTlhTUGZMei1Lc3BZRmc0MjRheFk0OVp4R0pNaThpRjM1RnVMZjZ6UnRFNUp1M2J5aEVOMUJJdVdxRzkwY1hDUDhvTUd0VHozNDcyVS1MNGZ2T0VkNjVXeWx6Q0JXc2RPc1g1WXRWMGpxcC1qc1pYVXhQU3oyRS1kWUtuNG5Ya3ZPdw?oc=5",
-   "published": "2026-12-08T20:35+09:00",
-   "holdings": [
-    "hood",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "HOOD",
-     "name": "로빈후드",
-     "chgPct": 0.04,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
-   "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEFXTW5UZTJSUEI0TWFQclIzdkRmdFRWUmRHZFI1VlJIWHRWZV9Kb0ExTFRGZC03UGdGRjlLOUZxeDJPOXhrY01VM2g4LTJkR1RreFBlM3Z3YVBNRmpuc19ZZF9aQ1JiQ3NabWhWcTE1MmFucm1TT2FBLVo4dHlnZDh5M2N4d1BmMmJnbmRLcnAxanRqdEc3RlNR?oc=5",
-   "published": "2026-12-08T21:26+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.72,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
-   "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVldTUXctalh3b1licHhIbFhteE16b2l5ZGg5V2FhSXIzXzc0R0JnOUE5S3VCSVZuZ2FOZmZRR0puUDZOU01OSnVCU3hVYjZqQlBzSndvdkZyUXlRZEpPVzNMaTBtSkVvTnhZdXNwUURBZ1lVODhudF9VY3RBQzNTMDlUU2haV1U3NlBJSmFzN0lRZ0RnQXV0c0NvdGpuX2JtWFdLU1RrMDVocUp40gGyAUFVX3lxTFA3VkFJT2ZHaW1BSXZsZ2UtY3kwSUdPdm9SR2s3ZEo1YW5VLW9QOTk5eXBZX29mUEFVSTA0VkgxSmpsc0wzQjFqVHE4S2NOamJ2VTNldVVqMmxvS1pMY3NtYVVycEM4WFlkZTVHaENhRnZzRktLbTFrUXBXYWtTcUtnVkVEN3FpRTcyem1tNTdnX1JjUGEzYTA3allIZDc1MU1DQXlCUnd6c0xLbVpveHdoenc?oc=5",
-   "published": "2026-12-08T20:49+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.72,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
-   "title": "Micron Stock Plunged After Bernstein Downgrade. But AI Memory Demand Could Change the Outlook, AI Expert Says.",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlVzQVlXS2dZYl82ck12WkgzYlBlX0g2RUJ4M1h4UzBIVDU5NkpQaW9fUmJrOWJhTDcwa3BpRDM4QjV2cGQ2d1RMb1hPN1B4VHVYRWhXTXJBbGRybFotYVEtQkQtRlJHTTZWZm9tTkxlWkJjZmxfWVdfemV4TXpVUlgxYXZYSTNkdnUzV3NvWEFjZFE?oc=5",
-   "published": "2026-12-08T20:24+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.73,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
-   "published": "2026-12-08T20:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.72,
-     "asOf": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
-   "title": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5",
-   "published": "2026-12-08T19:11+09:00",
-   "holdings": [
-    "soxl",
     "kodex-nasdaq100",
-    "qqqm"
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.72,
-     "asOf": "2026-12-07"
-    },
     {
      "symbol": "^IXIC",
      "name": "나스닥",
-     "chgPct": -1.49,
-     "asOf": "2026-12-07"
+     "chgPct": 0.84,
+     "asOf": "2026-12-08"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+   "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMm9vNnRHQ1ZtV2tQbWVyRTVyN25FQzZNRkN1MHBxUU5aQjEweXpWYVRkSlZTTHdyLUNQdDdobXVGc2xoWklDU3UtNVdTZm9SLVdhOW5EUkdGWmlpZFJRVFhQZDM3eTBTX3ZSYlRsOXA0cmNmVFc1OXN6VHQ0YW96aTRMcEZoSU04RE1aZm5tOVNyVkloMHQ5SElBS19IY1NvQmIwVk12YlktT3pKcjNVeFRTQll1Zi13Q3JYeERMUGtWSWpOeFQ2THdmc0diZ1hoNk9nMQ?oc=5",
+   "published": "2026-12-09T03:26+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
+   "title": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEtKYU1hUGhIRmFlcjN0LXZmNUtpUWMyU1dvMEEycHJ0TzBIdFVueGhXOHh0RzFYeTd3NHBFLVRGV1MwNjR5V3lXbjcwLVBVYnN2aC1ncm1Edjhic0QxaWdiZElqaURTVXNFVzcxZ3B2aDhDX1lnb2pHdzFZN2lSWkRMMDhDa2NoVElyV0FMUTNVTmtSalp3b3lUcw?oc=5",
+   "published": "2026-12-09T02:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Heads for an Average Year as AI Fears Spook Investors",
+   "title": "Wall Street Heads for an Average Year as AI Fears Spook Investors",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTTJpLVpjOUs3WlVUdEhjTFRVeklTdWlRLVBoQkdHZFd3OWNienRCM0FadVB0N0NSbHp6RmNSb0RUbVV4d055amg3Zk5FbzJuX2JxTVlBejRnMzZad1BWSHJTa3FQMHM3RDhfVlJVS1dGNHBIdHpVU2hnNi1ZS2dfZExPZk5kS2dYYkRkRXVLQTFVVlpQQVlBMQ?oc=5",
+   "published": "2026-12-09T01:04+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead",
+   "title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFlDWHZxWThxOGNmS2Jvak12M1M0eWg5dVpYd0lRU3lra2Q3T01rLURwYXVuN1lkemI5c3d1bzE4Y1kzOXVXb18ybEhGWUhLQ2RaVWpCZ0VlMkN6UjFHRm9rME5IS25FVE1TazJGQjVZR2ZLX0kwWTRoYlh3QjBjY1prdzFmVnY3b3IwNmxvUG9oT1JR?oc=5",
+   "published": "2026-12-09T05:03+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says",
+   "title": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1piYXZzYWRyRFMwSkdUUlRtVDBKR0tXWTRpNmhndzUzc29Cek14OE93ZkNQdkcwblhZWmhCdTZDc1NuYV9ad2FsbERVdVBtS3BObjhkc3M4R0J2RG44eGFEX21uWmo0LVlpdzNvVEZjMDllWTlNVHVDNTlNMUloT0ZvOEo4aHhSczljSlpZU0tjS25VeHVfRDBFS2ZkejlpU29F?oc=5",
+   "published": "2026-12-09T04:58+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+   "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+   "published": "2026-12-09T04:45+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Move Over NVIDIA! This AI Stock Could Soar in 2027",
+   "title": "Move Over NVIDIA! This AI Stock Could Soar in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3F3aWNsX05ZVW05UUpfOFlUQVJHWFdwdmhhaHZJYlY2V1RiSkJ3bExRUGJHSGliUTlCYVl3S2ozcXU1N01UZGdLdGxUQXU3eFJxc1NaZEk5LTlsclU4aXJYWi01ckZNOXJ2THY4NGR5T1lmV1ZBSG1OWVk0cVRubkNKT3ZRNG5GNDYyUjBuUVVMay1j?oc=5",
+   "published": "2026-12-09T04:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December.",
+   "title": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVU5JT1ZQWGhoRUNXd2xKUENWNl8yZ0JaSWR2cUFvaUVMYlAtTnpCbVNuYWlQdWhGSC1KdDVlT2haMUdENlNfY2h5bnh1MnVQaDVUTDIzWlN5NVFWYkY0bTdFdlJXTHVZT1VQUlVIcmVORHZYOTg5YUw4Q3BaUVVocGhleUtLNk9XMEpiOXJ5cTA?oc=5",
+   "published": "2026-12-09T03:57+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
+     "asOf": "2026-12-08"
     }
    ]
   }
