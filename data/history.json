@@ -20778,7 +20778,7 @@
   },
   {
    "date": "2026-12-09",
-   "updatedAt": "2026-12-09T07:42:04+09:00",
+   "updatedAt": "2026-12-09T08:00:37+09:00",
    "fx": {
     "usdkrw": 1317.96,
     "source": "Yahoo Finance KRW=X"
@@ -20795,8 +20795,8 @@
      "currency": "KRW",
      "qty": 774,
      "price": 23275.0,
-     "chgPct": 0.39,
-     "asOf": "2026-12-08",
+     "chgPct": 0.0,
+     "asOf": "2026-12-09",
      "dca": "매주 월 +2"
     },
     {
@@ -20810,8 +20810,8 @@
      "currency": "KRW",
      "qty": 611,
      "price": 20750.0,
-     "chgPct": 0.19,
-     "asOf": "2026-12-08",
+     "chgPct": 0.0,
+     "asOf": "2026-12-09",
      "dca": "매주 월 +2"
     },
     {
@@ -20825,8 +20825,8 @@
      "currency": "KRW",
      "qty": 2,
      "price": 186200.0,
-     "chgPct": 0.38,
-     "asOf": "2026-12-08"
+     "chgPct": 0.0,
+     "asOf": "2026-12-09"
     },
     {
      "id": "lgdisplay",
@@ -20839,8 +20839,8 @@
      "currency": "KRW",
      "qty": 50,
      "price": 7050.0,
-     "chgPct": 3.83,
-     "asOf": "2026-12-08"
+     "chgPct": 0.0,
+     "asOf": "2026-12-09"
     },
     {
      "id": "qqqm",
@@ -20993,8 +20993,8 @@
      "currency": "KRW",
      "qty": 110,
      "price": 11685.0,
-     "chgPct": 0.69,
-     "asOf": "2026-12-08"
+     "chgPct": 0.0,
+     "asOf": "2026-12-09"
     },
     {
      "id": "irp-kodex-sp500",
@@ -21007,8 +21007,8 @@
      "currency": "KRW",
      "qty": 140,
      "price": 21520.0,
-     "chgPct": 0.16,
-     "asOf": "2026-12-08"
+     "chgPct": 0.0,
+     "asOf": "2026-12-09"
     },
     {
      "id": "irp-kodex-nasdaq100",
@@ -21021,8 +21021,8 @@
      "currency": "KRW",
      "qty": 120,
      "price": 23275.0,
-     "chgPct": 0.39,
-     "asOf": "2026-12-08"
+     "chgPct": 0.0,
+     "asOf": "2026-12-09"
     },
     {
      "id": "irp-ace-nasdaq-bond",
@@ -21035,8 +21035,8 @@
      "currency": "KRW",
      "qty": 100,
      "price": 13930.0,
-     "chgPct": 0.32,
-     "asOf": "2026-12-08"
+     "chgPct": 0.0,
+     "asOf": "2026-12-09"
     }
    ]
   }

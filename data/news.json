@@ -1,6 +1,33 @@
 {
- "updatedAt": "2026-12-09T07:42:09+09:00",
+ "updatedAt": "2026-12-09T08:00:42+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+   "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2E3ZVNwT2dRTXhCak4xV2dMQlhwdnBZWU56ajFEUGRUM0ZfYU90eHZVeW56WE5IcHluS05hM0ZLdERXdjM2NWxXV1lXbzBqTXBzRjJUNGhCdUdrQS1lRnk1MUVxYk4xa1d6SU9MUFhWN2l5YkJpUUZkWHBRd25XM1lsdDVmR0RVUldyN2ZScVNmUWs?oc=5",
+   "published": "2026-12-09T07:11+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "MSFT",
+     "name": "마이크로소프트",
+     "chgPct": 3.99,
+     "asOf": "2026-12-08"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.84,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
@@ -51,6 +78,27 @@
   },
   {
    "category": "미국 지수",
+   "summary": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+   "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEVkYzdKdE5oVm8xTldsTG04aGFQUGJLY3ZNY2dfaGpsdTloQi1TUzFxeUM0V21WaVNlQ1NQX2RuaEVMZG1DVEh3RHR6V0dUaUtteFJSZ0dNUEpsdHBvd3l6N2h2eWJ4aldSRUFNUllvSG5MLWdMOXdLMFNVSlh4cDI1by1ReTVCVlk2aGpOa1dzZw?oc=5",
+   "published": "2026-12-09T06:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
    "summary": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
    "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
    "source": "Yahoo Finance",
@@ -71,43 +119,22 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
-   "title": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTEtKYU1hUGhIRmFlcjN0LXZmNUtpUWMyU1dvMEEycHJ0TzBIdFVueGhXOHh0RzFYeTd3NHBFLVRGV1MwNjR5V3lXbjcwLVBVYnN2aC1ncm1Edjhic0QxaWdiZElqaURTVXNFVzcxZ3B2aDhDX1lnb2pHdzFZN2lSWkRMMDhDa2NoVElyV0FMUTNVTmtSalp3b3lUcw?oc=5",
-   "published": "2026-12-09T02:50+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
+   "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
+   "source": "Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3l3QUdNby1Icl9mNjE5ZElXUTVPN1pYcmFXZThsclZ2Y2lSbk5UNGg3ck9rUlZhclN2RkV3NzBjX3dQWDlWWVdKRUotVzE1MG1jSzRjZ2xWZ2p3SjZFRmRBTHVkZWp3X01QTmNiRkROaDI3cmY4bUFBQmdvRi1tRUt3UU1YZw?oc=5",
+   "published": "2026-12-09T06:45+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Heads for an Average Year as AI Fears Spook Investors",
-   "title": "Wall Street Heads for an Average Year as AI Fears Spook Investors",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTTJpLVpjOUs3WlVUdEhjTFRVeklTdWlRLVBoQkdHZFd3OWNienRCM0FadVB0N0NSbHp6RmNSb0RUbVV4d055amg3Zk5FbzJuX2JxTVlBejRnMzZad1BWSHJTa3FQMHM3RDhfVlJVS1dGNHBIdHpVU2hnNi1ZS2dfZExPZk5kS2dYYkRkRXVLQTFVVlpQQVlBMQ?oc=5",
-   "published": "2026-12-09T01:04+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.91,
      "asOf": "2026-12-08"
     }
    ]
@@ -176,25 +203,6 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3F3aWNsX05ZVW05UUpfOFlUQVJHWFdwdmhhaHZJYlY2V1RiSkJ3bExRUGJHSGliUTlCYVl3S2ozcXU1N01UZGdLdGxUQXU3eFJxc1NaZEk5LTlsclU4aXJYWi01ckZNOXJ2THY4NGR5T1lmV1ZBSG1OWVk0cVRubkNKT3ZRNG5GNDYyUjBuUVVMay1j?oc=5",
    "published": "2026-12-09T04:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December.",
-   "title": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVU5JT1ZQWGhoRUNXd2xKUENWNl8yZ0JaSWR2cUFvaUVMYlAtTnpCbVNuYWlQdWhGSC1KdDVlT2haMUdENlNfY2h5bnh1MnVQaDVUTDIzWlN5NVFWYkY0bTdFdlJXTHVZT1VQUlVIcmVORHZYOTg5YUw4Q3BaUVVocGhleUtLNk9XMEpiOXJ5cTA?oc=5",
-   "published": "2026-12-09T03:57+09:00",
    "holdings": [
     "soxl"
    ],
