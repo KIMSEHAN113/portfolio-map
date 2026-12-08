@@ -20514,9 +20514,9 @@
   },
   {
    "date": "2026-12-08",
-   "updatedAt": "2026-12-08T16:08:49+09:00",
+   "updatedAt": "2026-12-08T22:09:57+09:00",
    "fx": {
-    "usdkrw": 1320.88,
+    "usdkrw": 1318.68,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -20560,8 +20560,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 187300.0,
-     "chgPct": 0.97,
+     "price": 186200.0,
+     "chgPct": 0.38,
      "asOf": "2026-12-08"
     },
     {
@@ -20574,8 +20574,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 7040.0,
-     "chgPct": 3.68,
+     "price": 7050.0,
+     "chgPct": 3.83,
      "asOf": "2026-12-08"
     },
     {
