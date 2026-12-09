@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-10T06:01:55+09:00",
+ "updatedAt": "2026-12-10T07:44:43+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Cypherpunk Moves to Strengthen Nasdaq Listing With Reverse Stock Split",
+   "title": "Cypherpunk Moves to Strengthen Nasdaq Listing With Reverse Stock Split",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObEd2ZWU0SUlsVkRCRnBnRWNIUVVxc3U3NXItVU9YRzFlTG9OSGNEbmpsWm9BMjJoWW5LWmdGc1F5NGo1MFV2ZnBmY2taMThSQlRVejZ0bFZmcy1TMDVibFNsLUV1Y2ZWeWZjd1dqVl9yREZZQkhTellXMWhLMGdYekE0NDl4akNNRTlGbHNmeWdGOHJVRnJHVWJCWjJ2RTVRZC1nUF9xeTBjTUU?oc=5",
+   "published": "2026-12-10T07:05+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
+   "title": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnFuZHhSLWtNRmpJdV84V2V4N0RFZk42QnhWMDJZNC1kYTdEc0JfazR3MVdhVXJ2bldmSVliOXBYNENKeWJmYU4tVm8xbVlXb0VoZGl6OWd1MnZBaDVWUjNxNWQzN0VVVW1WWnM2VDRiTDI2Q1ZGZldPaUh0MDFIeHVOTTA1bThUNVNleXM5blNXZw?oc=5",
+   "published": "2026-12-10T07:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.01,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+   "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+   "published": "2026-12-10T06:38+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.01,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock",
+   "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExVQjYxaGxQR25QUThXTGcxYnVia0I2TlQxbm1BdHdDTUZULUVTTXZCUHdxekNrUXo3QUtNVUhfcEtJeGdtenhHcUFTUXZmQ2FpYWlXZnB6bVkyS25vN190ZGczSWFfMklhWnEyYzNwbDB6S3ZqYlJXZ2NrdDFjQWNLbGZaV0FmMUxDMUNQaG5POVJMWVBjNDg0WQ?oc=5",
+   "published": "2026-12-10T06:22+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.01,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
@@ -17,92 +101,90 @@
     {
      "symbol": "HOOD",
      "name": "로빈후드",
-     "chgPct": 0.42,
-     "asOf": "2026-12-08"
+     "chgPct": 7.16,
+     "asOf": "2026-12-09"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why",
-   "title": "Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzhxbUo1SG0tOVYyTEpWZ19SUUtDbWY4OUYxVkVMb2pFek1qWmQyV25LNUVyajBta2htdk1LR1d1SWhDWlFQdUd0Vm4wX0o4NUczeUhXc3N3cDBTdmlibHlFLU0tSFRfRC1iUHM5VENEWV9pekhGdlZ6dEVqdmlKWG03eE45TFZDTGVpaDhQS3RuS1M3akl0Rg?oc=5",
-   "published": "2026-12-10T02:45+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+   "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5",
+   "published": "2026-12-10T07:13+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
-   "title": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEFsYmhNbXU3TmtmSGdFLUtWZjAyMjFwZWE0VmJ0amlfWUItRDRaUmNxNmJrX1VheU9QN052Sjdlcks4TjgyUE52bEZmX3pZbkp0eDE5RjRndkR3VjdKMkg1d2gyZURFTE5pNm1OcnhUT1BVWkZhLXBVeG1TYk11YVZuQlpuQ1gtdi1ZZzA2WU5wc0c4?oc=5",
-   "published": "2026-12-10T02:36+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
+   "published": "2026-12-10T07:05+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-   "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
-   "published": "2026-12-10T02:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5",
+   "published": "2026-12-10T06:42+09:00",
    "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
+    "soxl"
    ],
    "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+   "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEdNdENQNkZxaUhaMWxmVVdsMF9ydjZuSm5EZDlPTlhQTHlZT1ZtZlh1Q0Jqa0xJdW5HSmhCOVo1TmJkUXBTa1ZCd1Rvbm1oUUZ3SjRMNDFxUmZzbmNod3RkMGk3THR0ZlRmbjBROTU5TnphM0txdmJFYnRhdnpGbmdfYnFEWWVmLXFCSnFwYWJFb1E0Smc?oc=5",
+   "published": "2026-12-10T05:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    },
     {
      "symbol": "AVGO",
      "name": "브로드컴",
-     "chgPct": 0.59,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street steadies before Fed; chips offset tech weakness",
-   "title": "Wall Street steadies before Fed; chips offset tech weakness",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
-   "published": "2026-12-10T02:05+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
+     "chgPct": 1.39,
+     "asOf": "2026-12-09"
     }
    ]
   },
@@ -120,92 +202,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
     },
     {
      "symbol": "AVGO",
      "name": "브로드컴",
-     "chgPct": 0.59,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
-   "title": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbm9HdGlyQVFGOWlSRElQdWdiVGc2QndIRTJNRWRXNERuLTBTNERsaV9aMXBUVzdBdGxPdWFFZWdHM0FlcE5VbDZYNWdzM1NSdGlpc3hjR3JVMnV3STZ2OENRbEtUUVoyejZ5bHU0TDFhd3dCbjVCcWdQdk1pRlAxS3lBeFdBUzVxNnhKQW1wUjd3VENiYzBnOE13?oc=5",
-   "published": "2026-12-10T05:22+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
-   "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1hCT1l4UEZBblhlMlJsTm1VSGh3MzJ0NHprektoQ2dvTVJpTk1ZSFgyZ3laV0JsZEtPcXBKWmQtMDN4VHNtR3FuemNzMFRiczMwdTc4TlprUGxodmx5WHRVNkxuc1JxRGpJSlRPTDdGd19aNzVNWHFUblBndnlzRkJJNTFRUzhIZjk5aFRNRUVHRl9mQWtCMk4wV1RZaTBEMl9Mel9ocw?oc=5",
-   "published": "2026-12-10T04:32+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks",
-   "title": "Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHlkWndpU1F2UThtM2hSZU1ubXFyX1ZKZE5acWdNSnFhdDhReHF5S256Y2NCbW4ydzktX01ja0wtaWlWMzZ5TFFta0pkRFNZX3pvbFlCQ1g2Z3YtcFVuM1NGa1EwV3FRZ3J6Y3EyUHFjaTVEenB6bFhMbVJpNmVKQTk2U1Q2dWV1Ql8xVldKcHZNNjBfeE1vX3lsUQ?oc=5",
-   "published": "2026-12-10T04:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger!",
-   "title": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger!",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp3dUVJSHR2WHVyX3YyUnE3UXNncE45OEM2d29GZVRfcW4wa2pUb3E5aFdSOFM2Y0Vyb1V3UFR4MGw3WG02QVRyRVhzUHJhbGpocl9oOTEzSWFTVFV3eHpWVTVkdkJIU1FpSTlHZERyVXVwSldTRjY0X0ZtWDA4WFczWG1hU1pTdGtzbnhaLWMwWkdt?oc=5",
-   "published": "2026-12-10T04:00+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.91,
-     "asOf": "2026-12-08"
+     "chgPct": 1.39,
+     "asOf": "2026-12-09"
     }
    ]
   }

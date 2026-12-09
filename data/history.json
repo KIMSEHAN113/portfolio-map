@@ -21042,9 +21042,9 @@
   },
   {
    "date": "2026-12-10",
-   "updatedAt": "2026-12-10T06:01:48+09:00",
+   "updatedAt": "2026-12-10T07:44:36+09:00",
    "fx": {
-    "usdkrw": 1317.7,
+    "usdkrw": 1318.01,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -21116,10 +21116,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 23,
-     "price": 267.53,
-     "chgPct": 0.85,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 269.17,
+     "chgPct": 0.61,
+     "asOf": "2026-12-09"
     },
     {
      "id": "schd",
@@ -21131,10 +21130,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 104,
-     "price": 35.57,
-     "chgPct": 0.28,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 35.18,
+     "chgPct": -1.1,
+     "asOf": "2026-12-09"
     },
     {
      "id": "tqqq",
@@ -21146,10 +21144,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 41,
-     "price": 48.19,
-     "chgPct": 2.49,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 49.12,
+     "chgPct": 1.93,
+     "asOf": "2026-12-09"
     },
     {
      "id": "googl",
@@ -21161,10 +21158,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 8,
-     "price": 284.55,
-     "chgPct": -1.11,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 282.54,
+     "chgPct": -0.71,
+     "asOf": "2026-12-09"
     },
     {
      "id": "dram",
@@ -21176,10 +21172,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 43,
-     "price": 39.82,
-     "chgPct": 0.66,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 42.08,
+     "chgPct": 5.68,
+     "asOf": "2026-12-09"
     },
     {
      "id": "hood",
@@ -21191,10 +21186,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 20,
-     "price": 69.38,
-     "chgPct": 0.42,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 74.35,
+     "chgPct": 7.16,
+     "asOf": "2026-12-09"
     },
     {
      "id": "qld",
@@ -21206,10 +21200,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 23,
-     "price": 71.29,
-     "chgPct": 1.73,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 72.19,
+     "chgPct": 1.26,
+     "asOf": "2026-12-09"
     },
     {
      "id": "soxl",
@@ -21221,10 +21214,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 1,
-     "price": 32.65,
-     "chgPct": -2.13,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 36.05,
+     "chgPct": 10.41,
+     "asOf": "2026-12-09"
     },
     {
      "id": "orcl",
@@ -21236,10 +21228,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 10,
-     "price": 97.18,
-     "chgPct": 2.51,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 99.35,
+     "chgPct": 2.23,
+     "asOf": "2026-12-09"
     },
     {
      "id": "pltr",
@@ -21251,10 +21242,9 @@
      "market": "US",
      "currency": "USD",
      "qty": 2,
-     "price": 184.42,
-     "chgPct": 3.86,
-     "asOf": "2026-12-08",
-     "delayed": true
+     "price": 188.41,
+     "chgPct": 2.16,
+     "asOf": "2026-12-09"
     },
     {
      "id": "irp-rise-semi-bond",
