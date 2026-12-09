@@ -1,13 +1,34 @@
 {
- "updatedAt": "2026-12-09T22:10:10+09:00",
+ "updatedAt": "2026-12-10T06:01:55+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
-   "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
+   "summary": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+   "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3ZSSUNwSWVZQVpIY3lnRXdjeUQwX0NnRUxBc0R3S0tGbVRXVGl2UGJIaGp1aHlFYkJLOWE1OGNvT2xSYlNkd2QtR3prSU4xeUFPcHBwQmZaWTd6elVCZ1dmSDJuMzRmNUtwblFKZmExQkNqVDM3cXZXWWVDdEp0NWdSZ3Fjbmw2MXBOMWktMVNUNnJUMmVoM1lNQQ?oc=5",
-   "published": "2026-12-09T20:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR2wyeG1CNGE2azUtUmhCbVF0Wm01Z2JhckVRbGZ3cmIzVDRqT0g1Wl9hTG0xbWl3R05OM0ZmLUFjM2dmMHh6NWVHdWVIZ3lFUnZ0S2V5Y0VKMlJkUTYtZDBPMFlsaUpMUjJ5bkRLQ1Q0X3hXSjNyMVVSVVd4ZjU5TVFYcTNsVlFCR1FPS0RNWm5feEtLRnRWR1FDNTktSWtwYWRBYm5DN1NPYmhEYlBDZkhrQWJSUlpHTHBVNW1jTVhPYTFHYko4V0d1R19QUzZTUml4bVZ3dGVUdWVlNVNUMzE1SQ?oc=5",
+   "published": "2026-12-10T04:48+09:00",
+   "holdings": [
+    "hood",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "HOOD",
+     "name": "로빈후드",
+     "chgPct": 0.42,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why",
+   "title": "Wall Street Sees Planet Labs Hitting $30—And One Satellite Catalyst Explains Why",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzhxbUo1SG0tOVYyTEpWZ19SUUtDbWY4OUYxVkVMb2pFek1qWmQyV25LNUVyajBta2htdk1LR1d1SWhDWlFQdUd0Vm4wX0o4NUczeUhXc3N3cDBTdmlibHlFLU0tSFRfRC1iUHM5VENEWV9pekhGdlZ6dEVqdmlKWG03eE45TFZDTGVpaDhQS3RuS1M3akl0Rg?oc=5",
+   "published": "2026-12-10T02:45+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
-   "title": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
+   "summary": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
+   "title": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2xiQlZjbGJFMWFBUkZpc3JVSC00ZWJITVZXM0xzTDhGWWthZThnOVdXYmQtQkI5cXdZS0t0YXlMSTNacmlpN01RRElTZkUtOF9aR2xBaWpfZ2NNRlBSRmN6c0hyZFQ2QkozUHFON1Z0YThpOFpZZnZNOTNCQTJzalU0WUtwelNPRWdDWmV5Q3RqZWZoTjkxazlHOUkzUlBLQlphWTFfaw?oc=5",
-   "published": "2026-12-09T19:26+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEFsYmhNbXU3TmtmSGdFLUtWZjAyMjFwZWE0VmJ0amlfWUItRDRaUmNxNmJrX1VheU9QN052Sjdlcks4TjgyUE52bEZmX3pZbkp0eDE5RjRndkR3VjdKMkg1d2gyZURFTE5pNm1OcnhUT1BVWkZhLXBVeG1TYk11YVZuQlpuQ1gtdi1ZZzA2WU5wc0c4?oc=5",
+   "published": "2026-12-10T02:36+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,15 +66,55 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG5uYjlrWGNIRjh4MThZYVU3dXZJeGh2TEo4MTZSNlZSSGduMktPYV8wQ2tRTUFLQl9qQnl4YzREYnNyNzAzNzNoeFhUNFJaQ2tFemdhUk1MRDZweEllTjlPME5DY3lvUjhadi0zRkhleHd3TTFhSVhybHBIZFNXck95dGN3OEk?oc=5",
-   "published": "2026-12-09T19:17+09:00",
+   "summary": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+   "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
+   "published": "2026-12-10T02:10+09:00",
    "holdings": [
     "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": 0.59,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street steadies before Fed; chips offset tech weakness",
+   "title": "Wall Street steadies before Fed; chips offset tech weakness",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+   "published": "2026-12-10T02:05+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Options Action: Fed, Nvidia 10-Q, Broadcom earnings",
+   "title": "Options Action: Fed, Nvidia 10-Q, Broadcom earnings",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVpKd3A4M3NsUmVxdHBtcEI0MXZCRk0tWl92dUx2akgwSHYwWEMzb2RUVGFheUs2U1V0NzNKY1RnQlBJajFYQmtjYzhIcGdMaU5rTlBMMmwzR1RBOVhxMXBGa3lQRnpyQ1YzNnRBWUdOSklUWmpJOFQ3U05OVlpFc21YeFBXZVhmNzNKbmN4a19ibkhkOHc?oc=5",
+   "published": "2026-12-10T05:29+09:00",
+   "holdings": [
+    "soxl"
    ],
    "moves": [
     {
@@ -63,62 +124,20 @@
      "asOf": "2026-12-08"
     },
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.84,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "UK Stock Market Today: FTSE 100 Futures Ease On Higher For Longer Fed Fears",
-   "title": "UK Stock Market Today: FTSE 100 Futures Ease On Higher For Longer Fed Fears",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1B4a2NnTG12d0h6SU5mNjdhd1prdmZORVBrYjVLYllycGMxTjY4VTU3aElYZU9OYXFsMkZpU1B1YmJHYTVvS2JTS2FWTlZxXzZzVUNqQXZvbUMtS0hjUWtWazJNWTAyd0doUlYyTWdxWTlkXzNfMFNFNExXS0tvSkpLXzdVUnRtSGNTUXdiVmJzY3UzTEE?oc=5",
-   "published": "2026-12-09T16:09+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "How to kick-start the UK’s stock market",
-   "title": "How to kick-start the UK’s stock market",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3MySEpQTFVTQmhnYm9QRmw1WkpYWGdwWmxmNmhJbDNtX1FVVVEtXzdJOWlORF9tMjRLMTVwZzhhQTFmNXVNM0tmYjZZbVB1NmpfSXdjbG5lV0lXUEtuMHUtMHJPVEw3Y2RTY1JFNkdoeDVwV2xnci0wbndyOFlMS3ZsV29qWXpkWG42TGNLb0NvME9Na0E?oc=5",
-   "published": "2026-12-09T14:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": 0.59,
      "asOf": "2026-12-08"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
-   "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORG5tZW1QZUttWDNyc2k0NWNrQUZwNmxLTlltNmlBbmNyeWlmU21vN2JOTjFSNkpUUDc0MmlYcTI4STR3Nkx2b3BUblRzWW9Dc2NpRGlHRzZxVmJjeGNneHgwbUlucm80dTdvWFE1WncyU25kbV83RWxYUTVkR0tmWEdDMlNIS0V1Vk5OMzdGWWhSWEJobkxNb2xBQXAtSXpRbjZtMVQzRmY1UlFyUHlpRkJUMnZkblNPNkN5azNzckdkZnoyellyalp6S0ZjYWtJUUNv?oc=5",
-   "published": "2026-12-09T22:00+09:00",
+   "summary": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
+   "title": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbm9HdGlyQVFGOWlSRElQdWdiVGc2QndIRTJNRWRXNERuLTBTNERsaV9aMXBUVzdBdGxPdWFFZWdHM0FlcE5VbDZYNWdzM1NSdGlpc3hjR3JVMnV3STZ2OENRbEtUUVoyejZ5bHU0TDFhd3dCbjVCcWdQdk1pRlAxS3lBeFdBUzVxNnhKQW1wUjd3VENiYzBnOE13?oc=5",
+   "published": "2026-12-10T05:22+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,11 +152,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
-   "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+   "summary": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
+   "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5",
-   "published": "2026-12-09T21:27+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1hCT1l4UEZBblhlMlJsTm1VSGh3MzJ0NHprektoQ2dvTVJpTk1ZSFgyZ3laV0JsZEtPcXBKWmQtMDN4VHNtR3FuemNzMFRiczMwdTc4TlprUGxodmx5WHRVNkxuc1JxRGpJSlRPTDdGd19aNzVNWHFUblBndnlzRkJJNTFRUzhIZjk5aFRNRUVHRl9mQWtCMk4wV1RZaTBEMl9Mel9ocw?oc=5",
+   "published": "2026-12-10T04:32+09:00",
    "holdings": [
     "soxl"
    ],
@@ -152,11 +171,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Options traders see historic earnings move for this Nvidia-linked giant",
-   "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmZ4anBsV2ZJemF4QmNydHNPZ0FyNWQwTHFXa0EybUI3bXBGcGtwMVpKOFBmVHFRREd4ajZMbmhUU29YYmp2VHJwVTJaQTlXVDdCWGJ2N1pDc1NyWUpUSE1oSjlkZ3ZDd0Z1b3UxbVVxbURMaGxlR0JHZW5FaFpQdEtadzhYeTY2NWtnN2tCLURLWW10YUhFWWJkUWxVd3VjSjVVYXBYc3FmU2050gGyAUFVX3lxTE9MV1lZMVpVUzRJRDZNdjExQnFmRUZ6VUtDUWZvUlBieGNMNkNvdVZTWXpCZS15ZnJ5R0FOaHV1c1RuVDRyNjRrTzZPcHo2Nnd1VlZlRTIzU1UtamtGc0g5SXdNcS1tU2VrZFZGWUdUbmVIaHdGNk5hWHV0YmZsUDRaaTNRaUU1NzM1Y2dJcmYwbUltZ0szQ2lldi1LVkhBTW9sMUxJQjhWUXBhSjRtV1pGa2c?oc=5",
-   "published": "2026-12-09T21:21+09:00",
+   "summary": "Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks",
+   "title": "Nvidia News Has Investors Looking At 3 Taiwan AI Infrastructure Stocks",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHlkWndpU1F2UThtM2hSZU1ubXFyX1ZKZE5acWdNSnFhdDhReHF5S256Y2NCbW4ydzktX01ja0wtaWlWMzZ5TFFta0pkRFNZX3pvbFlCQ1g2Z3YtcFVuM1NGa1EwV3FRZ3J6Y3EyUHFjaTVEenB6bFhMbVJpNmVKQTk2U1Q2dWV1Ql8xVldKcHZNNjBfeE1vX3lsUQ?oc=5",
+   "published": "2026-12-10T04:11+09:00",
    "holdings": [
     "soxl"
    ],
@@ -171,38 +190,21 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
-   "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
+   "summary": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger!",
+   "title": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger!",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmo5WUpNWDJHTXJhVGhhMl9vSnRVd0pDZjFUOFdjLWVJcERuMnEtdlFPWFR4dlAwSW9CWGlueTBVUlA5LW45V2w1LVFJQmFhLU0wSlJmVFE5WG9IcXBxTWJHeXVMeWhDdlFyV2xwYlFCN1lQWjhSa3pmRUZZdlROOEtSb09iZ1FIMXIzeWI3dnpYSzkzWjYzdE9uajM?oc=5",
-   "published": "2026-12-09T20:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTHp3dUVJSHR2WHVyX3YyUnE3UXNncE45OEM2d29GZVRfcW4wa2pUb3E5aFdSOFM2Y0Vyb1V3UFR4MGw3WG02QVRyRVhzUHJhbGpocl9oOTEzSWFTVFV3eHpWVTVkdkJIU1FpSTlHZERyVXVwSldTRjY0X0ZtWDA4WFczWG1hU1pTdGtzbnhaLWMwWkdt?oc=5",
+   "published": "2026-12-10T04:00+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-   "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0pRUnBVVVNZZUdEZmRkTS1LekUzbzVMYmFFUjA1TUlVVG8zeURVSGwxTm9JLXl0UV95TmZxLVN1WEd5b0psNEdzRUowVW5ELUZ0WWhfcUZadUVQck03a3lkNnZCRHBJSFRMMUxVTmxSQjRQMkhBVjdlOC1zVDJPVnFpajNUUXNIMjlTY1BzdWtlUkNnbGhERjB3?oc=5",
-   "published": "2026-12-09T18:19+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.91,
      "asOf": "2026-12-08"
     }
    ]
