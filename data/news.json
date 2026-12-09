@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:44:43+09:00",
+ "updatedAt": "2026-12-10T08:00:37+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -66,21 +66,21 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock",
-   "title": "Broadridge Just Became the First S&P 500 Company to Tokenize Its Own Stock",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExVQjYxaGxQR25QUThXTGcxYnVia0I2TlQxbm1BdHdDTUZULUVTTXZCUHdxekNrUXo3QUtNVUhfcEtJeGdtenhHcUFTUXZmQ2FpYWlXZnB6bVkyS25vN190ZGczSWFfMklhWnEyYzNwbDB6S3ZqYlJXZ2NrdDFjQWNLbGZaV0FmMUxDMUNQaG5POVJMWVBjNDg0WQ?oc=5",
-   "published": "2026-12-10T06:22+09:00",
+   "summary": "Nasdaq Announces End-of-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date November 30, 2026",
+   "title": "Nasdaq Announces End-of-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date November 30, 2026",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDJrdERtMGctWmpHM1lKMzlJSlRJa185U3hHbU05MDJFWXFCa3NQMkZzS0cxc1FIVWlHUkZ4UVFGSk9vNjM1YTRKQ1loalFFV2FtQ2NtN3NwWTBPOHdwdm55Vml0ZE9jcTlfR0Jvdm10VjZHUGtIcDBwa19VQzM0R1hWSkxoQWc?oc=5",
+   "published": "2026-12-10T06:05+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.01,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.16,
      "asOf": "2026-12-09"
     }
    ]
@@ -102,6 +102,46 @@
      "symbol": "HOOD",
      "name": "로빈후드",
      "chgPct": 7.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
+   "title": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVEycVNPekthQlYxOVhwOWlOQWNNM0Y1Q0htT1A3enJ4T2dtQjBVWW9DbWpwcF9nWERaeEFDU3lSclVxUUpuMmhhUTZrM1JNQThuQkRsXy1jLVhHMFhUZUItT1ZJSEt0Xzh5cWhhaTNPOTRnUnlqaUxVc2JVTkw0eFBOWUVEbWRvaVQ0VnNtTDUwNGJLMDEwdDBzeDA?oc=5",
+   "published": "2026-12-10T07:38+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 11.11,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 10Q: Not restating Q3 earnings",
+   "title": "Nvidia 10Q: Not restating Q3 earnings",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbU5oYkw1dTJRVTdFaWFpZzMtakE4Q2p5OVo0YmRGUlJmeWd6ZzVfbTBYQUVxdkx2bEpDcE5LSEo0cWNTaXlrUXZ3aFZ2Qm5jQWZaOHBBZGNBUGlzenRhQlc2ajdab19nZjVZTVlfNVFTWmo1MDBEX0p3aEdwZDFsNUNaUVJldw?oc=5",
+   "published": "2026-12-10T07:34+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
      "asOf": "2026-12-09"
     }
    ]
@@ -159,56 +199,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-   "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEdNdENQNkZxaUhaMWxmVVdsMF9ydjZuSm5EZDlPTlhQTHlZT1ZtZlh1Q0Jqa0xJdW5HSmhCOVo1TmJkUXBTa1ZCd1Rvbm1oUUZ3SjRMNDFxUmZzbmNod3RkMGk3THR0ZlRmbjBROTU5TnphM0txdmJFYnRhdnpGbmdfYnFEWWVmLXFCSnFwYWJFb1E0Smc?oc=5",
-   "published": "2026-12-10T05:50+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": 1.39,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Options Action: Fed, Nvidia 10-Q, Broadcom earnings",
-   "title": "Options Action: Fed, Nvidia 10-Q, Broadcom earnings",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVpKd3A4M3NsUmVxdHBtcEI0MXZCRk0tWl92dUx2akgwSHYwWEMzb2RUVGFheUs2U1V0NzNKY1RnQlBJajFYQmtjYzhIcGdMaU5rTlBMMmwzR1RBOVhxMXBGa3lQRnpyQ1YzNnRBWUdOSklUWmpJOFQ3U05OVlpFc21YeFBXZVhmNzNKbmN4a19ibkhkOHc?oc=5",
-   "published": "2026-12-10T05:29+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": 1.39,
      "asOf": "2026-12-09"
     }
    ]
