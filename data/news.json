@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-09T14:52:57+09:00",
+ "updatedAt": "2026-12-09T22:10:10+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "월스트리트의 기술주 반등에도 불구하고 아시아 증시는 하락",
-   "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+   "summary": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
+   "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Is Berkshire Hathaway Stock Still Worth Owning?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmRtN1p1MnRXNFExU05qVU16YzVIUklYOHNUUzZjbTFkdnIyUjQ0cjJlMk40ZWk1bkF2dzNya0Uta3JiMHBuZ2dnTGZqYnR2a2tmOEtJVzRtWVlTeDdveDgzVVVTVi1SRzBCZVpzeUs2TXhNSnRpWU11WlRRV1Q3NjRmQ0lMQmprTHFaWVRhNDBjTGMtWmlqWkpXRVVmY00wR0xjbEZiQkY?oc=5",
-   "published": "2026-12-09T13:34+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3ZSSUNwSWVZQVpIY3lnRXdjeUQwX0NnRUxBc0R3S0tGbVRXVGl2UGJIaGp1aHlFYkJLOWE1OGNvT2xSYlNkd2QtR3prSU4xeUFPcHBwQmZaWTd6elVCZ1dmSDJuMzRmNUtwblFKZmExQkNqVDM3cXZXWWVDdEp0NWdSZ3Fjbmw2MXBOMWktMVNUNnJUMmVoM1lNQQ?oc=5",
+   "published": "2026-12-09T20:50+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,23 +24,17 @@
   },
   {
    "category": "미국 지수",
-   "summary": "다우, S&P 500, 나스닥 선물, 연준 금리 결정보다 미끄러져 - 트럼프, '모든 국가 중 최저 금리' 요구",
-   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+   "summary": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
+   "title": "President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
-   "published": "2026-12-09T12:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY2xiQlZjbGJFMWFBUkZpc3JVSC00ZWJITVZXM0xzTDhGWWthZThnOVdXYmQtQkI5cXdZS0t0YXlMSTNacmlpN01RRElTZkUtOF9aR2xBaWpfZ2NNRlBSRmN6c0hyZFQ2QkozUHFON1Z0YThpOFpZZnZNOTNCQTJzalU0WUtwelNPRWdDWmV5Q3RqZWZoTjkxazlHOUkzUlBLQlphWTFfaw?oc=5",
+   "published": "2026-12-09T19:26+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.84,
-     "asOf": "2026-12-08"
-    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
@@ -51,21 +45,21 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 8일 주식 시장: Microsoft가 4% 급등하고 AI 주식이 기반을 찾으면서 나스닥은 반등했습니다.",
-   "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2E3ZVNwT2dRTXhCak4xV2dMQlhwdnBZWU56ajFEUGRUM0ZfYU90eHZVeW56WE5IcHluS05hM0ZLdERXdjM2NWxXV1lXbzBqTXBzRjJUNGhCdUdrQS1lRnk1MUVxYk4xa1d6SU9MUFhWN2l5YkJpUUZkWHBRd25XM1lsdDVmR0RVUldyN2ZScVNmUWs?oc=5",
-   "published": "2026-12-09T07:11+09:00",
+   "summary": "Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Slip as Nvidia Reporting Deadline and Fed Rate Decision Approach: Dow Jones, S&P, Nasdaq",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRG5uYjlrWGNIRjh4MThZYVU3dXZJeGh2TEo4MTZSNlZSSGduMktPYV8wQ2tRTUFLQl9qQnl4YzREYnNyNzAzNzNoeFhUNFJaQ2tFemdhUk1MRDZweEllTjlPME5DY3lvUjhadi0zRkhleHd3TTFhSVhybHBIZFNXck95dGN3OEk?oc=5",
+   "published": "2026-12-09T19:17+09:00",
    "holdings": [
+    "soxl",
     "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "qqqm"
    ],
    "moves": [
     {
-     "symbol": "MSFT",
-     "name": "마이크로소프트",
-     "chgPct": 3.99,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
      "asOf": "2026-12-08"
     },
     {
@@ -78,11 +72,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "SoFi Technologies, Inc.(SOFI)는 주식 시장 이익을 능가합니다: 알아야 할 사항",
-   "title": "SoFi Technologies, Inc. (SOFI) Outpaces Stock Market Gains: What You Should Know",
+   "summary": "UK Stock Market Today: FTSE 100 Futures Ease On Higher For Longer Fed Fears",
+   "title": "UK Stock Market Today: FTSE 100 Futures Ease On Higher For Longer Fed Fears",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUJRU0ZfcFRGcE8tdUFIdHFxcVNXa3FQT3p2cldsS0JUelJISkExdlRVTUU4NzJ1czNqc3p5a3NiTGVMQk0ybnowUVU2Mk1ySWVKVkw3ZUtGUXk5eTFxWUhScGs1dkNNa3NBdktLTjFJOGltZk5zRHZxVHh4UkpNTkNuTklxdlhSa3pkN3VpeWJKbC1YeWFPcGw0NHZVbWwzWmc?oc=5",
-   "published": "2026-12-09T06:45+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM1B4a2NnTG12d0h6SU5mNjdhd1prdmZORVBrYjVLYllycGMxTjY4VTU3aElYZU9OYXFsMkZpU1B1YmJHYTVvS2JTS2FWTlZxXzZzVUNqQXZvbUMtS0hjUWtWazJNWTAyd0doUlYyTWdxWTlkXzNfMFNFNExXS0tvSkpLXzdVUnRtSGNTUXdiVmJzY3UzTEE?oc=5",
+   "published": "2026-12-09T16:09+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -99,11 +93,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "이제 주식시장은 거의 24시간 내내 거래됩니다. 포트폴리오를 준비하는 3가지 방법.",
-   "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+   "summary": "How to kick-start the UK’s stock market",
+   "title": "How to kick-start the UK’s stock market",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVEyelJMUkpQQXp0QWJMTXN1R3puUkVXa2U3VHJIVm5vUERlWVV1OTZoVWNZT05ncTlmc2lJWXh3dzRTNkVSYWp5NzA4a215TTR4Q25CcnU2Q2RDeHZpZk44d1ZQQVhNQUNKWFpleWE0TnRMdUExOFBkMTFrV25PM2RDcWx1RmR2N2lHNWdRcnc0cWdQVHNhQzlYdw?oc=5",
-   "published": "2026-12-09T05:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3MySEpQTFVTQmhnYm9QRmw1WkpYWGdwWmxmNmhJbDNtX1FVVVEtXzdJOWlORF9tMjRLMTVwZzhhQTFmNXVNM0tmYjZZbVB1NmpfSXdjbG5lV0lXUEtuMHUtMHJPVEw3Y2RTY1JFNkdoeDVwV2xnci0wbndyOFlMS3ZsV29qWXpkWG42TGNLb0NvME9Na0E?oc=5",
+   "published": "2026-12-09T14:00+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -120,36 +114,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "밤새 INTC 주식 슬라이드: 인텔은 Nvidia가 AI 서버 CPU 점유율을 차지할 것으로 보고 있지만 AI 에이전트가 기회를 두 배로 늘릴 수 있다고 확신합니다.",
-   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5",
-   "published": "2026-12-09T13:21+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -0.77,
-     "asOf": "2026-12-08"
-    },
-    {
-     "symbol": "INTC",
-     "name": "인텔",
-     "chgPct": -0.52,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아와 연준의 불안감이 커지면서 아시아 주식은 기술 손실로 하락",
-   "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
-   "published": "2026-12-09T11:29+09:00",
+   "summary": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+   "title": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORG5tZW1QZUttWDNyc2k0NWNrQUZwNmxLTlltNmlBbmNyeWlmU21vN2JOTjFSNkpUUDc0MmlYcTI4STR3Nkx2b3BUblRzWW9Dc2NpRGlHRzZxVmJjeGNneHgwbUlucm80dTdvWFE1WncyU25kbV83RWxYUTVkR0tmWEdDMlNIS0V1Vk5OMzdGWWhSWEJobkxNb2xBQXAtSXpRbjZtMVQzRmY1UlFyUHlpRkJUMnZkblNPNkN5azNzckdkZnoyellyalp6S0ZjYWtJUUNv?oc=5",
+   "published": "2026-12-09T22:00+09:00",
    "holdings": [
     "soxl"
    ],
@@ -164,11 +133,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "연준의 금리 인상으로 미국 주식 선물 하락, 엔비디아 서류 제출에 집중",
-   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+   "summary": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+   "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
-   "published": "2026-12-09T10:08+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5",
+   "published": "2026-12-09T21:27+09:00",
    "holdings": [
     "soxl"
    ],
@@ -183,11 +152,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jensen Huang Back으로 Nvidia를 130달러에 매수할 수 있나요? 여기 내 솔직한 의견이 있습니다",
-   "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5",
-   "published": "2026-12-09T09:30+09:00",
+   "summary": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmZ4anBsV2ZJemF4QmNydHNPZ0FyNWQwTHFXa0EybUI3bXBGcGtwMVpKOFBmVHFRREd4ajZMbmhUU29YYmp2VHJwVTJaQTlXVDdCWGJ2N1pDc1NyWUpUSE1oSjlkZ3ZDd0Z1b3UxbVVxbURMaGxlR0JHZW5FaFpQdEtadzhYeTY2NWtnN2tCLURLWW10YUhFWWJkUWxVd3VjSjVVYXBYc3FmU2050gGyAUFVX3lxTE9MV1lZMVpVUzRJRDZNdjExQnFmRUZ6VUtDUWZvUlBieGNMNkNvdVZTWXpCZS15ZnJ5R0FOaHV1c1RuVDRyNjRrTzZPcHo2Nnd1VlZlRTIzU1UtamtGc0g5SXdNcS1tU2VrZFZGWUdUbmVIaHdGNk5hWHV0YmZsUDRaaTNRaUU1NzM1Y2dJcmYwbUltZ0szQ2lldi1LVkhBTW9sMUxJQjhWUXBhSjRtV1pGa2c?oc=5",
+   "published": "2026-12-09T21:21+09:00",
    "holdings": [
     "soxl"
    ],
@@ -202,11 +171,30 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia를 2027년에 엄청난 구매로 만드는 1가지 지표",
-   "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
+   "summary": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
+   "title": "Nvidia Has Given Up Nearly All of Its Gains Since Jensen Huang Came Back as CEO. Is This the Buying Opportunity of a Lifetime?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5",
-   "published": "2026-12-09T08:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVmo5WUpNWDJHTXJhVGhhMl9vSnRVd0pDZjFUOFdjLWVJcERuMnEtdlFPWFR4dlAwSW9CWGlueTBVUlA5LW45V2w1LVFJQmFhLU0wSlJmVFE5WG9IcXBxTWJHeXVMeWhDdlFyV2xwYlFCN1lQWjhSa3pmRUZZdlROOEtSb09iZ1FIMXIzeWI3dnpYSzkzWjYzdE9uajM?oc=5",
+   "published": "2026-12-09T20:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+   "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0pRUnBVVVNZZUdEZmRkTS1LekUzbzVMYmFFUjA1TUlVVG8zeURVSGwxTm9JLXl0UV95TmZxLVN1WEd5b0psNEdzRUowVW5ELUZ0WWhfcUZadUVQck03a3lkNnZCRHBJSFRMMUxVTmxSQjRQMkhBVjdlOC1zVDJPVnFpajNUUXNIMjlTY1BzdWtlUkNnbGhERjB3?oc=5",
+   "published": "2026-12-09T18:19+09:00",
    "holdings": [
     "soxl"
    ],
