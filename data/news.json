@@ -1,9 +1,57 @@
 {
- "updatedAt": "2026-12-09T08:00:42+09:00",
+ "updatedAt": "2026-12-09T14:52:57+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+   "summary": "월스트리트의 기술주 반등에도 불구하고 아시아 증시는 하락",
+   "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdmRtN1p1MnRXNFExU05qVU16YzVIUklYOHNUUzZjbTFkdnIyUjQ0cjJlMk40ZWk1bkF2dzNya0Uta3JiMHBuZ2dnTGZqYnR2a2tmOEtJVzRtWVlTeDdveDgzVVVTVi1SRzBCZVpzeUs2TXhNSnRpWU11WlRRV1Q3NjRmQ0lMQmprTHFaWVRhNDBjTGMtWmlqWkpXRVVmY00wR0xjbEZiQkY?oc=5",
+   "published": "2026-12-09T13:34+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "다우, S&P 500, 나스닥 선물, 연준 금리 결정보다 미끄러져 - 트럼프, '모든 국가 중 최저 금리' 요구",
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
+   "published": "2026-12-09T12:52+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.84,
+     "asOf": "2026-12-08"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘, 12월 8일 주식 시장: Microsoft가 4% 급등하고 AI 주식이 기반을 찾으면서 나스닥은 반등했습니다.",
    "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2E3ZVNwT2dRTXhCak4xV2dMQlhwdnBZWU56ajFEUGRUM0ZfYU90eHZVeW56WE5IcHluS05hM0ZLdERXdjM2NWxXV1lXbzBqTXBzRjJUNGhCdUdrQS1lRnk1MUVxYk4xa1d6SU9MUFhWN2l5YkJpUUZkWHBRd25XM1lsdDVmR0RVUldyN2ZScVNmUWs?oc=5",
@@ -30,11 +78,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
-   "title": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed",
+   "summary": "SoFi Technologies, Inc.(SOFI)는 주식 시장 이익을 능가합니다: 알아야 할 사항",
+   "title": "SoFi Technologies, Inc. (SOFI) Outpaces Stock Market Gains: What You Should Know",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDlvSm9IYkZZcmZkendwcmo0aDJYWXdLNlFGbEtrZ3h0OWVlckZ3a1dKcTBjdDFoN18yakpoRVd2MExVV1hMRE1vNDdXRUlJZ1dVNFVsYkc4bzlyeWx1TjdhM0Joc2t4MENTSF9RRTNLNG9MbVpaVXpBLXg3aFdGLWtqXzhid1IxZGVfZ2ZIbTRxbXhLRk8xbVQ1SzQtUFk?oc=5",
-   "published": "2026-12-09T06:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUJRU0ZfcFRGcE8tdUFIdHFxcVNXa3FQT3p2cldsS0JUelJISkExdlRVTUU4NzJ1czNqc3p5a3NiTGVMQk0ybnowUVU2Mk1ySWVKVkw3ZUtGUXk5eTFxWUhScGs1dkNNa3NBdktLTjFJOGltZk5zRHZxVHh4UkpNTkNuTklxdlhSa3pkN3VpeWJKbC1YeWFPcGw0NHZVbWwzWmc?oc=5",
+   "published": "2026-12-09T06:45+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -51,101 +99,57 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
-   "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
-   "published": "2026-12-09T06:03+09:00",
+   "summary": "이제 주식시장은 거의 24시간 내내 거래됩니다. 포트폴리오를 준비하는 3가지 방법.",
+   "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVEyelJMUkpQQXp0QWJMTXN1R3puUkVXa2U3VHJIVm5vUERlWVV1OTZoVWNZT05ncTlmc2lJWXh3dzRTNkVSYWp5NzA4a215TTR4Q25CcnU2Q2RDeHZpZk44d1ZQQVhNQUNKWFpleWE0TnRMdUExOFBkMTFrV25PM2RDcWx1RmR2N2lHNWdRcnc0cWdQVHNhQzlYdw?oc=5",
+   "published": "2026-12-09T05:05+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.84,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.48,
+     "asOf": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "밤새 INTC 주식 슬라이드: 인텔은 Nvidia가 AI 서버 CPU 점유율을 차지할 것으로 보고 있지만 AI 에이전트가 기회를 두 배로 늘릴 수 있다고 확신합니다.",
+   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5",
+   "published": "2026-12-09T13:21+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -0.77,
      "asOf": "2026-12-08"
     },
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
-   "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEVkYzdKdE5oVm8xTldsTG04aGFQUGJLY3ZNY2dfaGpsdTloQi1TUzFxeUM0V21WaVNlQ1NQX2RuaEVMZG1DVEh3RHR6V0dUaUtteFJSZ0dNUEpsdHBvd3l6N2h2eWJ4aldSRUFNUllvSG5MLWdMOXdLMFNVSlh4cDI1by1ReTVCVlk2aGpOa1dzZw?oc=5",
-   "published": "2026-12-09T06:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
-   "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMm9vNnRHQ1ZtV2tQbWVyRTVyN25FQzZNRkN1MHBxUU5aQjEweXpWYVRkSlZTTHdyLUNQdDdobXVGc2xoWklDU3UtNVdTZm9SLVdhOW5EUkdGWmlpZFJRVFhQZDM3eTBTX3ZSYlRsOXA0cmNmVFc1OXN6VHQ0YW96aTRMcEZoSU04RE1aZm5tOVNyVkloMHQ5SElBS19IY1NvQmIwVk12YlktT3pKcjNVeFRTQll1Zi13Q3JYeERMUGtWSWpOeFQ2THdmc0diZ1hoNk9nMQ?oc=5",
-   "published": "2026-12-09T03:26+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.48,
+     "symbol": "INTC",
+     "name": "인텔",
+     "chgPct": -0.52,
      "asOf": "2026-12-08"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
-   "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
-   "source": "Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3l3QUdNby1Icl9mNjE5ZElXUTVPN1pYcmFXZThsclZ2Y2lSbk5UNGg3ck9rUlZhclN2RkV3NzBjX3dQWDlWWVdKRUotVzE1MG1jSzRjZ2xWZ2p3SjZFRmRBTHVkZWp3X01QTmNiRkROaDI3cmY4bUFBQmdvRi1tRUt3UU1YZw?oc=5",
-   "published": "2026-12-09T06:45+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.91,
-     "asOf": "2026-12-08"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead",
-   "title": "Don't Know What To Do About Nvidia? Buy This High-Upside, Low-Risk AI Stock Instead",
+   "summary": "엔비디아와 연준의 불안감이 커지면서 아시아 주식은 기술 손실로 하락",
+   "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFlDWHZxWThxOGNmS2Jvak12M1M0eWg5dVpYd0lRU3lra2Q3T01rLURwYXVuN1lkemI5c3d1bzE4Y1kzOXVXb18ybEhGWUhLQ2RaVWpCZ0VlMkN6UjFHRm9rME5IS25FVE1TazJGQjVZR2ZLX0kwWTRoYlh3QjBjY1prdzFmVnY3b3IwNmxvUG9oT1JR?oc=5",
-   "published": "2026-12-09T05:03+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVmlUNkh2UVg0YmZtNENkNVYzVl9JU0M1cmdwRVFWY05SRmpHYkw3bHNDNmJfZ3RJcV9YcmJlVXV2eVVSdUtHQjRWOGJpR2VRZUpmVHpJekZJY3F1aU1OQTNXbmxTQkp0QmhVRzQ4MzJOSy1YcTFDZkpJaHpLYTFyYzJadWxYZVFGLXVmdmdkUzVRZlotdmFiV29QVmhxc3YzMkE?oc=5",
+   "published": "2026-12-09T11:29+09:00",
    "holdings": [
     "soxl"
    ],
@@ -160,11 +164,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says",
-   "title": "Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says",
+   "summary": "연준의 금리 인상으로 미국 주식 선물 하락, 엔비디아 서류 제출에 집중",
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ1piYXZzYWRyRFMwSkdUUlRtVDBKR0tXWTRpNmhndzUzc29Cek14OE93ZkNQdkcwblhZWmhCdTZDc1NuYV9ad2FsbERVdVBtS3BObjhkc3M4R0J2RG44eGFEX21uWmo0LVlpdzNvVEZjMDllWTlNVHVDNTlNMUloT0ZvOEo4aHhSczljSlpZU0tjS25VeHVfRDBFS2ZkejlpU29F?oc=5",
-   "published": "2026-12-09T04:58+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
+   "published": "2026-12-09T10:08+09:00",
    "holdings": [
     "soxl"
    ],
@@ -179,11 +183,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
-   "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+   "summary": "Jensen Huang Back으로 Nvidia를 130달러에 매수할 수 있나요? 여기 내 솔직한 의견이 있습니다",
+   "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
-   "published": "2026-12-09T04:45+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTVGb0ppeC00akJENExwWEVuT3ZESlZ1S19LX1FQYS05el9aaVVlbTJDelhaZzNmUC1FY2l1U3pqVDhUM01jX3E0SlEwazZGZ2JIbHJlTzFIX2tWMGFaWWtTVDY3bzU4RHZ2aS1hYkdaQkhXQTZtdjVhcEIzTExYTzRBZEEwMU1qcUFvVkNfTU9kamdfNTdr?oc=5",
+   "published": "2026-12-09T09:30+09:00",
    "holdings": [
     "soxl"
    ],
@@ -198,11 +202,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Move Over NVIDIA! This AI Stock Could Soar in 2027",
-   "title": "Move Over NVIDIA! This AI Stock Could Soar in 2027",
+   "summary": "Nvidia를 2027년에 엄청난 구매로 만드는 1가지 지표",
+   "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb3F3aWNsX05ZVW05UUpfOFlUQVJHWFdwdmhhaHZJYlY2V1RiSkJ3bExRUGJHSGliUTlCYVl3S2ozcXU1N01UZGdLdGxUQXU3eFJxc1NaZEk5LTlsclU4aXJYWi01ckZNOXJ2THY4NGR5T1lmV1ZBSG1OWVk0cVRubkNKT3ZRNG5GNDYyUjBuUVVMay1j?oc=5",
-   "published": "2026-12-09T04:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzhBMWc4VXMtU0hGU1ljRjhzZlJoRWUwRU9wSU5uaENlYzJQcEtVcXhhY1M3LXJYdk0ycGxQUnJYeThEMzZDZ1ZkZVF1YS05QUlrNVFuWHQxb0tsYjhVWExOY1MxUjFvRk5ocGVQWHlrNFZ3S2xkUE15b3RybHFUdkQ2UWVIekduNmw2WDZ5bUtnN2ZXalg1eHgtcmg?oc=5",
+   "published": "2026-12-09T08:20+09:00",
    "holdings": [
     "soxl"
    ],
