@@ -1,13 +1,34 @@
 {
- "updatedAt": "2026-12-10T09:31:45+09:00",
+ "updatedAt": "2026-12-10T18:45:07+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX09WWkdhakVZYkJsdFl0b29kNEdyM0ZheGhmNVJVNkNXam80X1BoSG5YWlI2bU45RERFU2MyRzA4dmluMDFJQWg2ZEplSHVSZ1lSUF9oX1B4UlAzcjc1QWN6ZXRFb2Vxa3V1UFptS1VFVEhoSHY4OXVibDIzTkdlNmNmNkRCR2Q5NHJjaXFINnUxSW5Uc2FES2M0WklIMG4tWlpnaFVwVDFGUEx5T0HSAbMBQVVfeXFMTl9NTnhZVTY4N3ExQkhMVWxkdTk0UzFzb0lPbnRZMVprRGZkdFBNc1lRMDI3cEVqeWFLZkZRWjE2WlZkcWoweEZ1YzBmNGxDcjhSNHZYejQwd3JqRjhkTXc4dWFac3JkY3Q5ZXVKZWwyNl90MDFIVWVGeV9PNzdRa1NCM3hoeUVxcFVXZ2hmQ2tKRlFNZ0pYdGxnZUJpa203OWp2TUljZ002RndJenVSYktDcFE?oc=5",
-   "published": "2026-12-10T07:56+09:00",
+   "summary": "Nasdaq (NDAQ) Stock Fair Value Edges Higher After Analyst Target Increases",
+   "title": "Nasdaq (NDAQ) Stock Fair Value Edges Higher After Analyst Target Increases",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZEpMaFVIOW1VTk5xNUdYdUpKblU1SEt2d1Vjb1lnY2JHNlZ6elJvVVVjdXJ5ZDQ0ZGtCNlo5UFhPZ0VaQ2RQdFZURkdBOG1uNm90WXlzLTBaMS1CcWFkY0VIVTF3aGo2M25WcHNHaTlValVDWTlud2wyWWlMQTR4ZFY4c05mOFNFd2VaNVYzblI3RDgwVUs3ag?oc=5",
+   "published": "2026-12-10T17:11+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
+   "title": "The S&P 500 Has Fallen 2 Decembers in a Row. A Third Would Be a First.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNHdPa3NjSW9obGs3enVfN1d2dEhpNlhKTlgtUlZSRHAyMXFoSkpRaHR2N1BmQzl1U3d5eXJ0cFFmZkRsc2VsNzF1eDJpbC1YTXo5Vi1UMlZ4akd2QjJvTW45cmNmQktTbjA2dVFOR1VmbGZzekF5VmRFVjVMTkdWV3VyOExrUjhHdHY2cEZzb3BNRFk?oc=5",
+   "published": "2026-12-10T11:41+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving",
-   "title": "Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkZOU3M0eHZKVGVIY0txUXpwV2U2NHJFcjlIQlpHTGFUWVNhSXFWLU5Kc01LcWhnX1hNcDR1cjhBS1dVeVhJVHpLUVFSSzM3WTA2M3kxSDJsTVdmWHk1NmduUGJCS1lTT09uTE1QbE4wdFlsUk5Ra09jRFpfc2xRbDl6Sm9reWFqSXNPN3ltYUllems?oc=5",
-   "published": "2026-12-10T07:23+09:00",
+   "summary": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX09WWkdhakVZYkJsdFl0b29kNEdyM0ZheGhmNVJVNkNXam80X1BoSG5YWlI2bU45RERFU2MyRzA4dmluMDFJQWg2ZEplSHVSZ1lSUF9oX1B4UlAzcjc1QWN6ZXRFb2Vxa3V1UFptS1VFVEhoSHY4OXVibDIzTkdlNmNmNkRCR2Q5NHJjaXFINnUxSW5Uc2FES2M0WklIMG4tWlpnaFVwVDFGUEx5T0HSAbMBQVVfeXFMTl9NTnhZVTY4N3ExQkhMVWxkdTk0UzFzb0lPbnRZMVprRGZkdFBNc1lRMDI3cEVqeWFLZkZRWjE2WlZkcWoweEZ1YzBmNGxDcjhSNHZYejQwd3JqRjhkTXc4dWFac3JkY3Q5ZXVKZWwyNl90MDFIVWVGeV9PNzdRa1NCM3hoeUVxcFVXZ2hmQ2tKRlFNZ0pYdGxnZUJpa203OWp2TUljZ002RndJenVSYktDcFE?oc=5",
+   "published": "2026-12-10T07:56+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,32 +87,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Cypherpunk Moves to Strengthen Nasdaq Listing With Reverse Stock Split",
-   "title": "Cypherpunk Moves to Strengthen Nasdaq Listing With Reverse Stock Split",
+   "summary": "Carnival (CCL) Outpaces Stock Market Gains: What You Should Know",
+   "title": "Carnival (CCL) Outpaces Stock Market Gains: What You Should Know",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObEd2ZWU0SUlsVkRCRnBnRWNIUVVxc3U3NXItVU9YRzFlTG9OSGNEbmpsWm9BMjJoWW5LWmdGc1F5NGo1MFV2ZnBmY2taMThSQlRVejZ0bFZmcy1TMDVibFNsLUV1Y2ZWeWZjd1dqVl9yREZZQkhTellXMWhLMGdYekE0NDl4akNNRTlGbHNmeWdGOHJVRnJHVWJCWjJ2RTVRZC1nUF9xeTBjTUU?oc=5",
-   "published": "2026-12-10T07:05+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.16,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Why Interactive Brokers Group, Inc. (IBKR) Outpaced the Stock Market Today",
-   "title": "Why Interactive Brokers Group, Inc. (IBKR) Outpaced the Stock Market Today",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDVBUktVVm1sNkhoSE5zVlBhZGhkN3NPeTNpWG1LbHN0ZHpIVjlmZVFVNDRkN00wVWJhZk9HYW9XZXBOelkxTzBjcW10UUc4N19XOGpNZUt5OS1Jc05qR2VzVkhsd1VERmJydEZOWW1Ec1FPSkhkSjFiUXlHbF9MeVYwRDZ2NjFxVVUwd2FCMF95dWdUOGJfWkY4OFBrVnc?oc=5",
-   "published": "2026-12-10T06:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzZxeV9kZ3ZzX0RLczVXc0ZsOUY5Y0txZFZWS09uSUpJVENHcE5RQ05IYV9PR2w0ZjNmQXYxTGpOdUhyQ29IZGdtUF9TbzhqYVdrUkZPQkc4WkFsV0dNak85U0x5WG55VHE1NkQ1NlhzUjVHeVE0ZWxSdVk4d0c4Z29HU3pfU0VSRXlVNmFoN1RGaDZ6OXlkOWZUS2FOclE1?oc=5",
+   "published": "2026-12-10T06:45+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,30 +108,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-   "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3ZhckxLSjRJQ0pfYXVyMXNSX2VWNUY2ZGxyd0QydlRzR3RkS203S2NlVTZmQ3ZRaVhOMEx6ZVQydzlSYlNwekV3Z1M2RlJiUlFkNHZxN1BkXzVTQ0ItQ3pCOWFpRUtFQmQwanBpclR0NHcwQmliOTdHUDNwa2xGbU91N0dKeG8?oc=5",
-   "published": "2026-12-10T09:14+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia cuts Jensen Huang’s salary to $1 while acknowledging more probes and fines possible",
-   "title": "Nvidia cuts Jensen Huang’s salary to $1 while acknowledging more probes and fines possible",
+   "summary": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmtlTTdwVEFTTFNGbFlsWU8zLWd2N0FOZnhpaFQzVnExdWJWS0ZUZ0dvR01iSFJ0dkNNcVctdEk0U0NBdGhzWllRUXFJMDBNMmFWRjVVbXJ6eUVUNVk0NXVzZ2hhN2FLdnpsVkpjUmtOQnNtTV9XYnBwQU16WXY3VEU4NjhxX1BIMGMzTVI0YTNDMjdYRTBV?oc=5",
-   "published": "2026-12-10T08:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
+   "published": "2026-12-10T18:28+09:00",
    "holdings": [
     "soxl"
    ],
@@ -146,30 +127,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
-   "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5",
-   "published": "2026-12-10T08:34+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Why Micron Stock Just Jumped",
-   "title": "Why Micron Stock Just Jumped",
+   "summary": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+   "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTVJiOFBUUGRDQTJvQlpBS0NtazNLczlQYlRGLXYwVFpzQWswbWUtVlJ0TnJsYzJsX2ptOXVyRkpXQWlCOTBkN2dybU1sSEhGcmtya1YzWDV1YkJiOWM1WHYtSC1fbW85ZGZFV1BJWmpSRDdabEVwbE0yb3FLZEl0cDZybkNqOFk2WERzZXRIc19ZcVVWRC1LTQ?oc=5",
-   "published": "2026-12-10T08:28+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0VhYU5teFdkcDROZm5vSGp4VFBFN3VxN0ZqMWp6U2lYa3lQMmZhV2V1MzRqZjR2VVl2ZDVweFgtTExlcDRjSkFSdUNfWkp4RnlEekktR3ZfWkZPRUFOVmlldEhLbFNMenIxT3EtRzFNRnZUZEVSTlA4YWJWS1VnRHRPVXQycUZrMEhTcVdhZXFfbEd0cVZYSw?oc=5",
+   "published": "2026-12-10T14:05+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -181,16 +143,60 @@
      "name": "마이크론",
      "chgPct": 11.11,
      "asOf": "2026-12-09"
+    },
+    {
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": 1.39,
+     "asOf": "2026-12-09"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
-   "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+   "summary": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzTjR6THFhMHlqM0NSSC1mWjZBTnU1Z3FUazNPLWZiV01UcTRCdGpwTWlnMW16MERHRkF3aUF1dGc2SEtfTE9zR0U1NERyZUlzN1lTNG9TaXIySXBVa2p3WUdTTXVyeFA00gFuQVVfeXFMT2Jla0RHODFsdURna2tpWF9ZMmJUVXRGNGZtQ2c1dEUtZVo1aXg2Ui03LU5OTWRIV3BJZjZXWW9RMzNySmQ3Y2oyQ3ZJU2RRQ2Y0ODZiZzV3UGF4emxlZDlLaVBkMU9tUk9pTmxtUFE?oc=5",
+   "published": "2026-12-10T12:04+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia stock jumps after Jensen Huang's pay slashed to $1",
+   "title": "Nvidia stock jumps after Jensen Huang's pay slashed to $1",
+   "source": "USA Today",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQXNKTTBWX2UyNWJaREdscEZHRFpRczdlcU1qSWdXdUNQUUE0VUFreEluamlHYnhlUFBXZ3ZndVB6ajhKeDJnT3ozV0ItU1VwVHZPV3dkN1JWOVJnZjI4MjQzN09kZDk1WVdUeVo3NkF6OGVQX2Jfb296Q1pFUW5GemJnWVFNak9zcGx4a3lxQllTTWIzanlKNA?oc=5",
+   "published": "2026-12-10T10:03+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
+   "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSndJWW9ESGJmWjJCMzlBejlQWHVPbU15MkVaM2FrVTc1VmNOOFNVM0lvRktpWDV0ZUtJNi1mZHJuN1hUVklFNWdCVl8wbHdqU0s0WUVQRThpSVJ2M3JtQm5xZjNRMTN2OVpDTTFHTTg3enNRNHBPMVVQZ3plMXZrbU8zcF9JOFNOU0Fwc3FYQUJnSFhNdVJBUWRZaXNWZnFEUkwxanZGUWxRcy12NzFrdjhoWFpUZ0ZZcXMzWjBtb2pHelVkQXRrTEpwcWFsQ0o0T3VnVUJSemlINEF0SU0xV1VLZEo?oc=5",
-   "published": "2026-12-10T07:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5",
+   "published": "2026-12-10T09:40+09:00",
    "holdings": [
     "soxl"
    ],
