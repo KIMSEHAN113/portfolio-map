@@ -1,72 +1,13 @@
 {
- "updatedAt": "2026-12-11T06:31:16+09:00",
+ "updatedAt": "2026-12-11T07:42:15+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Stocks tank after Fed hikes rates and signals more are on the way",
-   "title": "Stocks tank after Fed hikes rates and signals more are on the way",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
-   "published": "2026-12-11T06:14+09:00",
-   "holdings": [],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -2.91,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "How the Fed just crushed the stock market",
-   "title": "How the Fed just crushed the stock market",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
-   "published": "2026-12-11T05:29+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -2.91,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NRml5RlN5eVpwT1VEVUFKRnVtQW85UkM4R1JnNFpuVW1IUGMtX0tKRzIxT3NtM1lXWFF1V3gzODZZYkJFanRmYU9tVGV3ZjloOEF6NXlsQURjWWliLXVpTGx5Z1lWRnBwUzFGSEJaeHM5NVRsV3hvRNIBfkFVX3lxTE1kV1pFcFBBWGg1b3loZTJnT2s3dzlWdUxBeE5sR3o3bklRSURlWXpiYWsybFM0QjZpMVd2Y29oMm0zRlQzMW95MmFGbEdodk80WmYxSGZwSnc4WWRLQk5xMHpYallWX0RXcnhTeFhFa3M0TVN2WFltaWczZUdydw?oc=5",
-   "published": "2026-12-11T04:09+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -3.03,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "The S&P 500 tumbles 2%, and the Dow drops 1,300 points in a near wipeout on Wall Street",
-   "title": "The S&P 500 tumbles 2%, and the Dow drops 1,300 points in a near wipeout on Wall Street",
+   "summary": "높은 인플레이션이 지속되면서 S&P 500은 2.9% 하락했고, 다우지수는 월스트리트에서 1,500포인트 하락했습니다.",
+   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
    "source": "AP News",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
-   "published": "2026-12-11T04:04+09:00",
+   "published": "2026-12-11T06:25+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -89,15 +30,93 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
-   "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+   "summary": "연준이 금리를 인상한 후 주식이 급락하고 더 많은 신호가 다가오고 있습니다.",
+   "title": "Stocks tank after Fed hikes rates and signals more are on the way",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+   "published": "2026-12-11T06:14+09:00",
+   "holdings": [],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -2.91,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "연준이 어떻게 주식시장을 무너뜨렸는가",
+   "title": "How the Fed just crushed the stock market",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-   "published": "2026-12-11T03:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+   "published": "2026-12-11T05:29+09:00",
    "holdings": [
-    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500"
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -2.91,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "로켓 연구소는 S&P 500을 수용할 만큼 충분히 큽니다. 여기에 재고를 유지하는 1가지 규칙이 있습니다.",
+   "title": "Rocket Lab Is Big Enough for the S&P 500. Here's the 1 Rule Keeping Its Stock Out.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRG11SE44VVFiWGF1U1dXUzhuSGE4c1RxTVRpY2ZrMWxuaHhvc2hqRjM4eGZWUDJuUXp1UEpyOE5kcXBDOUFRYW1CTUJMNndyZGhKVXZDSTAtQzZUQUdKOGNyODdWWXE3WkZET2tfVWpuSjFib3ljcTFBOUd3djB0UDBEVVJfOTFqUW0zRmhWQzYxZw?oc=5",
+   "published": "2026-12-11T04:22+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -2.91,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq, Cboe, 월스트리트의 토큰화 증권 추진 가속화",
+   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NRml5RlN5eVpwT1VEVUFKRnVtQW85UkM4R1JnNFpuVW1IUGMtX0tKRzIxT3NtM1lXWFF1V3gzODZZYkJFanRmYU9tVGV3ZjloOEF6NXlsQURjWWliLXVpTGx5Z1lWRnBwUzFGSEJaeHM5NVRsV3hvRNIBfkFVX3lxTE1kV1pFcFBBWGg1b3loZTJnT2s3dzlWdUxBeE5sR3o3bklRSURlWXpiYWsybFM0QjZpMVd2Y29oMm0zRlQzMW95MmFGbEdodk80WmYxSGZwSnc4WWRLQk5xMHpYallWX0RXcnhTeFhFa3M0TVN2WFltaWczZUdydw?oc=5",
+   "published": "2026-12-11T04:09+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -3.03,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아, 젠슨 황 연봉 1달러로 동결",
+   "title": "Nvidia docks Jensen Huang's pay to $1 a year",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMnJqNzFTckd5dS1SUklvYTNVbUZocFprc2h0U1IwR1dIZWtzSTlaUUZaX0J0M05pTnVpakVlU0dzS0tlZjlCdWhvNmc3ZzU3a3hDMUZjaUdudElldHhJRUJpSXZOWG43ck5yTFFoSDk0MzBMTzY0eHVfSzJoVjJ6SG9yRWw5VGdVOGQyNGhsUnJkSkIwc2c?oc=5",
+   "published": "2026-12-11T06:48+09:00",
+   "holdings": [
+    "soxl"
    ],
    "moves": [
     {
@@ -110,7 +129,51 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+   "summary": "엔비디아 주가는 계속 하락해 황의 복귀로 얻은 이익이 사라졌다.",
+   "title": "Nvidia stock price continues to drop, wiping out gains from Huang's return",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVdxak4wVUNYZ1lJbjYxWmdpRzlOcUtlTU1QZGEteGtzOFdHRTlsUjdGbl9NcXFkUklBd2JMaE5XcWhqVFZFT0VxTjhkd0hLeDFpbWVtZkJnbDJoQ2xQbzgyRlZ1MkZkVGtyQ090NWx5NkZacVJJbW9KcnRrTzdNcmZCQ3N3eE9WbVk1TEYyRy1MT1RPR2RpVkpTTQ?oc=5",
+   "published": "2026-12-11T06:40+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -5.46,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Marvell은 Nvidia의 Neocloud 경고로 6% 하락했습니다. CEO는 수요가 둔화되지 않는다고 말합니다",
+   "title": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHB2WUV5WC16Y2lKSTFJTmdJOFVCMGlxVU95R2F5YldpNDJtamt2QzhfaUtSanhBdzBtTVlJd3JkZmc4MERqNGllSDJId0xkSTFXMWxoYjFVMWlDWmRwekttX3FvZWt5T3F1enppZV9LZW9XQWttMXJjZ05xZmJSc1ZJRXJ5cVp5VWtHU3NBOHZRdTFaRXdxa015YXk?oc=5",
+   "published": "2026-12-11T06:21+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -5.46,
+     "asOf": "2026-12-10"
+    },
+    {
+     "symbol": "MRVL",
+     "name": "마벨",
+     "chgPct": -5.66,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아 황 CEO, 하원 정보위원회에 보낸 성명서에서 전면적인 수출 통제 계획 발표",
    "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEJoS0hrODZ3WVg2YW15bVBJZmpCTmEyeUdLMFJFdDBXQTc3RUtqcExHQTRSb2lyNkZJajZwdmROdnUxYVNwSmpOazE0QU8zenVXMDV1dGJjNmo0X0lrOU1MX3lpWFU3TXlsaDNXR193RHNuTGVCZEFJZS1PdVE0OF9WRHNYOFJJYkVTOFRUazVsNloxdk1pTGJnNVc4LVFIMGVocnB1RmZDUF9lQzlzUWxtM1hudXdYM2F2QUJOTG41WWp2ZklTTWh0VmJnRUdQcDFIRFo0dERuU3R1Q21uXzNyVU8ycU5qbVE4?oc=5",
@@ -129,70 +192,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+   "summary": "Nvidia 주식은 칩, 네오클라우드가 매파적인 Fed, 자금 조달 문제로 인해 타격을 입으면서 5% 하락했습니다.",
    "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
    "published": "2026-12-11T06:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia is a critical stock in our growth portfolio, says Strategy Asset's Tom Hulick",
-   "title": "Nvidia is a critical stock in our growth portfolio, says Strategy Asset's Tom Hulick",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTNyWU0xYWVtZ3JyYXBQWjQ3N1NucmFxR3ltRVZ1Ylc4UTNtd3ZrUVN4SDRIdVBwNTZCLW9SZm9jTDd1bE5UaWkyMGRTa01OSlBLNFhlc3NhTmhZTjd3Q1dWdzJMdWlBZW84Wk9ieC0zRnlpU01HWDZoQkZrbk1LN0REZ3V3TWd0UFktcFpOZTMybHgtTVphVFl4bDVmUFlaQ3cwNFBtckNDNnBPS2JQUUdhcXJiR2hrLUh2TGdScjF3OG8?oc=5",
-   "published": "2026-12-11T05:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron’s CEO Sees the Memory Supply Shortage Lasting Through 2028. Here’s What That Means for the Stock.",
-   "title": "Micron’s CEO Sees the Memory Supply Shortage Lasting Through 2028. Here’s What That Means for the Stock.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONVl4TE1ORzJUTXVpZ296VmRZQzRsOHNob2hoMmhfX2pwb1dZVDB1cVRTWWM0Ym8tNUVOenJYQjFhR3kycGVHOFpTOTlGelZiODFwb1dVZDNNVXo2Vkg3LVFBbXZPdFRkaFBza2Z4OXI0WWVrdlJUeGllWnNHcVhhdEtSRm1YbDdyNDc4Z3p3UUdNbUlreXgyUHRR?oc=5",
-   "published": "2026-12-11T03:52+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -3.97,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
-   "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3NvSnJMeUpEZFpESG1xUHdjd2ZCQ3JMUUZHQi1XUk11Uk5PbVcwcGF2ZWFUZGR3dnhNekdjNmYwZkJjSXpMM1BsZ1U0WTdBekQ2bGM1NEhYbmJUZWhCcnNpRWR0eDV2R0tGX00yRnFGMUl0MFI0UTU3TFV6VVluS1VZbjI4Qk5ZNV9POFdRak10YWh1T0VrdUZDWW9yRGx6ZFQzTVBXdmFwOU50?oc=5",
-   "published": "2026-12-11T03:45+09:00",
    "holdings": [
     "soxl"
    ],
