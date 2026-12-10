@@ -1,9 +1,51 @@
 {
- "updatedAt": "2026-12-11T01:01:58+09:00",
+ "updatedAt": "2026-12-11T02:02:04+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Nasdaq(NDAQ)의 소프트웨어 푸시는 충분히 가치 있는 것으로 보입니다.",
+   "summary": "Nasdaq to launch tokenized stock trading in 2027",
+   "title": "Nasdaq to launch tokenized stock trading in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnNLNmJzQUs3ZXc2cTVBbDFGcGhndVZZOEN3UU96RHJSRVNtNmhvUGNrcnJGT29LOVI1ZTR6VkduU2RMYnY3eHNXTXpGM3FDOHhpVEl0b0ZFSC1VaWFUWFpwWmVnSm9tTmVjcXRFZnY3S2dXZ0ZUWXh1RVQtazdmWUl5TmNLTHExWjkzM2dFbzY0eVgtemNJblJZcw?oc=5",
+   "published": "2026-12-11T01:32+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq Plans Tokenized Stock Trading Platform for 2027 Launch",
+   "title": "Nasdaq Plans Tokenized Stock Trading Platform for 2027 Launch",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU1ScGg4MjdsdjVHRHlESzRrQkhNdTJEa1VNQ3VPb1QtTS1XcnRSR2JHdW1TU2gyUWdOenNwQ3ZBbWNCYlg1QXdFYjNmcVFXM2N5bXNPYng4ZVRFYTIyMHl5aG9KV0VtOGg0U3hoOE9NN2UtazB0YjR2WjlIRVZibTdtNEFqYTFMNUw0c2pLLW5kempieG1TcnpHQ2VVY3lFZVl3?oc=5",
+   "published": "2026-12-11T00:41+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq (NDAQ) On Its Software Push Looks Fully Valued",
    "title": "Nasdaq (NDAQ) On Its Software Push Looks Fully Valued",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjlkVXExUjlxUWZmMDZGSEF1cGcxamkyc0syRHNuMTRncTdhZUFVdVZZQzJQdERZMmhXajdXM1owa2RGTW9nam9lZXZxb3hyWlVPeU4zNUhXZ1pyRDVDRUY2eFNocVlRWFJTRlAwSnlZT1MwaTFTNzNFTDByWDhqdnZHY0IzTllzUzJpbHJRWlBOMWRCa0JvaVE0TEQ?oc=5",
@@ -24,7 +66,28 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Jim Cramer가 목요일 주식 시장에서 주목해야 할 10가지 항목",
+   "summary": "Wall Street Slides Despite Cooling Inflation Data",
+   "title": "Wall Street Slides Despite Cooling Inflation Data",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF82U1R4bDBtR2dvMjdNVWpycmZVeDNELWNReVNQY01hclRiQWJBbEJhR2ZYREVqNktUVnl2REFPNzBnZkFjSnRqNnRGRXNvS2JaeHhrRjM0SV9PZmp4OUItRXZ6VU5YSDhITVhtNnJhQ3Z4MUh5QktSMlhXZ1VIVV9oWVl4Z1ZJN3lNcGU2VnBVb3h1aUJN?oc=5",
+   "published": "2026-12-10T23:56+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.01,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Jim Cramer's top 10 things to watch in the stock market Thursday",
    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnV0OHhfQTVlY3lHR29Zb2c2a095WEJFNE9SeXRTTzl5TkpBZ2sya1NGZkE4bG82VkpDbEk5RnZyNmwtUDJFX1A5Q0d6UW5OSGtqLWV0NWxuZGVjM1luZ2lhSENPcktqTWRiSUh2M2xPR2VmMjhwYldDMFFwZXJtVUlOWjRVOVprSHJ3RkMwUU9HZmtxY01oVnNZYXN5bXQxNWFnUWlLX1FSalJDaWFLUVo1aWs?oc=5",
@@ -44,71 +107,67 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 KE Hodlings(BEKE)가 26.92% 상승할 수 있다고 믿습니다: 거래 방법은 다음과 같습니다.",
-   "title": "Wall Street Analysts Believe KE Hodlings (BEKE) Could Rally 26.92%: Here's is How to Trade",
+   "category": "반도체 · 메모리",
+   "summary": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying",
+   "title": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzZlZEY3YzFJUVJWeWxMNkF4TVVTLTN2Sm95ME9sS3oyYVhVM3NfdWxKMXFrYzFFeEtJZEVPVmVQemtRYkttRWNFcTloVjdJOE9jb3VmN3ptOGVxMkdHRjZEdmFzclJnSF9PZ2VBdDM5d1ZVaVFudTc0b3Z2Y3lBakkxZXNmZjJkQ3ZvUmNPRDZCdGF6b0JaUk1UazQ?oc=5",
-   "published": "2026-12-10T22:55+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHhMVnVVektwTFF6c1ZOM01ldVhsRTdBMnJfRndlVGlfSDk0Q3RNdDhOZ0EzMmhzajd0T3Q1eVI3RDN1QVV0bU1GU1E1Nm1IZGNQdWdHREpsOEpQZHFVdXBDLUtCeTZGZnBZUXBDVGd5OTJXbUFTUTQteHc3cV9BbEthYXdEN3NvS1NRdW9Pei1NRExkZDFidkVSRy00THc?oc=5",
+   "published": "2026-12-11T00:45+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.01,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 Cava(CAVA)가 좋은 투자라고 생각합니다. 그렇습니까?",
-   "title": "Wall Street Analysts Think Cava (CAVA) Is a Good Investment: Is It?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc3ZZWGxBcTJkMWRrbktLXzBXVGVaYUdnY3k3NVZiT3gtelRqczNGLUltYkdYUzAzM2tGbWlDMmxqMXJuQ2hNLWY5UUNlUFFnWEF3TlowWUhhZEZUcUx6MjMyU1FmQk41SjNtcmY0OUo4di1HTTA5SlpQVThOakJxdHhqa0FzUGVsSGhGYUxrZUx5WHZaZU9nSktta0E?oc=5",
-   "published": "2026-12-10T22:30+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.01,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 Honeywell International(HON)이 좋은 투자라고 생각합니다: 그렇습니까?",
-   "title": "Wall Street Analysts Think Honeywell International (HON) Is a Good Investment: Is It?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTFjQmE1SXlvdXpaYjBobnR2alctUjF0SWotRFEyeExONHVkSHlEN2NZQWFVc2JCRjBCSFFFdEhiLV9vZFN6WWJPVUd5eXdXZmFGTXh0ZnNFTGpMVFBTbTBjWG81d2tzeVhqRFh1eWlHdFNVMVRQaFJHUDRGQW8xbTJZZE9pSi1DZTRST3hXbktsSnpKQVFHdWJnUlAxQ0J6LXRn?oc=5",
-   "published": "2026-12-10T22:30+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.01,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 11.11,
      "asOf": "2026-12-09"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "시장이 AI 자금조달 우려와 매파적인 연준 신호를 소화함에 따라 칩 주식이 혼조세를 보이고 있습니다.",
+   "summary": "Nvidia Acknowledges Errors in SEC Filings Covering Jensen Huang’s $26 Billion Tax Strategy",
+   "title": "Nvidia Acknowledges Errors in SEC Filings Covering Jensen Huang’s $26 Billion Tax Strategy",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGNaUWtlQzBjYllQQXhuenFJVlY0QkNJOFlabDVCUUMybUhUSDNqMTFZdjVzd19zSzc0YU5yWWhHTjJMSWE2TXhaa3VWTzd5UjBSUzFCMkthNU40MElZOW9vVDRBZ3RpbDRZQTZ3Y1hXaW9waHVjTUZrLXc5Q3ZyQkhvNmphcXRYQnJmcV9wc0NIZ2RhZlE4cFk4V3JVSXA1UVBMRFd3?oc=5",
+   "published": "2026-12-11T00:34+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
+   "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcld6SEVxN1FBd0F4NjItOTQtcTQ4TXRHTTlnMTYycGN2R2RrT05sSnpkUHd1YUtDbXJCOUo2MjFGRktXYVk4d0FFcV80Nkttek5wZFRMSHVLSTZ4WmlMRDAyMERfVlhtTjVDVGhOTUtjMldlNm5fZU1ueV9ZbWtzR0ZXR3NpMzJvQUhyaTNIaWRQMTQ?oc=5",
+   "published": "2026-12-11T00:21+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
    "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkozOURUVEpfMkRoMEVkYzgtVmlqZGFTYWphVmVrcXdXMXhaUkNHLURqZDhWNzdXWXZlQWVMeUxNR3FxR3pNSGh6SXF3WV8xSnNMWE1oQTB5NG16RzlQRDBROGlZQjJNbVZtNlJCTTRBX3ZHN2k4eTA1RXBwMXVKVlBDQWFQbkdrMkMxTnVxYjNVUFpraXplYWpBMjc0TFVMbTRKOW11dzZEZw?oc=5",
@@ -127,68 +186,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "타임라인: 트럼프의 투자 계정이 Nvidia 주식 수백만 달러를 거래한 방법과 시기",
+   "summary": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
    "title": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
    "source": "NBC News",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs?oc=5",
    "published": "2026-12-10T22:31+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "옵션 시장은 ON Semiconductor 주식의 급등을 예측하고 있습니까?",
-   "title": "Is the Options Market Predicting a Spike in ON Semiconductor Stock?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU1McFBudFF3TWJ2OUZpajBCZ1d6M21idC1vVURpSG1DQWZueDVIMS1NenJ0SVRhR1MzSjd3VGRndl8tT2t3UmNHQzZ0WGRQckNpWWxyelZnRGlCeXhhdWJyX1NtVFF1TmM0Tl83Vi1xU21VNWVtWV8zNEdsU0xJcFE1QjktbGs5NkgyeXZVVkpONXBCOUlGeFpLcVFlT1JLZWp5c2xSV0ZUaks1a1loNQ?oc=5",
-   "published": "2026-12-10T21:50+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 3.51,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia CEO Jensen Huang의 급여는 이제 연간 1달러이고 임시 CEO는 11일 동안 2천만 달러를 받습니다.",
-   "title": "Nvidia CEO Jensen Huang’s Salary Is Now $1 a Year While Interim CEO Got $20M for 11 Days",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUNsLTBwOFJHdEVYMGtudlpVWmJXSzd5MHVVTklVRUVZTnNKQjQzRk14VjhBbG9xazd1eHdGZXVaaWZJQUNEZWt2ZDU3NmlNQnNCOEZTVGV1V01MdF8wcFZzbnhGbHBlUTk2VFZpT3N4UFNDQ2tlWFQ4VjdURXcwUktjT3ZQX0hTTE1OQndiSzhZR0hpemNtQ1Z1WQ?oc=5",
-   "published": "2026-12-10T21:28+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.28,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "미국 수출 억제로 중국 암시장에서 엔비디아 칩 가격 급등 - Bloomberg",
-   "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDFtNGhiWnZ1TUtJU2FBS3NmbkJjVmNkaVNyMXYtV3h1M3QtaEtqM252d0ZuYUhueXNWWFFNVXBrM2p4eXNyTTJ4c1k1ZjlXSnRoblcxSUE4LWdHMVdwX0UyQzNUSGFQb1dhTzd6cmozVncySWdiSHdOckxKd1UwR215UVpJMEJ1dHJEempEeXpkMXNxQ1BxN2RB?oc=5",
-   "published": "2026-12-10T20:13+09:00",
    "holdings": [
     "soxl"
    ],
