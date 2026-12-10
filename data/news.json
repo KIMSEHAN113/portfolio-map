@@ -1,34 +1,13 @@
 {
- "updatedAt": "2026-12-11T02:31:52+09:00",
+ "updatedAt": "2026-12-11T03:32:00+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Nasdaq to launch tokenized stock trading in 2027",
-   "title": "Nasdaq to launch tokenized stock trading in 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnNLNmJzQUs3ZXc2cTVBbDFGcGhndVZZOEN3UU96RHJSRVNtNmhvUGNrcnJGT29LOVI1ZTR6VkduU2RMYnY3eHNXTXpGM3FDOHhpVEl0b0ZFSC1VaWFUWFpwWmVnSm9tTmVjcXRFZnY3S2dXZ0ZUWXh1RVQtazdmWUl5TmNLTHExWjkzM2dFbzY0eVgtemNJblJZcw?oc=5",
-   "published": "2026-12-11T01:32+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.16,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Dividend Giants You Never Sell",
-   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Dividend Giants You Never Sell",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUp5b1JzbGFkazV3Y0t0aU12cTJ6bmRaYVNPcnZCQ0czeGctcHlzYTRrOHdOcUxIYnJVTVhWVjlPNm15alRfSHNyVXRSZjdzY1g5ZHdoWXhOalZoUTlVWVFkdVhrZ3FuR2JNOHBiYkNqekw0S2tKRW9rc0VGVmJxUDh1bTh3R2FtWktpMllqQnoxWm1MOU9F?oc=5",
-   "published": "2026-12-11T01:23+09:00",
+   "summary": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ1FjM0RNUHI3ZS1MbDRVWWp2T2RIZ2x0anY2cFY1bjd6Rkk4VlluZkltdUE1cko0RDlhRDVZUWNhTFF1SXE5WVplT1hMNU1VOEc1M2Q1d3Q0aXRYV0VaN0Z0eTUwSGNKWW1KREExQTM1M25HOVN2Sm9wRkdDSjFoVXdzZFFRb1I2QzJaMjMtak91QkZxem5URXdLWGNkU2FrbTgzVG1WWVNQU25Ob2JuOdIBtgFBVV95cUxOSUtHNTQ1Z3ZqMjdRaE9OQmZ2UFVNdnNEMnZ4SmxtWGtlT1ZjcjlfU0lSY1U4R1pKU1laVXpaSjZrSGs4QnVnMnN2UFdXa2hyU3Z4WlpPWDlaNTVPcmNva0U4eThIVDVSQnJrRGhqQXRmUWNEX0JITE02eDBoWGlCRHk1U0gwZERkY1BoZkNYZzcxcnVDcHI2SzhnLV9pNi1VN2pHRFpCZW1SRXdYcko3Mk5xckt4dw?oc=5",
+   "published": "2026-12-11T03:07+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,53 +24,59 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Nasdaq Plans Tokenized Stock Trading Platform for 2027 Launch",
-   "title": "Nasdaq Plans Tokenized Stock Trading Platform for 2027 Launch",
+   "summary": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
+   "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU1ScGg4MjdsdjVHRHlESzRrQkhNdTJEa1VNQ3VPb1QtTS1XcnRSR2JHdW1TU2gyUWdOenNwQ3ZBbWNCYlg1QXdFYjNmcVFXM2N5bXNPYng4ZVRFYTIyMHl5aG9KV0VtOGg0U3hoOE9NN2UtazB0YjR2WjlIRVZibTdtNEFqYTFMNUw0c2pLLW5kempieG1TcnpHQ2VVY3lFZVl3?oc=5",
-   "published": "2026-12-11T00:41+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2ZLd1NqSUhBY3E1Z2duWU5aMGY5Q0Z0X3hPaldnLUV5TlFuUEg0VFFXTHZ6T1lKa2VmN1h5Wng2ek5lVzdxZnBCMnA1dlZkWkVpMXVuTDFXZEdVaUd5cHVJME84LVY3SXItbHB3UzhBZXNCQVlfSGkxWmtBTzY5RWZDVEVlWUpTRlVrYkRTcDlCaVNraDhYSjlNQVM?oc=5",
+   "published": "2026-12-11T03:05+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.16,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    },
+    {
+     "symbol": "AAPL",
+     "name": "애플",
+     "chgPct": -0.5,
      "asOf": "2026-12-09"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Nasdaq (NDAQ) On Its Software Push Looks Fully Valued",
-   "title": "Nasdaq (NDAQ) On Its Software Push Looks Fully Valued",
+   "summary": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+   "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjlkVXExUjlxUWZmMDZGSEF1cGcxamkyc0syRHNuMTRncTdhZUFVdVZZQzJQdERZMmhXajdXM1owa2RGTW9nam9lZXZxb3hyWlVPeU4zNUhXZ1pyRDVDRUY2eFNocVlRWFJTRlAwSnlZT1MwaTFTNzNFTDByWDhqdnZHY0IzTllzUzJpbHJRWlBOMWRCa0JvaVE0TEQ?oc=5",
-   "published": "2026-12-11T00:19+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbkwxSXU3M0dYTXNTVlhMYi1Zb2N2bVZuME9mbE9Ubk42YnFBUzdTLWpxLVRvWGkxWXZjV0RUVldmYk0zMGZfNm11SWZDRDQ0WTVVSmdQUGJfbXV4ZDNfSFhzRUZXZ3VLM3RWTW5tZG9xWWo3VGZlSzIxYjQ5ckN2YXFoTi1Ld1RBVngwRFNiOEY3Z21hQW0tN2Zqd29MRDQxX3NUREFVX2NES1I0Q3lWdkI2YnFvcHN2RnBoR2RnUHYxSXZhRlpzVkt6RzdpQmRveFNIempQZFFpR0RqSE5idWtn?oc=5",
+   "published": "2026-12-11T02:52+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.16,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
      "asOf": "2026-12-09"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Wall Street Slides Despite Cooling Inflation Data",
-   "title": "Wall Street Slides Despite Cooling Inflation Data",
+   "summary": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
+   "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF82U1R4bDBtR2dvMjdNVWpycmZVeDNELWNReVNQY01hclRiQWJBbEJhR2ZYREVqNktUVnl2REFPNzBnZkFjSnRqNnRGRXNvS2JaeHhrRjM0SV9PZmp4OUItRXZ6VU5YSDhITVhtNnJhQ3Z4MUh5QktSMlhXZ1VIVV9oWVl4Z1ZJN3lNcGU2VnBVb3h1aUJN?oc=5",
-   "published": "2026-12-10T23:56+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRE9kVnFlTHdOaVpBV3k4MkVLdFdJN09qV3Q1eWd0X2JnN05nZEZhQmRNSF9DZzJ1aDVTQjFlYWVZMk1aTUVWVDkxYzdxM0twNGlGdlJtTjdtdXhiNGVkUGFhU2pqQVBCcTQ3c2pNa1lSbnhWUW1Fak42ZjJHZURnclZnUU5SSnFmVVo3VVBzQzVKWjYxWHc?oc=5",
+   "published": "2026-12-11T02:34+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -102,6 +87,52 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 0.01,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq (NDAQ) Stock Could Be 26% Overvalued As 23 Hour Trading Starts",
+   "title": "Nasdaq (NDAQ) Stock Could Be 26% Overvalued As 23 Hour Trading Starts",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObENtYTgwZGpIbTdlb0p3NFRFdmJLZWM2TUtsZS13RE1hUHItOTNqZjVQZ1lReHRTYkhZQzJZSWxUaWw0ejJxZzNSMGtkdmh0YXVBNzZVTklBRmtVb2VkZVlIcF9uejNWWTdKdGxnM0gtVFg1dndhckRwZkY1UnNMREZFbDFwMjFnYWVkMFl0dm5yTUZ6Nmc?oc=5",
+   "published": "2026-12-11T02:11+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
+   "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
+   "source": "Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc2FxczhxYW5hdzNkUmNVeFNhb1c1c1BHOF9nWkRXMGRpXzRFQ2swQ0N3RzJMSTA3ZHkzOC05R3RFak11T0c2akQxTkxmb1dLakpyakhwQzdfTndxcTk2NE0tanN1Y0lUY1VnUVR3cWg5RWV0NjdFdF9na0QtYUl5SHdwSTZMY1EzWnc?oc=5",
+   "published": "2026-12-11T02:15+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.28,
+     "asOf": "2026-12-09"
+    },
+    {
+     "symbol": "MRVL",
+     "name": "마벨",
+     "chgPct": 4.83,
      "asOf": "2026-12-09"
     }
    ]
@@ -113,27 +144,6 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlp0ZkdSZXA3VVY0T2JOMWZUcVpLN051SmVWenZrMVhZN0NzdWpMbTFuS1RuNzhqemdweHVCZ3haSlhWNFA4VVNJR3pPX0hhY2ctakh4WWF6NHpIbHpsM0phOWZKUm95bEM1cW9QREFrMU5oZ3ZCVXl1b1UzNnpQanotOEFYLXdsQzJ2UDAtTlhtSWlOUDNDWg?oc=5",
    "published": "2026-12-11T01:07+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 11.11,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying",
-   "title": "Bears Predict Another Memory Glut for Micron, Yet Customers Just Wired $32 Billion in Deposits And I’m Buying",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTHhMVnVVektwTFF6c1ZOM01ldVhsRTdBMnJfRndlVGlfSDk0Q3RNdDhOZ0EzMmhzajd0T3Q1eVI3RDN1QVV0bU1GU1E1Nm1IZGNQdWdHREpsOEpQZHFVdXBDLUtCeTZGZnBZUXBDVGd5OTJXbUFTUTQteHc3cV9BbEthYXdEN3NvS1NRdW9Pei1NRExkZDFidkVSRy00THc?oc=5",
-   "published": "2026-12-11T00:45+09:00",
    "holdings": [
     "dram",
     "ram",
