@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:02:04+09:00",
+ "updatedAt": "2026-12-11T02:31:52+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -18,6 +18,27 @@
      "symbol": "^IXIC",
      "name": "나스닥",
      "chgPct": 0.16,
+     "asOf": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Dividend Giants You Never Sell",
+   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Dividend Giants You Never Sell",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUp5b1JzbGFkazV3Y0t0aU12cTJ6bmRaYVNPcnZCQ0czeGctcHlzYTRrOHdOcUxIYnJVTVhWVjlPNm15alRfSHNyVXRSZjdzY1g5ZHdoWXhOalZoUTlVWVFkdVhrZ3FuR2JNOHBiYkNqekw0S2tKRW9rc0VGVmJxUDh1bTh3R2FtWktpMllqQnoxWm1MOU9F?oc=5",
+   "published": "2026-12-11T01:23+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.01,
      "asOf": "2026-12-09"
     }
    ]
@@ -86,22 +107,22 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnV0OHhfQTVlY3lHR29Zb2c2a095WEJFNE9SeXRTTzl5TkpBZ2sya1NGZkE4bG82VkpDbEk5RnZyNmwtUDJFX1A5Q0d6UW5OSGtqLWV0NWxuZGVjM1luZ2lhSENPcktqTWRiSUh2M2xPR2VmMjhwYldDMFFwZXJtVUlOWjRVOVprSHJ3RkMwUU9HZmtxY01oVnNZYXN5bXQxNWFnUWlLX1FSalJDaWFLUVo1aWs?oc=5",
-   "published": "2026-12-10T23:15+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Why Micron Stock Is Still Going Up",
+   "title": "Why Micron Stock Is Still Going Up",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlp0ZkdSZXA3VVY0T2JOMWZUcVpLN051SmVWenZrMVhZN0NzdWpMbTFuS1RuNzhqemdweHVCZ3haSlhWNFA4VVNJR3pPX0hhY2ctakh4WWF6NHpIbHpsM0phOWZKUm95bEM1cW9QREFrMU5oZ3ZCVXl1b1UzNnpQanotOEFYLXdsQzJ2UDAtTlhtSWlOUDNDWg?oc=5",
+   "published": "2026-12-11T01:07+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.01,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 11.11,
      "asOf": "2026-12-09"
     }
    ]
@@ -148,11 +169,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
-   "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcld6SEVxN1FBd0F4NjItOTQtcTQ4TXRHTTlnMTYycGN2R2RrT05sSnpkUHd1YUtDbXJCOUo2MjFGRktXYVk4d0FFcV80Nkttek5wZFRMSHVLSTZ4WmlMRDAyMERfVlhtTjVDVGhOTUtjMldlNm5fZU1ueV9ZbWtzR0ZXR3NpMzJvQUhyaTNIaWRQMTQ?oc=5",
-   "published": "2026-12-11T00:21+09:00",
+   "summary": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes",
+   "title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWdHSkFabzdiWU95MXVTQnprR3RWVGllamZiY1U0Y3NFZFNMTmtTaGJYRHByd2E1blAydTJEczNTTVN0d2JtVEZCcFZFQlJBT0xELVo1eWJNY3lUbUZ4d1Q0ZjNhNWtNWm53dzNKSHl0TXNTSm1TRlVHNVdfLXNNZ3p1QUZfWjBtZUE?oc=5",
+   "published": "2026-12-11T00:24+09:00",
    "holdings": [
     "soxl"
    ],
@@ -167,30 +188,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
-   "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
+   "summary": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
+   "title": "Nebius’ IR Head on Nvidia: “There’s No Guarantees, Backstop, Revenue Share.” Nvidia’s 10-Q Can Check That",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkozOURUVEpfMkRoMEVkYzgtVmlqZGFTYWphVmVrcXdXMXhaUkNHLURqZDhWNzdXWXZlQWVMeUxNR3FxR3pNSGh6SXF3WV8xSnNMWE1oQTB5NG16RzlQRDBROGlZQjJNbVZtNlJCTTRBX3ZHN2k4eTA1RXBwMXVKVlBDQWFQbkdrMkMxTnVxYjNVUFpraXplYWpBMjc0TFVMbTRKOW11dzZEZw?oc=5",
-   "published": "2026-12-10T22:31+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 3.51,
-     "asOf": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
-   "title": "Timeline: How and when Trump’s investment accounts traded millions in Nvidia stocks",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEJfUGxIcHBHR1VPQ0xLMzlSVDQtRmVoOU5vSmRCRWZhanN3NXI2Z0luNU9fRURNSVplNFJvT29oSTJ3bFU4SVNUNHpDdzFfeEwtVG8zb19LeXk3UDdoMENtWDlSWjhzQzlHLWRWN3F5WE1hdEZKeU9oYUNoX1NsSVd1ck53elFZMWlaMnFhdEdoZWVHZEVBTWxNdFZKM01GeFZOQURhLU9RM0RWS1I5S19NeGs?oc=5",
-   "published": "2026-12-10T22:31+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcld6SEVxN1FBd0F4NjItOTQtcTQ4TXRHTTlnMTYycGN2R2RrT05sSnpkUHd1YUtDbXJCOUo2MjFGRktXYVk4d0FFcV80Nkttek5wZFRMSHVLSTZ4WmlMRDAyMERfVlhtTjVDVGhOTUtjMldlNm5fZU1ueV9ZbWtzR0ZXR3NpMzJvQUhyaTNIaWRQMTQ?oc=5",
+   "published": "2026-12-11T00:21+09:00",
    "holdings": [
     "soxl"
    ],
