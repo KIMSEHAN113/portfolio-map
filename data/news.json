@@ -1,6 +1,33 @@
 {
- "updatedAt": "2026-12-12T07:42:22+09:00",
+ "updatedAt": "2026-12-12T08:00:31+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "나스닥, S&P 500은 기술주 매도 중단, 유가 하락으로 상승 마감",
+   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5",
+   "published": "2026-12-12T06:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.09,
+     "asOf": "2026-12-11"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "월스트리트 분석가들이 QQQ가 내년에 향할 것으로 생각하는 곳은 다음과 같습니다.",
@@ -86,52 +113,6 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "미국 주식 선물은 금리 및 AI 금융 문제가 지속됨에 따라 월스트리트 매도 이후 보합 개방을 가리킨다: Dow Jones, S&P, Nasdaq, Wall Street",
-   "title": "US Stock Futures Point to Flat Open Following Wall Street Sell-Off as Rate and AI Financing Concerns Persist: Dow Jones, S&P, Nasdaq, Wall Street",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnZBeDk4OS1nd2JpR3A3cTJ1WGNtcHUwVml0ZWRockZnNkp4WXFJdm9GMTRCTV9SZ2xLcGhQZXBnbVl4V1F1djFjbWU2YktsMFNiUzQ5YXFQRk1rYm16TVByVkRIV3dLZzJKcjJLN2o3dlJKandGUWRfNG1IWUNsbnVmOHJUWlVJa2xYRlduNV9DcGZyY1lZ?oc=5",
-   "published": "2026-12-11T23:16+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.09,
-     "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": -0.31,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "2026년이 끝나기 전에 Nvidia 주가가 100달러 아래로 떨어질 수 있습니까?",
-   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVdXQ3FVRkNlQ3hJUlh0a2hwZ0RQVXpDeml2Z21NY3hkV3NsZERWTWs5cTJRZ0d1UkJoa3JMT3FoZDNubVZPQXJrejBieEtVLUs4em42X0ZaLVdDanp0YmotVk93RXNaaW44cnpoYW1fUTJBcTlyc1BIN1BLRTdmUWgtcUQwOUNfanhLTFhKLVZkcHBWRUJ0cmpR?oc=5",
-   "published": "2026-12-12T07:20+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
    "summary": "2027년 엔비디아 주식: 최선의 경우, 기본 경우, 최악의 경우",
    "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
@@ -152,7 +133,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "3년 후 마이크론 주식은 어디에 있을까?",
+   "summary": "마이크론 주식은 3년 후에 어디에 있을까?",
    "title": "Where Will Micron Stock Be in 3 Years?",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXZvNUg4cDJGalJSbkJwQlFGMGFDLU1zVl9BMjRPNnhGZXlyOFNPd0M2WEdkS0ZCaEN4MlNISHE0TDdOSGlTRUV4R0h3cEt3cW8yemtWemhEZXZ0ejBhOG5hc1BjNXVkMjJaUVlEaFZUR3BXQnItOU9SUGVaR3FVWEtrVDBxemxUVDJBYlExYjJUSzQ2a1E?oc=5",
@@ -197,6 +178,25 @@
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlotUGJ4WkFkN3h4S1hFQlJLWnpIcmtmTGxGS3NtVXpjTHJIay1Zc3VKSkpSbEdJaTQtLUFOc2V4c09jYldHSTFxZE15eUVMUWtFZHc5bXYzZWY1amhXdTN4ZnFZUGtqTVpaV293cWFUUDd1c01ESVhmWGUyenBzTmpCSjNxUDVJT2tyUVRaOHZ1QTFyY2JOemhueUhSclBYTF9hS0R5dFRnZlBSazFQSXhNTk5oMkdmN3lmaFd4bThUbVc5Q2JlYTBDVjBOUXRM?oc=5",
    "published": "2026-12-12T03:48+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "칩 부문이 반등을 시도하면서 엔비디아 주가가 급락했습니다.",
+   "title": "Nvidia stock pops as chip sector attempts to rebound",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5",
+   "published": "2026-12-12T03:36+09:00",
    "holdings": [
     "soxl"
    ],
