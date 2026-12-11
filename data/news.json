@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-12T01:31:21+09:00",
+ "updatedAt": "2026-12-12T07:42:22+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "향후 연준의 금리 인상 우려가 Dow, S&P 500, Nasdaq을 강타했습니다.",
-   "title": "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+   "summary": "월스트리트 분석가들이 QQQ가 내년에 향할 것으로 생각하는 곳은 다음과 같습니다.",
+   "title": "Here's Where Wall Street Analysts Think QQQ Is Headed Next Year",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGxoeWw1dHpfZGtoZDVEYmVkRUZHbkR2STlrZjN0YWRkZ0pOLU9hQzhkVmFRMUdMMG9sWXBOOWNmaUxab25HeENFT0F5ZXc5NS11eWVfNnpWTlhVZUZZTlowMjFvVE1xWS1jVDZWM1lHSHZRNk5RYVdZQU54b29RaEFQM0ZvajdJdFZFQ3prS0d0N3hENnVQVVFWTlVjWjV3?oc=5",
-   "published": "2026-12-12T00:13+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNU53VVV4QURJU05XWGdJQkwzWWhxZXBGdkVNUUdoc0ZTX253MDJySmV0Wi1PanRud09UYk00cEJzVW5ZdU1zUE92NW00VFIzRnhnd2I5UzJyN1ctQXkwM01WbFluSGRzN2EyT0NnZFJmOEJERG43NGtvaDlWc2w1VWowM1NwZVZYT1Q0SnlYZm9rNnFaa2hIQVNoa3BCdw?oc=5",
+   "published": "2026-12-12T04:22+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -15,26 +15,20 @@
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -3.03,
-     "asOf": "2026-12-10"
-    },
-    {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -2.91,
-     "asOf": "2026-12-10"
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Netflix 다운그레이드, Roblox 업그레이드: 월스트리트의 최고 분석가 호출",
-   "title": "Netflix downgraded, Roblox upgraded: Wall Street's top analyst calls",
+   "summary": "주식시장이 155년 만에 세 번째로 보기 드문 경고를 발령했다. 2027년에 투자자들이 무엇을 해야 하는지에 대한 역사는 분명합니다.",
+   "title": "The Stock Market Just Flashed A Rare Warning for the 3rd Time in 155 Years. History Is Clear About What Investors Should Do in 2027.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemNpQzVUT3dueHZUSF96SlBYR3pxdUZRY2thSGRIR2dQTE81MllhRER4TmVNeThKcFNtc2FlckVVRTlRQlBQZjl2czA0V2FOdkl6LXlXOWdKbkVIMjdfWnEtT3Q1elgzTWNoNXdFSV9mcWRWVUJkQ2RlWmdLSzExRjQ4MzM5enRIX0FKeS1pMXkzN25WbkVWOTFITFdJMXFtanBnWnhzcw?oc=5",
-   "published": "2026-12-11T23:44+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVDB0U0NTNjZmb3ZtZDViLXhHYVlzVXhnMTRfTjJRSWM1aWY3M2NqN3dNcGpzRmIwT0k3dXQ5VGlVaU50UmhIX2JLektvRTNuS2VZeXByTm1pcmNhRmRHYVpTa2hUTmk2aC1fTk1oS3hKMjZlUnkxdmxNYzRjOVZsTUFEV01FMEF0eXBBU0dLUHc4c19CbjVDZEhacw?oc=5",
+   "published": "2026-12-12T04:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -44,8 +38,50 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -2.91,
-     "asOf": "2026-12-10"
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "12월 11일 정오 주식 시장: 기술주 회복 조짐, 마이크론 상승 7%",
+   "title": "Stock Market Midday, Dec. 11: Tech Shares Show Signs of Recovery, Micron Climbs 7%",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVlRBYUFYNXNKV1BGaXZlaHMwa2t5ODEyVVhYZTVROGdZd3ZVRXU5YXhFOXRobzgya2lIdkdwVzdPQ1pwcFBvRWZJNlpaSDRNZTEwYlZ2ekJCdmxCdWtOanl5QVMyZzVKQm1ibFh5Y2pnNkozcVZGWkRnd2JLSi1rQ2NRSzJaWmwxNVFUZnN5ZmJZUWwwYkE?oc=5",
+   "published": "2026-12-12T02:41+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Sandisk는 2027년에 주식 시장에서 가장 큰 할인 상품 중 하나입니다.",
+   "title": "Sandisk Is 1 of the Stock Market’s Biggest Bargains Entering 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3cyY3M2NmRMV3kyR2ZaYXlRUnh2UjdVTHhhaTRGelFNcnExaVJiTzRwMWhiY2Myd0M5cE1GNEZVU0xudlBBenBTQ2RTdFpGSUdoS3ctbl9JWGRwcnc4dDFJWl9wbFJ0MmpTcUEtaHhseGxMYzVZcHVPekptS2JLcEdpNUdzQkFWcGpySVlleE9ZTmlCOTZZWEQ2WQ?oc=5",
+   "published": "2026-12-12T01:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "SNDK",
+     "name": "샌디스크",
+     "chgPct": 0.19,
+     "asOf": "2026-12-11"
     }
    ]
   },
@@ -65,72 +101,102 @@
     {
      "symbol": "^IXIC",
      "name": "나스닥",
-     "chgPct": -3.03,
-     "asOf": "2026-12-10"
+     "chgPct": 1.09,
+     "asOf": "2026-12-11"
     },
     {
      "symbol": "^DJI",
      "name": "다우",
-     "chgPct": -3.13,
-     "asOf": "2026-12-10"
+     "chgPct": -0.31,
+     "asOf": "2026-12-11"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "인플레이션과 AI 투자 우려로 다우지수가 1,586포인트 하락한 후 월스트리트 선물은 음소거 개장 신호를 보냈습니다: 다우존스, S&P, 나스닥",
-   "title": "Wall Street Futures Signal Muted Opening After Dow Falls 1,586 Points Amid Inflation and AI Investment Concerns: Dow Jones, S&P, Nasdaq",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGxmTFNtdlFMclRhRklmdmh2STlqbEYwS0tXWl9HRnJ2dW9ZbWJWVlJkTTJlbllqd1F4c0x0eHZWdTA4Vl9TOGtXSmt2LW1GY3NEUWxEQjZWVVBqaWotbEE4VjVqMDRLd2NGNGFvVzJ0dzZnQmFzY2pfUnd4dWc1QzMwSHVqeXM4?oc=5",
-   "published": "2026-12-11T23:16+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "2026년이 끝나기 전에 Nvidia 주가가 100달러 아래로 떨어질 수 있습니까?",
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVdXQ3FVRkNlQ3hJUlh0a2hwZ0RQVXpDeml2Z21NY3hkV3NsZERWTWs5cTJRZ0d1UkJoa3JMT3FoZDNubVZPQXJrejBieEtVLUs4em42X0ZaLVdDanp0YmotVk93RXNaaW44cnpoYW1fUTJBcTlyc1BIN1BLRTdmUWgtcUQwOUNfanhLTFhKLVZkcHBWRUJ0cmpR?oc=5",
+   "published": "2026-12-12T07:20+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -3.03,
-     "asOf": "2026-12-10"
-    },
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": -3.13,
-     "asOf": "2026-12-10"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Jim Cramer가 금요일 주식 시장에서 주목해야 할 10가지 항목",
-   "title": "Jim Cramer's top 10 things to watch in the stock market Friday",
+   "category": "반도체 · 메모리",
+   "summary": "2027년 엔비디아 주식: 최선의 경우, 기본 경우, 최악의 경우",
+   "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEhZSnBrYWFhc3FfZkt6WWJXa1pheUV5NVZpVGZOSnRIS2M0MGpDTlUxMUg4MFVnU3h6OGkySW8xbDI3VE5OdWxjWGRXcF9iRkNQVUdXTGNIbWtsU2JxSVBmaGlrZHplLUtiQnVIS1NDbTNINjhnTHdkZTNlRHhPRnhwZTdLNkRLZG11bmNUR0U4OWZQNXBj?oc=5",
+   "published": "2026-12-12T05:20+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "3년 후 마이크론 주식은 어디에 있을까?",
+   "title": "Where Will Micron Stock Be in 3 Years?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXZvNUg4cDJGalJSbkJwQlFGMGFDLU1zVl9BMjRPNnhGZXlyOFNPd0M2WEdkS0ZCaEN4MlNISHE0TDdOSGlTRUV4R0h3cEt3cW8yemtWemhEZXZ0ejBhOG5hc1BjNXVkMjJaUVlEaFZUR3BXQnItOU9SUGVaR3FVWEtrVDBxemxUVDJBYlExYjJUSzQ2a1E?oc=5",
+   "published": "2026-12-12T05:02+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주식은 10월 이후 거의 2조 8천억 달러가 사라지면서 2026년 최저치를 기록했습니다.",
+   "title": "Nvidia Stock Hits a 2026 Low as Nearly $2.8 Trillion Vanishes Since October",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORjIteUVTMVVVQ0ZPNnlEdFFNVEdPZTJJZGU5RDRETE9Iemw1U25uMmdsdlZUa2FEcTQ0ZUxhUXhLcldHTkxVWUVDamE4YklOOXJFT2JnUzlBMm5oWlBEd0hnenNsS1VoeDJJU3ZwVExsM3dXMk1pR0dCUGVLbFNFeUgwNmZqSDFwM3RzX3Z2MUJYMVVjdEE?oc=5",
+   "published": "2026-12-12T04:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Fairlead Strategies Katie Stockton은 연말 이전에 Nvidia 주가 반등 가능성에 대해 이야기합니다.",
+   "title": "Fairlead Strategies Katie Stockton on the potential for Nvidia stock rebound before year end",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVUzeWN6NHRoR2o0RE4xYjZrM3hrMlU0OTk1Z2hPYW80OWwtUVJubXhNZ01mNHEzMl9aY3RjY203R0pfeGpzYkxpbGNVaWxyYllyZEdhd0RNRlZlWlcwUy1ELXBrU19iMjJDdkdpSm5STnd1a1Bqbng2V2d3OHJpcEpFNVVjVnZaMUxZbXlBN0daeW1ycXF0NzJLQnZTcEMwbHZCTDBoRHFzSndKc1dRYmZR?oc=5",
-   "published": "2026-12-11T23:01+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -2.91,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 2008년 이후 볼 수 없는 가치로 13년 최저치를 테스트합니다.",
-   "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWltTW9fV201REpzYzB0SmQwSDFtVmNoQTZjZjF3MFB4emdZSTV4dFVlVmhoLXlydl9ucExTLTZjRnFSRmQwQkE4cXpNZThfS24zNEUtSmtfRmI3aWxZaDVLblhZR1pVUXU3Zm93WE1MbVg5bjhlVDAxdXg2VHhUc21wVkIxbDFiV1FldjBReHZ6S0QxQW9hWVNnR1FERjlWNEtzejRwSGxydnJReUhqcFVQdUR6Q2xKbVNWNDhfdzBkZU04?oc=5",
-   "published": "2026-12-12T01:19+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdlotUGJ4WkFkN3h4S1hFQlJLWnpIcmtmTGxGS3NtVXpjTHJIay1Zc3VKSkpSbEdJaTQtLUFOc2V4c09jYldHSTFxZE15eUVMUWtFZHc5bXYzZWY1amhXdTN4ZnFZUGtqTVpaV293cWFUUDd1c01ESVhmWGUyenBzTmpCSjNxUDVJT2tyUVRaOHZ1QTFyY2JOemhueUhSclBYTF9hS0R5dFRnZlBSazFQSXhNTk5oMkdmN3lmaFd4bThUbVc5Q2JlYTBDVjBOUXRM?oc=5",
+   "published": "2026-12-12T03:48+09:00",
    "holdings": [
     "soxl"
    ],
@@ -138,90 +204,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Vera Rubin 임대 계획에 따라 310억 달러의 수익 변화에 직면해 있다고 StoneX는 가격 목표를 낮추면서 밝혔습니다.",
-   "title": "Nvidia Faces $31B Revenue Shift Under Vera Rubin Rental Plan, StoneX Says As It Cuts Price Target",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEVVbi1kcjYwTTZRZmVXMnNNb1ZZMmlfMFhTUFBjckRyVjVTb1pWNXFYd2lkUVRqUHREUmJzWHRWVnJqWk1WLWV1SWV5WTktX1NMTGZwNEhoX2tCYVQwSU8tM3JYdjhZV1M1QTVld1JxbEZKMnFCZlBvd3VkRnpTZVdqV0t3Nkc3TTVsX0xfRVVVWDlObjBlNG9kQQ?oc=5",
-   "published": "2026-12-12T00:02+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia vs. Broadcom: 포트폴리오에 어떤 칩 주식을 포함하고 싶나요?",
-   "title": "Nvidia vs. Broadcom: Which chip stock do you want in your portfolio?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmQ2X2swWVR6NnVZeFR3OVA4bXV4djYzN0NRNWJUZUM3cS1FWGhGQlMxbFJ2bDh5eHVtZDlzYXJSYjlRcG1NaDRtMkx0VzRaUFBOZWxmYjZwQXNDX19pamM1NUtURlRrOWFzWHJSbzA5djJDR0hhWDUxVE1VMDg5Xy1YTURQQ0xOYV9SMVdXUzd4TjFHdml0Ym8zZGNFZnFBOGVId3ZYbERVWF9fNEhXX3RR?oc=5",
-   "published": "2026-12-12T00:02+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": 1.99,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아의 이익 삭감을 포함해 “41개 미국 기업을 국유화”하면서 마이크 펜스가 걱정하고 있습니다. Nvidia 보유자도 그래야 합니다",
-   "title": "“Nationalizing 41 American Companies,” Including a Cut of Nvidia’s Profits, Worries Mike Pence. Nvidia Holders Should Too",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFNmakdzV1FxNkpZNmtGZ1BrejFNTjI0eUdXcHJBWGZ6VFVKRnVKbXVWOTRMNllBMXlnWUVLb1drR3lrdml4cjQ2YlR5eC1oQmF6djRFekZIZlF6a1ZpU1g2N2lkTUFCODY5NFhtZUl2MmxrNUdoN01yVWdXTjZuVWZneWFHb0o5SzZMejFLRlIzN2NOTEFOalM2WVhMU05rNGZuU296bDUxckRGSkZz?oc=5",
-   "published": "2026-12-11T23:59+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "칩 부문이 안정화를 시도함에 따라 Nvidia 주가 하락",
-   "title": "Nvidia stock slips as chip sector attempts to stabilize",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5",
-   "published": "2026-12-11T23:47+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
     }
    ]
   }
