@@ -1,13 +1,76 @@
 {
- "updatedAt": "2026-12-11T19:56:06+09:00",
+ "updatedAt": "2026-12-11T22:09:51+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "이는 월스트리트에 따르면 2030년 Anthropic의 주가가 될 수 있습니다(힌트: 충격을 받을 수 있음)",
-   "title": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You)",
+   "summary": "AI 부문 회복으로 월스트리트 선물 상승",
+   "title": "Wall Street futures edge higher as AI sector recovers ground",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGRlVmdUS29fQk4zcWdvVVBQQ3U2bW9LaFFaY1dhUW40UTBrR01GNUxtZlRETnZOdEk3dHJ3Y0VobDROcTUwVmx5UDJ2bUNlMkJFYVoyc2JTNXR6UkRKcHFmN25Qa3czSGtCMEJfMzFnNWYxVEpwRlAzSUQwdU16OTNlSzFlTGptd2Z6YXZESHRwREZOVjBhaTA0ZGtRVlk?oc=5",
-   "published": "2026-12-11T19:26+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5",
+   "published": "2026-12-11T21:24+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -2.91,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Ocular Therapeutix™, 나스닥 상장 규정 5635(c)(4)에 따른 유도 보조금 보고",
+   "title": "Ocular Therapeutix™ Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmh0aEpTZ1V2U0NEM18yZUNKV1BwNEx5cWhtaXFxemdxZTBUS3hVT09fbjlBQ2ZkWk95MDNkSGdjTEhyR19fOFJHa19DX0wwbjdkQloyNVNpcjhIR1gwTEhvLUFzY2JQc08zYmE3OGFvSmFSb251Slo0anhhdWpTWGVMWEdhelpkZFQ5X0YwRWVfMVFNbnZMa0NtanA0dDRYSmpfU0ZnY2Y?oc=5",
+   "published": "2026-12-11T21:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -3.03,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "IPO 이후 의심이 사라지면서 월스트리트의 평결을 위한 인류학적 설정",
+   "title": "Anthropic Set for Wall Street’s Verdict as Post-IPO Doubts Fade",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE1JS2h4V2NBVEJ5R2EtNzhWVUdHS2QwUWhHSTZSeUpUM1VkY0RubDZRbUxBQWhWQlBreWF4ZVdhZTc0cmZRbEJWWFBRQ3dLdUxsd2pYeGZVWXFCei1QbjByUkdmQUIwdHQ1bjhGaGpkLWQxR3VjLXVkUXlLc3g2QlBtNGVQakx5REpfcmg0bkZxa2JoSFg5d0czNlFfUQ?oc=5",
+   "published": "2026-12-11T20:15+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -2.91,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Invesco S&P 500 Equal Weight Financials ETF(RSPF)에 투자해야 합니까?",
+   "title": "Should You Invest in the Invesco S&P 500 Equal Weight Financials ETF (RSPF)?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQektjdkd0RUpYU0cwaGg2ZjdVWmJZV2l2Ty04MHVTZTVEQXhMbUVqQVNUQm5kRVdmUkpVaTFYWEt4UU5Nc3NIUGRCVXdXWlRFYy02cUdLSlBxczdkZkkwV3F4ZHl2em53Q2plVlVXUE8ySEdTYVBpaHBfOU5tTHI4TnYxMDJhSDJjVEZJYmlzN0xTRC1vUlE?oc=5",
+   "published": "2026-12-11T19:20+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -44,64 +107,77 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "트럼프, 증시 급락에 대해 연준 탓, 연준 금리 정책 '미친 것'",
-   "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+   "category": "반도체 · 메모리",
+   "summary": "Jensen Huang이 Nvidia 지분을 요구한다면 트럼프에게 거절할 수 있을까요?",
+   "title": "Could Jensen Huang Say No to Trump if He Demanded a Stake in Nvidia?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5",
-   "published": "2026-12-11T18:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVdSWS1jdWgzZjdhT2xZb3RHcHZVSXJiZVQwOHpqdlNneEVYMjNfSHNaM3RCSlloUHpGakN2eGtGWkJmaFQ3QVhlN0s5dllpRDVMR2g0cXpIRWJWb3RnY3MyQ0pTM0l5aHY4YmtuYklHUmJOeEExZnM5dEtvRzgtMnAteTR0NUYzYjByUUZhUUR0QQ?oc=5",
+   "published": "2026-12-11T22:00+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -2.91,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -5.46,
      "asOf": "2026-12-10"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "월스트리트 랩: Birkenstock, Adobe 및 Uber가 의심하는 동안 Roblox 및 Ulta Win 분석가",
-   "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk91M3VmVEhGQU5NdEVGSm5HMi11V1lDNkdHMEMwbVItUFpobjRGTjZOZUJvTEh5cXN2bzZGMnE5UVFMdktzek9sdGdBa0FfS2FHaEJRTVhSdUtDejRNT2dYMU41azlWTnk1OUwtbFBwblZBZ1ViVDFiaEM3dnFWU29McE5rdGh1R004dXNWa21pWDExZ0NPZw?oc=5",
-   "published": "2026-12-11T17:50+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "최신 예측: Nvidia 주가는 2027년 12월까지 84% 상승할 수 있습니다.",
+   "title": "Latest forecasts: Nvidia stock can jump 84% by December 2027",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3FZdlh5MFpyUUhqZG04ekx6MHE0SXNCV2U2cTJ2a2hQZTZjeXdXSjdmenFDdDg4ekotMGY5YjB1Q19NcVhKczJzaWEwVXlGSFkyd3dwdk9mVUFtLTFnVTFEb1pFeklrSEdGMmFTMk5CYm45VW15cW1OUUU0eDFiY1FDUURUaWgwWm9n?oc=5",
+   "published": "2026-12-11T21:24+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -2.91,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -5.46,
      "asOf": "2026-12-10"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "일본 주식시장은 왜 하락했나? 답은 미국에서 시작됩니다",
-   "title": "Why Did Japan's Stock Market Fall? The Answer Starts in the US",
+   "category": "반도체 · 메모리",
+   "summary": "AI 인프라 자금 조달 및 규제 문제가 지속되면서 엔비디아 주가는 124.30달러로 하락",
+   "title": "Nvidia Shares Fall to $124.30 as AI Infrastructure Financing and Regulatory Concerns Persist",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDZ6OVBESlZmWF9OY3lpbDY0UEJVNmxKb0ktcVZWWlh1SnplS2JlM3RzUDAzUm5STEVuYlNfUmtZX2NPMkFMdnhZeDhMQUcyMzd3Mi1FM0pTT2NZeURFSmE0WmlJTjZaUTcwTnNDdzJlYllQTW5HY21uOWZQZkNkTUYzMkxueWlBSmJDTnZwOV92U09KYlJwelVhZUR2d3Bz?oc=5",
-   "published": "2026-12-11T16:34+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHNnNHVBM2E1ay1jdDhNX1RrVHNkNjJFQ3RrMTZobHU2ZVY4dWdZbW42SG5ZQnZMM3RRY1RHVkZBODlUNDVtelZQb1lwbkxvMUJCR1F1bl9CdnRrTlBFU0NENmFjajN1SktzckxCYk1NREF5dWxBbnA4a04xekJnSUt4UWlCa0twY2JoSlN3MDFJLTg?oc=5",
+   "published": "2026-12-11T20:08+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -2.91,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -5.46,
+     "asOf": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Jensen Huang이 영원히 떠난다면 Nvidia 주식은 어떻게 되나요?",
+   "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3FTNURLRHhQbE5BTFBGTWJuT3ZiWC1kY3p1OENPdUFhT1lJNlJ5OFlZYlAybU05UVZTclhIVDRWcXpUenR4QjA4a3YxY3ZBTGRUVFQ1YlFYeVhJQVJ2dVRIeW9XU1VCSjBDVFdmNnhNU21MdE12dDFvY2d1VmpHcHRHREVhdEZjMjZMX1gtWGwxdnNHTkhBTzdUd2RaTVk?oc=5",
+   "published": "2026-12-11T19:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -5.46,
      "asOf": "2026-12-10"
     }
    ]
@@ -113,82 +189,6 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEJoS0hrODZ3WVg2YW15bVBJZmpCTmEyeUdLMFJFdDBXQTc3RUtqcExHQTRSb2lyNkZJajZwdmROdnUxYVNwSmpOazE0QU8zenVXMDV1dGJjNmo0X0lrOU1MX3lpWFU3TXlsaDNXR193RHNuTGVCZEFJZS1PdVE0OF9WRHNYOFJJYkVTOFRUazVsNloxdk1pTGJnNVc4LVFIMGVocnB1RmZDUF9lQzlzUWxtM1hudXdYM2F2QUJOTG41WWp2ZklTTWh0VmJnRUdQcDFIRFo0dERuU3R1Q21uXzNyVU8ycU5qbVE4?oc=5",
    "published": "2026-12-11T18:50+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 수출 조사 및 AI 프로젝트 자금 조달 위험에 직면해 있습니다.",
-   "title": "Nvidia Stock Faces Export Probe And AI Project Funding Risks",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1g1UjN0Ry1HZDJWZlZZOGRzaVBHS1o1ZmNSWFE4LVAwNXhXVWhWelpTNVdRazB3d3hacUN5QmtZeW1RUm5VakotdWs2TWIzTjUxTkgwU1JlX0xvWmxTMHFuX1FJZmNfNEh4S2pueFNjZTRBR3Nqa3l0dGNybkxfbExfWnU5M2tQUF9OVHZLTVpIY0l6S3ppNUVWRXU?oc=5",
-   "published": "2026-12-11T17:13+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia의 불황으로 인해 미국 주식 급락이 악화됨: Investopedia 편집장",
-   "title": "Nvidia’s woes aggravate US stocks dive: Investopedia editor-in-chief",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm1temkyWVRPQV82NjdGcks0dW1JeHhodDExYkxxeTFBZGhTU2hqcE1TX2ZZa05iWWI5M3BISnp4MlFjWlNKVUZDdDQydkR5ZzNDMVI5dUdzOVlpTWl5ZTEwbkl0Z1VIeWZVaDREWjRCYU0zcjZ4UVFqZmhWVmtxWkQ3TmZvXzhocFNQZU5Ua2pMcGdIVzFqeHF2UG4?oc=5",
-   "published": "2026-12-11T17:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "황이 하원 정보위원회 증언에 참석하면서 엔비디아 주가는 거의 6% 하락했습니다.",
-   "title": "Nvidia stock falls nearly 6% as Huang sits for House Intelligence Committee testimony",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSU13aWZrUUpVSjJwWkdQNUhybm9kVHRjdU93N3pqVWRzN3htb0ZMU00wcGY3T01jdm1vVEs2eFNEcEhIcFJTSk4yZUxFWmVDb0JaM2UzRzE2Mk4td2ZVNWItUTU1T1ZaNmRKY0VlOHNXS0RHQy1WLVN3LXRRNnY0bTh6VHNYWVM4X0pBbjhoanllcVFnekE4TGFRM1hraXNMWjdTbFNacW9UOG8?oc=5",
-   "published": "2026-12-11T08:06+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -5.46,
-     "asOf": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가는 계속 하락해 황의 복귀로 얻은 이익이 사라졌다.",
-   "title": "Nvidia stock price continues to drop, wiping out gains from Huang's return",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVdxak4wVUNYZ1lJbjYxWmdpRzlOcUtlTU1QZGEteGtzOFdHRTlsUjdGbl9NcXFkUklBd2JMaE5XcWhqVFZFT0VxTjhkd0hLeDFpbWVtZkJnbDJoQ2xQbzgyRlZ1MkZkVGtyQ090NWx5NkZacVJJbW9KcnRrTzdNcmZCQ3N3eE9WbVk1TEYyRy1MT1RPR2RpVkpTTQ?oc=5",
-   "published": "2026-12-11T06:40+09:00",
    "holdings": [
     "soxl"
    ],
