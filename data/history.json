@@ -21306,9 +21306,9 @@
   },
   {
    "date": "2026-12-11",
-   "updatedAt": "2026-12-11T10:01:07+09:00",
+   "updatedAt": "2026-12-11T19:56:01+09:00",
    "fx": {
-    "usdkrw": 1330.38,
+    "usdkrw": 1323.98,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -21322,8 +21322,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 774,
-     "price": 22755.0,
-     "chgPct": -1.77,
+     "price": 22590.0,
+     "chgPct": -2.48,
      "asOf": "2026-12-11",
      "dca": "매주 월 +2"
     },
@@ -21337,8 +21337,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 611,
-     "price": 20295.0,
-     "chgPct": -1.74,
+     "price": 20190.0,
+     "chgPct": -2.25,
      "asOf": "2026-12-11",
      "dca": "매주 월 +2"
     },
@@ -21352,8 +21352,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 178600.0,
-     "chgPct": -4.44,
+     "price": 179700.0,
+     "chgPct": -3.85,
      "asOf": "2026-12-11"
     },
     {
@@ -21366,8 +21366,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 6950.0,
-     "chgPct": -1.97,
+     "price": 6940.0,
+     "chgPct": -2.12,
      "asOf": "2026-12-11"
     },
     {
@@ -21520,8 +21520,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11385.0,
-     "chgPct": -2.78,
+     "price": 11280.0,
+     "chgPct": -3.67,
      "asOf": "2026-12-11"
     },
     {
@@ -21534,8 +21534,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 140,
-     "price": 21050.0,
-     "chgPct": -1.73,
+     "price": 20935.0,
+     "chgPct": -2.26,
      "asOf": "2026-12-11"
     },
     {
@@ -21548,8 +21548,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 22755.0,
-     "chgPct": -1.77,
+     "price": 22590.0,
+     "chgPct": -2.48,
      "asOf": "2026-12-11"
     },
     {
@@ -21562,8 +21562,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 13835.0,
-     "chgPct": -0.4,
+     "price": 13770.0,
+     "chgPct": -0.86,
      "asOf": "2026-12-11"
     }
    ]
