@@ -1,61 +1,13 @@
 {
- "updatedAt": "2026-12-12T20:12:05+09:00",
+ "updatedAt": "2026-12-12T22:10:06+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Nasdaq, Nasdaq-100 Index®의 연간 재구성 발표",
-   "title": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index®",
+   "summary": "주식 시장의 조정이 붕괴로 변하면 역사에 따르면 이 부문이 적합하다고 합니다.",
+   "title": "If the Stock Market’s Correction Turns Into a Crash, History Says This Sector Is the Place to Be",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkpXb1J1NldZTmREOExUSmgwZUMzUlZxc3N3UEVGSVdXUHhmQzdnRGR0bl9aeGxCcEhtdFUxVXoyQjk2d1c0VGNzcDhmdUluZjc2bkJlcy1rT0NGWjhwRTBCazdVOElONHk0akYxWVM0amRibEFKMjBfejRIU3k4NjV5ZV9JTzhjZnNtY1FyZlNlWXdGNHFHU3ZCSUFSYmlNNkxjNEk2NklrT2g0WDVYV1BGUDZscjNJ?oc=5",
-   "published": "2026-12-12T10:00+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.09,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘, 12월 11일 주식 시장: Nasdaq이 반등하면서 Broadcom은 거의 9% 상승했지만 Dow는 하락했습니다.",
-   "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjl3eGlVSHo2NkVoSVhfZFRmQlpzS0ZjVWNidGJfOEhOMkZrQk1oaUVqZXoxbDhaemNsTVc0QjhJRzFXYVQxSFQtN05wNDJKQU5uTWtMTHA1YzVBTWktTTRLQmVaNkc4Y29OTFFoME11ZFY4UVZmWU1YTVhDa3ZvU3ItdWZKZE5OSWxEV282bnlBNEk5?oc=5",
-   "published": "2026-12-12T07:25+09:00",
-   "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
-   ],
-   "moves": [
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": 8.72,
-     "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.09,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Griffon(GFF)이 주식 시장 이익을 능가합니다: 알아야 할 사항",
-   "title": "Griffon (GFF) Outpaces Stock Market Gains: What You Should Know",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmVGYTJ1ZzBRZ240QWJVTFZtcVhOMjRnTkhRRXhqRmpkdG5VS0d4TWUtbXR3dlBsT1RVdzRVOVB3T2c5ZVBUT3pzcko0WDMxT29xVmNZdm1qdWFMSUtFRjFHY0MzSnI4dmZjYW53bjlBaEgxS01hN2tBSG1zZDV2WnFQTW5hcXF1TjlpRncwR1BVdmtKS0lmR2h5MzdTcTA?oc=5",
-   "published": "2026-12-12T07:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWpON3ZLR2NRcElYd2F4R1Fodk1Id3hycjBnMVl0eWw3UGdDVnJPVFJma1hIb3JDWFdYUGNRTURTQ0xScU9GZllsZ3VMM2E0SnZZZFE5QWNwVFluM0FwanlLa3dWYTl4NTJCUkVLSnMzUFlWSk1DeG1BSlRKX1B2TlVEX2o3Y1JmWVo4eV91ZzBqTlVVX1hMUi1zRDE?oc=5",
+   "published": "2026-12-12T21:38+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -72,11 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Trane Technologies(TT)가 오늘날 주식 시장을 능가한 이유",
-   "title": "Why Trane Technologies (TT) Outpaced the Stock Market Today",
+   "summary": "새로운 S&P 500 ETF는 높은 한 자릿수 배당금을 목표로 하지만 상승 여력을 제한합니다.",
+   "title": "A New S&P 500 ETF Targets High-Single-Digit Payouts—But Caps the Upside",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEhkaGNwcGdMRnBiLUFLNUticzlHVFdjMWJxT2xQLXhJblVHQkdBdktpbWdEeEU0SkZJeUx4TEc1N0dGWklqUENSTTdIak5JWmpjbWdjSDFNZ0IwMW4xR3EybUVLeExWd1JNRkFkcUppZDdwVThFUDd0MmZzalNqeTZDOHlpYWNEV0VmZ0U4SERKaF93WmdNc0M1ZEx4Qzlh?oc=5",
-   "published": "2026-12-12T07:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYktJcmVaTTJ6UXVNaENPNUlud0ZhTklHUE1nY0hZWFZaaDBBZmpRQ0pPblphUzlULVlETmgxbnNiX0FLZGh1SXJ4aHpZR2phb3NoamhSVVQtWlBVSjNGNTVUc3lLV2FDZlVrZXBaX3cwRWp6MkV4enlHRnFLd09ibmZ5dF9EdjZ3ckMtWE9RanVqZw?oc=5",
+   "published": "2026-12-12T21:35+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -93,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 11일 주식 시장: Tesla 합병 협상이 종료되고 출시 야망이 가속화됨에 따라 SpaceX 주가는 4% 상승",
-   "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+   "summary": "2027년 주식시장을 위협하는 2가지 가장 큰 위협: 전략가",
+   "title": "The 2 biggest threats to the stock market in 2027: Strategist",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEpfU0h4YmZZQ3lBX0hiWmkxNDdyYnd3MkZtUE5jQmFEc0RxNUl2ZTc2SlJiM2NLeXRjOTVna0xnZ1VGYjhrN0NSLXpiVXZ6LXhUYTEtNnBIUER3bTRYaUY0cGN6NkxpTGNrN0NLdmhPbmp1dHQ1Z0N1Q2wzaktSRkFrSnlwOFhMS0ZSUVJzb2dya1A4?oc=5",
-   "published": "2026-12-12T07:03+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjBtYTgtZUJQVkEteUIxRDg4UlNZYXlxTnFScUdDTXFjR0x5U3phQ2RVdjRPN0tuM0NyTDJSTWRrWDdVVHJmWk9xVXhDZlBqdVlBUl8xU3h3c2hLOXgxcWs5aVpiandkQ0N5cUZGc0JJd2ZNVXZYZ0o1RHhKdlNuUS1uU3l6dnpUeXJkTHJaZmljdTRTeXJ5S1lYRFNmOEgxS1RZOFJHLTJBTDQ4VndHQnBCNUx3cHhu?oc=5",
+   "published": "2026-12-12T21:30+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -105,20 +57,81 @@
    ],
    "moves": [
     {
-     "symbol": "TSLA",
-     "name": "테슬라",
-     "chgPct": 0.37,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500의 거의 절반이 단 20개 주식에 편승됩니다. 이것이 귀하의 포트폴리오에 미치는 영향은 다음과 같습니다.",
+   "title": "Nearly Half of the S&P 500 Rides on Just 20 Stocks. Here's What That Means for Your Portfolio.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTNER1JidmM5ZVltZW1xMG50Qm1lTjItTlp0ZzI5dUJWNmJ1Zkh6WmdQc1VhNXhwaFVPTE83WG8tMWZrMkhyRE5SdklPaElhRG90cW1Vck9uOWdQb2c0bUFNdTFXYk83WXlBZ3lwR2hWbjV1eF9NNGR4RmtTMkpuQnN0bllUMHRya2xadFdCOUlmUQ?oc=5",
+   "published": "2026-12-12T21:10+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2027년에 5% 이상을 지불하는 고수익 'S&P 500의 개' 3개: 어떤 배당금이 실제로 안전한가요?",
+   "title": "3 High-Yield 'Dogs of the S&P 500' Paying Over 5% Entering 2027: Which Dividends Are Actually Safe?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXVTSW1wZEJDRmREanVlR3Z1d2Z2VFo3SVhpbjVJUDVvcFA0UTE0RzZwODJ0S0RLcU9xZExKdXYwWG5oakthUEQ4ZkRHV3prMklSS19YQzJVajQ4bE9rYWxFMmlLcUVBOWM5WWRXLUJSSVRUNGFOV1VlYXJJN1pJUi1HN1NFS2MxbVczRA?oc=5",
+   "published": "2026-12-12T20:26+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Dan Ives는 2027년 주식을 선택합니다: Tech Bull은 AMZN, MSFT, GOOGL 및 AAPL을 2027년 AI 승자로 선택 — Nvidia Fears가 AI 주식에 '완벽한 폭풍'을 만들고 있다고 말합니다.",
-   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+   "summary": "Jensen Huang은 Nvidia의 Vera Rubin 플랫폼이 Grace Blackwell의 250억 달러에서 기가와트당 400억 달러의 수익을 창출할 것이라고 말했습니다. Nvidia의 성장 활주로에 대한 의미.",
+   "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjlycV9DZzEtM2tNUUdLRnZWRTNpc3g2QXIxdE1GOXpQeFY2Y0lOamZnUDA3MzVSRTl2SnlYMVNVRTZ6YkZnUjN2dDRMYndaMWlnSDhObkNxZGJURUdIMEhUNU4zd09qWXR2V0NUX1RBNWpGM19ieVNZV0xSR2VaeUNfaVhJaXZSLU9HZC1lTEh2U3M?oc=5",
-   "published": "2026-12-12T14:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0ZzWkQtRFBRei1XbUtRMVBfNmw4LXB4S1RPaGdZZW9yTlZZc1dBTDFrX21LNFBaZldLUHFFY3RYUTFmMS1TZElib2w1QVNndm9LY2htNkFyVUJJN0xZWm44OVhLcEtndjJrYmRHd1BJX2l1T0lPTnFndGliTmlUdjZ6VE1RT0FWcVJoZVhmU3hYQ0MyRGk4M1hB?oc=5",
+   "published": "2026-12-12T21:27+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주식은 Jensen Huang 때문에 워싱턴으로부터 새로운 골칫거리에 직면해 있습니다",
+   "title": "Nvidia Stock Faces a New Headache From Washington Over Jensen Huang",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkNyWE52T3JTa2pQcVQ1SXZ3X3RfVjV5dlpMSG9DMnczdjNVU2pXa3FQYXhRbFNkeVNPVl9IM0FPbUNXNFNENzU3VE9abl9YbXFmR0tCV1duVHhQTTBCcTJtWjJmeEJtQUQxNF9MSmVOcVIyU00walQ0R3NQT0c3YzBSMnIxandPUTBFUzI5ZjRRR19ETjZFY3VxTVhkTGprVFNyZVJn?oc=5",
+   "published": "2026-12-12T21:13+09:00",
    "holdings": [
     "soxl"
    ],
@@ -186,25 +199,6 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": 6.62,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가가 52주 신저가로 급락했습니다. 마지막 최저점은 Jensen Huang이 CEO로 사임한 이후였습니다.",
-   "title": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX3ZaWjJiV0RMaGhFVmpvNmowdUJELWhKUnlndC1hbVpoMXZkLTYwVDBHLWJFeG5aYVJFZzYxeFJqWHJHNVNyTHhoeVhrRHFQdWhvRkZPZk9ibmVtM0VTcHpYWV9XUzFBb3psQVhkX2ZLZFZmLXRVM1Z3R3ZfSDZ3UEFEekZyWVQ1RHJPQ2lvTk9sRmtjemlCTw?oc=5",
-   "published": "2026-12-12T05:33+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
      "asOf": "2026-12-11"
     }
    ]
