@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-13T22:09:36+09:00",
+ "updatedAt": "2026-12-14T07:41:44+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows",
-   "title": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows",
+   "summary": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
+   "title": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUctUktqZUlud3FUX2JBZE9FYWNOMUl1UXJ0UnFwX1Azd3U3Z3B3X2dXN1VzZU5HXzNPRHN4Q0sxdzVsWVRFb1RObHhtZzFTbDhCOFJJVE84X3h0c256ejF4UzBJSVo0Vy1xV254aVNhLW9zYlRIV0kzM2xLdmNOb05yRnhkUVg2OERSWGpEc252WG1xYnNR?oc=5",
-   "published": "2026-12-13T19:04+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkhCRHRhOVdqQWhiMHVMYkQwVGdBTWhNanF3V1N4d1hURG5xMVI1V3ZRelM3RHE1MlVSMkt5MVBtdlpDZzc4eVYzb3ktX1h4WEx4SDRQUWRYNGV1VVdBbUVNVlZhZy1LcVFVckgxVldHOWt3NUdfV0pTa2NXVC1UQlVHUkRmTFNISmNIVGtLQ2hEZkk4UWc?oc=5",
+   "published": "2026-12-14T02:21+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,80 +24,86 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Should I buy this ‘cheap’ S&P 500 stock with a 4.3% yield?",
-   "title": "Should I buy this ‘cheap’ S&P 500 stock with a 4.3% yield?",
+   "summary": "4 big things we're watching in the stock market this week",
+   "title": "4 big things we're watching in the stock market this week",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkxKemFjemZ5MUdnMUNlLVh3ZDRrdXgxWFl3eUZuYzM1bEx3NkFXRU95MkVOa05RUXpwZV9mMjg4TkpKT3FJeUNqQ2R4ZXhCMU1WVWxDR1NxWWt3V3dCNUM2X0VLdWpmbVkzY0c0aTY5NHg3RlgyMDc0NTN3VllHRTAteWJ0R21HajVnbGo0TFZaN2MwN1FoR0RuQnNkTmE1ZG5lOVp2eXpSbDQ?oc=5",
+   "published": "2026-12-14T00:40+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+   "title": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUs0cWt2YUtrZ0JtbDJPa1lkM2hMWS1udGJOWld0M2dtYmR4OWZSSmFwQVNnVFhudU0wZ2dCUTlmVTBYY1lxZl8wejBESzlNWHdwSFZzZ1ByQWJzdkctLXZsYXRBMFNNLTREaXdORWNaQlVZVm5fMUpiMjE2SHo5c0pnVEZ6TVYwLWJjcmJMZnFnOGlB?oc=5",
+   "published": "2026-12-13T23:55+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "AMZN",
+     "name": "아마존",
+     "chgPct": 1.0,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5",
+   "published": "2026-12-13T22:37+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Citi Highlights Limited New Equity Buying Despite $23.9 Billion in S&P 500 and Nasdaq Short Covering",
+   "title": "Citi Highlights Limited New Equity Buying Despite $23.9 Billion in S&P 500 and Nasdaq Short Covering",
    "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EVnRjMkJURXBadDg3Q0o1cFd2ZHFQUjRNb0dSV0MyazdoNUpKLUNTT3dnR3RldlJ4TE5kMUFxQ3BaSmpieDNtNlM5LXRSOGIxMjZFNUx2dGcwMkFIM3VoVW1NOXpKWnR2ZXNycl9ZcjBKSkxpWlVIRHJ3?oc=5",
-   "published": "2026-12-13T19:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcF9XbDZjRTNXQkR2Q0JmQzd1MVpUdFI4M0NTSHhiSzR0elAtV3dITVdSYmlKUFFLcHhYc0Z4ZDJSOGRNWk9jTFZNaDI1QVNwT3g3anJmUlN3XzAySURjRWRnMG1Zc0dKaFVYMllndDcwMWNVdzR2T1dveWRpLXAwMGxjeUQyQzhOQ0ZuRkczWQ?oc=5",
+   "published": "2026-12-13T22:34+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.09,
      "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
-   "title": "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU040bjZoYk52TFlCeUNabDRyVDV1MWYzb2NZbVdNNDFma0xkVnRfeU1HQjU4SllnZTFsX0FoazUyaWtQM2dpX2s5UlpOUFRmbzQ1NXJnNDJpUUczLWEwZTMwaWJFNjdjYTNvenhsa1VyX0JYV09LYjdVTkRoZjcyV3hFdUZlazM1dkllZXh3N1g1dnZPSEZ3UXZOOUd2YUVMMm0tN1ZQd1U?oc=5",
-   "published": "2026-12-13T18:22+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Is now a good time to invest in the stock market?",
-   "title": "Is now a good time to invest in the stock market?",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakxiRnNKUi01NDZ5VnozOGgwRjIxdm4zN2R3MlNjd2MzdEJyLU5Ra3lZcU1iQ1h5c2NXWUZhMnFNMldOS0l5NDdHczJVT094MzZwNkZndHY0WXNqX09XOHhlNDJma0Q4WUw0VUZpbFZFV1dmVW5EcDJtVXdKWEgwNQ?oc=5",
-   "published": "2026-12-13T17:06+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
-   "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0lQdy1NaE1XcjdKcHRaOWNiSXJJUXFqY0FfcXBjV1RoalhWeE1JWjh0cWo1azFmRU5vdk5vOE40S2UzS2ZtY2FhTE1vNDk5X05oYjlkLTQwVXp6SVhxTE9NdEl5aVYxZzlTMHBOa3puWk9kWGxmX0xNZ3dyVXpva09jX2t3NTBjZmJYeGc2RnJ2WkJP?oc=5",
-   "published": "2026-12-13T17:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
+    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
@@ -108,11 +114,74 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Samsung narrows gap with SK hynix in HBM market in Q3: data",
-   "title": "Samsung narrows gap with SK hynix in HBM market in Q3: data",
-   "source": "Yonhap News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzOVdtcEFRNFlpTEdUQXRDeVVnM2poQXNuVDNYTkRLVzJOUlZJS0pySVRfOW1TRmlDTmdya19ySk1fcDVUY0RJX2YwRlF4akh0WnFIbGozMEVDZw?oc=5",
-   "published": "2026-12-13T14:25+09:00",
+   "summary": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure",
+   "title": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
+   "published": "2026-12-14T06:09+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 3.89,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+   "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2VldldSd2RqNHBPME1HTng5V0tMNmJVRUJSY1FpaVpnVnlhWms0TlVKdXZuU3Yxa1hGd2ljR1FkYVJ3d0RYTENBX0R2ZDV6TGc3blNOQlNCZmc2RDV6enpLVWlVUWVHTVNXSUZzVGhGMl9ibm95ZmllcWxlMW9JLWp3QWxVWUo4Qy16Y1NSNnJmMEpMQVBNOTg4NXI2Vl9WdHc?oc=5",
+   "published": "2026-12-14T03:19+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    },
+    {
+     "symbol": "TSLA",
+     "name": "테슬라",
+     "chgPct": 0.37,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia investors may be walking into a dangerous trap",
+   "title": "Nvidia investors may be walking into a dangerous trap",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+   "published": "2026-12-14T02:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "SK hynix (KOSE:A000660) Stock Fair Value Moves Lower After Bearish Analyst Price Target Cuts",
+   "title": "SK hynix (KOSE:A000660) Stock Fair Value Moves Lower After Bearish Analyst Price Target Cuts",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTIyMlZ6dF9FMmIta0t0SkVzVUYzbWZuQURqX0t5OUNnajNGbEtxa2otY29EcHVSSjlPU0VxZU8yOUlRVTZvOW1oSjU5THo5M1gyZVVJOVUtWjVWaFl3b1FEXy1pOWY3VTRYZEprR2pNckt1dEFEaFlVMkpENXc2NUlnOVNHZERlcXFJUTdCNXVTQ3VsNFBz?oc=5",
+   "published": "2026-12-14T00:09+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -124,85 +193,16 @@
      "name": "SK하이닉스",
      "chgPct": -8.12,
      "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "005930.KS",
-     "name": "삼성전자",
-     "chgPct": -5.89,
-     "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
-   "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?",
+   "summary": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+   "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2ZYOHhCQ3lsQjNkd3JMY1JxUTZyVDc4bXFlVFF6R2M4d0xsS2hpU2lteE1mbDQxRl9ZVjFUcXNGSFNBSkw2cDNtckljaW5rT2k5N0MwMEoxVHZGZnRmLUVFbjVvUXVtRDhfN1Zyd0JKb2JGb0hRWWRQYnk0ZXlQVEU0cVB2WjhnMVNENG84V1ctUHM?oc=5",
-   "published": "2026-12-13T07:51+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-   "title": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMExWZGZZbm45SFVRZEJXbWxNOEVuT013RmowRDZzSExsczBzOWthVFk1bGtjSFkxTW1hbk5JRzNUUjdwTTVqODhSTjlPR1VlUHd1SXpoUDlLcFRLOS1OdVl5bVZuNzVvVnQwZ0cyeTQ3STNXMW1IbGU3MVFDS25rSnZSMkh6bG05YUFTLThBdEVWUU96SUtwTGNaNm5wcW1aYndmRUVDUS1vR3c4N2VZ?oc=5",
-   "published": "2026-12-13T06:33+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
-   "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGlHVkxUV1hQWUxERzRSSW9DdGc2aFFGaXJkWUp2QXFXZ05pODVpQjBWdnY0czR6Vk92OHBqRVNjbE9MejFGTDNuM1pySHZMRWM0V3ZUWGdJR2JTcml6RDk4U3F1dVJ1eGNDQ05BVW5xUHZ5clFaVXBJM2JCdjR1OC1hUWxoUW1ib05FUXpXZmxrQlhLMWx0Zjc3am9Ec1Z2dWlTM1Q1cw?oc=5",
-   "published": "2026-12-13T02:36+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": 8.72,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG",
-   "title": "How Nvidia Backed AI Financing Could Shape KKR Stock, Ares Management And TPG",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVndlM05KcThldUVBNzNPNEFUdXI5aUNZeXUtV0FZZ1lzbUdjcTlCQU1tY2xFUTF1QkxSZU9oaUVkS3liWFJJQlQwRkdjeGZlNWZlQTZLbTRJMFNMVTdCUHhJSndXbVR4NnBSdnhVOWg0OGVCMHBhZThVbTZzZVphemd1NDVob0FuSFZPR01sVjRPSHVwcEtVSTVZSDg?oc=5",
-   "published": "2026-12-13T00:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcV92TTlhTEk2aXN4c2oyNkx3djJBa0xRenNaOWg2QkpCblAyd2xWR3dZVG1zUW01V0xLNU5kVTRxb0hBY2RJNFczRl9ZaWpWek1aOFdQZ0l3TG5DMW1udzR0SWNXY0FiSlhzQ0xLTnVuRjdDd0dhS3RvNE0wcnRuWGVjUmdYcVYxQnBqYkJMOGtTV3VxVmpvakZnblZTM1RnOGtCQWs1MGc3RHJBRzJodWZJWU1PR0E1Q08zNGdVTS1tendCUVFwal85cFRvYzc4Q1E?oc=5",
+   "published": "2026-12-13T23:00+09:00",
    "holdings": [
     "soxl"
    ],
