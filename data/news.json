@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-13T18:08:45+09:00",
+ "updatedAt": "2026-12-13T22:09:36+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows",
+   "title": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUctUktqZUlud3FUX2JBZE9FYWNOMUl1UXJ0UnFwX1Azd3U3Z3B3X2dXN1VzZU5HXzNPRHN4Q0sxdzVsWVRFb1RObHhtZzFTbDhCOFJJVE84X3h0c256ejF4UzBJSVo0Vy1xV254aVNhLW9zYlRIV0kzM2xLdmNOb05yRnhkUVg2OERSWGpEc252WG1xYnNR?oc=5",
+   "published": "2026-12-13T19:04+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Should I buy this ‘cheap’ S&P 500 stock with a 4.3% yield?",
+   "title": "Should I buy this ‘cheap’ S&P 500 stock with a 4.3% yield?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EVnRjMkJURXBadDg3Q0o1cFd2ZHFQUjRNb0dSV0MyazdoNUpKLUNTT3dnR3RldlJ4TE5kMUFxQ3BaSmpieDNtNlM5LXRSOGIxMjZFNUx2dGcwMkFIM3VoVW1NOXpKWnR2ZXNycl9ZcjBKSkxpWlVIRHJ3?oc=5",
+   "published": "2026-12-13T19:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
+   "title": "Democrats Will Officially Retake the House and Senate in 3 Weeks: History Says This Is a Worst-Case Scenario for Wall Street, but This Isn't the Full Story",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU040bjZoYk52TFlCeUNabDRyVDV1MWYzb2NZbVdNNDFma0xkVnRfeU1HQjU4SllnZTFsX0FoazUyaWtQM2dpX2s5UlpOUFRmbzQ1NXJnNDJpUUczLWEwZTMwaWJFNjdjYTNvenhsa1VyX0JYV09LYjdVTkRoZjcyV3hFdUZlazM1dkllZXh3N1g1dnZPSEZ3UXZOOUd2YUVMMm0tN1ZQd1U?oc=5",
+   "published": "2026-12-13T18:22+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Is now a good time to invest in the stock market?",
@@ -44,69 +107,6 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
-   "title": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRvUlkzYTZXSlpDYUdDZ2I2aE53UDR6OFF5UU9YUTlON3JQTHJuLUl5Y21iU2QtbHZmR3JuVlpTTFlfTVQ0WEVXOU1lX2hyWHd2VDZVdUFqUVhzT290ZGR3TlFqY1l6R2k5RmVOY2U2UjJsV0NXWXQyeWNOZnJpLXVHbWdLVHNWM0JYaEo0UllGN2xzVWNiSGFyaW8yUQ?oc=5",
-   "published": "2026-12-13T15:07+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Treeline Biosciences (TRLN) Stock Looks Hard To Call Following Nasdaq Debut",
-   "title": "Treeline Biosciences (TRLN) Stock Looks Hard To Call Following Nasdaq Debut",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVZzcUhvcVJ6UnJOQlBESElrbnhJX1dyN3pnVnFzSTNiN2V6NUU4TllpNndkTHF0ZjhJMUZsa0Z5RmZWTXF5cnpBdTBXYUtaQkpkRnhpa3hKLTg4ZzRIV3I3dElJNUlpVk5hdUQwQUdWVXJKdG9lSGdJVnpkLW5aZHIyaHBBUVJKQ0t0UDJTZElDU2d4LUdBRnhkX1I3WEFiX2dLUw?oc=5",
-   "published": "2026-12-13T14:16+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.09,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "India’s $814 billion stock market rebound faces major tests in 2027",
-   "title": "India’s $814 billion stock market rebound faces major tests in 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzB1WXNoQ0NONVo5dVZWY1JadG5lbU5WZGM1OXAyc3gxRWFVcktUbTlIak96eEd4QnVrU015NDU0M21kbENtZ0hWMmRHbGlKT1hQQ2NTZ2Z4aGhGRTlESW93a2xXVEk3RElBVG5RcXM0Z3NFTjhGS3FENk0zSjhoZ19KcDFUOXhJNUZVck52T09QTS0wb2dDSlViTQ?oc=5",
-   "published": "2026-12-13T14:02+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
    "summary": "Samsung narrows gap with SK hynix in HBM market in Q3: data",
    "title": "Samsung narrows gap with SK hynix in HBM market in Q3: data",
@@ -129,27 +129,6 @@
      "symbol": "005930.KS",
      "name": "삼성전자",
      "chgPct": -5.89,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-   "title": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVJXY3VMOUtXRUtzaGk0MTRUam1VdVRPNGRmaGMybFc5bDRPelJGU3RvWUdQU1Y3TnlkYm1peXlITUFkbm92WE51b2trR1h4VDk0QS1icVhwczhIQldrcl9wd2R5cm5JRHJvQVVvOWU3WElSQlRKWGN1alNVdkFKdXk3UnEyQmRvUTNBTjFvbURibF9nb2tXMnRkVQ?oc=5",
-   "published": "2026-12-13T09:28+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 6.62,
      "asOf": "2026-12-11"
     }
    ]
@@ -188,6 +167,31 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+   "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGlHVkxUV1hQWUxERzRSSW9DdGc2aFFGaXJkWUp2QXFXZ05pODVpQjBWdnY0czR6Vk92OHBqRVNjbE9MejFGTDNuM1pySHZMRWM0V3ZUWGdJR2JTcml6RDk4U3F1dVJ1eGNDQ05BVW5xUHZ5clFaVXBJM2JCdjR1OC1hUWxoUW1ib05FUXpXZmxrQlhLMWx0Zjc3am9Ec1Z2dWlTM1Q1cw?oc=5",
+   "published": "2026-12-13T02:36+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    },
+    {
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": 8.72,
      "asOf": "2026-12-11"
     }
    ]
