@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T07:43:40+09:00",
+ "updatedAt": "2026-12-15T08:00:35+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -45,6 +45,27 @@
   },
   {
    "category": "미국 지수",
+   "summary": "S&P 500은 미국 주식의 초기 상승세가 빠르게 증발한 후 1.2% 하락했습니다.",
+   "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
+   "published": "2026-12-15T06:44+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
    "summary": "월스트리트는 칩 주식으로 하락했다. AI 우려는 여전",
    "title": "Wall Street falls with chip stocks; AI concerns linger",
    "source": "Yahoo Finance",
@@ -71,27 +92,6 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakc5aEF2b1V2TElpYkd4Z21WS3dFRV9NYnNUVnRrVVZrcDVfYU5YYUQwdlJreUlfNE5Xc2kxUnJXVEVXNnBpQkFacFRZNTkyQWI5NWwtdDVSRVRrc3l2dXBvckF6UzFPLUs1bDdpN3dUSkxqZjhpMHB3WlBtbGtTSXZ0TE90UXZXU2RkSWQ1dEY3cUNCWXJWNVFiWGJWUlE?oc=5",
    "published": "2026-12-15T04:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500에 대한 Fundstrat의 Tom Lee: 이번 달에 강한 반등을 할 것 같아요",
-   "title": "Fundstrat's Tom Lee on S&P 500: I think we're going to turn around strongly this month",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1FFWl9QRnJqM3NFQ3pwTzZxcnl0U1pacTZ5aVB5M1dUbzJhODl0Uk53YWVWRGdoLURYVDFmbW1fTzRfcmVYd3VxWmwwaVFGeVZFNnNCZ3p2M0pENmdJTjFYd1owMUpPYVJiM0dMNVlzeU0zbEgyUmUtV0dwTUtqZy1KZXJEOEc0NW5pZ3Y1aUcxSUs2cHBpRnh5NkEzU291Y204NGNnVWpMcndwc2Jlb1k5MXhHODhlUzV3a25Tc1ZUd2M?oc=5",
-   "published": "2026-12-15T04:12+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -173,21 +173,19 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron 주식은 이 최신 개발 이후 견고한 매수가 되었습니다.",
-   "title": "Micron Stock Has Become a Solid Buy After This Latest Development",
+   "summary": "Nvidia 주식은 2025년 5월 이후 최저 가격을 기록한 후 매수인가요?",
+   "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcERMV0VrRkhzcUt3blZBbmZWZlRzazVQRU1hTm1NQVh4emwzcXVWSm5rbVFHa1VYcHZmY09iTTlucFlocVNpZlVQUGdvaWNCQlFZWU5ELVhGYlNKT19nenQzckFYbGVteFJVcno5dzN2ZDNDN0tsTmV1ZEtGclV6bzNVZjlmc3lfUGs1aGpKOGY3VGVvMTkzTDd3?oc=5",
-   "published": "2026-12-15T02:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMENqU2oxdkR3aTJjcHFDQ2VZYkF6TFpmYnUtdloxRmR3dFFSblBaeTd4bkpKQ05uSXZsQzNiM2wtYW9aZFUzZEQwZWVfM1M0Snl0UXdWcEJrN1FjV3ZacUJxZjZ3OWtrSk5QNUVrRHpySkdsS2dIaFVpYk1DX0xtcGZXUVNOM3JYNURVd3JLVXdFWHZZQkZXb2N5ZE8?oc=5",
+   "published": "2026-12-15T02:43+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.26,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
      "asOf": "2026-12-14"
     }
    ]
