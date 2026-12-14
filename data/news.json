@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-14T23:06:07+09:00",
+ "updatedAt": "2026-12-15T00:01:51+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton",
-   "title": "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdE94ai1DTFl1THpRNGoyUkgzbTRkcmNYdUNZalZXZGljZTFFc0ZxV0JNemlNUjZ4OW9Yek42eVo0T1JRZnlaUTZJUXRHX2p5cE5JdzZqWmtWcmxlRHdCT0xZWWtHdjNOMEZWTDlfNFhHN0o2dUk0M2kyVGFTSTJKNjh4QV9YQ0hQZnNaNkd3Uzl6VVVQeWczcExGdnNJNE5KdTcwcndwWlBSeUQ4TVBBcUV1YkRCQ0d1dGZFQWpLcEFJWGoyblBBTllzUXdnTXhf?oc=5",
-   "published": "2026-12-14T22:18+09:00",
+   "summary": "기술주가 회복되고 투자자들이 경제 데이터를 기다리면서 월스트리트 선물 가장자리가 더 높아졌습니다: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Edge Higher as Technology Stocks Recover and Investors Await Economic Data: Dow Jones, S&P, Nasdaq",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl81T0VGSmpCWmNvNV9ld2xPOWVLTDR2bGV5T1h5X0FnNXBIZFhNYmQ4cTQ1SDRsUzJrb0wxTklhbVJ0UE83YXJtQTRieUpGakxCaFhpRm1tcVVTOGx6Wm9FTXJOUzBhNHF3NkVoRUF2QnFaak1kb01PTGNmN25ibXR0VHdvUVBqNUFiVXFhbTlVbFI1emdPRndLa2I?oc=5",
+   "published": "2026-12-14T23:11+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -21,6 +21,27 @@
      "asOf": "2026-12-11"
     },
     {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": -0.31,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2027년에 주식 시장이 붕괴한다면, 역사에 따르면 이 투자자들이 가장 큰 승자가 될 것입니다",
+   "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzV1SDhVZHFUdHBZOWNUdjNGOExrYW8teExBOWFJQWFQOFJzaXpPWkFmNWpITXhUaVB3R0k2TWMxWnNqUVhnVVVaaFNuekw3SE84eUtyUDVtbzZjX3VjclhQbGlYYTBJTzRHMEdmQlFIcUxmRGlUVFJ6Skd2cmllVEJibU1ERlNrRlo1RXljaXlYSkJKamRNdUlFcll5YkE?oc=5",
+   "published": "2026-12-14T22:41+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 0.28,
@@ -30,7 +51,28 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
+   "summary": "2026년 12월 14일 주식시장 뉴스",
+   "title": "Stock Market News for Dec 14, 2026",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbjFGMU5jMnZfZFV6YVlGMGxmVVp1ekt3eTlnT2JHNVBYMWpoRy1nMVhDMHpSWXRRcGtvbWlFekFWVmhta3BTU2xlYnZKT1kteVlMY3pMT3pMVUlGU283QzdUdVFtZndvWHFvUmswRjJkakdhWWxGQXlDUV9rZw?oc=5",
+   "published": "2026-12-14T22:32+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "거대 부자 미국인들이 조용히 트럼프의 주식 시장을 떠나고 있습니다. 대신에 그들의 돈이 어디로 가는지",
    "title": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
@@ -51,7 +93,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Canadian Stock Market Today: TSX Futures Edge Up As Traders Focus On CPI Data",
+   "summary": "오늘 캐나다 주식 시장: 거래자들이 CPI 데이터에 집중함에 따라 TSX 선물 상승",
    "title": "Canadian Stock Market Today: TSX Futures Edge Up As Traders Focus On CPI Data",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckFqVmZzdm9kMFpsajl0TVVUamhkMnNvQ05fVklUZmY1Wm9aZnhaczdWR2NoZ0xFR1JibHlzUlRxUk1TdXhJNlh3QzljQTgzcUJ1cUk4S1U5Zk1EV29OaHV2dmR5UG4yTWMzSGVKbXpsUXVibkF5czNzbmRsRDkwODdueXJmUm96cWh6cnF6RzJlYWtrNXNzUUViZzg?oc=5",
@@ -71,50 +113,46 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "3 of Wall Street’s Most-Upgraded Tech Stocks Heading Into 2027",
-   "title": "3 of Wall Street’s Most-Upgraded Tech Stocks Heading Into 2027",
+   "category": "반도체 · 메모리",
+   "summary": "Jim Cramer는 '추정 삭감이 다수가 계속 축소되는 이유'라고 말합니다. 엔비디아는 한 달 동안 26% 하락했습니다. NVDA가 150,000달러인 65세 노인에게 의미하는 바는 다음과 같습니다.",
+   "title": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZnY1YWFBTEpCeGpxRmI2UHRWd0lGY3FhdERrcFhrN1ZKUmZMNzRJWDhFcTZ0QUJsX2JwVmktd2pTYXBrME5xTkhUdVZvcXluRFRmUTh5MkhSbHpMZ1ltWDlNcERwMFJ0RW0zbG5SYnJEalJGUHd0dXp5ZzJsaVMxREpRcDdwbHZweGlobHYyUFNxT0xtWG5F?oc=5",
-   "published": "2026-12-14T22:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZTE3LU5rbHdvYjN1MDZnV3BwcDZueGFqeklKUWZuZTRmMVlkU3BiTjRLZkZmMjRuYTg2RGk0Q0dCLTlEeUpOeHd3NDBWS3phZXhhZlhRWlotSlByQVRqWUlYLWFYaDB4cmRmVmJuSXp2NU5vMGZwVHhXSFRFUVM0djZaTWx1NTlLa1hVUEt4ZjUwcnFhd3E1ZXZ6U0Jkdw?oc=5",
+   "published": "2026-12-14T23:25+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds",
-   "title": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5",
-   "published": "2026-12-14T22:08+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia investors may be walking into a dangerous trap",
+   "summary": "엔비디아가 2027년 세계에서 가장 보람 있는 성장주가 될 수 있을까요?",
+   "title": "Could Nvidia be the world’s most rewarding growth stock for 2027?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU9mVTB6X0FBM3pQOFlNajBaZ015ano5bUJ6MmJkVlRZWGNCd2k0MndSQXIxTzdnamcxU29xbUtLSVBiSElJZ2dwdmZvS1dlcmJjYUhFMzBlWVdqdldLMVA0SzZDVWQzc0pMNDNQU1MzZTNma191SElBYVRvaW5mbGxZWWZyOEVGbmc?oc=5",
+   "published": "2026-12-14T23:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 투자자들이 위험한 함정에 빠져들고 있을 수 있습니다.",
    "title": "Nvidia investors may be walking into a dangerous trap",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
@@ -133,7 +171,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+   "summary": "Nvidia vs. AMD: 2027년에 소유하기에 더 나은 AI 칩 주식은 무엇입니까?",
    "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
@@ -158,7 +196,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4?",
+   "summary": "올해 마이크론의 매출이 107% 증가할 것으로 예상된다면 왜 주식의 P/E 비율은 4인가요?",
    "title": "If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4?",
    "source": "Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlY1WkhGX3JhRlFqektLaUtNcEw4YWhGTGFJSjN3NjNhUFVPbWRJRE9BUmwwSHpwdzFYNEdNMzVJa2xhMHI5cnRwTlVpek51Z0lVc2dfeGlBLUFmZkFUQUgzaWtNQzZWNlU1VXRPa1pSNVNmcGowVUsxUmtfR0FaSEltVy12QQ?oc=5",
@@ -173,44 +211,6 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": 6.62,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
-   "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTlNFRGUxMXphelpLT0s5YlVKNFo5ajdkMWpEbmx5am5BRk1sNkZEQUJhR1dfSEF0aGlnS3NPWWMxdjBYZzhNaXBhUGFUYnVPdFdNcTZzcnVzWFFraXc2aVpvUmdFYmRHUDV0ZU05aXA0M2JSdnVfSUh4YXZnc0h6Uno5dm9kbUlDM1RHV1ZoTDU0YzRiR0t6bE9BdHU?oc=5",
-   "published": "2026-12-14T20:01+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
-   "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHgyMDhSdDdJWGlqSEVmd19Oa215OGhuZnVDRHlnY0tWSGVTSWYyN0wxZDNGRlYtQ0hkVUZXNHlUNXlhUGJ1cWI2NmpldzFvSzdOMUhfX3BoVnFzVFc0UGQyVmV1dms5TkxtQzBaaHBCc3c4dXk0NU9mWmZSRVNMT3JxdXYxYVVrSndQeVk4MzdDSXdyRmlOZThWRE04c0VJZkE?oc=5",
-   "published": "2026-12-14T19:57+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
      "asOf": "2026-12-11"
     }
    ]
