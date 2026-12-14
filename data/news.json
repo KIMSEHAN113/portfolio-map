@@ -1,9 +1,30 @@
 {
- "updatedAt": "2026-12-14T07:41:44+09:00",
+ "updatedAt": "2026-12-14T09:31:16+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
+   "summary": "월스트리트가 Apple 사상 최대 제품 주기에서 단 1.3%의 상승 여력을 보이는 이유",
+   "title": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2NwaF8tSExoWUJuRUIxdnNvcktwVVVCbnFMWXhfQ0N2RS1BVGNkYmZNdlo0MTR2RE5VbXlYczk1Uzk1VjdlTmo1OTRJdUdheHVlUzhERDZRT3A4VnBQT0FQVXI2WXNIYTNkRVFkempTOVpSZHNIQ294TDBhUXBiNjlyWWN2U1NRc2U2MmsyZWh1UDhO?oc=5",
+   "published": "2026-12-14T08:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "AAPL",
+     "name": "애플",
+     "chgPct": -0.81,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Dorman Products는 Jim Cramer가 주식을 인수한 후 S&P 500을 이겼습니다.",
    "title": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkhCRHRhOVdqQWhiMHVMYkQwVGdBTWhNanF3V1N4d1hURG5xMVI1V3ZRelM3RHE1MlVSMkt5MVBtdlpDZzc4eVYzb3ktX1h4WEx4SDRQUWRYNGV1VVdBbUVNVlZhZy1LcVFVckgxVldHOWt3NUdfV0pTa2NXVC1UQlVHUkRmTFNISmNIVGtLQ2hEZkk4UWc?oc=5",
@@ -24,7 +45,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "4 big things we're watching in the stock market this week",
+   "summary": "이번주 주식시장에서 주목해야 할 4가지 주요 사건",
    "title": "4 big things we're watching in the stock market this week",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkxKemFjemZ5MUdnMUNlLVh3ZDRrdXgxWFl3eUZuYzM1bEx3NkFXRU95MkVOa05RUXpwZV9mMjg4TkpKT3FJeUNqQ2R4ZXhCMU1WVWxDR1NxWWt3V3dCNUM2X0VLdWpmbVkzY0c0aTY5NHg3RlgyMDc0NTN3VllHRTAteWJ0R21HajVnbGo0TFZaN2MwN1FoR0RuQnNkTmE1ZG5lOVp2eXpSbDQ?oc=5",
@@ -45,7 +66,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+   "summary": "한 월스트리트 분석가가 Amazon을 2027년을 향한 최고 선택으로 부르는 이유",
    "title": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUs0cWt2YUtrZ0JtbDJPa1lkM2hMWS1udGJOWld0M2dtYmR4OWZSSmFwQVNnVFhudU0wZ2dCUTlmVTBYY1lxZl8wejBESzlNWHdwSFZzZ1ByQWJzdkctLXZsYXRBMFNNLTREaXdORWNaQlVZVm5fMUpiMjE2SHo5c0pnVEZ6TVYwLWJjcmJMZnFnOGlB?oc=5",
@@ -66,7 +87,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "summary": "헤지펀드는 2026년 주식시장의 급격한 위험 가격 조정에 대한 초기 힌트를 제공했습니다.",
    "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5",
@@ -86,35 +107,8 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Citi Highlights Limited New Equity Buying Despite $23.9 Billion in S&P 500 and Nasdaq Short Covering",
-   "title": "Citi Highlights Limited New Equity Buying Despite $23.9 Billion in S&P 500 and Nasdaq Short Covering",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcF9XbDZjRTNXQkR2Q0JmQzd1MVpUdFI4M0NTSHhiSzR0elAtV3dITVdSYmlKUFFLcHhYc0Z4ZDJSOGRNWk9jTFZNaDI1QVNwT3g3anJmUlN3XzAySURjRWRnMG1Zc0dKaFVYMllndDcwMWNVdzR2T1dveWRpLXAwMGxjeUQyQzhOQ0ZuRkczWQ?oc=5",
-   "published": "2026-12-13T22:34+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.09,
-     "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure",
+   "summary": "소매 투자자들이 AI 인프라 노출을 주시하고 있는 반도체 주식 3가지",
    "title": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
@@ -133,7 +127,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+   "summary": "XRP를 토큰화된 Nvidia 및 Tesla 주식으로 교환할 수 있나요?",
    "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2VldldSd2RqNHBPME1HTng5V0tMNmJVRUJSY1FpaVpnVnlhWms0TlVKdXZuU3Yxa1hGd2ljR1FkYVJ3d0RYTENBX0R2ZDV6TGc3blNOQlNCZmc2RDV6enpLVWlVUWVHTVNXSUZzVGhGMl9ibm95ZmllcWxlMW9JLWp3QWxVWUo4Qy16Y1NSNnJmMEpMQVBNOTg4NXI2Vl9WdHc?oc=5",
@@ -158,7 +152,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia investors may be walking into a dangerous trap",
+   "summary": "Nvidia 투자자들이 위험한 함정에 빠져들고 있을 수 있습니다.",
    "title": "Nvidia investors may be walking into a dangerous trap",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
@@ -177,7 +171,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "SK hynix (KOSE:A000660) Stock Fair Value Moves Lower After Bearish Analyst Price Target Cuts",
+   "summary": "SK 하이닉스 (KOSE:A000660) 약세 분석가 목표 가격 인하 이후 주식 공정 가치 하락",
    "title": "SK hynix (KOSE:A000660) Stock Fair Value Moves Lower After Bearish Analyst Price Target Cuts",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTIyMlZ6dF9FMmIta0t0SkVzVUYzbWZuQURqX0t5OUNnajNGbEtxa2otY29EcHVSSjlPU0VxZU8yOUlRVTZvOW1oSjU5THo5M1gyZVVJOVUtWjVWaFl3b1FEXy1pOWY3VTRYZEprR2pNckt1dEFEaFlVMkpENXc2NUlnOVNHZERlcXFJUTdCNXVTQ3VsNFBz?oc=5",
@@ -198,7 +192,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+   "summary": "'그냥 비켜가는 것': Nvidia가 2026년 최저치를 달성함에 따라 투자자들은 AI 거래를 매도합니다.",
    "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcV92TTlhTEk2aXN4c2oyNkx3djJBa0xRenNaOWg2QkpCblAyd2xWR3dZVG1zUW01V0xLNU5kVTRxb0hBY2RJNFczRl9ZaWpWek1aOFdQZ0l3TG5DMW1udzR0SWNXY0FiSlhzQ0xLTnVuRjdDd0dhS3RvNE0wcnRuWGVjUmdYcVYxQnBqYkJMOGtTV3VxVmpvakZnblZTM1RnOGtCQWs1MGc3RHJBRzJodWZJWU1PR0E1Q08zNGdVTS1tendCUVFwal85cFRvYzc4Q1E?oc=5",
