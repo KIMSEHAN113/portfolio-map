@@ -1,97 +1,13 @@
 {
- "updatedAt": "2026-12-14T18:32:43+09:00",
+ "updatedAt": "2026-12-14T23:06:07+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally",
-   "title": "Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUQxRnVNN0plQ1ZJckx5X3AzYmdmQ3BzTlllb1ZUS1FzZEZ0dWx5bWpsc2o1N2FVLVhjSDJDRVlERmtQNmpMQzZld1hmaXE1ZTQzZHZlY2xNaVRGUE5aZ01ZbXptdlpoU3Eyc3dwc3d2ZWZrWmJPMm1wUDlGZGpVYjZReVliS2ZtX21EY0RzeU9zS3ps?oc=5",
-   "published": "2026-12-14T17:09+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.09,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Asian shares mostly gain after Wall Street halts a global sell-off",
-   "title": "Asian shares mostly gain after Wall Street halts a global sell-off",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
-   "published": "2026-12-14T16:39+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
-   "title": "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW5tYjNyRURDM1pTSzl1S09pSGlvc1hkRlNBbGRFV1RMZFdWbGFtUnphM3hXN2t5S012RHhZemRtNHhLZ2RkbWlzT1J0NHlHUVBGOFhoREN6NHQxbUtwWHViT200WFBZcE5yZEJrVEJTZHA5MUpxaHIzbUQ4eGJQNXJnalJNUFREQl9UQmM0LUFsZFdPbDluTkZoOXE1VjA?oc=5",
-   "published": "2026-12-14T16:06+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "South Korean President Lee Jae Myung on G20, U.S. ties and the stock market",
-   "title": "South Korean President Lee Jae Myung on G20, U.S. ties and the stock market",
+   "summary": "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton",
+   "title": "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGNRb01oaXF1TGREUGt5bVFEUE1kMlZrZTNkQndJeXRVbkQzOEUwTFNkQVZKb09QS3M5RGVOMnQ0cGFaaV83bEczVkhwczVQTTF6UjdUY09ZSGdpYUNGR21KdkFzVnlYbmZaM3JsSUdCcEotLUVoX3dNUFAtYVFDS001ZDFKNThOX0RCQmh2M1NIT01nQVlSb1RyWEpyS1lkWWw4Z2x6bzdvUQ?oc=5",
-   "published": "2026-12-14T15:26+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXJLN0Z0blNpWTB5WnE0WGFZTWNXaWVmTEVFazZkYVVhRFBLbTc2cmJIeGpYVWtqd0VzdWFDYVFaWlQ2RGJpRHdSYkV5R1laREtsZ2t1b1pTbWFCX3FZRmJ4RFlEbXZIOFFnVXRNSDBtZmEyRzE0aHdPYnY5ZW9TZlpVME1fZ0d0Nm9RbnJZUWozVzQ?oc=5",
-   "published": "2026-12-14T12:24+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdE94ai1DTFl1THpRNGoyUkgzbTRkcmNYdUNZalZXZGljZTFFc0ZxV0JNemlNUjZ4OW9Yek42eVo0T1JRZnlaUTZJUXRHX2p5cE5JdzZqWmtWcmxlRHdCT0xZWWtHdjNOMEZWTDlfNFhHN0o2dUk0M2kyVGFTSTJKNjh4QV9YQ0hQZnNaNkd3Uzl6VVVQeWczcExGdnNJNE5KdTcwcndwWlBSeUQ4TVBBcUV1YkRCQ0d1dGZFQWpLcEFJWGoyblBBTllzUXdnTXhf?oc=5",
+   "published": "2026-12-14T22:18+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -113,12 +29,96 @@
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
-   "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
+   "category": "미국 지수",
+   "summary": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
+   "title": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXZjSlBRa3l6QWo4dFUzTm1zN0VPbVIzX3gwcU01Ymh1Ukh6YkNGZlROeVE2VC1Vd2NVWFVoWjR1U3BFdmdQcHhOTGpwUHczcVpNNkR0aTRkX0FqSjR5UnJjS1pGazk3d3pvQ24xRnllS0NzQkRYQXlZaTVWZGZZQTNCLXpoTUhxQXhuaDl1TS1VNnhDNUpFbzJUbWY?oc=5",
-   "published": "2026-12-14T18:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
+   "published": "2026-12-14T22:15+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Canadian Stock Market Today: TSX Futures Edge Up As Traders Focus On CPI Data",
+   "title": "Canadian Stock Market Today: TSX Futures Edge Up As Traders Focus On CPI Data",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckFqVmZzdm9kMFpsajl0TVVUamhkMnNvQ05fVklUZmY1Wm9aZnhaczdWR2NoZ0xFR1JibHlzUlRxUk1TdXhJNlh3QzljQTgzcUJ1cUk4S1U5Zk1EV29OaHV2dmR5UG4yTWMzSGVKbXpsUXVibkF5czNzbmRsRDkwODdueXJmUm96cWh6cnF6RzJlYWtrNXNzUUViZzg?oc=5",
+   "published": "2026-12-14T22:10+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "3 of Wall Street’s Most-Upgraded Tech Stocks Heading Into 2027",
+   "title": "3 of Wall Street’s Most-Upgraded Tech Stocks Heading Into 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZnY1YWFBTEpCeGpxRmI2UHRWd0lGY3FhdERrcFhrN1ZKUmZMNzRJWDhFcTZ0QUJsX2JwVmktd2pTYXBrME5xTkhUdVZvcXluRFRmUTh5MkhSbHpMZ1ltWDlNcERwMFJ0RW0zbG5SYnJEalJGUHd0dXp5ZzJsaVMxREpRcDdwbHZweGlobHYyUFNxT0xtWG5F?oc=5",
+   "published": "2026-12-14T22:10+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds",
+   "title": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObDBGRjBSWS1IN3d5WGZzelBTT1JpYzVRak5WM1huangtbmhVVlRJZC1DVmo0azZPakxVanh6UVRiYUZJZGpwS0F2NHRncTRINXZuQ19jR2tyX0k3OGIwdldxUGxFUWNpQzZtLXBuNVlrM3BsX3NjdmJsQnllS2ZPN3M5UzdBcldNOXYwNnNjbFhEZw?oc=5",
+   "published": "2026-12-14T22:08+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia investors may be walking into a dangerous trap",
+   "title": "Nvidia investors may be walking into a dangerous trap",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+   "published": "2026-12-14T22:16+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,11 +133,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
-   "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
+   "summary": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+   "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOS1mN0dlMUIxaUFZa1RxSFl6NmR1c0NEUHJpRkpqY1laNmFVWGhLaHRKRDRIbVRlekhGdnd1SWd6UFYyTFVlVVpER0FnZjhlVXBRbldRdTBnRjNBcUxYdnRPa1NzS0N2WklGS0FFRWFYRXRmVXpMc0NncTNBeGVmQjFvbFNJdHJkNHNjeVh4bXU1UDFoc1FjLVdwZTk?oc=5",
-   "published": "2026-12-14T16:55+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
+   "published": "2026-12-14T22:05+09:00",
    "holdings": [
     "soxl"
    ],
@@ -147,16 +147,22 @@
      "name": "엔비디아",
      "chgPct": 1.56,
      "asOf": "2026-12-11"
+    },
+    {
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 3.15,
+     "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
-   "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOam16bTVTdUEteXU2N2RlY2RnSjMzbzF0M2hGVDlXMVE1bmZva2k3UG9WVGRBRHotU1JmWXU3eWMzR2FwZ2J6R0Y5Z3c0T1A2YjNxX2lSaGNRUlVwandNMk8zQmd5UjJzb3lFM3Vfc0k1VlU0M2Y3dWl4VTVEaEJVSGZZcC1RUzFOM2hyOHlHZjN5OFM1OXdTaEJWc0dLWG9wdnc?oc=5",
-   "published": "2026-12-14T16:50+09:00",
+   "summary": "If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4?",
+   "title": "If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlY1WkhGX3JhRlFqektLaUtNcEw4YWhGTGFJSjN3NjNhUFVPbWRJRE9BUmwwSHpwdzFYNEdNMzVJa2xhMHI5cnRwTlVpek51Z0lVc2dfeGlBLUFmZkFUQUgzaWtNQzZWNlU1VXRPa1pSNVNmcGowVUsxUmtfR0FaSEltVy12QQ?oc=5",
+   "published": "2026-12-14T21:23+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -168,43 +174,35 @@
      "name": "마이크론",
      "chgPct": 6.62,
      "asOf": "2026-12-11"
-    },
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
+   "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTlNFRGUxMXphelpLT0s5YlVKNFo5ajdkMWpEbmx5am5BRk1sNkZEQUJhR1dfSEF0aGlnS3NPWWMxdjBYZzhNaXBhUGFUYnVPdFdNcTZzcnVzWFFraXc2aVpvUmdFYmRHUDV0ZU05aXA0M2JSdnVfSUh4YXZnc0h6Uno5dm9kbUlDM1RHV1ZoTDU0YzRiR0t6bE9BdHU?oc=5",
+   "published": "2026-12-14T20:01+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
     {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 0.43,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
-   "title": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
+   "summary": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
+   "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHdiNnRBa2NUcFBJU2RqVHBhbDBnMEFSeklna3V5SEwtdTFHWW9lX1E5TXpsUWdyNE9yTWN2blJSTDk1VGNzbzNZZnV3QTBBbDBtdDVNcjcyVVp6R0RCaGxkT1RaanJYVE92MmtlemE5YUxLR2JTRjR5R3JaY1FvbFlST0hLdWg5amg2R0xyY3UwcDQ?oc=5",
-   "published": "2026-12-14T15:19+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 2.23,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
-   "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDJHTnc1TjFMQ3NmMkZZaE01aFRSREdZOGVyMTRLZjV3QVVieW1PaXUtbWE1b1JqaTBxODg3MGhpd2N4ZlRoUHhoeUsteUp5TVg1TlNkQkprbUx1bklhTy1ZWWthdWNOdF9aVHQ5SndTLXlMNVZaMy1zRFhOQU9tUUo2MGYyVzJLZmxNOE5ubE1SdWpQQUhOTHZyTm1FNlU?oc=5",
-   "published": "2026-12-14T15:06+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHgyMDhSdDdJWGlqSEVmd19Oa215OGhuZnVDRHlnY0tWSGVTSWYyN0wxZDNGRlYtQ0hkVUZXNHlUNXlhUGJ1cWI2NmpldzFvSzdOMUhfX3BoVnFzVFc0UGQyVmV1dms5TkxtQzBaaHBCc3c4dXk0NU9mWmZSRVNMT3JxdXYxYVVrSndQeVk4MzdDSXdyRmlOZThWRE04c0VJZkE?oc=5",
+   "published": "2026-12-14T19:57+09:00",
    "holdings": [
     "soxl"
    ],
