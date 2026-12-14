@@ -1,13 +1,55 @@
 {
- "updatedAt": "2026-12-15T00:01:51+09:00",
+ "updatedAt": "2026-12-15T06:01:46+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "기술주가 회복되고 투자자들이 경제 데이터를 기다리면서 월스트리트 선물 가장자리가 더 높아졌습니다: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Edge Higher as Technology Stocks Recover and Investors Await Economic Data: Dow Jones, S&P, Nasdaq",
+   "summary": "92.6% of Large-Cap Fund Managers Trailed the S&P 500 Over 20 Years",
+   "title": "92.6% of Large-Cap Fund Managers Trailed the S&P 500 Over 20 Years",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVl81T0VGSmpCWmNvNV9ld2xPOWVLTDR2bGV5T1h5X0FnNXBIZFhNYmQ4cTQ1SDRsUzJrb0wxTklhbVJ0UE83YXJtQTRieUpGakxCaFhpRm1tcVVTOGx6Wm9FTXJOUzBhNHF3NkVoRUF2QnFaak1kb01PTGNmN25ibXR0VHdvUVBqNUFiVXFhbTlVbFI1emdPRndLa2I?oc=5",
-   "published": "2026-12-14T23:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcERRYzNwcjgwd2hXZFNqVkcyM3BHNDRwY3VFbDNZYzhmSm8yY0d2TkNDc2R4cnpOVU0zYUE3WllUU3FIUnJYcEhHdF8xSlBUdTZVZ0VVLUFJYU5xeDdRdEpkTnlTYVQyNG83a3p5aEJqV2xzYUU0cFl3eF9DREZTMHYwQUtPTWdzYV85aA?oc=5",
+   "published": "2026-12-15T04:40+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Fundstrat's Tom Lee on S&P 500: I think we're going to turn around strongly this month",
+   "title": "Fundstrat's Tom Lee on S&P 500: I think we're going to turn around strongly this month",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1FFWl9QRnJqM3NFQ3pwTzZxcnl0U1pacTZ5aVB5M1dUbzJhODl0Uk53YWVWRGdoLURYVDFmbW1fTzRfcmVYd3VxWmwwaVFGeVZFNnNCZ3p2M0pENmdJTjFYd1owMUpPYVJiM0dMNVlzeU0zbEgyUmUtV0dwTUtqZy1KZXJEOEc0NW5pZ3Y1aUcxSUs2cHBpRnh5NkEzU291Y204NGNnVWpMcndwc2Jlb1k5MXhHODhlUzV3a25Tc1ZUd2M?oc=5",
+   "published": "2026-12-15T04:12+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027",
+   "title": "Nasdaq Sell-Off: History Says This Is the Best Investing Move to Make Going Into 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2lFNlgtZkViY00xVG16QTVVdFFySkZabjJNNjZYb2NqaVRDTEhRUm1weEdoT0hzV2l5ZWV4MDB4MmVhbEpnTnBnOWdBTWpsODVBYlhuYUdYNEZUWlE3N2JDY3hxS3UzUHZjNlRUNHVuYldvOW1IRy1PQnE5R0ZWWV9NanRzQUpndE1CUG0wWGFlWFRIaFRNUQ?oc=5",
+   "published": "2026-12-15T04:05+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -19,106 +61,58 @@
      "name": "나스닥",
      "chgPct": 1.09,
      "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": -0.31,
-     "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "2027년에 주식 시장이 붕괴한다면, 역사에 따르면 이 투자자들이 가장 큰 승자가 될 것입니다",
-   "title": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners",
+   "summary": "Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings",
+   "title": "Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzV1SDhVZHFUdHBZOWNUdjNGOExrYW8teExBOWFJQWFQOFJzaXpPWkFmNWpITXhUaVB3R0k2TWMxWnNqUVhnVVVaaFNuekw3SE84eUtyUDVtbzZjX3VjclhQbGlYYTBJTzRHMEdmQlFIcUxmRGlUVFJ6Skd2cmllVEJibU1ERlNrRlo1RXljaXlYSkJKamRNdUlFcll5YkE?oc=5",
-   "published": "2026-12-14T22:41+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUl3OEstZm45SVVqVlZzREYyZE9vazNIN0wzZkE4UDduUzc3YzAxZGNLTlI3OTNnWXlEd3hWSW1sSU4zOGxWTVBxY0ktcTAwVVlTTXN4R3JHcTJnYmlJNnhRNlYzOVdQM0lKOXJ1anFReHA3c3Z4clJRYlpJb2ItOWtJMlViRHBsTmJKMUx5eUt2N0hiTUE?oc=5",
+   "published": "2026-12-15T02:34+09:00",
    "holdings": [
+    "orcl",
     "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 0.43,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "2026년 12월 14일 주식시장 뉴스",
-   "title": "Stock Market News for Dec 14, 2026",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbjFGMU5jMnZfZFV6YVlGMGxmVVp1ekt3eTlnT2JHNVBYMWpoRy1nMVhDMHpSWXRRcGtvbWlFekFWVmhta3BTU2xlYnZKT1kteVlMY3pMT3pMVUlGU283QzdUdVFtZndvWHFvUmswRjJkakdhWWxGQXlDUV9rZw?oc=5",
-   "published": "2026-12-14T22:32+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "거대 부자 미국인들이 조용히 트럼프의 주식 시장을 떠나고 있습니다. 대신에 그들의 돈이 어디로 가는지",
-   "title": "Mega rich Americans are silently leaving Trump’s stock market. Here’s where their money’s going instead",
+   "summary": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
+   "title": "Anthropic, GM, and Hilton stocks set to join the Nasdaq-100 next week, while CoreWeave will get booted",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUx3YnBBUGZmVDJmSUFTOTNMRUF3eXpiT2dfc3Z0TnRfZFUzX2F0RW00ZU9iQjFZS1JJTXc4ZmJicE4xNi1CbGlWU3hsM0k1MW1XU3ZmUTlYVFdTNTR6dHdVVWY3ZFo5d0xuQ05CcE0zTHVnX05tSmZRSEZaR2tyV202cHhUa3dZdE9pU0J5VHg3VTFYeGN2T0NrcDNVei0wQ2tV?oc=5",
-   "published": "2026-12-14T22:15+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN3FUQmd5S3prTXd3ZjhXYzFsRmZTdDQ3TXlaXzJKVHp5ZzdrS3o2aW52Uzl4cEFUbVowdEZlRjN1MC0wLV9NZDRsNnB2R3JSQ1pxV1F5QXlOUUhFY29fYU9ObGRYTXFiZ0xUeDRXN293eXJhM2tEUTNIUEhmM1dSSUFYbXo5MTdldFlmcW80ZmJfeWFNR0g2VGljWXhGckNXbkJsbU9WZDN5VEZUNExJa1hSdm5NLWVJakRBMm9qcWR0WmlZR3FMVWdxZmhMOUV1cHZnV0pidllhQlZmYWUyMzN3c1V2R1hiVDRzYw?oc=5",
+   "published": "2026-12-15T02:07+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘 캐나다 주식 시장: 거래자들이 CPI 데이터에 집중함에 따라 TSX 선물 상승",
-   "title": "Canadian Stock Market Today: TSX Futures Edge Up As Traders Focus On CPI Data",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckFqVmZzdm9kMFpsajl0TVVUamhkMnNvQ05fVklUZmY1Wm9aZnhaczdWR2NoZ0xFR1JibHlzUlRxUk1TdXhJNlh3QzljQTgzcUJ1cUk4S1U5Zk1EV29OaHV2dmR5UG4yTWMzSGVKbXpsUXVibkF5czNzbmRsRDkwODdueXJmUm96cWh6cnF6RzJlYWtrNXNzUUViZzg?oc=5",
-   "published": "2026-12-14T22:10+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.09,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jim Cramer는 '추정 삭감이 다수가 계속 축소되는 이유'라고 말합니다. 엔비디아는 한 달 동안 26% 하락했습니다. NVDA가 150,000달러인 65세 노인에게 의미하는 바는 다음과 같습니다.",
-   "title": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+   "summary": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy?",
+   "title": "Nvidia Stock Just Took a 36% Price Target Cut, but Bank of America Still Sees 40% Upside. Is It a Buy?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZTE3LU5rbHdvYjN1MDZnV3BwcDZueGFqeklKUWZuZTRmMVlkU3BiTjRLZkZmMjRuYTg2RGk0Q0dCLTlEeUpOeHd3NDBWS3phZXhhZlhRWlotSlByQVRqWUlYLWFYaDB4cmRmVmJuSXp2NU5vMGZwVHhXSFRFUVM0djZaTWx1NTlLa1hVUEt4ZjUwcnFhd3E1ZXZ6U0Jkdw?oc=5",
-   "published": "2026-12-14T23:25+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTgzLVFVeHh3QjRkT0NFOXFqZm9nN0l2VkxKMTNuVTJZYkJWdWVMS1hlNlNRdGJCYjU4bm5IektHVjJtOWRJUXRwNWhFdzR6VlJUclBCYlo0NXZvOVpud3ZBMjZZSi12RHM2dkZMMnhmUkVsQWhQZzYzMGpZT2NGUWVfWkcxV0VHSWlMd3dES00zMWVL?oc=5",
+   "published": "2026-12-15T04:58+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,7 +127,68 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아가 2027년 세계에서 가장 보람 있는 성장주가 될 수 있을까요?",
+   "summary": "Wall St erases gains as AI fears resurface; chips slide",
+   "title": "Wall St erases gains as AI fears resurface; chips slide",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
+   "published": "2026-12-15T02:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 3.89,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron Rises 3% as JPMorgan Sees $1.5 Trillion Memory Cash Windfall",
+   "title": "Micron Rises 3% as JPMorgan Sees $1.5 Trillion Memory Cash Windfall",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1RyQXZVc0xybzRzQjFjQUxzMXZCek15a1ZVR3BjZDdlMDBPUmxMVjVvMTVKU0I4ZmhKd2pxUDBqTW5LaUFlQzJQaVlQRHhnUEQyQmZEbkhxLWFMeVJ3aUJ5UVF0QlF2UW02SE81MmxLV3ZRYVdBamRVUGFQb1YyRXVXdkpDTkdoRUhZbzZSU2FaaDZyMEZEMw?oc=5",
+   "published": "2026-12-15T02:05+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Susquehanna’s Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns",
+   "title": "Susquehanna’s Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT19ZRThiV0ZFQTJvcXpLRmtPdjJfXzZFTDVkZkdvdW82NkUwZkR0dEN5SHh6OWVpSk5tZGk5MFNQZ0JqR1hTZ0VzT3U3MExROVpXcVBRa2Jnb0RpMHpNWXRHaUg0ejhjX1VRLTRsV0Y4MmYtWkk5VkRkLUp3VXhUUWhvMmFncXdPcUNDaGZwdmtMbWVhVmZaVEdNMEZFSGNBUERNMQ?oc=5",
+   "published": "2026-12-14T23:57+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Could Nvidia be the world’s most rewarding growth stock for 2027?",
    "title": "Could Nvidia be the world’s most rewarding growth stock for 2027?",
    "source": "Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU9mVTB6X0FBM3pQOFlNajBaZ015ano5bUJ6MmJkVlRZWGNCd2k0MndSQXIxTzdnamcxU29xbUtLSVBiSElJZ2dwdmZvS1dlcmJjYUhFMzBlWVdqdldLMVA0SzZDVWQzc0pMNDNQU1MzZTNma191SElBYVRvaW5mbGxZWWZyOEVGbmc?oc=5",
@@ -146,71 +201,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 투자자들이 위험한 함정에 빠져들고 있을 수 있습니다.",
-   "title": "Nvidia investors may be walking into a dangerous trap",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
-   "published": "2026-12-14T22:16+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia vs. AMD: 2027년에 소유하기에 더 나은 AI 칩 주식은 무엇입니까?",
-   "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
-   "published": "2026-12-14T22:05+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
-     "asOf": "2026-12-11"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 3.15,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "올해 마이크론의 매출이 107% 증가할 것으로 예상된다면 왜 주식의 P/E 비율은 4인가요?",
-   "title": "If Micron’s sales are forecast to rise 107% this year why does the stock have a P/E ratio of 4?",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMlY1WkhGX3JhRlFqektLaUtNcEw4YWhGTGFJSjN3NjNhUFVPbWRJRE9BUmwwSHpwdzFYNEdNMzVJa2xhMHI5cnRwTlVpek51Z0lVc2dfeGlBLUFmZkFUQUgzaWtNQzZWNlU1VXRPa1pSNVNmcGowVUsxUmtfR0FaSEltVy12QQ?oc=5",
-   "published": "2026-12-14T21:23+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 6.62,
      "asOf": "2026-12-11"
     }
    ]
