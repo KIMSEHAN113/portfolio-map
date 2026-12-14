@@ -1,34 +1,34 @@
 {
- "updatedAt": "2026-12-14T09:31:16+09:00",
+ "updatedAt": "2026-12-14T18:32:43+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "월스트리트가 Apple 사상 최대 제품 주기에서 단 1.3%의 상승 여력을 보이는 이유",
-   "title": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
+   "summary": "Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally",
+   "title": "Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2NwaF8tSExoWUJuRUIxdnNvcktwVVVCbnFMWXhfQ0N2RS1BVGNkYmZNdlo0MTR2RE5VbXlYczk1Uzk1VjdlTmo1OTRJdUdheHVlUzhERDZRT3A4VnBQT0FQVXI2WXNIYTNkRVFkempTOVpSZHNIQ294TDBhUXBiNjlyWWN2U1NRc2U2MmsyZWh1UDhO?oc=5",
-   "published": "2026-12-14T08:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUQxRnVNN0plQ1ZJckx5X3AzYmdmQ3BzTlllb1ZUS1FzZEZ0dWx5bWpsc2o1N2FVLVhjSDJDRVlERmtQNmpMQzZld1hmaXE1ZTQzZHZlY2xNaVRGUE5aZ01ZbXptdlpoU3Eyc3dwc3d2ZWZrWmJPMm1wUDlGZGpVYjZReVliS2ZtX21EY0RzeU9zS3ps?oc=5",
+   "published": "2026-12-14T17:09+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "AAPL",
-     "name": "애플",
-     "chgPct": -0.81,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.09,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Dorman Products는 Jim Cramer가 주식을 인수한 후 S&P 500을 이겼습니다.",
-   "title": "Dorman Products Beat the S&P 500 After Jim Cramer Passed on the Stock",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkhCRHRhOVdqQWhiMHVMYkQwVGdBTWhNanF3V1N4d1hURG5xMVI1V3ZRelM3RHE1MlVSMkt5MVBtdlpDZzc4eVYzb3ktX1h4WEx4SDRQUWRYNGV1VVdBbUVNVlZhZy1LcVFVckgxVldHOWt3NUdfV0pTa2NXVC1UQlVHUkRmTFNISmNIVGtLQ2hEZkk4UWc?oc=5",
-   "published": "2026-12-14T02:21+09:00",
+   "summary": "Asian shares mostly gain after Wall Street halts a global sell-off",
+   "title": "Asian shares mostly gain after Wall Street halts a global sell-off",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
+   "published": "2026-12-14T16:39+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,11 +45,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "이번주 주식시장에서 주목해야 할 4가지 주요 사건",
-   "title": "4 big things we're watching in the stock market this week",
+   "summary": "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
+   "title": "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW5tYjNyRURDM1pTSzl1S09pSGlvc1hkRlNBbGRFV1RMZFdWbGFtUnphM3hXN2t5S012RHhZemRtNHhLZ2RkbWlzT1J0NHlHUVBGOFhoREN6NHQxbUtwWHViT200WFBZcE5yZEJrVEJTZHA5MUpxaHIzbUQ4eGJQNXJnalJNUFREQl9UQmM0LUFsZFdPbDluTkZoOXE1VjA?oc=5",
+   "published": "2026-12-14T16:06+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "South Korean President Lee Jae Myung on G20, U.S. ties and the stock market",
+   "title": "South Korean President Lee Jae Myung on G20, U.S. ties and the stock market",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkxKemFjemZ5MUdnMUNlLVh3ZDRrdXgxWFl3eUZuYzM1bEx3NkFXRU95MkVOa05RUXpwZV9mMjg4TkpKT3FJeUNqQ2R4ZXhCMU1WVWxDR1NxWWt3V3dCNUM2X0VLdWpmbVkzY0c0aTY5NHg3RlgyMDc0NTN3VllHRTAteWJ0R21HajVnbGo0TFZaN2MwN1FoR0RuQnNkTmE1ZG5lOVp2eXpSbDQ?oc=5",
-   "published": "2026-12-14T00:40+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGNRb01oaXF1TGREUGt5bVFEUE1kMlZrZTNkQndJeXRVbkQzOEUwTFNkQVZKb09QS3M5RGVOMnQ0cGFaaV83bEczVkhwczVQTTF6UjdUY09ZSGdpYUNGR21KdkFzVnlYbmZaM3JsSUdCcEotLUVoX3dNUFAtYVFDS001ZDFKNThOX0RCQmh2M1NIT01nQVlSb1RyWEpyS1lkWWw4Z2x6bzdvUQ?oc=5",
+   "published": "2026-12-14T15:26+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,97 +87,38 @@
   },
   {
    "category": "미국 지수",
-   "summary": "한 월스트리트 분석가가 Amazon을 2027년을 향한 최고 선택으로 부르는 이유",
-   "title": "Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027",
+   "summary": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUs0cWt2YUtrZ0JtbDJPa1lkM2hMWS1udGJOWld0M2dtYmR4OWZSSmFwQVNnVFhudU0wZ2dCUTlmVTBYY1lxZl8wejBESzlNWHdwSFZzZ1ByQWJzdkctLXZsYXRBMFNNLTREaXdORWNaQlVZVm5fMUpiMjE2SHo5c0pnVEZ6TVYwLWJjcmJMZnFnOGlB?oc=5",
-   "published": "2026-12-13T23:55+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXJLN0Z0blNpWTB5WnE0WGFZTWNXaWVmTEVFazZkYVVhRFBLbTc2cmJIeGpYVWtqd0VzdWFDYVFaWlQ2RGJpRHdSYkV5R1laREtsZ2t1b1pTbWFCX3FZRmJ4RFlEbXZIOFFnVXRNSDBtZmEyRzE0aHdPYnY5ZW9TZlpVME1fZ0d0Nm9RbnJZUWozVzQ?oc=5",
+   "published": "2026-12-14T12:24+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "AMZN",
-     "name": "아마존",
-     "chgPct": 1.0,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "헤지펀드는 2026년 주식시장의 급격한 위험 가격 조정에 대한 초기 힌트를 제공했습니다.",
-   "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5",
-   "published": "2026-12-13T22:37+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.28,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "소매 투자자들이 AI 인프라 노출을 주시하고 있는 반도체 주식 3가지",
-   "title": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
-   "published": "2026-12-14T06:09+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 3.89,
-     "asOf": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "XRP를 토큰화된 Nvidia 및 Tesla 주식으로 교환할 수 있나요?",
-   "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2VldldSd2RqNHBPME1HTng5V0tMNmJVRUJSY1FpaVpnVnlhWms0TlVKdXZuU3Yxa1hGd2ljR1FkYVJ3d0RYTENBX0R2ZDV6TGc3blNOQlNCZmc2RDV6enpLVWlVUWVHTVNXSUZzVGhGMl9ibm95ZmllcWxlMW9JLWp3QWxVWUo4Qy16Y1NSNnJmMEpMQVBNOTg4NXI2Vl9WdHc?oc=5",
-   "published": "2026-12-14T03:19+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 1.56,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.09,
      "asOf": "2026-12-11"
     },
     {
-     "symbol": "TSLA",
-     "name": "테슬라",
-     "chgPct": 0.37,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.28,
      "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 투자자들이 위험한 함정에 빠져들고 있을 수 있습니다.",
-   "title": "Nvidia investors may be walking into a dangerous trap",
+   "summary": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
+   "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
-   "published": "2026-12-14T02:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXZjSlBRa3l6QWo4dFUzTm1zN0VPbVIzX3gwcU01Ymh1Ukh6YkNGZlROeVE2VC1Vd2NVWFVoWjR1U3BFdmdQcHhOTGpwUHczcVpNNkR0aTRkX0FqSjR5UnJjS1pGazk3d3pvQ24xRnllS0NzQkRYQXlZaTVWZGZZQTNCLXpoTUhxQXhuaDl1TS1VNnhDNUpFbzJUbWY?oc=5",
+   "published": "2026-12-14T18:10+09:00",
    "holdings": [
     "soxl"
    ],
@@ -171,11 +133,57 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "SK 하이닉스 (KOSE:A000660) 약세 분석가 목표 가격 인하 이후 주식 공정 가치 하락",
-   "title": "SK hynix (KOSE:A000660) Stock Fair Value Moves Lower After Bearish Analyst Price Target Cuts",
+   "summary": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
+   "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTIyMlZ6dF9FMmIta0t0SkVzVUYzbWZuQURqX0t5OUNnajNGbEtxa2otY29EcHVSSjlPU0VxZU8yOUlRVTZvOW1oSjU5THo5M1gyZVVJOVUtWjVWaFl3b1FEXy1pOWY3VTRYZEprR2pNckt1dEFEaFlVMkpENXc2NUlnOVNHZERlcXFJUTdCNXVTQ3VsNFBz?oc=5",
-   "published": "2026-12-14T00:09+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOS1mN0dlMUIxaUFZa1RxSFl6NmR1c0NEUHJpRkpqY1laNmFVWGhLaHRKRDRIbVRlekhGdnd1SWd6UFYyTFVlVVpER0FnZjhlVXBRbldRdTBnRjNBcUxYdnRPa1NzS0N2WklGS0FFRWFYRXRmVXpMc0NncTNBeGVmQjFvbFNJdHJkNHNjeVh4bXU1UDFoc1FjLVdwZTk?oc=5",
+   "published": "2026-12-14T16:55+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
+   "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOam16bTVTdUEteXU2N2RlY2RnSjMzbzF0M2hGVDlXMVE1bmZva2k3UG9WVGRBRHotU1JmWXU3eWMzR2FwZ2J6R0Y5Z3c0T1A2YjNxX2lSaGNRUlVwandNMk8zQmd5UjJzb3lFM3Vfc0k1VlU0M2Y3dWl4VTVEaEJVSGZZcC1RUzFOM2hyOHlHZjN5OFM1OXdTaEJWc0dLWG9wdnc?oc=5",
+   "published": "2026-12-14T16:50+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    },
+    {
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 0.43,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
+   "title": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHdiNnRBa2NUcFBJU2RqVHBhbDBnMEFSeklna3V5SEwtdTFHWW9lX1E5TXpsUWdyNE9yTWN2blJSTDk1VGNzbzNZZnV3QTBBbDBtdDVNcjcyVVp6R0RCaGxkT1RaanJYVE92MmtlemE5YUxLR2JTRjR5R3JaY1FvbFlST0hLdWg5amg2R0xyY3UwcDQ?oc=5",
+   "published": "2026-12-14T15:19+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -185,18 +193,18 @@
     {
      "symbol": "000660.KS",
      "name": "SK하이닉스",
-     "chgPct": -8.12,
-     "asOf": "2026-12-11"
+     "chgPct": 2.23,
+     "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "'그냥 비켜가는 것': Nvidia가 2026년 최저치를 달성함에 따라 투자자들은 AI 거래를 매도합니다.",
-   "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+   "summary": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+   "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcV92TTlhTEk2aXN4c2oyNkx3djJBa0xRenNaOWg2QkpCblAyd2xWR3dZVG1zUW01V0xLNU5kVTRxb0hBY2RJNFczRl9ZaWpWek1aOFdQZ0l3TG5DMW1udzR0SWNXY0FiSlhzQ0xLTnVuRjdDd0dhS3RvNE0wcnRuWGVjUmdYcVYxQnBqYkJMOGtTV3VxVmpvakZnblZTM1RnOGtCQWs1MGc3RHJBRzJodWZJWU1PR0E1Q08zNGdVTS1tendCUVFwal85cFRvYzc4Q1E?oc=5",
-   "published": "2026-12-13T23:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDJHTnc1TjFMQ3NmMkZZaE01aFRSREdZOGVyMTRLZjV3QVVieW1PaXUtbWE1b1JqaTBxODg3MGhpd2N4ZlRoUHhoeUsteUp5TVg1TlNkQkprbUx1bklhTy1ZWWthdWNOdF9aVHQ5SndTLXlMNVZaMy1zRFhOQU9tUUo2MGYyVzJLZmxNOE5ubE1SdWpQQUhOTHZyTm1FNlU?oc=5",
+   "published": "2026-12-14T15:06+09:00",
    "holdings": [
     "soxl"
    ],
