@@ -1,17 +1,38 @@
 {
- "updatedAt": "2026-12-15T14:02:03+09:00",
+ "updatedAt": "2026-12-15T22:10:30+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Dow, S&P 500, Nasdaq 선물은 Oracle 결과가 PPI 데이터보다 앞서서 감정을 높이면서 밤새 상승했습니다. — ORCL, NFLX, NVAX, USAR 주식에 초점이 맞춰져 있습니다.",
-   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus",
+   "summary": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
+   "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5",
-   "published": "2026-12-15T11:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWDFTZkNRazB5VW5NMWNnX3hCR2ZSUlJHaXAwVWx4ZWdMZUNGNmpwN2pCTU02eVdQcC1KZ21TdmF6OGV4emZWYmxaZ1I2bXN2bVFWdnRRU1FaMzN3dzBHMzFMNUZYNHVFdFF1STBhZV83NVI0UHZ1aU8tUWNXbHVGYVNCbjJvSHkwYnJLc2M1LWJzQTBza0lHZGdVV1ltN2llVVNleHhYbUNYMHZ1QmpGeXluZnZXa08yZVlUeExyTzRLaWNYbVpoZUdHdFowcjRYSkZ3YUJrYS02MlBxSzVzb3BfSGVLRTdiU1VqUTlYVHZoMFR4ZVhQYkhMNXd6YlhaNU52ejU5VW5CNnJZUURN?oc=5",
+   "published": "2026-12-15T21:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
+   "title": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0ZZeHlDVkUzczVOUVNGWUdRZzJrV1JDQVpXbHJwY0k1MDVzTVIyeEtkdkZqQnNwOEFOWGRtempMWmo3X1FrcktEWUlQS1IxQ2lsWE94UHZoSVBydGpXdFl0NGZIMlJ0NVFPSmVDMm0yUTNsVi00aEkxTFVMVU9mOXZvS2VzLUNXNmRoZ0U5MDBaMmQ1?oc=5",
+   "published": "2026-12-15T21:38+09:00",
    "holdings": [
     "orcl",
-    "kodex-nasdaq100",
-    "qqqm"
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
@@ -21,27 +42,6 @@
      "asOf": "2026-12-14"
     },
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 AI 선두 확대를 위해 Anthropic에 베팅",
-   "title": "Wall Street bets on Anthropic widening its AI lead",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5",
-   "published": "2026-12-15T11:45+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": -1.15,
@@ -51,11 +51,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Jim Cramer는 월스트리트가 주식 선정에 Goldilocks 접근 방식을 취하고 있다고 말합니다.",
-   "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+   "summary": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjJRcC16MS15RjFrTUM1UXpheF8zeVVWYktMakx5cGJEYXI4N3lGV1NqRi15aHhlVXBEVWM1dWRQa3ZFR1dBUTB3V3dCZ2wzNERPa05fN1ppR2hUMlY0Y2xhZTJtWm1mMEJ1SmE0ZXB3QVVPU2hEbW0xZWJfRjJZZERxSFcxMjJoS3h5QUg3cHNlWTlWRHQyLXZsMjdSVUY2ZGVrTUVSUmTSAa4BQVVfeXFMTjg2c2cxUUtMOU5FMHZtaHl2eHdQQnpUV2VENmtQTU9xanhBaEJ5cXZzdm9xa2RHeUhUZldhV1VQUEJxTXo0aExrQjlDOV9FeXNkT29nX3BPUlk0aUVVa0ZPS2hQR2JvMXZ4clhvUjFfMkRvbjA2ZlpRVHVpVFh2YVJWZ0psVFZsSmhIRWVGZGZsT253aXFyeDJfQ1BXakFsTTcwclJoRXc5R0hwUjZn?oc=5",
-   "published": "2026-12-15T08:41+09:00",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zeDZFRXRuWXgzakZQczBuWjNhbFJVSkphM3p4WW56UzdPckxVOVcyOWxJWWE0bVZJbFE3Wkp6YVhCSUdYUGRvRmw0Y3ItV3pQT1FzSFBYR2g1NGNXU1IyWG96bi1FV1VLcDlraXhqZ1JwSk4tS053UzNhd9IBgAFBVV95cUxPM1d5Q2l4b1lLOG5xdTl2Y0ZqR2VseTRvTENJZF9tZE4yaVhTdUJqN0g2NmJZdi1JWlMxYVJuOU5UQlo4N3kxbTBRalZURGVRVmM1djczQU5HdXh6cXh3MklhVDJmQlhtVXZ2Mk5MbVNmdVQtajBhQ0EzV3NCQVYwcw?oc=5",
+   "published": "2026-12-15T21:24+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -72,11 +72,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 14일 주식 시장: 부문별 매각 및 60억 달러의 자금 격차로 인해 IREN 하락",
-   "title": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
+   "summary": "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
+   "title": "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnhzVHdFeW9iSUh1NWhDNE5WV25ka0JGOUxBMEU3ZVl4Z0pNSkV2amZ5YjhLRTF2NFpzQ2JBZzJTU3Z4c1EyNEY2UkVoOWxxaFUxelFrWTkwRmZsM2lqVXJEU1lzTHhQNnFLZ2xnWWU1V0lkOWFnZ2M5blNWZm5HUWZaMTY2RVE3SEpEcGNqdDJ2T2Vz?oc=5",
-   "published": "2026-12-15T08:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0FaZ0ZzT2lhcFgzc210aUFLRGx4b2Z1dXExcjJwbnVpQXo4ajhJZHhuSWs2bzVncjlPX0ZUbVRUTXZIVzNKOTFaX3hqMEF2WUdDTDZkYm92UklwQzU1R19venlmOUJIU3k2Q2QzelZvMExkMmhVU1VjM29IcUR5ekp4Nkx5WHJpS2VUeXNlN0tfRG8?oc=5",
+   "published": "2026-12-15T21:07+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -93,11 +93,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Deutsche Bank와 BofA는 2027년 미국 주식 시장이 어디로 향할지 밝힙니다.",
-   "title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
+   "summary": "Even Lucid’s Biggest Wall Street Optimist Is Losing Hope -- Is It Time to Sell?",
+   "title": "Even Lucid’s Biggest Wall Street Optimist Is Losing Hope -- Is It Time to Sell?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3pQbHJnazhDQ3ZXQ2pmSkZBQkpYZkRNMFlCTXN5Z3ZwT2JsNjE0MThmVmxpMnU0cVVJcS04ZmEwMGx3QVAyZDQzcUJCMzlKT0k1bVJ5Z2hoTmlFS1VkT2tKU2RZLTBIT0RENENVVXBlUXJ5V1EtdFRNVHBXYzJMWmpkd1NiYUlWTWpneG5pb1I5WWdPTm4ycTJfUjE?oc=5",
-   "published": "2026-12-15T08:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRERmVDBrdlFNbUExUmpfU1p0WDZpZ0toazh2RjRYbXV2NmV6WW9ZNEl5cDEzbHB4cUhmaHFaaXNnbXEwM3l1ak1wR29ZY0x0dkZ2TGFSYk5QY1VEdVVwQVJtUm9MNU9NN2ZERDBRVmVxYTJFNkRBVVV5SGtTYmZhVENUdUZCZWp6YkZuX3BEZGRNal8tZEhOWFRtUQ?oc=5",
+   "published": "2026-12-15T21:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -114,11 +114,59 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 Jensen Huang이 CEO로 복귀한 이후 모든 이익을 삭제합니다.",
-   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
-   "published": "2026-12-15T13:29+09:00",
+   "summary": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
+   "title": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmQ3WmRBSktNMnNVMC1scXlLNklQUFVHQW9QUEdWc083UTZQSjRoMXJTd0J1WjNzZUhaZDJLbHpNeEcwSzJuUHZoeUxDa0hrSzBZOEZNVXBkc0s3alFXOEtIQnE2SkxTWmdiQzZKSk9ZLVBHenNNRjR0aGNiNlVFcW40MXpybUI4enBxUWtQVGVtUQ?oc=5",
+   "published": "2026-12-15T19:54+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": -3.02,
+     "asOf": "2026-12-15"
+    },
+    {
+     "symbol": "005930.KS",
+     "name": "삼성전자",
+     "chgPct": -2.17,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17",
+   "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGVNc1U0VktVTE1aWVdHcXZzejlpWWhHSFJwR1RpbXhoSFVSajVZOTRvbVZveXlQd3pIOHVscUFfU1BWY3ZyYnFLamJuM0VIcGxFTEVLYzJfc0l5MjU0elJ6STdPSllvbk80RmRwQUkzMW8wWWV1TmRBc2RFN2pPYlZ1REM1enZLaGRScUZ4NkVJRTZRYWc?oc=5",
+   "published": "2026-12-15T19:52+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.26,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+   "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVlNxX2VkY1RXVmNsczJwZUc4N0gtTUhQLURLdTNHaGpGc1VuVHp0WlZiQUpGcTA5ejJGbVk3Uk5ZS0FvMXZWN0loV2p3eHY5a0tBeloyc2ZBTnQ1a281cjM3MXhwdGlYcjJrTFVVMzc0VDhrYlJWeFJxOHhGOTcwSFYxeVNNY2lTNmJnRkxpeXBPdUt1SW5mTjUtZG44NnpEbERBa2xkOVFFLUR2dkhqZlVXbVpLZmFabzY2N21KdWhtUW82b2w3S1hvNmpuUzhOX0FfaGI5a3I?oc=5",
+   "published": "2026-12-15T19:27+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,11 +181,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 은행(Bank of Nvidia)이 문을 닫고 최고 분석가들이 마침내 주목하고 있습니다.",
-   "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
+   "summary": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
+   "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1g3SktmeERDMzhSR015UjdOTHJTNk8zcXJiYTFjXzlsWnlZZldRSDRNWGExczRBMF9kNEU4ak1zT05oZHh5SnRLT090RGhZZmxEd1lfYnpSdU5lLWRNMFpNYVplODhzUG9PZUJkRG9qSGRVLXduQVk3ckloUGY0ZFVibkh0bUkzQk1IRzBjRjhnampmVG1HR0Ixd3I?oc=5",
-   "published": "2026-12-15T12:17+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5",
+   "published": "2026-12-15T18:22+09:00",
    "holdings": [
     "soxl"
    ],
@@ -146,69 +194,31 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia는 실행률 수익의 12배에 불과한 거래를 하고 있습니다. 시장이 두려워하는 것은 다음과 같습니다.",
-   "title": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQV8ySTRFVzdRUUY0QU9EcFJHd0p3TWJoTFQyaFJCZnVvNzlIOXlkbDVkdXhWMk5FWEljUEhXaUtXb3FoazVYSkN1T0tkcEE2WmFFdFkxbmpnY1lPZXNsWVNEQWxWQVB6Z2RrZUN5bVBnMld6TmtoVHktc3I0QzZXek5PRTF1bXM0QS10V0p3bmdjUDg3VXhR?oc=5",
-   "published": "2026-12-15T09:24+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Huang의 컴백 랠리를 지웠습니다.",
-   "title": "Nvidia erases Huang comeback rally—and then some",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmo5ZjRTelBQUWdpOTI0cEhsUkMtTEt4TEphM0doUF9TVFV4TVVNcGFyam1OaFNFR2R2QkNzRTVXVEJCZUlDeVJNVHBlNXVUMUZKY0p0OExSU3pNeDlQOEhUSnBuYTV0bk1YWjlaM2pDRVY1XzlOeThqTTRVNHpETEdMWVA2RjF0LWtncE9kSzJiT0dlYWZERF9wRVB5bWps?oc=5",
-   "published": "2026-12-15T07:14+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "대만 반도체 제조 vs. ASML: 2027년에는 어떤 AI 주식이 더 나은 성과를 낼 것인가?",
-   "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNG9Kc2ZvcE5QTUVUZko0VVBNcW9LeTR2aFlmOTNkOFZhcmtDUHV1WVRnRU1BblNJaDNPR2VsSEpCUnFCeWNTUHYyb1BlVEE0cU9sWENEdlItWXE4RWlESW5zZGtucjlBNW9rNkljYUY3bnpMSGYtckF3VENLdC0xTUplZlhSTFYtZW9jNUYzVU1rV1BmMDhxMjgtSjQtSVl1R2RQdjVjUXlPNlU?oc=5",
-   "published": "2026-12-15T07:05+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": -2.35,
      "asOf": "2026-12-14"
     },
     {
-     "symbol": "ASML",
-     "name": "ASML",
-     "chgPct": -3.16,
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": -0.76,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits",
+   "title": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUhJNmMzSGVWR1Z0cnhDbTZJSWY4UUJtQjUwOXhPczZxS0tEb1R0NktkdlJWMzh4b1h2ZGFjU2RWRjdqdWpORmN1Q3ZwSlFBbnBEVmFWWmJMS2taZFQ4VzBhODgzVW9XZmllbjZtUHpXXy13QTFqUW15RDBUOEFEUEFZYkVUTmlUeDFyOFJZTUlTNHlDbFhkaWlqN2hFZ08z?oc=5",
+   "published": "2026-12-15T18:09+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
      "asOf": "2026-12-14"
     }
    ]
