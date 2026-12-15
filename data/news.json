@@ -1,9 +1,30 @@
 {
- "updatedAt": "2026-12-16T00:42:46+09:00",
+ "updatedAt": "2026-12-16T02:01:53+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "월스트리트 주식은 다시 반등하려고 노력합니다",
+   "summary": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
+   "title": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1BXaU02alRPbTBFbGdCX3dvYS1kdlFBVEhOSUJEQjB3aC1MZl9EMHdFRWFWTktHUjhMMTg0bXdZMTVWX3A0VFRwX1Q3a3N6ZkFvMW1adTBXQWgtc3RPTlgtVjE4MkJzM3lwYWpFUmMxTVE0cEQweXZHOTlUOTFLc3FSRnhoUQ?oc=5",
+   "published": "2026-12-16T01:43+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street stocks strive to rebound, again",
    "title": "Wall Street stocks strive to rebound, again",
    "source": "Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXFfblpnRVBhVHdsSU40TEJ0d2NVeE9DZUZ1WGtiOGxhNldETjRxa1M2ck1HSHV6OWVUTUFnNy1PWlNqZVQ3NHJzdTFCMkktM0o3ZE84UFVPbVVnbTUxaWJhZGs2MlJtU3hxam1WSm9OZ2tpOTMyWFVwWlA3U2pSbg?oc=5",
@@ -24,34 +45,28 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Oracle 수익 상승 기술 부문 심리로 인해 미국 주식은 더 높은 개방성을 가질 예정: Dow Jones, S&P, Nasdaq, Wall Street Futures",
-   "title": "US Stocks Set for Higher Open as Oracle Earnings Lift Technology Sector Sentiment: Dow Jones, S&P, Nasdaq, Wall Street Futures",
+   "summary": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
+   "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzEwdE4tYkVWTXNJVkRwcTBiQm0tdm1mTmVlM3MxMlpqeGJCcktJNjFscUxWTHpkR1VnQ2h6MHlMbk9hX3duaHk0V3BQMEh6bUgwS1QwTzFMcTkzV1hjMXVNUXRELUxTcEU3LVVCdGxXS3ZvTWlZUEx2SEFILWF2RkJFVXZqNHR0REFKcTdLaGRYZUta?oc=5",
-   "published": "2026-12-15T23:25+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlFJb0ZQdmc4eHFISVJRM1Fvd0lmTEt4c3BjYWFPSWM4M3RIaHJuNmE0VFRieWgtdkJ0ajhFVEdQZWUtaWZmVmQ1ZXdKQW1WV3RRLXh1ajRISWFDM3N0ZTBJbU11aXZvd2tqV2VKOExIdTBaNUxHdXdjUzFzcWwzd3pZVHpqRHBDdW1VTVpaa3BEMU1sa1pvMzVDR296dUJLVW5GNXNB?oc=5",
+   "published": "2026-12-15T23:35+09:00",
    "holdings": [
-    "orcl",
-    "kodex-nasdaq100",
-    "qqqm"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 1.46,
-     "asOf": "2026-12-14"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
      "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Oracle 결과 지원 기술 점유율 및 생산자 가격 완화로 월스트리트 선물 발전: Dow Jones, S&P, Nasdaq",
+   "summary": "Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&P, Nasdaq",
    "title": "Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&P, Nasdaq",
    "source": "Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSlh6dzZCQ1JsQ0s5Mlp4RllUQXJ4VmhFSFV1bUg1Q19PaXNTSkxIdzc0UHlQWV9uendwNmxxTENCbGk1N1VObmd0SDI3NVZieGtLcV9iZUd2cVhhRjRhdVZEMGtiZDlMUjVOaVdoY296Z3lzUkhMRFRMTlI3V0JXZ2NnN3B2R2kwXzdB?oc=5",
@@ -78,32 +93,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트는 2027년으로 향하는 3가지 기술주에 대해 만장일치로 낙관적입니다",
-   "title": "Wall Street Is Unanimously Bullish on These 3 Tech Stocks Heading Into 2027",
+   "summary": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
+   "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHdFVmNfMzhZa0EyUk1odkdnSksxTEF0NzN4WlR3bHNMVXNuNmtiRzBfMmtFTy14RnRjZ2dwNFZNakZIdWIyZ3BsclV3MHJaYlZNV2FVOWFMV0FqbmszTFFxYXl2N1FvZFNpcTBxcjluVll2Qjg1ZW9YWnE1cHc4SVlZMUhyaThFS2s1VVV2WWJyUkhQUGxqdUZtQkVaQ1E?oc=5",
-   "published": "2026-12-15T22:45+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 에어비앤비(ABNB)를 매수로 보고 있습니다: 투자해야 할까요?",
-   "title": "Wall Street Analysts See Airbnb (ABNB) as a Buy: Should You Invest?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmwyT2FfZFVrTDNnQUh6UzB2bHJIV3pja05iOTN0Tk9OQU8teE85dnBlLUY0RTltTnp1cnYxeVlqeExwTWpNWFBKTTJ1anI5bUFWZktLbi16U2lQd3poUTU4dVJOdmZxRXpWYW5oOWJlMGdaWlZGcUViNl9NU3NDdmsyN0ZJQmxYbHJ5LTJfRGJBTERwb3h2NThpeEg?oc=5",
-   "published": "2026-12-15T22:30+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
+   "published": "2026-12-15T22:08+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -120,7 +114,87 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NVIDIA는 임시 CEO로 취임한 지 11일 만에 CFO Colette Kress에게 3,525만 달러 규모의 패키지를 수여했습니다.",
+   "summary": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+   "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5",
+   "published": "2026-12-16T01:49+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.",
+   "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnRWcHNwRkhJWGpBNnRucG5kanJQdHZrbWxESHN2b2xPMDFydHJZQ1FOQjVSTGF3VjBRNEpodzIyeGdPVUZocS1MNTZrOXRZQnFVREdWREtrSklia1otWnNXZkV6MkdHRllvNkQ1Y1FtZWlzUndTZUFsOVVXSUM1eTdFbk1Iak9WeGVtYXZsVGxPOUU1Q3ZhaXFB?oc=5",
+   "published": "2026-12-16T01:41+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+   "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+   "published": "2026-12-16T01:20+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
+   "title": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWIwaWRidzdFV2EtS0pXejBBRGIxXzBhLUdjajdFY0RtNFI5emNxUG96eGR3R2ZxQTJhR190MjdCWDE3N1NXOTJlOVlzYUl1SzBYM0xEallCaXM1WURXaUJ1TGk2Z0NrNjlSVE9mRXh1NENfRF92Qk9fRmtqMGxZdlYweVVFZzRFMzQxU3V2RFVUOXN1SzBJ?oc=5",
+   "published": "2026-12-16T01:07+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "NVIDIA Awarded CFO Colette Kress a $35.25 Million Package After 11 Days as Interim CEO",
    "title": "NVIDIA Awarded CFO Colette Kress a $35.25 Million Package After 11 Days as Interim CEO",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTJsTG1Pa1NXUHllQ245bjJqU1FyeS1aX0FnMEl1TU1CNktSaExGT2RrcHlXWE4zc2hFUDd3OHVMT0dpQWdhVE1CZ0hUeUFyWE8tNlI3WEQ3N1M5alcxdDVzVmlLa3Z4UmdQUVIyUV9WYlJHN2lwZTYwZ09rdXhmQUxTcHV5d0hKRm1PdGFwbUVQVEtzak42b2ZPMlU1dw?oc=5",
@@ -133,85 +207,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "오라클 실적이 AI 거래를 증가시키면서 칩 주식은 복귀를 시도합니다.",
-   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBHQXZDVkVsU0JvaVJoS0ZHX2ZjZTFIRkw0VDRRcnJGNEhOdmdtSWlDZjlBRDAxMzcya09iME5aZHpjMFoxOUtueFhHV0dJOUJhbzFfdThhNFVlazF0QVd6Smhpb0JUajc5bThtaTlnY01NNVlwcmF3SGs5NU5CYjdmZjdLTlktRzZFcXplbjM4S2duck16OFI1Sm1iUFVDU3Z0VHlzc29ZbTRq?oc=5",
-   "published": "2026-12-15T23:44+09:00",
-   "holdings": [
-    "soxl",
-    "orcl"
-   ],
-   "moves": [
-    {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 1.46,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "저는 70세이고 Nvidia를 구입합니다",
-   "title": "I’m 70 Years Old And Buying Nvidia",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNoaWhOYm53QWpucDhlZmU2Nl81MVc5SGpWQmcyZDByb3g4aUlUM2cxai1rWVNXczIzQlgxYURualJXSmJ1S0RkbWJJQWJ3N0l4T2RJb2hSU002alFZaXhsYXJhTFVEcFpGQ3FLbklJSXpCN1FYa0dCSE9SbmVKZ01id3RZeEJCaVlCMzFnVQ?oc=5",
-   "published": "2026-12-15T23:37+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jim Cramer는 '내년 수입의 4배를 지불하는 것보다 더 나쁜 일을 할 수도 있습니다'라고 말합니다. Micron은 일주일 만에 12% 상승했지만 Omdia는 이제 2028년에 DRAM 가격이 하락할 것으로 보고 있습니다.",
-   "title": "‘You Could Do Worse Than Paying 4 Times Next Year’s Earnings,’ Says Jim Cramer. Micron Has Jumped 12% in a Week, but Omdia Now Sees DRAM Prices Falling in 2028",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUI1VTREZFpteXBzRHQ0UjhMYUFnVlo2Tm9kVXlFRzFSckpzXzhzVTBpckhENzJSSXB1WDBSeFNYTU9kNnNkRTJqTHVPeGRWUzZNRFZYcFlxbm04b1U0UHhZWmt4T0kzRHdiTlFUVlFManZIMkNoelA4U09ubHVlaG1iUWVQdHFqQnI0NFhTWG1pcWZNWHc?oc=5",
-   "published": "2026-12-15T23:21+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.26,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "대만반도체(TSM) 11월 기록 경신. 여기에 캐치가 있습니다.",
-   "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3hQSUowcHlERm9yaE5nNXc2MzNUd3pyQ00yb0lpRzVQWG5iSTQ4WDlyMGJ6dWVGV3lZTUxubzBZMWZjRC02QUhObnpWckJ6MkRvSTBaTzFhWGxMQXZlRDJzYnBRVUZ3QnQyNU5mV0ZNb0NXQlNDa2ttcW9hRm1JRUhra3p6aFlmdk9jTTlSV1pVMGd1M1dlWGtGSE5KUjMzSnZkY3B3?oc=5",
-   "published": "2026-12-15T23:15+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": -2.35,
      "asOf": "2026-12-14"
     }
    ]
