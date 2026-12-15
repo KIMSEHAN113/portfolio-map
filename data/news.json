@@ -1,9 +1,93 @@
 {
- "updatedAt": "2026-12-15T22:10:30+09:00",
+ "updatedAt": "2026-12-15T23:32:17+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
+   "summary": "월스트리트는 2027년으로 향하는 3가지 기술주에 대해 만장일치로 낙관적입니다",
+   "title": "Wall Street Is Unanimously Bullish on These 3 Tech Stocks Heading Into 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObHdFVmNfMzhZa0EyUk1odkdnSksxTEF0NzN4WlR3bHNMVXNuNmtiRzBfMmtFTy14RnRjZ2dwNFZNakZIdWIyZ3BsclV3MHJaYlZNV2FVOWFMV0FqbmszTFFxYXl2N1FvZFNpcTBxcjluVll2Qjg1ZW9YWnE1cHc4SVlZMUhyaThFS2s1VVV2WWJyUkhQUGxqdUZtQkVaQ1E?oc=5",
+   "published": "2026-12-15T22:45+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘 미국 주식 시장: 주요 인플레이션 데이터에 따라 S&P 500 선물 반등",
+   "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
+   "published": "2026-12-15T22:08+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥, 상장 역사상 가장 강한 해를 기록하다",
+   "title": "Nasdaq Caps Strongest Year in Listings History",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3hnb2NzVkE4UERhS1hEZ2h6THVDMnVXb1VLZ2g4bEhWUFh6R0dHRkNKTjVlamhoYzdFeDc1TzRYRFdhdTJqQkdPOGhsdngyUTVpblFDM0RPZEdlVXBnbmVwZkZiWUpucHRnVHJacm5CZVp4WW5OZFdRaEdpdC1qNWR4OFJxeEFKSHdMUFZzYkNnSWhDbWJwN0UtdE9FOFNqWS0tcmd3?oc=5",
+   "published": "2026-12-15T22:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "증가하는 시장 공포에도 불구하고 월스트리트 ETF가 2027년에 상승할 수 있는 이유",
+   "title": "Why Wall Street ETFs May Rise in 2027 Despite Growing Market Fears",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTdyajRHMlpEZXlNODZWTHZ1MlZBSmY2MjVoOE1SUE96OVFHZm9hTVFJU1N5Q1pPOURSWXhHU2NWTGxranRkbC1SMHNidUMyUGRwVWdVdW5yUWRydHVzRU55ZUFQTDViQ0hIQ1FIWV9pMUVybFNoT05GdE9RWnVoS1hobUJqOVhOaFM2YnFvUEtDNlE?oc=5",
+   "published": "2026-12-15T22:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500은 1950년 이후 네 번째로 최악의 12월 출발을 보이고 있지만, 역사에 따르면 산타클로스 랠리는 여전히 올 수 있다고 합니다.",
    "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWDFTZkNRazB5VW5NMWNnX3hCR2ZSUlJHaXAwVWx4ZWdMZUNGNmpwN2pCTU02eVdQcC1KZ21TdmF6OGV4emZWYmxaZ1I2bXN2bVFWdnRRU1FaMzN3dzBHMzFMNUZYNHVFdFF1STBhZV83NVI0UHZ1aU8tUWNXbHVGYVNCbjJvSHkwYnJLc2M1LWJzQTBza0lHZGdVV1ltN2llVVNleHhYbUNYMHZ1QmpGeXluZnZXa08yZVlUeExyTzRLaWNYbVpoZUdHdFowcjRYSkZ3YUJrYS02MlBxSzVzb3BfSGVLRTdiU1VqUTlYVHZoMFR4ZVhQYkhMNXd6YlhaNU52ejU5VW5CNnJZUURN?oc=5",
@@ -23,125 +107,65 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
-   "title": "Oracle Just Fell 60%, Worse Than the S&P 500 Did in 2008. Retiring in 2027 Means You Can’t Wait That Out",
+   "category": "반도체 · 메모리",
+   "summary": "대만반도체(TSM) 11월 기록 경신. 여기에 캐치가 있습니다.",
+   "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0ZZeHlDVkUzczVOUVNGWUdRZzJrV1JDQVpXbHJwY0k1MDVzTVIyeEtkdkZqQnNwOEFOWGRtempMWmo3X1FrcktEWUlQS1IxQ2lsWE94UHZoSVBydGpXdFl0NGZIMlJ0NVFPSmVDMm0yUTNsVi00aEkxTFVMVU9mOXZvS2VzLUNXNmRoZ0U5MDBaMmQ1?oc=5",
-   "published": "2026-12-15T21:38+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3hQSUowcHlERm9yaE5nNXc2MzNUd3pyQ00yb0lpRzVQWG5iSTQ4WDlyMGJ6dWVGV3lZTUxubzBZMWZjRC02QUhObnpWckJ6MkRvSTBaTzFhWGxMQXZlRDJzYnBRVUZ3QnQyNU5mV0ZNb0NXQlNDa2ttcW9hRm1JRUhra3p6aFlmdk9jTTlSV1pVMGd1M1dlWGtGSE5KUjMzSnZkY3B3?oc=5",
+   "published": "2026-12-15T23:15+09:00",
    "holdings": [
-    "orcl",
-    "rise-sp500",
-    "irp-kodex-sp500"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 1.46,
-     "asOf": "2026-12-14"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zeDZFRXRuWXgzakZQczBuWjNhbFJVSkphM3p4WW56UzdPckxVOVcyOWxJWWE0bVZJbFE3Wkp6YVhCSUdYUGRvRmw0Y3ItV3pQT1FzSFBYR2g1NGNXU1IyWG96bi1FV1VLcDlraXhqZ1JwSk4tS053UzNhd9IBgAFBVV95cUxPM1d5Q2l4b1lLOG5xdTl2Y0ZqR2VseTRvTENJZF9tZE4yaVhTdUJqN0g2NmJZdi1JWlMxYVJuOU5UQlo4N3kxbTBRalZURGVRVmM1djczQU5HdXh6cXh3MklhVDJmQlhtVXZ2Mk5MbVNmdVQtajBhQ0EzV3NCQVYwcw?oc=5",
-   "published": "2026-12-15T21:24+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
-   "title": "Stock Futures Rise After the S&P 500 Slides Back Into a Correction",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0FaZ0ZzT2lhcFgzc210aUFLRGx4b2Z1dXExcjJwbnVpQXo4ajhJZHhuSWs2bzVncjlPX0ZUbVRUTXZIVzNKOTFaX3hqMEF2WUdDTDZkYm92UklwQzU1R19venlmOUJIU3k2Q2QzelZvMExkMmhVU1VjM29IcUR5ekp4Nkx5WHJpS2VUeXNlN0tfRG8?oc=5",
-   "published": "2026-12-15T21:07+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Even Lucid’s Biggest Wall Street Optimist Is Losing Hope -- Is It Time to Sell?",
-   "title": "Even Lucid’s Biggest Wall Street Optimist Is Losing Hope -- Is It Time to Sell?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRERmVDBrdlFNbUExUmpfU1p0WDZpZ0toazh2RjRYbXV2NmV6WW9ZNEl5cDEzbHB4cUhmaHFaaXNnbXEwM3l1ak1wR29ZY0x0dkZ2TGFSYk5QY1VEdVVwQVJtUm9MNU9NN2ZERDBRVmVxYTJFNkRBVVV5SGtTYmZhVENUdUZCZWp6YkZuX3BEZGRNal8tZEhOWFRtUQ?oc=5",
-   "published": "2026-12-15T21:05+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": -2.35,
      "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
-   "title": "DRAM Prices Could Fall From 2028, Omdia Forecasts — Samsung, SK Hynix See Longer Supply Tightness",
+   "summary": "엔비디아 주식의 새로운 위험? 고객의 빚은 810억 달러이며 2022년 이후 그 어느 때보다 느리게 지불하고 있습니다",
+   "title": "Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmQ3WmRBSktNMnNVMC1scXlLNklQUFVHQW9QUEdWc083UTZQSjRoMXJTd0J1WjNzZUhaZDJLbHpNeEcwSzJuUHZoeUxDa0hrSzBZOEZNVXBkc0s3alFXOEtIQnE2SkxTWmdiQzZKSk9ZLVBHenNNRjR0aGNiNlVFcW40MXpybUI4enBxUWtQVGVtUQ?oc=5",
-   "published": "2026-12-15T19:54+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhla0FGN3ljMTV1eHVKVy1seThpZEZEc1VQZDM0ZWpTcXZCNmI0QmJKbjlBN0lvbzVRYm0xQmp3aVJiUTk1UmRUSHZla0Z2TXVSYk5ObFVPU2wyNXZ0eGZGVjJ5RlV5WDBac3NzeVFqNTNXQVBON3BUSWpZUkVwTXI2YXpmOXV5c1dlUVVVSl85c1E5U3c5ODc2N3FxZw?oc=5",
+   "published": "2026-12-15T22:53+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": -3.02,
-     "asOf": "2026-12-15"
-    },
-    {
-     "symbol": "005930.KS",
-     "name": "삼성전자",
-     "chgPct": -2.17,
-     "asOf": "2026-12-15"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17",
+   "summary": "황의 조사가 계속 진행되면서 엔비디아의 주가는 크게 변동합니다.",
+   "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSlJsMG0wZ2xnM2c1bDVjM2tzcy0tUGJFYy03X0xkTFpBQ3ZMWUxVQXV4WVJwNWFMci1hSnRObW0xU0ZCaEVtZUdqWWRYa2wxaDN2eHEtZkVEU1ZZMHNXcG1INWVtS1J3LWZ6a2hPaXhRdVJucnR4VldNRm9SeWZrSGhuUE0wcmRy?oc=5",
+   "published": "2026-12-15T20:01+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron 주식은 $740에 매수됩니까? 12월 17일 수익 보고 시 내가 보고 있는 내용은 다음과 같습니다.",
    "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGVNc1U0VktVTE1aWVdHcXZzejlpWWhHSFJwR1RpbXhoSFVSajVZOTRvbVZveXlQd3pIOHVscUFfU1BWY3ZyYnFLamJuM0VIcGxFTEVLYzJfc0l5MjU0elJ6STdPSllvbk80RmRwQUkzMW8wWWV1TmRBc2RFN2pPYlZ1REM1enZLaGRScUZ4NkVJRTZRYWc?oc=5",
@@ -162,55 +186,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+   "summary": "Nvidia의 가치 평가는 붕괴되었으며 이 차트는 Nvidia가 얼마나 잔인해졌는지 보여줍니다.",
    "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVlNxX2VkY1RXVmNsczJwZUc4N0gtTUhQLURLdTNHaGpGc1VuVHp0WlZiQUpGcTA5ejJGbVk3Uk5ZS0FvMXZWN0loV2p3eHY5a0tBeloyc2ZBTnQ1a281cjM3MXhwdGlYcjJrTFVVMzc0VDhrYlJWeFJxOHhGOTcwSFYxeVNNY2lTNmJnRkxpeXBPdUt1SW5mTjUtZG44NnpEbERBa2xkOVFFLUR2dkhqZlVXbVpLZmFabzY2N21KdWhtUW82b2w3S1hvNmpuUzhOX0FfaGI5a3I?oc=5",
    "published": "2026-12-15T19:27+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
-   "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdQWGFBZnYyN0dqWTBreVVscWp5T2M5S0FQNndSdncyUkZvb0tGWk1GZ2xuQ25xeDlyakl0T2drVDY4RkFvZjh1RW9lY2YyYzdfNi1CTzNtUldnMWc4VWozdEJaMVZvRGdiV0tNanNoMGFtN2s2NUFPNlA0d1dmYlVZMUZHSjgxb043bU53SVBlOXN4RzlDMXFlaFE?oc=5",
-   "published": "2026-12-15T18:22+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": -0.76,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits",
-   "title": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUhJNmMzSGVWR1Z0cnhDbTZJSWY4UUJtQjUwOXhPczZxS0tEb1R0NktkdlJWMzh4b1h2ZGFjU2RWRjdqdWpORmN1Q3ZwSlFBbnBEVmFWWmJMS2taZFQ4VzBhODgzVW9XZmllbjZtUHpXXy13QTFqUW15RDBUOEFEUEFZYkVUTmlUeDFyOFJZTUlTNHlDbFhkaWlqN2hFZ08z?oc=5",
-   "published": "2026-12-15T18:09+09:00",
    "holdings": [
     "soxl"
    ],
