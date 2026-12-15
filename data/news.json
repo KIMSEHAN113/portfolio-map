@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-15T23:32:17+09:00",
+ "updatedAt": "2026-12-16T00:01:40+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Oracle 수익 상승 기술 부문 심리로 인해 미국 주식은 더 높은 개방성을 가질 예정: Dow Jones, S&P, Nasdaq, Wall Street Futures",
+   "title": "US Stocks Set for Higher Open as Oracle Earnings Lift Technology Sector Sentiment: Dow Jones, S&P, Nasdaq, Wall Street Futures",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzEwdE4tYkVWTXNJVkRwcTBiQm0tdm1mTmVlM3MxMlpqeGJCcktJNjFscUxWTHpkR1VnQ2h6MHlMbk9hX3duaHk0V3BQMEh6bUgwS1QwTzFMcTkzV1hjMXVNUXRELUxTcEU3LVVCdGxXS3ZvTWlZUEx2SEFILWF2RkJFVXZqNHR0REFKcTdLaGRYZUta?oc=5",
+   "published": "2026-12-15T23:25+09:00",
+   "holdings": [
+    "orcl",
+    "kodex-nasdaq100",
+    "qqqm"
+   ],
+   "moves": [
+    {
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 1.46,
+     "asOf": "2026-12-14"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Oracle 결과 지원 기술 점유율 및 생산자 가격 완화로 월스트리트 선물 발전: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&P, Nasdaq",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSlh6dzZCQ1JsQ0s5Mlp4RllUQXJ4VmhFSFV1bUg1Q19PaXNTSkxIdzc0UHlQWV9uendwNmxxTENCbGk1N1VObmd0SDI3NVZieGtLcV9iZUd2cVhhRjRhdVZEMGtiZDlMUjVOaVdoY296Z3lzUkhMRFRMTlI3V0JXZ2NnN3B2R2kwXzdB?oc=5",
+   "published": "2026-12-15T23:25+09:00",
+   "holdings": [
+    "orcl",
+    "kodex-nasdaq100",
+    "qqqm"
+   ],
+   "moves": [
+    {
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 1.46,
+     "asOf": "2026-12-14"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "월스트리트는 2027년으로 향하는 3가지 기술주에 대해 만장일치로 낙관적입니다",
@@ -24,11 +78,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘 미국 주식 시장: 주요 인플레이션 데이터에 따라 S&P 500 선물 반등",
-   "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
+   "summary": "월스트리트 분석가들은 Abercrombie(ANF)가 좋은 투자라고 생각합니다: 그렇습니까?",
+   "title": "Wall Street Analysts Think Abercrombie (ANF) Is a Good Investment: Is It?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
-   "published": "2026-12-15T22:08+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNF9zWEtqelBsMlA0QnY4SW94NEJ3aTVsREVncXZpNHM0Wm1PMFNmNE9HYm0yZ2NPcW5HN2ZsclBKeGp1RDd1OVB1dzNUYlFEQ1MtMHNQb0s0RnJZOUxpNThLb1ZuQ3gwR1Bnb1ByMElNT2tpUkktb0pJbFl0VGZTMXNOS0FTdnZndHJOTnhPZFVpdE9XSGQ5RWxReHpoWVVJMi1ZT09B?oc=5",
+   "published": "2026-12-15T22:30+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,32 +99,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "나스닥, 상장 역사상 가장 강한 해를 기록하다",
-   "title": "Nasdaq Caps Strongest Year in Listings History",
+   "summary": "2026년 12월 15일 주식 시장 뉴스",
+   "title": "Stock Market News for Dec 15, 2026",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3hnb2NzVkE4UERhS1hEZ2h6THVDMnVXb1VLZ2g4bEhWUFh6R0dHRkNKTjVlamhoYzdFeDc1TzRYRFdhdTJqQkdPOGhsdngyUTVpblFDM0RPZEdlVXBnbmVwZkZiWUpucHRnVHJacm5CZVp4WW5OZFdRaEdpdC1qNWR4OFJxeEFKSHdMUFZzYkNnSWhDbWJwN0UtdE9FOFNqWS0tcmd3?oc=5",
-   "published": "2026-12-15T22:00+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "증가하는 시장 공포에도 불구하고 월스트리트 ETF가 2027년에 상승할 수 있는 이유",
-   "title": "Why Wall Street ETFs May Rise in 2027 Despite Growing Market Fears",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTdyajRHMlpEZXlNODZWTHZ1MlZBSmY2MjVoOE1SUE96OVFHZm9hTVFJU1N5Q1pPOURSWXhHU2NWTGxranRkbC1SMHNidUMyUGRwVWdVdW5yUWRydHVzRU55ZUFQTDViQ0hIQ1FIWV9pMUVybFNoT05GdE9RWnVoS1hobUJqOVhOaFM2YnFvUEtDNlE?oc=5",
-   "published": "2026-12-15T22:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONE5scFRMeElUX3NhRFhQd0ZqelJhbXRYeF9xNzY5OEo1bWVzWl82ODV4eWRybTJhNXltNDhuQnQxZmItTXhtTGtkaVpIWHdjRks1SEtEUkNxNWpWRmVsSk9iYnBWbFBTUTRKdno4UmNndzJyX0IwR2FrQkRjNWV1VEp5eVRwNDEzc0VtOHZPN05ROWc?oc=5",
+   "published": "2026-12-15T22:29+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -86,22 +119,40 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "S&P 500은 1950년 이후 네 번째로 최악의 12월 출발을 보이고 있지만, 역사에 따르면 산타클로스 랠리는 여전히 올 수 있다고 합니다.",
-   "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
+   "category": "반도체 · 메모리",
+   "summary": "오라클의 실적이 AI 거래를 증가시키면서 칩 주식은 복귀를 시도합니다.",
+   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWDFTZkNRazB5VW5NMWNnX3hCR2ZSUlJHaXAwVWx4ZWdMZUNGNmpwN2pCTU02eVdQcC1KZ21TdmF6OGV4emZWYmxaZ1I2bXN2bVFWdnRRU1FaMzN3dzBHMzFMNUZYNHVFdFF1STBhZV83NVI0UHZ1aU8tUWNXbHVGYVNCbjJvSHkwYnJLc2M1LWJzQTBza0lHZGdVV1ltN2llVVNleHhYbUNYMHZ1QmpGeXluZnZXa08yZVlUeExyTzRLaWNYbVpoZUdHdFowcjRYSkZ3YUJrYS02MlBxSzVzb3BfSGVLRTdiU1VqUTlYVHZoMFR4ZVhQYkhMNXd6YlhaNU52ejU5VW5CNnJZUURN?oc=5",
-   "published": "2026-12-15T21:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBHQXZDVkVsU0JvaVJoS0ZHX2ZjZTFIRkw0VDRRcnJGNEhOdmdtSWlDZjlBRDAxMzcya09iME5aZHpjMFoxOUtueFhHV0dJOUJhbzFfdThhNFVlazF0QVd6Smhpb0JUajc5bThtaTlnY01NNVlwcmF3SGs5NU5CYjdmZjdLTlktRzZFcXplbjM4S2duck16OFI1Sm1iUFVDU3Z0VHlzc29ZbTRq?oc=5",
+   "published": "2026-12-15T23:44+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl",
+    "orcl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 1.46,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "저는 70세이고 Nvidia를 구입합니다",
+   "title": "I’m 70 Years Old And Buying Nvidia",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNoaWhOYm53QWpucDhlZmU2Nl81MVc5SGpWQmcyZDByb3g4aUlUM2cxai1rWVNXczIzQlgxYURualJXSmJ1S0RkbWJJQWJ3N0l4T2RJb2hSU002alFZaXhsYXJhTFVEcFpGQ3FLbklJSXpCN1FYa0dCSE9SbmVKZ01id3RZeEJCaVlCMzFnVQ?oc=5",
+   "published": "2026-12-15T23:37+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
      "asOf": "2026-12-14"
     }
    ]
@@ -127,30 +178,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식의 새로운 위험? 고객의 빚은 810억 달러이며 2022년 이후 그 어느 때보다 느리게 지불하고 있습니다",
+   "summary": "엔비디아 주식의 새로운 위험? 고객의 빚은 810억 달러이며 2022년 이후 그 어느 때보다 느리게 지불하고 있습니다.",
    "title": "Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhla0FGN3ljMTV1eHVKVy1seThpZEZEc1VQZDM0ZWpTcXZCNmI0QmJKbjlBN0lvbzVRYm0xQmp3aVJiUTk1UmRUSHZla0Z2TXVSYk5ObFVPU2wyNXZ0eGZGVjJ5RlV5WDBac3NzeVFqNTNXQVBON3BUSWpZUkVwTXI2YXpmOXV5c1dlUVVVSl85c1E5U3c5ODc2N3FxZw?oc=5",
    "published": "2026-12-15T22:53+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "황의 조사가 계속 진행되면서 엔비디아의 주가는 크게 변동합니다.",
-   "title": "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSlJsMG0wZ2xnM2c1bDVjM2tzcy0tUGJFYy03X0xkTFpBQ3ZMWUxVQXV4WVJwNWFMci1hSnRObW0xU0ZCaEVtZUdqWWRYa2wxaDN2eHEtZkVEU1ZZMHNXcG1INWVtS1J3LWZ6a2hPaXhRdVJucnR4VldNRm9SeWZrSGhuUE0wcmRy?oc=5",
-   "published": "2026-12-15T20:01+09:00",
    "holdings": [
     "soxl"
    ],
@@ -180,25 +212,6 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": -2.26,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia의 가치 평가는 붕괴되었으며 이 차트는 Nvidia가 얼마나 잔인해졌는지 보여줍니다.",
-   "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVlNxX2VkY1RXVmNsczJwZUc4N0gtTUhQLURLdTNHaGpGc1VuVHp0WlZiQUpGcTA5ejJGbVk3Uk5ZS0FvMXZWN0loV2p3eHY5a0tBeloyc2ZBTnQ1a281cjM3MXhwdGlYcjJrTFVVMzc0VDhrYlJWeFJxOHhGOTcwSFYxeVNNY2lTNmJnRkxpeXBPdUt1SW5mTjUtZG44NnpEbERBa2xkOVFFLUR2dkhqZlVXbVpLZmFabzY2N21KdWhtUW82b2w3S1hvNmpuUzhOX0FfaGI5a3I?oc=5",
-   "published": "2026-12-15T19:27+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
      "asOf": "2026-12-14"
     }
    ]
