@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-15T08:00:35+09:00",
+ "updatedAt": "2026-12-15T10:32:01+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트는 AI 선두 확대를 위해 Anthropic에 베팅",
+   "title": "Wall Street bets on Anthropic widening its AI lead",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5",
+   "published": "2026-12-15T09:19+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Jim Cramer는 월스트리트가 주식 선정에 Goldilocks 접근 방식을 취하고 있다고 말합니다.",
+   "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjJRcC16MS15RjFrTUM1UXpheF8zeVVWYktMakx5cGJEYXI4N3lGV1NqRi15aHhlVXBEVWM1dWRQa3ZFR1dBUTB3V3dCZ2wzNERPa05fN1ppR2hUMlY0Y2xhZTJtWm1mMEJ1SmE0ZXB3QVVPU2hEbW0xZWJfRjJZZERxSFcxMjJoS3h5QUg3cHNlWTlWRHQyLXZsMjdSVUY2ZGVrTUVSUmTSAa4BQVVfeXFMTjg2c2cxUUtMOU5FMHZtaHl2eHdQQnpUV2VENmtQTU9xanhBaEJ5cXZzdm9xa2RHeUhUZldhV1VQUEJxTXo0aExrQjlDOV9FeXNkT29nX3BPUlk0aUVVa0ZPS2hQR2JvMXZ4clhvUjFfMkRvbjA2ZlpRVHVpVFh2YVJWZ0psVFZsSmhIRWVGZGZsT253aXFyeDJfQ1BXakFsTTcwclJoRXc5R0hwUjZn?oc=5",
+   "published": "2026-12-15T08:41+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Deutsche Bank와 BofA는 2027년 미국 주식 시장이 어디로 향할지 밝힙니다.",
+   "title": "Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3pQbHJnazhDQ3ZXQ2pmSkZBQkpYZkRNMFlCTXN5Z3ZwT2JsNjE0MThmVmxpMnU0cVVJcS04ZmEwMGx3QVAyZDQzcUJCMzlKT0k1bVJ5Z2hoTmlFS1VkT2tKU2RZLTBIT0RENENVVXBlUXJ5V1EtdFRNVHBXYzJMWmpkd1NiYUlWTWpneG5pb1I5WWdPTm4ycTJfUjE?oc=5",
+   "published": "2026-12-15T08:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "주식 시장은 결코 오지 않을 수익 붕괴를 가격으로 책정하고 있습니다.",
@@ -44,94 +107,6 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "S&P 500은 미국 주식의 초기 상승세가 빠르게 증발한 후 1.2% 하락했습니다.",
-   "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
-   "published": "2026-12-15T06:44+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 칩 주식으로 하락했다. AI 우려는 여전",
-   "title": "Wall Street falls with chip stocks; AI concerns linger",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
-   "published": "2026-12-15T06:00+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식시장은 거의 30년 만에 세 번째로 경고 신호를 보내고 있습니다. 역사가 S&P 500이 다음을 향하고 있다고 말하는 곳은 바로 여기입니다.",
-   "title": "The Stock Market Is Sending a Warning Sign for Just the 3rd Time in Nearly 30 Years. Here Is Where History Says the S&P 500 Is Headed Next.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakc5aEF2b1V2TElpYkd4Z21WS3dFRV9NYnNUVnRrVVZrcDVfYU5YYUQwdlJreUlfNE5Xc2kxUnJXVEVXNnBpQkFacFRZNTkyQWI5NWwtdDVSRVRrc3l2dXBvckF6UzFPLUs1bDdpN3dUSkxqZjhpMHB3WlBtbGtTSXZ0TE90UXZXU2RkSWQ1dEY3cUNCWXJWNVFiWGJWUlE?oc=5",
-   "published": "2026-12-15T04:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "대만 반도체 제조 vs. ASML: 2027년에는 어떤 AI 주식이 더 나은 성과를 낼 것인가?",
-   "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNG9Kc2ZvcE5QTUVUZko0VVBNcW9LeTR2aFlmOTNkOFZhcmtDUHV1WVRnRU1BblNJaDNPR2VsSEpCUnFCeWNTUHYyb1BlVEE0cU9sWENEdlItWXE4RWlESW5zZGtucjlBNW9rNkljYUY3bnpMSGYtckF3VENLdC0xTUplZlhSTFYtZW9jNUYzVU1rV1BmMDhxMjgtSjQtSVl1R2RQdjVjUXlPNlU?oc=5",
-   "published": "2026-12-15T07:05+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": -2.35,
-     "asOf": "2026-12-14"
-    },
-    {
-     "symbol": "ASML",
-     "name": "ASML",
-     "chgPct": -3.16,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
    "summary": "오늘 마이크론 주가가 급등한 이유는 무엇입니까?",
    "title": "Why Did Micron Stock Pop Today?",
@@ -147,8 +122,8 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -2.26,
-     "asOf": "2026-12-14"
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
     }
    ]
   },
@@ -166,27 +141,56 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 2025년 5월 이후 최저 가격을 기록한 후 매수인가요?",
-   "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
+   "summary": "1명의 분석가는 Micron을 760달러로 보고 있습니다. 또 다른 사람은 3,000달러를 봅니다. 12월 17일이 MU 주식의 성패를 좌우하는 날인 이유.",
+   "title": "1 Analyst Sees Micron at $760. Another Sees $3,000. Why December 17 Will Be a Make-or-Break Day for MU Stock.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMENqU2oxdkR3aTJjcHFDQ2VZYkF6TFpmYnUtdloxRmR3dFFSblBaeTd4bkpKQ05uSXZsQzNiM2wtYW9aZFUzZEQwZWVfM1M0Snl0UXdWcEJrN1FjV3ZacUJxZjZ3OWtrSk5QNUVrRHpySkdsS2dIaFVpYk1DX0xtcGZXUVNOM3JYNURVd3JLVXdFWHZZQkZXb2N5ZE8?oc=5",
-   "published": "2026-12-15T02:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHE5Qzg0SkgyOW16UDk3VV9YRzFfaUFBSGlCUnAtcEptVThpNGlhdWZpZUpDSlBZYl9YNkVDQTNoak1ueW9kMjhZYmpkX0c3SWE1eEdrT0dwZXVlSG1yMi1TODR1dE9hUTdVeUh6aENsWG9HV251YmMzODJJSFN1dDZTak1SU09TYmV4Qms4d09HcTBf?oc=5",
+   "published": "2026-12-15T03:39+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "2026년 초에 Nvidia, Broadcom 및 Micron에 10,000달러를 투자했다면 현재 얻게 될 금액은 다음과 같습니다.",
+   "title": "If You'd Invested $10,000 in Nvidia, Broadcom, and Micron at the Start of 2026, Here's What You'd Have Now",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYWRJM1NSWUN6V01WNGdFanJabFdGUG0wb3A2Z1NiQmE3OG1XUTZfTkRXRUVhUjZnUHZ0MmJqeVdTTVRtd1AzdFpaOVZEWl9yY2Z0bHRVZVZqX2RHZHBMVXVlRnRjd2JfdUV3cm8xdE9CaWlTNTNYUzZzbG5JUWo0a2pqZmhxdXp6M2lmcGNzX3VUY1VDUHQ4?oc=5",
+   "published": "2026-12-15T03:05+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
+    },
+    {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
+     "chgPct": 1.56,
+     "asOf": "2026-12-11"
     }
    ]
   },
@@ -206,8 +210,8 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -2.26,
-     "asOf": "2026-12-14"
+     "chgPct": 6.62,
+     "asOf": "2026-12-11"
     }
    ]
   }
