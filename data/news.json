@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-16T00:01:40+09:00",
+ "updatedAt": "2026-12-16T00:42:46+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트 주식은 다시 반등하려고 노력합니다",
+   "title": "Wall Street stocks strive to rebound, again",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXFfblpnRVBhVHdsSU40TEJ0d2NVeE9DZUZ1WGtiOGxhNldETjRxa1M2ck1HSHV6OWVUTUFnNy1PWlNqZVQ3NHJzdTFCMkktM0o3ZE84UFVPbVVnbTUxaWJhZGs2MlJtU3hxam1WSm9OZ2tpOTMyWFVwWlA3U2pSbg?oc=5",
+   "published": "2026-12-15T23:52+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Oracle 수익 상승 기술 부문 심리로 인해 미국 주식은 더 높은 개방성을 가질 예정: Dow Jones, S&P, Nasdaq, Wall Street Futures",
@@ -78,10 +99,10 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 Abercrombie(ANF)가 좋은 투자라고 생각합니다: 그렇습니까?",
-   "title": "Wall Street Analysts Think Abercrombie (ANF) Is a Good Investment: Is It?",
+   "summary": "월스트리트 분석가들은 에어비앤비(ABNB)를 매수로 보고 있습니다: 투자해야 할까요?",
+   "title": "Wall Street Analysts See Airbnb (ABNB) as a Buy: Should You Invest?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNF9zWEtqelBsMlA0QnY4SW94NEJ3aTVsREVncXZpNHM0Wm1PMFNmNE9HYm0yZ2NPcW5HN2ZsclBKeGp1RDd1OVB1dzNUYlFEQ1MtMHNQb0s0RnJZOUxpNThLb1ZuQ3gwR1Bnb1ByMElNT2tpUkktb0pJbFl0VGZTMXNOS0FTdnZndHJOTnhPZFVpdE9XSGQ5RWxReHpoWVVJMi1ZT09B?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmwyT2FfZFVrTDNnQUh6UzB2bHJIV3pja05iOTN0Tk9OQU8teE85dnBlLUY0RTltTnp1cnYxeVlqeExwTWpNWFBKTTJ1anI5bUFWZktLbi16U2lQd3poUTU4dVJOdmZxRXpWYW5oOWJlMGdaWlZGcUViNl9NU3NDdmsyN0ZJQmxYbHJ5LTJfRGJBTERwb3h2NThpeEg?oc=5",
    "published": "2026-12-15T22:30+09:00",
    "holdings": [
     "rise-sp500",
@@ -98,29 +119,27 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "2026년 12월 15일 주식 시장 뉴스",
-   "title": "Stock Market News for Dec 15, 2026",
+   "category": "반도체 · 메모리",
+   "summary": "NVIDIA는 임시 CEO로 취임한 지 11일 만에 CFO Colette Kress에게 3,525만 달러 규모의 패키지를 수여했습니다.",
+   "title": "NVIDIA Awarded CFO Colette Kress a $35.25 Million Package After 11 Days as Interim CEO",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONE5scFRMeElUX3NhRFhQd0ZqelJhbXRYeF9xNzY5OEo1bWVzWl82ODV4eWRybTJhNXltNDhuQnQxZmItTXhtTGtkaVpIWHdjRks1SEtEUkNxNWpWRmVsSk9iYnBWbFBTUTRKdno4UmNndzJyX0IwR2FrQkRjNWV1VEp5eVRwNDEzc0VtOHZPN05ROWc?oc=5",
-   "published": "2026-12-15T22:29+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTJsTG1Pa1NXUHllQ245bjJqU1FyeS1aX0FnMEl1TU1CNktSaExGT2RrcHlXWE4zc2hFUDd3OHVMT0dpQWdhVE1CZ0hUeUFyWE8tNlI3WEQ3N1M5alcxdDVzVmlLa3Z4UmdQUVIyUV9WYlJHN2lwZTYwZ09rdXhmQUxTcHV5d0hKRm1PdGFwbUVQVEtzak42b2ZPMlU1dw?oc=5",
+   "published": "2026-12-16T00:07+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
      "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "오라클의 실적이 AI 거래를 증가시키면서 칩 주식은 복귀를 시도합니다.",
+   "summary": "오라클 실적이 AI 거래를 증가시키면서 칩 주식은 복귀를 시도합니다.",
    "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBHQXZDVkVsU0JvaVJoS0ZHX2ZjZTFIRkw0VDRRcnJGNEhOdmdtSWlDZjlBRDAxMzcya09iME5aZHpjMFoxOUtueFhHV0dJOUJhbzFfdThhNFVlazF0QVd6Smhpb0JUajc5bThtaTlnY01NNVlwcmF3SGs5NU5CYjdmZjdLTlktRzZFcXplbjM4S2duck16OFI1Sm1iUFVDU3Z0VHlzc29ZbTRq?oc=5",
@@ -159,6 +178,27 @@
   },
   {
    "category": "반도체 · 메모리",
+   "summary": "Jim Cramer는 '내년 수입의 4배를 지불하는 것보다 더 나쁜 일을 할 수도 있습니다'라고 말합니다. Micron은 일주일 만에 12% 상승했지만 Omdia는 이제 2028년에 DRAM 가격이 하락할 것으로 보고 있습니다.",
+   "title": "‘You Could Do Worse Than Paying 4 Times Next Year’s Earnings,’ Says Jim Cramer. Micron Has Jumped 12% in a Week, but Omdia Now Sees DRAM Prices Falling in 2028",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUI1VTREZFpteXBzRHQ0UjhMYUFnVlo2Tm9kVXlFRzFSckpzXzhzVTBpckhENzJSSXB1WDBSeFNYTU9kNnNkRTJqTHVPeGRWUzZNRFZYcFlxbm04b1U0UHhZWmt4T0kzRHdiTlFUVlFManZIMkNoelA4U09ubHVlaG1iUWVQdHFqQnI0NFhTWG1pcWZNWHc?oc=5",
+   "published": "2026-12-15T23:21+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.26,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
    "summary": "대만반도체(TSM) 11월 기록 경신. 여기에 캐치가 있습니다.",
    "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch.",
    "source": "Yahoo Finance",
@@ -172,46 +212,6 @@
      "symbol": "TSM",
      "name": "TSMC",
      "chgPct": -2.35,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식의 새로운 위험? 고객의 빚은 810억 달러이며 2022년 이후 그 어느 때보다 느리게 지불하고 있습니다.",
-   "title": "Nvidia Stock's New Risk? Customers Owe $81 Billion and Are Paying Slower Than Any Time Since 2022",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVhla0FGN3ljMTV1eHVKVy1seThpZEZEc1VQZDM0ZWpTcXZCNmI0QmJKbjlBN0lvbzVRYm0xQmp3aVJiUTk1UmRUSHZla0Z2TXVSYk5ObFVPU2wyNXZ0eGZGVjJ5RlV5WDBac3NzeVFqNTNXQVBON3BUSWpZUkVwTXI2YXpmOXV5c1dlUVVVSl85c1E5U3c5ODc2N3FxZw?oc=5",
-   "published": "2026-12-15T22:53+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron 주식은 $740에 매수됩니까? 12월 17일 수익 보고 시 내가 보고 있는 내용은 다음과 같습니다.",
-   "title": "Is Micron Stock a Buy at $740? Here's What I'm Watching When It Reports Earnings on Dec. 17",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGVNc1U0VktVTE1aWVdHcXZzejlpWWhHSFJwR1RpbXhoSFVSajVZOTRvbVZveXlQd3pIOHVscUFfU1BWY3ZyYnFLamJuM0VIcGxFTEVLYzJfc0l5MjU0elJ6STdPSllvbk80RmRwQUkzMW8wWWV1TmRBc2RFN2pPYlZ1REM1enZLaGRScUZ4NkVJRTZRYWc?oc=5",
-   "published": "2026-12-15T19:52+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.26,
      "asOf": "2026-12-14"
     }
    ]
