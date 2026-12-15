@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-16T07:42:30+09:00",
+ "updatedAt": "2026-12-16T08:00:35+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "AI 불안이 주식시장을 망치면서 다우지수는 2026년 적자전환",
-   "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
+   "summary": "오늘, 12월 15일 주식 시장: 오라클의 이익은 인플레이션 데이터를 극복하기에 충분하지 않습니다",
+   "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZENQdm5veXlDLV9jcENtdDM1d2RuOTNaUUpBdXkyNFNQOEFWd1JuRzFXN2F6MHY2enRiSDFlZURDVmpXN0JMT084WURuN0lLWVVUMTliYU5iQWhuREpaMUtscHgxTm02Ym5mQndWcmxvcXpUWk1FUG9qVGNJX25hRHdCZWZlY0tqWFU1YUxVVQ?oc=5",
-   "published": "2026-12-16T07:30+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzJTbnQ5MUpvTHlYalJaMDh0aXNOaVZ2aDBXTFlMUjQ4cEMtc29SejFlSWtoN0ZkSzRGdDJONVF4TVl6cGF5aTgzYlA4ZE8xNjNvZG84ekFrZnRmVzFJNzJxVmtxWkE3N1IxRGY4NkxXdWduX3U3bWlCU0J5akQtWGt2RnljbTh3NlFfOFlWd1dhODY4?oc=5",
+   "published": "2026-12-16T07:38+09:00",
    "holdings": [
+    "orcl",
     "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": -1.62,
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 9.86,
      "asOf": "2026-12-15"
     }
    ]
@@ -66,11 +66,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "예측 시장에서는 S&P 500이 올해를 플러스 영역으로 마감할 가능성이 더 낮다고 보고 있습니다.",
-   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2luODF6Y25TMWZwWWhnVmNSSGl6NHloSmRnZ0Zsc3B5T0NBVWo0TzdLb0p2VlFzcTFHSlI3ZmswMjNzX3J4LVVkYjJRU1JMVzVNdml1MDJwbS1qMzRxY0wwVEt2bFktMk5JczlCdm9YMTVuNFl0NlBUNURlX0VZU053anM3RV9TNmpr0gGQAUFVX3lxTFBEanpibGdXRXZuLWF2c191NXNKaXdhSU40bktkVU1GRFpPMVQ1cWlqWmk4cWhEX3ZjQXVxR3NMLXg0ZU55RERaYmthcVJzaWlSV2F2Vl9hbXNJejdFQVlKMlUwdTlXa0dzVDNVOGN6YmZlSVpPUFJwSldUaHh3T0hvbnFOZW9yQmJZVG5ORkZ1cA?oc=5",
-   "published": "2026-12-16T04:25+09:00",
+   "summary": "2027년에 주식이 반등할 수 있을까? 월스트리트가 1년 동안 S&P 500을 보는 곳은 다음과 같습니다.",
+   "title": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVkN0cnBpZXlCMXF0MS1YNFVHbjdXSmNrd0V5aEJoWXp1UjZ6SDZIYklud2dIcW1TRHluRmYycWR6bzcwZVJqbkpodkQ4UUxuRm1VOUh2cXE3YUlac1hrYVFGeEd0Z0l0Ul9BbHhGMlV0MzkxTTREdGRvb2RyLXlVUWxETEN4RWQ0a0o1akRycnVsdFpLTlNLYXFB?oc=5",
+   "published": "2026-12-16T05:36+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -87,23 +87,17 @@
   },
   {
    "category": "미국 지수",
-   "summary": "JPMorgan은 월스트리트의 2027년 S&P 500 목표를 최저 수준으로 설정하고 Microsoft를 주식 목록 상위권에 추가했습니다.",
-   "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGZ4X1VYTDdYVUhmbGlHeDE3SkpmeER2X3BEYU5TTVk3WkJYWF8xYm13MlB3NVA2VHUtekUtWV9SbnNFZzN2QVc5WU9YYV9vUXliTDYxUU55Wl9LWUs2UmJpX2FyY01fSjFONlJmZzZLaENJRWFXand0cGN1TmxhbE9fVHZoM2Rnd2daQUxDNlYtM3dKczczSzJXR0lzZw?oc=5",
-   "published": "2026-12-16T04:13+09:00",
+   "summary": "예측 시장에서는 S&P 500이 올해를 플러스 영역으로 마감할 가능성이 더 낮다고 보고 있습니다.",
+   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2luODF6Y25TMWZwWWhnVmNSSGl6NHloSmRnZ0Zsc3B5T0NBVWo0TzdLb0p2VlFzcTFHSlI3ZmswMjNzX3J4LVVkYjJRU1JMVzVNdml1MDJwbS1qMzRxY0wwVEt2bFktMk5JczlCdm9YMTVuNFl0NlBUNURlX0VZU053anM3RV9TNmpr0gGQAUFVX3lxTFBEanpibGdXRXZuLWF2c191NXNKaXdhSU40bktkVU1GRFpPMVQ1cWlqWmk4cWhEX3ZjQXVxR3NMLXg0ZU55RERaYmthcVJzaWlSV2F2Vl9hbXNJejdFQVlKMlUwdTlXa0dzVDNVOGN6YmZlSVpPUFJwSldUaHh3T0hvbnFOZW9yQmJZVG5ORkZ1cA?oc=5",
+   "published": "2026-12-16T04:25+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
     "schd"
    ],
    "moves": [
-    {
-     "symbol": "MSFT",
-     "name": "마이크로소프트",
-     "chgPct": -1.38,
-     "asOf": "2026-12-15"
-    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
