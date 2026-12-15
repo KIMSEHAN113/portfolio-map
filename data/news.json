@@ -1,13 +1,34 @@
 {
- "updatedAt": "2026-12-16T02:01:53+09:00",
+ "updatedAt": "2026-12-16T07:42:30+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
-   "title": "The S&P 500 Fell 1.1% Monday. Here’s What That Cost a Retiree With $500,000 in an Index Fund",
+   "summary": "AI 불안이 주식시장을 망치면서 다우지수는 2026년 적자전환",
+   "title": "Dow turns red for 2026 as AI anxieties hammer stock market",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU1BXaU02alRPbTBFbGdCX3dvYS1kdlFBVEhOSUJEQjB3aC1MZl9EMHdFRWFWTktHUjhMMTg0bXdZMTVWX3A0VFRwX1Q3a3N6ZkFvMW1adTBXQWgtc3RPTlgtVjE4MkJzM3lwYWpFUmMxTVE0cEQweXZHOTlUOTFLc3FSRnhoUQ?oc=5",
-   "published": "2026-12-16T01:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZENQdm5veXlDLV9jcENtdDM1d2RuOTNaUUpBdXkyNFNQOEFWd1JuRzFXN2F6MHY2enRiSDFlZURDVmpXN0JMT084WURuN0lLWVVUMTliYU5iQWhuREpaMUtscHgxTm02Ym5mQndWcmxvcXpUWk1FUG9qVGNJX25hRHdCZWZlY0tqWFU1YUxVVQ?oc=5",
+   "published": "2026-12-16T07:30+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": -1.62,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "SEC, 핵심 미국 주식 시장 지수 ETF의 토큰화를 위해 WisdomTree에게 '무조치' 축복 제공",
+   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk?oc=5",
+   "published": "2026-12-16T06:48+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -17,108 +38,87 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
+     "chgPct": -1.3,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Wall Street stocks strive to rebound, again",
-   "title": "Wall Street stocks strive to rebound, again",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXFfblpnRVBhVHdsSU40TEJ0d2NVeE9DZUZ1WGtiOGxhNldETjRxa1M2ck1HSHV6OWVUTUFnNy1PWlNqZVQ3NHJzdTFCMkktM0o3ZE84UFVPbVVnbTUxaWJhZGs2MlJtU3hxam1WSm9OZ2tpOTMyWFVwWlA3U2pSbg?oc=5",
-   "published": "2026-12-15T23:52+09:00",
+   "summary": "Big Tech가 여전히 불안정함에 따라 주식은 월스트리트에서 다시 하락합니다.",
+   "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
+   "published": "2026-12-16T06:37+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-   "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTlFJb0ZQdmc4eHFISVJRM1Fvd0lmTEt4c3BjYWFPSWM4M3RIaHJuNmE0VFRieWgtdkJ0ajhFVEdQZWUtaWZmVmQ1ZXdKQW1WV3RRLXh1ajRISWFDM3N0ZTBJbU11aXZvd2tqV2VKOExIdTBaNUxHdXdjUzFzcWwzd3pZVHpqRHBDdW1VTVpaa3BEMU1sa1pvMzVDR296dUJLVW5GNXNB?oc=5",
-   "published": "2026-12-15T23:35+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&P, Nasdaq",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSlh6dzZCQ1JsQ0s5Mlp4RllUQXJ4VmhFSFV1bUg1Q19PaXNTSkxIdzc0UHlQWV9uendwNmxxTENCbGk1N1VObmd0SDI3NVZieGtLcV9iZUd2cVhhRjRhdVZEMGtiZDlMUjVOaVdoY296Z3lzUkhMRFRMTlI3V0JXZ2NnN3B2R2kwXzdB?oc=5",
-   "published": "2026-12-15T23:25+09:00",
-   "holdings": [
-    "orcl",
     "kodex-nasdaq100",
-    "qqqm"
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 1.46,
-     "asOf": "2026-12-14"
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.3,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "예측 시장에서는 S&P 500이 올해를 플러스 영역으로 마감할 가능성이 더 낮다고 보고 있습니다.",
+   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2luODF6Y25TMWZwWWhnVmNSSGl6NHloSmRnZ0Zsc3B5T0NBVWo0TzdLb0p2VlFzcTFHSlI3ZmswMjNzX3J4LVVkYjJRU1JMVzVNdml1MDJwbS1qMzRxY0wwVEt2bFktMk5JczlCdm9YMTVuNFl0NlBUNURlX0VZU053anM3RV9TNmpr0gGQAUFVX3lxTFBEanpibGdXRXZuLWF2c191NXNKaXdhSU40bktkVU1GRFpPMVQ1cWlqWmk4cWhEX3ZjQXVxR3NMLXg0ZU55RERaYmthcVJzaWlSV2F2Vl9hbXNJejdFQVlKMlUwdTlXa0dzVDNVOGN6YmZlSVpPUFJwSldUaHh3T0hvbnFOZW9yQmJZVG5ORkZ1cA?oc=5",
+   "published": "2026-12-16T04:25+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.3,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "JPMorgan은 월스트리트의 2027년 S&P 500 목표를 최저 수준으로 설정하고 Microsoft를 주식 목록 상위권에 추가했습니다.",
+   "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGZ4X1VYTDdYVUhmbGlHeDE3SkpmeER2X3BEYU5TTVk3WkJYWF8xYm13MlB3NVA2VHUtekUtWV9SbnNFZzN2QVc5WU9YYV9vUXliTDYxUU55Wl9LWUs2UmJpX2FyY01fSjFONlJmZzZLaENJRWFXand0cGN1TmxhbE9fVHZoM2Rnd2daQUxDNlYtM3dKczczSzJXR0lzZw?oc=5",
+   "published": "2026-12-16T04:13+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "MSFT",
+     "name": "마이크로소프트",
+     "chgPct": -1.38,
+     "asOf": "2026-12-15"
     },
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
-   "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
-   "published": "2026-12-15T22:08+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
+     "chgPct": -1.3,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-   "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGJNQXl4Z1M1U3kwSU9TaWZCbm5RYXhlcXFuWnE5ejhJajNweS1qLU9qQklvUEE1VG9CTUJ1a3FleFNvOGgwdUtXazZDek9GdkpGRjVMcDdNcEhKSnl3M2FQNHdtX29ucW1yaVlnSmE4VnEyZXJPSUU0UnFlUXRQTTdTd1FuOERUNnZ6dElsZkhNR2kySk54dVRlS3E4cWIzMWRTRHlIYmEwbFlfZXNZVnNGTDd1Szk1UUh4VF9YMW9QY2s?oc=5",
-   "published": "2026-12-16T01:49+09:00",
+   "summary": "엔비디아는 25억 달러 규모의 칩 밀수 계획에 대한 새로운 폭로로 인해 최대 3% 하락했습니다.",
+   "title": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmlaWUh5NU1yTFA5Z0tlMVNTb2dXcXhGdUN5VmZBWUNfYng2ZWt5dVFUcXRHbUlKYy00bDZjaHJZMURfMVZPY3lwSjVESGNMV2hoME1zOHVTbGlIdDYxdzhQQzZLMlV1MEp6Rm8teTRyTG9hRkZ0NGhNZzZocUp6NjdxbzNrQ3RfeW9jMzhPbGdtWlE?oc=5",
+   "published": "2026-12-16T07:00+09:00",
    "holdings": [
     "soxl"
    ],
@@ -126,39 +126,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
+     "chgPct": -3.56,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.",
-   "title": "Nvidia Just Introduced Buy Now, Pay Later to the AI Boom. That’s Not a Good Sign for Wall Street.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnRWcHNwRkhJWGpBNnRucG5kanJQdHZrbWxESHN2b2xPMDFydHJZQ1FOQjVSTGF3VjBRNEpodzIyeGdPVUZocS1MNTZrOXRZQnFVREdWREtrSklia1otWnNXZkV6MkdHRllvNkQ1Y1FtZWlzUndTZUFsOVVXSUM1eTdFbk1Iak9WeGVtYXZsVGxPOUU1Q3ZhaXFB?oc=5",
-   "published": "2026-12-16T01:41+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
-   "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+   "summary": "엔비디아 주가는 3% 하락해 10월 정점 이후 시가총액의 50%가 사라졌습니다.",
+   "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
-   "published": "2026-12-16T01:20+09:00",
+   "published": "2026-12-16T06:11+09:00",
    "holdings": [
     "soxl"
    ],
@@ -166,39 +145,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
+     "chgPct": -3.56,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
-   "title": "The $3 Million Retiree and Nvidia’s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
+   "summary": "Polymarket의 'AI 버블 버스트' 확률이 86%를 기록하면서 Nvidia는 120달러 아래로 떨어졌습니다.",
+   "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWIwaWRidzdFV2EtS0pXejBBRGIxXzBhLUdjajdFY0RtNFI5emNxUG96eGR3R2ZxQTJhR190MjdCWDE3N1NXOTJlOVlzYUl1SzBYM0xEallCaXM1WURXaUJ1TGk2Z0NrNjlSVE9mRXh1NENfRF92Qk9fRmtqMGxZdlYweVVFZzRFMzQxU3V2RFVUOXN1SzBJ?oc=5",
-   "published": "2026-12-16T01:07+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVIDIA Awarded CFO Colette Kress a $35.25 Million Package After 11 Days as Interim CEO",
-   "title": "NVIDIA Awarded CFO Colette Kress a $35.25 Million Package After 11 Days as Interim CEO",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTJsTG1Pa1NXUHllQ245bjJqU1FyeS1aX0FnMEl1TU1CNktSaExGT2RrcHlXWE4zc2hFUDd3OHVMT0dpQWdhVE1CZ0hUeUFyWE8tNlI3WEQ3N1M5alcxdDVzVmlLa3Z4UmdQUVIyUV9WYlJHN2lwZTYwZ09rdXhmQUxTcHV5d0hKRm1PdGFwbUVQVEtzak42b2ZPMlU1dw?oc=5",
-   "published": "2026-12-16T00:07+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbDQxaVZGMnA5Q1dnUktlc1l2TVFOeFdxaXZwV2Y0NGE4dk9Ec0ViU0s2T0RCbW95SUpfNnpZaGtZQjBkSWVQd1VpUnR0OGNzMnA5UnlhQ3ZiTjlQb2dBTWV3c3BSQUZsMTdwbTZjZmw0VjJVaTZYVnZNVHRpUHhfNXd1Nm5IUkN0WFBmQXZlTi1sb3RuSnJPRG9qTzJ3dw?oc=5",
+   "published": "2026-12-16T04:30+09:00",
    "holdings": [
     "soxl"
    ],
@@ -206,8 +164,46 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
+     "chgPct": -3.56,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "미국 칩주 3개 투자자, 수출 제한과 리쇼어링 주목",
+   "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXpCWEVTUGVZeUZqMS1ubW90STl6Mm82U1lCb1dxalZNZXM0eHZGMUZOaHd0SnZZM2JwWFIwUXVrTWN4Vjl1eGlrZ2thakNSVmRHUjIzLVQ3YS1FNWxKRUdrYUcybXdqMVdDOHB1SGVpa29QZlFBSFRlZ2RWX0JKMy1FWmpTV1o4MkQ3S2ZTNWo?oc=5",
+   "published": "2026-12-16T04:12+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": -0.74,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Humilis Investment의 Brian Belski는 우리는 여전히 Nvidia의 근본적인 배경이 탄탄하다고 생각한다고 말합니다.",
+   "title": "We still think fundamental backdrop for Nvidia is strong, says Humilis Investment's Brian Belski",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdUtVV3JDNm1XTVpxZm5NM054eWdzUXkyMXV6Qnc1TnU3NEktVUZ3aVhsbV9ZTHJwVWFnQ29PSWMzVGpQZENfTGMyMmhxa1ZOMmxnUlRqSkxLY1oyTjAzbmdfTUlIckZYQ05qYWpobVFQRXdkbkxQU3paNEo4aU00LXNwcXhuaUdhb3FyT1hodmljSk1jODg4Y0ZvNW52N2FKeVFaaTRnT1Jic191TEhDNnNiSFlHaVFCSFJGZXh6ZHpISXM2dXN2UWFuVVZXcThLMVhB?oc=5",
+   "published": "2026-12-16T04:11+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.56,
+     "asOf": "2026-12-15"
     }
    ]
   }
