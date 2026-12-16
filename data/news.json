@@ -1,65 +1,149 @@
 {
- "updatedAt": "2026-12-16T18:30:56+09:00",
+ "updatedAt": "2026-12-16T22:11:22+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "이 주식 시장에서는 AI의 과대 광고를 쫓기보다는 6.8%의 수익률을 목표로 삼고 싶습니다.",
-   "title": "In this stock market, I’d rather target a 6.8% yield than chase AI hype",
+   "summary": "이 작은 AI 주식은 S&P 500을 조용히 이기고 있습니다.",
+   "title": "This Tiny AI Stock Is Quietly Beating the S&P 500",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQzl2MG1WOFh0RVhaM0dqZmxMU3RTSlJldG1yQU9JQ3FmbDVSNE01MlZ2WG90aTVhdGJYRmFOSTFmTXc2T0JjRFFNYTVnbkxWS1c4LUxMUWtURmhfNm9PMHFuMkZGWGJiTC1BV2V2OG8tbXk0OXgzOVd3ZEJ3em4xRy00S3oxZ3djR0F6OWlVY1BfdHBoZVd6LWh3?oc=5",
+   "published": "2026-12-16T21:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Ondas는 6개월에 걸쳐 절반으로 줄었습니다. 월스트리트 분석가는 590%의 수익률이 1년 이내에 실현될 것이라고 말합니다.",
+   "title": "Ondas Halved Over 6 Months: A Wall Street Analyst Says 590% Returns Will Materialize Within a Year",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGFjWXNqdkxqRnhoLUVzSW5UVGZGQkU2Mmh4dWQxdzdJZFI5cTdBT0o2a2ZiMGRIaUsyT29VQUwzTDB5UjNOcE9GeGtxeVNXV01wUnBjOVp6Sk9JNVFReGhMU1lvN09mUG9nVk5RNTN1U1pDOUh5VGtlSlJHR3dnemVSeHBtNWR6YUwzS1ZUM0Rqc3Juc0E?oc=5",
+   "published": "2026-12-16T21:15+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2026년 이익이 하락하면서 압박을 받는 월스트리트",
+   "title": "Wall Street under pressure as 2026 gains slip away",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CTFNUNFhDNzlfZXJZTXBZV0JneGJkQmx5S01RcHFkcHdKYno0NU1vUVBDWFJmWVI1ekdlU3ctWExrbTBjUkRPd0VIRFllX0FJNDNBa20teTZJa245XzM3cjRVQUhJVFlQRGl0YnFIeFBncDFFVElLNXl3UnB2d9IBgwFBVV95cUxQZFdlSkotZnh5Q0ZFRXF1SkxSZlpPaGZ0cHRoazh2U1BvY0R1ejE1YjZuTU5ZUDhLaHA3X0w2WU9vT0lzNGRoSTBscnJoS1FabFpFdVJBMHlpcHY1eWoyN3NaYWNKbndRb2gyeDg1c1dWVXI4dk9qTkIxWjhEZTUycmlBQQ?oc=5",
+   "published": "2026-12-16T21:10+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "JPMorgan은 이제 월스트리트의 2027년 S&P 500 목표가 가장 낮습니다.",
+   "title": "JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTM4dDhtWTZlbl9OYlNxN3RwWmZST1Brek5ldjU4LVZiQS10WmZMbDVzMFE2LTJLYWhoZ2VVNXp1LVlibTFVUjF3MEN4MFpDdDdMdGlsQWo1anFHSG1vUmxLd1FaajlVU0lRc0dBSmlUaXlBc0Q2TGZzNVQ5VHhvTDZvUDRGUmFxTTlXaTc3dWZSbkwxbWwzN1pKRHM?oc=5",
+   "published": "2026-12-16T21:07+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Jasper Therapeutics, Nasdaq의 최초 상장 신청 승인 및 S-3 양식 등록 명세서의 유효성 발표",
+   "title": "Jasper Therapeutics Announces Nasdaq Approval of Initial Listing Application and Effectiveness of Registration Statement on Form S-3",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQXo5aEJVc2x0TmN3VHhjUmhoX3hHWUdQU0lCdGJGeHZyajRtME1rTkJOWTlWMTdSWWVYUnFOYmFpbVlsTHpvNmFDT29qMy0zaUVZQU9LenNoc1hfSFd6Ylk0V2VXZjhMRkwtSzhKV3Z1cDA3bEdYcndsdW80alZsRkJjRnZPc1RkVmRjdWdtVXFKSVJoNmpOdm45NmZ3Y2c2MWJINFZsb015Zw?oc=5",
+   "published": "2026-12-16T21:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron의 AI 메모리 가격은 2027년에 두 배가 될 수 있습니다. MU 주식도 같은 일을 할 수 있습니까?",
+   "title": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjM0N21OOEhxajVvOTk0SmpGb1hKeDJuTUNDekJuLVZ2RWNNR0VMWjdCQTZ4LTZyYkFsTTRwLTJqNkpNVHRJMWNNeDF0WEVoQjZ6d0pZOGhreXNYZHdRSXd5YTFicm9RZzNuWnViUFpCS05SeTRnZ25ReXBPVnNmamxvTFh1RlBueHQ3VTdsSklrMFBHUmJ5YlhR?oc=5",
+   "published": "2026-12-16T21:43+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.26,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아는 잊어라: 분석가들은 이 S&P 500 칩 경쟁업체의 주가가 2027년에 71% 상승할 수 있다고 말합니다.",
+   "title": "Forget Nvidia: analysts say shares in this S&P 500 chip rival can rise 71% in 2027",
    "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkw0SWhoMnktNW51WTZsNGhpVERRdUdvczFjVlRzSV9GaDBGRWFSZExTaTBRNjRpZWxsZlpUUEpramVIdUdlM2c4MkN2dzFWbUZ6UmE1UG5ldXhOVXlON3d2RXVCTnVrSkc2LVZST1hlWVR1bEFrTy1DSjNFQzNCbDRSNA?oc=5",
-   "published": "2026-12-16T18:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUDN5WWNZcEhfckhaWE9BRlhWaXVVTGFOQWdPTS1pZUhXSXI4VllKUWpzVHFiVjhzNjNuTWF3U0llNkR6V21sWV9SVEE3eEZDcjhGbnJ6NkdiNzAyN05aX0hvdlJQWFlRS2ZINVBCMndvcXhzRU9sZ0hLMF94UDZrSzhXVEUtdFk?oc=5",
+   "published": "2026-12-16T21:18+09:00",
    "holdings": [
+    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘 영국 주식 시장: 거래자들이 CPI와 BOE에 집중함에 따라 FTSE 100 선물 약세",
-   "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEJfclJoQUF6Qk1iQWhZaGhFOGNFNzBhVkhtLUxmQlV1TVBSTlJPcXFDLXpfMThUVjZ4OWVGQm9xUFhXM0ZNMGhPVXNRSkN4Ujhfa0ZLcWxnYTNVTS13cVBvREhLS19sNDYySTlpcGs5WnNBQjJqVU8zcVFCTERPbm9YNU1xWmhUYmc0azFfTFhGODRkV1Qta3hRNmlVbU0?oc=5",
-   "published": "2026-12-16T16:10+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.15,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Dow, S&P 500, Nasdaq 선물은 석유 폭락으로 인한 급격한 시장 손실 이후 밤새 상승했습니다 — SPY, NVDA, QQQ, ANT 초점",
-   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
-   "published": "2026-12-16T13:50+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
      "asOf": "2026-12-14"
     },
     {
@@ -71,49 +155,39 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "CoreWeave가 Nasdaq-100에서 곧 하락할 예정입니다. 여기 내가 주식에 서 있는 곳이 있다.",
-   "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia는 단 49번의 세션으로 3조 달러를 전멸시켰으며 이는 역사책에 기록된 것 중 하나입니다.",
+   "title": "Nvidia's $3 trillion wipeout in just 49 sessions is one for the history books",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekpkQ2NKbGdoc3NNTW5hZGtGc1VLY3dmTWgwXzc4T0hIUi1ESVlQQjRGM2FTdG0wSlV6c3BsTE1ZZ1A2SUp6MkI3dHlvaGdlZFNCOVBPakhWTmFpQ3NFNWpteUNWUjd1cW1SdkRjUzJwejVXcjVkbWYxLTR6eDJjTEJHM3Q0SE5WV1VJenVNSHN1Sm1GbEFpUXhQel9RdTZ1?oc=5",
-   "published": "2026-12-16T12:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclBHbW54SVRhekVRdV92VTBTUkYtUWNYeTNNdGJFdkxPVjlyaDk2TlYyeFR1N01ITkdOdEg5cDB4RmpadzNENmFUY3dQcXdGbFc0ekpHQ0pYWVViXzltTEJPRV9FRGhXSVZyWWtPSGxfSENyWjB0dHJoU3Z1XzZsR2Y3X3FHcFhsaUpCNkF3eTBUVFNYbHducC0tUjBTUFJVbTBLNk5MakpHSW9LcmE0TWpCOGQxR2xUa1lvWVp0YXRYU29hOWdxaWhhUlM?oc=5",
+   "published": "2026-12-16T19:24+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
      "asOf": "2026-12-14"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "인플레이션과 AI 우려가 다가옴에 따라 다우존스와 나스닥은 2026년 상승세를 모두 소진했습니다.",
-   "title": "Dow Jones and Nasdaq wipe out gains for 2026 as inflation and AI fears loom",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEt5TU9KSWVWN21ySmZqRFB6b0lKR0JIQXdlQ0RBS012dE5TaGtrRENUQjMzempPWW5xUmVPbjNsamxUZVpNM1hVWlFKZ1lWY3NReDF2NjdqQllSRUUwaC1LUzRpSjNFdkhUcGJnNkRIaXJkU1JSZ3ViNm1iQ3BfX2dKVjZPQXdyZmhCd1Y2OWxUSzNzRUZaMUN0LW42QVFwWmpJN1VJQXhvTEwyazUwN29iT3NjXzZtX2c?oc=5",
-   "published": "2026-12-16T09:04+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "TSMC AI 매도 이후 더 강력한 매수세, 미-중 협력 희망에 칩 주가 반등",
+   "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDNjS2FHR2h6LXRQVFpNdFM2LXBpbXJHbWtoekltdHYwT1c4R0RYZ2d4RWwzdWRvaFlBV3lsUHRVeXFvVlpoOXVfaTRHSlhMRUlCRXpEeDhod3FCVmdicVgwc21RblZqVFg3MC14UGJUUUVKTUhROU80T0dFdTVMWm9FdHBMVmhmcDJqa3QyTUpubTJWcGpGVQ?oc=5",
+   "published": "2026-12-16T17:16+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.18,
-     "asOf": "2026-12-14"
-    },
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": -1.01,
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": -2.35,
      "asOf": "2026-12-14"
     }
    ]
@@ -133,92 +207,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVDA, AVGO, MU, AMD Jump Overnight: 중국은 트럼프가 더 많은 칩 수출에 개방적이라고 밝혔습니다. Nvidia는 2027년 BofA의 상위 5위를 놓쳤습니다.",
-   "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
-   "published": "2026-12-16T16:44+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": -2.8,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 두 배로 증가해야 하며 소매 투자자들은 오랜 기다림을 기대합니다.",
-   "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZrZE1IRXZQM0dxbFI5ZVMzQ1BfMEUyTXZXMnVLLVNlNmVnaWNqQjNQMmxqZ0VSWUlIV1kxQlRmaFpLekllSzVxTV9NazlRNmdWRGRQWlRWR0xRRTJmWG5SdUZUOG9WWXM5aXFxS0tpeDF2TXQwQWlHcmFHNzZYZ29MVzlRaDE3Rk9XT1N3cW9Wa1pXVjExWENOcWw?oc=5",
-   "published": "2026-12-16T16:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "MU, SKHY, SNDK는 Micron 수익에 앞서 밤새 상승: Sam Altman은 AI가 '많은 저렴한 RAM'을 만들 수 있다고 말합니다.",
-   "title": "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYnpLZXNDSHBwQ1ZpMEJRTE9mdkFNcVRCYUdibDk0ekZ3ejdPWjJpNE1NdFdJZXlQMER5aXBLN1RGaS1vbFpkMXh1YmFUbEJIRUNGVV9VdTlEeXRXMmRwOXJEaHV1cDJFWEozYmltRkM2RVh3VFI2YjNyY3E4Mkkwc3FpV1lITVliSEpMbE5mQ2dZQjdYS2c?oc=5",
-   "published": "2026-12-16T14:56+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.26,
-     "asOf": "2026-12-14"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron 결과: 메모리 붐이 내구성 테스트에 직면함에 따라 분석가들은 1분기 보고서를 앞두고 가격 목표를 인하했습니다.",
-   "title": "Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXR3RHZYZGRxOWQ2Ty1BS29NQ181MUhUbElJYVZyWF9LdzRWT1oxVm5aOTR3MTMyUzBDNkVfajB5LXBIZkh0Q0ctbV9URVNMLTNRZkFoVGtBRGY2a1QyUkM1ZzNBMVEwUWRyNzMyVExlQ1ZXMU54ZVlJbFc4LWZHUmhtZzdfbjdtQjljYXNEdlUwd1pMaGFDa0dpaUo1N00?oc=5",
-   "published": "2026-12-16T14:37+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.26,
      "asOf": "2026-12-14"
     }
    ]
