@@ -1,19 +1,67 @@
 {
- "updatedAt": "2026-12-16T23:32:21+09:00",
+ "updatedAt": "2026-12-17T04:02:42+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Canadian Stock Market Today: TSX Futures Slightly Softer As Rate Concerns Meet Retail Test",
-   "title": "Canadian Stock Market Today: TSX Futures Slightly Softer As Rate Concerns Meet Retail Test",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFo1eVo0bmVkZGtlUEM2eUZhc0JyZV9YOWNpdjQyWUZ5OEZrMW5MNjZUTjFHUXJJRTVWeWVmdEhWTVpjeXVyNldDWTJrdkxXUjV0UzhudVRRZzZ3R040RUE3d0swQ2V3VmVpbVh1QkY2QjBzZ3NETXY2RnZrUmxtbkRtYU1RS1lSSzd0ZlZuWnk4aGwxSUluZk1jLUQ?oc=5",
-   "published": "2026-12-16T22:13+09:00",
+   "summary": "다우지수가 2026년 상승폭을 모두 잃은 지 하루 만에 월스트리트는 혼합 거래에서 흔들렸다.",
+   "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+   "published": "2026-12-17T02:18+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
     "schd"
    ],
    "moves": [
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": -1.62,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥은 방금 \"데스 크로스\"를 깜박였습니다. 24번 중 21번, 판매자가 더 높게 매수함",
+   "title": "The Nasdaq Just Flashed A \"Death Cross.\" 21 Of 24 Times, Sellers Bought Back Higher",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkFwb1J0Y3gwZHM5RjA4MEVGR2ZFWHVCcDhjU3FPNmxoVEkxTDBja09pSUl0ZGI2TGFJazRBbEZiLTAzMUwyYlhXYmxXQkRpamRKaF9idHNSdzFjV3BGV3JleV9pVG93dUJWUU1UNkp0SWNnNzVfQ2E3b0JLOUhVWHlCUnJBLS16WU9fR1F3M1NUNEM2dTZwOE56S2w?oc=5",
+   "published": "2026-12-17T00:30+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.87,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "인플레이션 및 금리 우려가 지속되면서 다우존스, S&P 500 및 나스닥 선물 상승",
+   "title": "Dow Jones, S&P 500 and Nasdaq Futures Rise as Inflation and Interest Rate Concerns Persist",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zQjVIZ0VGaEpBNHBkSndaZkNSRHZyUFdVcUFNcXVKWVNCNE9wbmVrT0lKQ3JfdUdpXzFRRUtCbXdRN05LZmhDUGhzUldvRkhpTlRYcGpCTTRoX2MzTHY4dVY1Wld3ZVVpRWtwekRZelIzbzEtRFIyd21kNA?oc=5",
+   "published": "2026-12-16T23:23+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.87,
+     "asOf": "2026-12-15"
+    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
@@ -24,74 +72,38 @@
   },
   {
    "category": "미국 지수",
-   "summary": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test",
-   "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test",
+   "summary": "투자자들이 인플레이션 및 금리 전망을 평가함에 따라 월스트리트 선물 포인트가 높아집니다: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Point Higher as Investors Assess Inflation and Interest Rate Outlook: Dow Jones, S&P, Nasdaq",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREh2WDNEbkQ2U09qM0JwUlVfRm9YZ3ZVbk1MT3JiZnYtcHUxR3dkLW9iQ0tfVkNabi01MjJ5TzdtTWoyUmliMGE1bU5LTkR5ZzF4NWViVXNlTmVCbWVrYlQ0dEZtbU96d2dpOFo2c1VzUmFIVHFwUWd0ZG0wR0hiSVNwbWhaVnM2RzBjaERTdURjUQ?oc=5",
-   "published": "2026-12-16T22:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVhLM0haZFBscUdrOVJoMUJqeE5xYzFMQ2JPUXJ1d1hrZmJnWlNRaEpadWh6azdiSnN1TXYwVU5pMFh6MkpOaTVNMS02YjBERmRGcXhCVTdMMVczQUtFb00tZkNFejVHQWZOT1hWNExjTWMwV3EweUdFaTRpMXRRVllWN3VIWUJudE1FZGdfMWpmQnFGblB0Z0tPMURaZw?oc=5",
+   "published": "2026-12-16T23:12+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.87,
+     "asOf": "2026-12-15"
+    },
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": -1.62,
      "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Did the S&P 500 Just Flash Another Bearish Signal?",
-   "title": "Did the S&P 500 Just Flash Another Bearish Signal?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG1OZ1EtRFJ5UTdBb0x2Yk5JLUxhTExacVE0V0pOVHdNNXNEMFNveWduWFEzV3NZczdHWHNEQkZ5aVVmUUE5TW9OX3UxYVNuaTZySHhKS3doV3ZuTHgxU1BSS2VHWVFwSGQzMU9VV0RBNkhhaEJZaE5QT1lad29Na2ctekhCQ2Rjc0J0LWtB?oc=5",
-   "published": "2026-12-16T22:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street under pressure as 2026 gains slip away",
-   "title": "Wall Street under pressure as 2026 gains slip away",
+   "summary": "짐 크레이머가 수요일 주식시장에서 주목해야 할 10가지",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CTFNUNFhDNzlfZXJZTXBZV0JneGJkQmx5S01RcHFkcHdKYno0NU1vUVBDWFJmWVI1ekdlU3ctWExrbTBjUkRPd0VIRFllX0FJNDNBa20teTZJa245XzM3cjRVQUhJVFlQRGl0YnFIeFBncDFFVElLNXl3UnB2d9IBgwFBVV95cUxQZFdlSkotZnh5Q0ZFRXF1SkxSZlpPaGZ0cHRoazh2U1BvY0R1ejE1YjZuTU5ZUDhLaHA3X0w2WU9vT0lzNGRoSTBscnJoS1FabFpFdVJBMHlpcHY1eWoyN3NaYWNKbndRb2gyeDg1c1dWVXI4dk9qTkIxWjhEZTUycmlBQQ?oc=5",
-   "published": "2026-12-16T21:10+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027",
-   "title": "JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUTM4dDhtWTZlbl9OYlNxN3RwWmZST1Brek5ldjU4LVZiQS10WmZMbDVzMFE2LTJLYWhoZ2VVNXp1LVlibTFVUjF3MEN4MFpDdDdMdGlsQWo1anFHSG1vUmxLd1FaajlVU0lRc0dBSmlUaXlBc0Q2TGZzNVQ5VHhvTDZvUDRGUmFxTTlXaTc3dWZSbkwxbWwzN1pKRHM?oc=5",
-   "published": "2026-12-16T21:07+09:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcElhWjY0TDlrZ3lDbHZ3bnV5eDVWU1dUYXEyLXZFbHJNZi0zTEd4UkI0cFJmS2tvZUhnRTNCVG94ZmdNajZ3UGdYVTY0NW1BOW9kWndJeTJOdWQwWVoxWDlfcU9wNGdmR0NJMDVYSnRNRW1mTVQ1aG9QcWN5d2dNcHh4OGNaVVhEbmVXVFh5U2cyNzdPZkI3cW9pb3hpZEFld1lmUGpkMGNmMmxaZkdVWlpPd1JmZw?oc=5",
+   "published": "2026-12-16T22:55+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,30 +120,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
-   "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
+   "summary": "Nvidia 주가는 42% 하락했습니다. 재기할 수 있을까요?",
+   "title": "Nvidia stock is down 42%: Can it stage a comeback?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-   "published": "2026-12-16T22:45+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": -0.59,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
-   "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkg4bXlWUGpUZGhpR1hTeUNfb19hdkxTeWVRaWQxTy01RG9jTXhBSFFoX25UREJ3eFBneGFhRWRNX2lOV1lENFNUT25kQkp2Smx2ZExfTi10ZzdkVlRJZU5HdFV6RjF3c0FIOVp5WnJjOGRYRm9BM3RIR2o2UndBNDJIeUFhMURHTTZFSw?oc=5",
-   "published": "2026-12-16T22:45+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDFwLVRscVVHN0ZrSnBMbXZRYkJJcEM0NlM1XzJ5LS1lb1h6OGdaRG1IWDlWSEtia1ZybU9uNGQzVHhKZG1kYXk1eU0wMVUwbEc1VDN4dXlSbHVMRTdKTkhGbGhZN3pNT2JFeUVUZjVfMEYyd1hMWmxlc2YtbDNwVG1wSlZPMXpLbHhpUXN3NFB0Uno1cldnWDFR?oc=5",
+   "published": "2026-12-17T03:33+09:00",
    "holdings": [
     "soxl"
    ],
@@ -140,6 +133,27 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -3.56,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "애플의 85억 달러 거래가 마이크론에게 중요한 이유",
+   "title": "Why Apple's $8.5 Billion Deal Matters for Micron",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0NJQ3BRUU5aaFI1T1cxZlVCMXFZZFpJOEkzYkJfUTAtMXRMZVE3MEg4UUZqSE5vd29PU2NQMUdIUE1FR1RpWDJGMGxOYjVkQXpCekdIb0w4Q0NoS2hfVUdnQ2hQcVZEaEgycHBhZzFCUnFFRzZ5LXhFbENOLUFLQkVjMDZXai1VYXppajZ5Z0o?oc=5",
+   "published": "2026-12-17T03:14+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 0.49,
      "asOf": "2026-12-15"
     },
     {
@@ -152,11 +166,38 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
-   "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
+   "summary": "마이크론 주가, 높은 실적 기대에 앞서 애플과의 거래 확대로 급등",
+   "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVBUam1KUWZwX0thTmJyWUJic3h5ZFQ1Mmk5d2pkUDNiQlNmckM4UDd6OVVZSlU2NmZ3cnJvS2YzcjNjUldtLUYxejdMTWZDek9aSDVFQi16NF9HalZsX29QWHh2UnVZRzYtLUhTNXhIVWRvVF9ZSWJnLXBCMGxUYm9vVDZ6NlIwcWIwX2lFb3hVSGlwbFk0UlI2SDU1bF9H?oc=5",
-   "published": "2026-12-16T22:18+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
+   "published": "2026-12-17T03:06+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 0.49,
+     "asOf": "2026-12-15"
+    },
+    {
+     "symbol": "AAPL",
+     "name": "애플",
+     "chgPct": -1.5,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia의 업무와 Megaspeed 관계를 조사하는 뉴욕 법무 장관",
+   "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmRmQ1YxUTFMRUtCMk4tdHpkR2dqdHMzYV9oSm0xUDlQM3VMUlVGMkUwMHRQaERkUlBHc19fdjMtYTNBTkdlc2ZTSFVWcUFXOHdOXzAxNEV0U24xQ2REZnEzblhINzNKYmtlZUZSMUZDLWVJelpBaTN3bklNUG0ydFdVdU9DQS1mTDFyM1JrSFc2czA4Y1JpUEVHblRvNjkzSlg4V0lmenVZTzVTWTlpR2p6NU1wU1RFc0owRVJkQmtnbm1YLUkxWko4X0dOSTlRdWRZYzhybFl4WDBDYlE?oc=5",
+   "published": "2026-12-17T02:38+09:00",
    "holdings": [
     "soxl"
    ],
@@ -171,11 +212,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+   "summary": "애플, 여름 로비 활동 끝에 마이크론에 85억 달러 수표 발행",
+   "title": "Apple Writes Micron An $8.5 Billion Check After A Summer Of Lobbying Against It",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUUZJa3VOdV9OSllNRkVnUTg1ZThPTS1ieFdlSGYwSVVvMDl6QVh5dmtXR3ZIM3IyY0hUNTNOSXc3V1FGR3ozSDBNRTFBQVJ5TE5RclNoQ0dsZzdJRlE2cHVqMWFxZmFrel9Hb29RR1U5Y0tNRUlYV0NRRFdwOGdGQXF1bGg5NGtIS055aVhmSWxkOXBVa2FPYXNMa2VMQlFNb2tlQVhEWnlRM0JFQ29WV1N3eEZfdm95MzlJckQ4Vy11TExMbGR0bzVtWjlwNEJrQzRCTGRiSXB4c3JF?oc=5",
-   "published": "2026-12-16T22:02+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGFxUzJYNDZMMmhadF9MYXhqaTk5X1hlWWYzSzhjZzRzNDI4QkV1aGR6LUVyQlRDWVFUWFBqZzcxMXlYMVE3amQzRHRSa0ZYczJsQzVHUmFnZlBhblNUemR2WUpyZjZJXzNtNmZsWXNzQllmRWtxUjRkMEY1OWdWMUVjSk52bTVSUzdmcUNIN0lDdw?oc=5",
+   "published": "2026-12-17T02:19+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -189,30 +230,9 @@
      "asOf": "2026-12-15"
     },
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.56,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
-   "title": "Micron’s AI Memory Prices Could Double in 2027. Can MU Stock Do the Same?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYjM0N21OOEhxajVvOTk0SmpGb1hKeDJuTUNDekJuLVZ2RWNNR0VMWjdCQTZ4LTZyYkFsTTRwLTJqNkpNVHRJMWNNeDF0WEVoQjZ6d0pZOGhreXNYZHdRSXd5YTFicm9RZzNuWnViUFpCS05SeTRnZ25ReXBPVnNmamxvTFh1RlBueHQ3VTdsSklrMFBHUmJ5YlhR?oc=5",
-   "published": "2026-12-16T21:43+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 0.49,
+     "symbol": "AAPL",
+     "name": "애플",
+     "chgPct": -1.5,
      "asOf": "2026-12-15"
     }
    ]
