@@ -1,23 +1,44 @@
 {
- "updatedAt": "2026-12-17T07:42:46+09:00",
+ "updatedAt": "2026-12-17T08:00:36+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 16일 주식 시장: 베이징의 칩 수출 확대에 대한 판독 후 Nvidia 상승",
-   "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTNjbFZ6Wmp6b29fcUxKSGRaTHJmVzJRQ1hnVG5fbTBxNkJCMEJjek96Qmxfbm1hak9NLU9XMnRKdXJiclNzU2xpRGhHTEFDcExBNzVPVG1TOXhyWkVuajllNEdPT0pLRGl6UFNrQUJoZUVRUDdEbndic3FvQ1hwRHg2VXVZOTdyOF9SckNxVXFPVVdW?oc=5",
-   "published": "2026-12-17T07:16+09:00",
+   "summary": "오늘, 12월 16일 주식 시장: 자금 문제로 인해 FCC가 이리듐 인수를 승인한 후 Rocket Lab이 하락했습니다.",
+   "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVXQ1TC02eElfM2ktVncwOGMxSFpXMkFjNXlFZEozcHZuTzVaS1JlNnkzSXhGV21pMFFVMEljNjhlM0ljblJPNGFmZEI3OFpsMUhHWXlmWm55Q0dPUnh1VHNnQlJHQlBUUFA4YUtzNjBzRDEyYzlqQzJlYnNDaW45ekF6TzhLMTNSbzN5V0dmaWE1NHU5NjVaU2Vzbzhyakx5MHBmVlEyUUFnNFdPYzg2Y3pUMTdlR21PZzJqNzd3bzRZaGhnb0xXLW1HbjZMTTVjUFlKVFpJS0V0OS1xd2JRQnlwOHdEZFhGRHJDa1ltYm5tbm1GLXdKeA?oc=5",
+   "published": "2026-12-17T07:32+09:00",
    "holdings": [
-    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500"
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥-100 예측: 기술 중심 지수가 2030년까지 계속해서 좋은 성과를 낼 수 있을까요?",
+   "title": "Nasdaq-100 Forecast: Could the Tech-Heavy Index Keep Outperforming by 2030?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemNGXzdGM1NQSGo5cEZQeGFWSnozdkh3elFiaXRxQTh1MlVQbGg2eFFRQkhKLV9MUHg2ZmFaYWwxSmE1eTZiSV9KaWZzSFdwLThOemgxaW9YRllibFFXbUhLVHAwR19zVnAzeHRqWXhrNXd6Q2dnVndBSVRqRzQtcjEwTmVfcENzWVBZcVphLXVXa3lYZnFYVFhISQ?oc=5",
+   "published": "2026-12-17T06:30+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.48,
      "asOf": "2026-12-16"
     }
    ]
@@ -35,27 +56,6 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "나스닥은 방금 \"데스 크로스\"를 깜박였습니다. 24번 중 21번, 판매자가 더 높게 매수함",
-   "title": "The Nasdaq Just Flashed A \"Death Cross.\" 21 Of 24 Times, Sellers Bought Back Higher",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkFwb1J0Y3gwZHM5RjA4MEVGR2ZFWHVCcDhjU3FPNmxoVEkxTDBja09pSUl0ZGI2TGFJazRBbEZiLTAzMUwyYlhXYmxXQkRpamRKaF9idHNSdzFjV3BGV3JleV9pVG93dUJWUU1UNkp0SWNnNzVfQ2E3b0JLOUhVWHlCUnJBLS16WU9fR1F3M1NUNEM2dTZwOE56S2w?oc=5",
-   "published": "2026-12-17T00:30+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.48,
      "asOf": "2026-12-16"
     }
    ]
@@ -156,25 +156,6 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "투자자들이 기억하는 한 가지 선례와 함께 비트코인과 엔비디아가 역사적인 수치를 기록했습니다.",
-   "title": "Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXdVcFE3Nk8xaEs1Y1MxQlRoQlNIWXlGRUZsTzcweF9NbEl3bFZIRlJyRWp0eHB3aEI2cjY1aGR1U2FaUVV0RFpUcVd0Umhkb28zZFJnMTl1MFppNVZTVnd5TXNwUEZOdjJ0dWRSTUQ2R2dST25SdzRNYTFnRHpvd0RQcnQzZENsSEZyVGNNbWgtTlkwOHNyVUVEWTczQjduMGFzMw?oc=5",
-   "published": "2026-12-17T06:10+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
    "summary": "엔비디아는 중국이 트럼프가 칩 부문에서 '협력'하겠다고 다짐한 후 반도체 주식을 상승세로 이끌었습니다.",
    "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
    "source": "Yahoo Finance",
@@ -207,6 +188,25 @@
      "symbol": "SOXX",
      "name": "반도체지수",
      "chgPct": 6.57,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아는 2027년에도 다시 5조 달러 규모의 주식이 될까요?",
+   "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5",
+   "published": "2026-12-17T04:25+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
      "asOf": "2026-12-16"
     }
    ]
