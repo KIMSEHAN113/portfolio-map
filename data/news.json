@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-17T04:02:42+09:00",
+ "updatedAt": "2026-12-17T04:04:26+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "다우지수가 2026년 상승폭을 모두 잃은 지 하루 만에 월스트리트는 혼합 거래에서 흔들렸다.",
-   "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
-   "published": "2026-12-17T02:18+09:00",
+   "summary": "케빈 워시는 이 13가지 단어로 주식시장에 아주 힘든 사랑을 안겨주었습니다.",
+   "title": "With These 13 Words, Kevin Warsh Just Gave the Stock Market Some Very Tough Love.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObl90bGlLT2FfY3ZITjlCZVNhbjZDR05LcXJlZkN0LTVPSFBLZU12TlpQelZuMW94TndwNGhKR242ZTNtcEtyeDB0SkxIWk5fZlV1Q0JEbGI2SW9YamxvLXBoSGl4VDc4U0NMQWRrdHAwd1F4SUhETXV2TlZCaTdoNUU3b1FVekdNV09VYWtpck4yNnhz?oc=5",
+   "published": "2026-12-17T03:37+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -72,11 +72,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "투자자들이 인플레이션 및 금리 전망을 평가함에 따라 월스트리트 선물 포인트가 높아집니다: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Point Higher as Investors Assess Inflation and Interest Rate Outlook: Dow Jones, S&P, Nasdaq",
+   "summary": "월스트리트는 매출 53% 증가에도 불구하고 Reddit 주식 목표를 재설정했습니다.",
+   "title": "Wall Street resets Reddit stock target despite 53% sales jump",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVhLM0haZFBscUdrOVJoMUJqeE5xYzFMQ2JPUXJ1d1hrZmJnWlNRaEpadWh6azdiSnN1TXYwVU5pMFh6MkpOaTVNMS02YjBERmRGcXhCVTdMMVczQUtFb00tZkNFejVHQWZOT1hWNExjTWMwV3EweUdFaTRpMXRRVllWN3VIWUJudE1FZGdfMWpmQnFGblB0Z0tPMURaZw?oc=5",
-   "published": "2026-12-16T23:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRlU3Zk9pS0stSlNBRUo1VkpyU3J5bk9ES0tqdzhSbGllMi1YQWZXTTQwdWQ5R1dFWXB3aGdBek5FVnRsbDNHSzdGSkN2RkRUN09iYVJ0bDdPRXZFTVVSVE95Tmt2UjlfcHhNQnZOcUpDMFBjbDNRekFGUmg4WENwdGlsdlZUeXYyWk9QakJ1S0YzUHQ1YzVGRzVHRC0?oc=5",
+   "published": "2026-12-17T03:33+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -99,17 +99,65 @@
   },
   {
    "category": "미국 지수",
-   "summary": "짐 크레이머가 수요일 주식시장에서 주목해야 할 10가지",
-   "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcElhWjY0TDlrZ3lDbHZ3bnV5eDVWU1dUYXEyLXZFbHJNZi0zTEd4UkI0cFJmS2tvZUhnRTNCVG94ZmdNajZ3UGdYVTY0NW1BOW9kWndJeTJOdWQwWVoxWDlfcU9wNGdmR0NJMDVYSnRNRW1mTVQ1aG9QcWN5d2dNcHh4OGNaVVhEbmVXVFh5U2cyNzdPZkI3cW9pb3hpZEFld1lmUGpkMGNmMmxaZkdVWlpPd1JmZw?oc=5",
-   "published": "2026-12-16T22:55+09:00",
+   "summary": "다우지수가 2026년 상승폭을 모두 잃은 지 하루 만에 월스트리트는 혼합 거래에서 흔들렸다.",
+   "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+   "published": "2026-12-17T02:18+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
     "schd"
    ],
    "moves": [
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": -1.62,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥은 방금 \"데스 크로스\"를 깜박였습니다. 24번 중 21번, 판매자가 더 높게 매수함",
+   "title": "The Nasdaq Just Flashed A \"Death Cross.\" 21 Of 24 Times, Sellers Bought Back Higher",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkFwb1J0Y3gwZHM5RjA4MEVGR2ZFWHVCcDhjU3FPNmxoVEkxTDBja09pSUl0ZGI2TGFJazRBbEZiLTAzMUwyYlhXYmxXQkRpamRKaF9idHNSdzFjV3BGV3JleV9pVG93dUJWUU1UNkp0SWNnNzVfQ2E3b0JLOUhVWHlCUnJBLS16WU9fR1F3M1NUNEM2dTZwOE56S2w?oc=5",
+   "published": "2026-12-17T00:30+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.87,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "인플레이션 및 금리 우려가 지속되면서 다우존스, S&P 500 및 나스닥 선물 상승",
+   "title": "Dow Jones, S&P 500 and Nasdaq Futures Rise as Inflation and Interest Rate Concerns Persist",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zQjVIZ0VGaEpBNHBkSndaZkNSRHZyUFdVcUFNcXVKWVNCNE9wbmVrT0lKQ3JfdUdpXzFRRUtCbXdRN05LZmhDUGhzUldvRkhpTlRYcGpCTTRoX2MzTHY4dVY1Wld3ZVVpRWtwekRZelIzbzEtRFIyd21kNA?oc=5",
+   "published": "2026-12-16T23:23+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.87,
+     "asOf": "2026-12-15"
+    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
@@ -212,27 +260,19 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "애플, 여름 로비 활동 끝에 마이크론에 85억 달러 수표 발행",
-   "title": "Apple Writes Micron An $8.5 Billion Check After A Summer Of Lobbying Against It",
+   "summary": "Anthropic은 Nvidia 칩을 170억 달러에 구매하기로 협상 중입니다.",
+   "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGFxUzJYNDZMMmhadF9MYXhqaTk5X1hlWWYzSzhjZzRzNDI4QkV1aGR6LUVyQlRDWVFUWFBqZzcxMXlYMVE3amQzRHRSa0ZYczJsQzVHUmFnZlBhblNUemR2WUpyZjZJXzNtNmZsWXNzQllmRWtxUjRkMEY1OWdWMUVjSk52bTVSUzdmcUNIN0lDdw?oc=5",
-   "published": "2026-12-17T02:19+09:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
+   "published": "2026-12-17T02:13+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 0.49,
-     "asOf": "2026-12-15"
-    },
-    {
-     "symbol": "AAPL",
-     "name": "애플",
-     "chgPct": -1.5,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.56,
      "asOf": "2026-12-15"
     }
    ]
