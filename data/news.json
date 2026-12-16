@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-16T11:02:10+09:00",
+ "updatedAt": "2026-12-16T18:30:56+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "이 주식 시장에서는 AI의 과대 광고를 쫓기보다는 6.8%의 수익률을 목표로 삼고 싶습니다.",
+   "title": "In this stock market, I’d rather target a 6.8% yield than chase AI hype",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZkw0SWhoMnktNW51WTZsNGhpVERRdUdvczFjVlRzSV9GaDBGRWFSZExTaTBRNjRpZWxsZlpUUEpramVIdUdlM2c4MkN2dzFWbUZ6UmE1UG5ldXhOVXlON3d2RXVCTnVrSkc2LVZST1hlWVR1bEFrTy1DSjNFQzNCbDRSNA?oc=5",
+   "published": "2026-12-16T18:10+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘 영국 주식 시장: 거래자들이 CPI와 BOE에 집중함에 따라 FTSE 100 선물 약세",
+   "title": "UK Stock Market Today: FTSE 100 Futures Weaken As Traders Focus On CPI And BOE",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEJfclJoQUF6Qk1iQWhZaGhFOGNFNzBhVkhtLUxmQlV1TVBSTlJPcXFDLXpfMThUVjZ4OWVGQm9xUFhXM0ZNMGhPVXNRSkN4Ujhfa0ZLcWxnYTNVTS13cVBvREhLS19sNDYySTlpcGs5WnNBQjJqVU8zcVFCTERPbm9YNU1xWmhUYmc0azFfTFhGODRkV1Qta3hRNmlVbU0?oc=5",
+   "published": "2026-12-16T16:10+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Dow, S&P 500, Nasdaq 선물은 석유 폭락으로 인한 급격한 시장 손실 이후 밤새 상승했습니다 — SPY, NVDA, QQQ, ANT 초점",
+   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
+   "published": "2026-12-16T13:50+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -1.15,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "CoreWeave가 Nasdaq-100에서 곧 하락할 예정입니다. 여기 내가 주식에 서 있는 곳이 있다.",
+   "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekpkQ2NKbGdoc3NNTW5hZGtGc1VLY3dmTWgwXzc4T0hIUi1ESVlQQjRGM2FTdG0wSlV6c3BsTE1ZZ1A2SUp6MkI3dHlvaGdlZFNCOVBPakhWTmFpQ3NFNWpteUNWUjd1cW1SdkRjUzJwejVXcjVkbWYxLTR6eDJjTEJHM3Q0SE5WV1VJenVNSHN1Sm1GbEFpUXhQel9RdTZ1?oc=5",
+   "published": "2026-12-16T12:57+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "인플레이션과 AI 우려가 다가옴에 따라 다우존스와 나스닥은 2026년 상승세를 모두 소진했습니다.",
@@ -17,108 +107,24 @@
     {
      "symbol": "^IXIC",
      "name": "나스닥",
-     "chgPct": -0.87,
-     "asOf": "2026-12-15"
+     "chgPct": -1.18,
+     "asOf": "2026-12-14"
     },
     {
      "symbol": "^DJI",
      "name": "다우",
-     "chgPct": -1.62,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "짐 크레이머(Jim Cramer)가 이 잔인한 주식 시장을 헤쳐나가기 위한 세 가지 규칙을 공유합니다.",
-   "title": "Jim Cramer shares three rules for navigating this brutal stock market",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc04yUUxwcERKZ2gxQlhEZkNsQ19fQVVPVEROeFNJYUFEeDJqa2ViQ1p5RUxXN205NzZYYm16LUxJTnpFVW52UFhWTDdyRzVIRlhhTndjOGI4MGRuWTVBRUpKU2wwQ1J6UUtqb3IzQVUtc3prVFJuYW15MXJxMi1ROWpvUUdObFhSU2x2U0hhbzQtY192Qm5TcGpwWlNWR1otT09rZHNMZ1RXZ9IBrwFBVV95cUxQeTJObWFnTFl1YzFFUS1vUGMyWDRmajJ2OUtROFZQYXQ2a1ZCN2ZDUWNTSndjcWJiYzEwVnFlZFFfMjVjb3dUYi1xaV82QktJbWtmWDJpVFQ4MGQwcHNQaU5xcVJFQkYybU9kR2l1Qksxb040UTBGTjZJTHF2azI4MVNTU0dPeGljZkpEYndkbnVvVHU3bjlwaHpKdGo4dVc0SmdpR2ZSTWNmYk40UEsw?oc=5",
-   "published": "2026-12-16T08:28+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘, 12월 15일 주식 시장: 화이자는 월스트리트 추정치보다 낮은 2027년 지침을 발표한 후 하락했습니다.",
-   "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekIzR1I3Ni1Xb2lNZUExMzh1SF9ydVRZc2hHNDRVQk9Gcm1PMWNXVnJFamFXbmRkVE1qM2NlM1g1UEtSd2JOMzYyemd6Ri1idHZrWmhPeXZMZ05EeXRrWnZoMFZ0UU51S2YtVGVxLWQ4Q3JiSWZNcWZWZWRJYWlFdWxyckN0Y005M015X2t0dEhZaDNh?oc=5",
-   "published": "2026-12-16T07:58+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "SEC, 핵심 미국 주식 시장 지수 ETF의 토큰화를 위해 WisdomTree에게 '무조치' 축복 제공",
-   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk?oc=5",
-   "published": "2026-12-16T06:48+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
-     "asOf": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "예측 시장에서는 S&P 500이 올해를 플러스 영역으로 마감할 가능성이 더 낮다고 보고 있습니다.",
-   "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2luODF6Y25TMWZwWWhnVmNSSGl6NHloSmRnZ0Zsc3B5T0NBVWo0TzdLb0p2VlFzcTFHSlI3ZmswMjNzX3J4LVVkYjJRU1JMVzVNdml1MDJwbS1qMzRxY0wwVEt2bFktMk5JczlCdm9YMTVuNFl0NlBUNURlX0VZU053anM3RV9TNmpr0gGQAUFVX3lxTFBEanpibGdXRXZuLWF2c191NXNKaXdhSU40bktkVU1GRFpPMVQ1cWlqWmk4cWhEX3ZjQXVxR3NMLXg0ZU55RERaYmthcVJzaWlSV2F2Vl9hbXNJejdFQVlKMlUwdTlXa0dzVDNVOGN6YmZlSVpPUFJwSldUaHh3T0hvbnFOZW9yQmJZVG5ORkZ1cA?oc=5",
-   "published": "2026-12-16T04:25+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -1.3,
-     "asOf": "2026-12-15"
+     "chgPct": -1.01,
+     "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia는 칩 수출 변화로 인해 미국의 주요 클라우드 구매자를 위한 결제 및 금융 조건을 완화한 것으로 알려졌습니다.",
-   "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+   "summary": "황 관련 추가 보도가 나오면서 엔비디아 주가는 정점에서 50% 하락했습니다.",
+   "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1EzbTcycXdjdkEtcXE4N1ZDeVdCT19vcXdQY0lNcHhyZFFzaUVfRW5oajN3VGNEQm9lWG94NzRCa05lZ05IRkN0YVl6OHpVYU1yYUlWeDgtMlZ1Vml2cFdXM1k3XzRFSXd4VDhPQ3dNVF9JSUR0QW5lcXFxc0Fnb2g0ZnBGYUZ6Z3NiMFljSmg3bEZ1TlFpOXlfMHRDbW9Jb1E1Zk01aC13RW9E?oc=5",
-   "published": "2026-12-16T08:48+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazlNTHAtWWtXXzlPZ0l3OEpQeHRVZXZEYXg1eHBUR3lZakliU0FWcGhiSWIxb3BsNjEweE8zbDJNa0ZId3dCUmUwUnBrMFhmT1pfc1I5NFl3NFFvWXdGdENIbEwyTW50OUVaWkJjb0RTSlZldnVPelAzNmtTc0ZnTGdFZUJmVjhXZE1PNzhLWkItTUdlY3c?oc=5",
+   "published": "2026-12-16T17:06+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,30 +139,36 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "투자자들이 중국 밖에서 주목해야 할 3가지 AI 칩 주식",
-   "title": "3 AI Chip Stocks Investors May Watch Outside China",
+   "summary": "NVDA, AVGO, MU, AMD Jump Overnight: 중국은 트럼프가 더 많은 칩 수출에 개방적이라고 밝혔습니다. Nvidia는 2027년 BofA의 상위 5위를 놓쳤습니다.",
+   "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZkMta1U4WS1DdzV1UzRZRm5ua0p1TVRJeXBRam5hX2lTc1RWZTFkcDlEQXFYZmZ4WGdCay1sMmtqNEtfVndjWE4zOE9ZWVNlUDRzMzd5a2QtX3pJM2Z0Vl93bmNoUi1GTHd0QVRxV0xZang5bnVON29EU2N0NWFlN0xockh0RllKQlB2eHZTbXFMcnFF?oc=5",
-   "published": "2026-12-16T07:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
+   "published": "2026-12-16T16:44+09:00",
    "holdings": [
     "soxl"
    ],
    "moves": [
     {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": -3.28,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -3.07,
+     "asOf": "2026-12-14"
+    },
+    {
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": -2.8,
      "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아는 25억 달러 규모의 칩 밀수 계획에 대한 새로운 폭로로 인해 최대 3% 하락했습니다.",
-   "title": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme",
+   "summary": "Nvidia 주식은 두 배로 증가해야 하며 소매 투자자들은 오랜 기다림을 기대합니다.",
+   "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmlaWUh5NU1yTFA5Z0tlMVNTb2dXcXhGdUN5VmZBWUNfYng2ZWt5dVFUcXRHbUlKYy00bDZjaHJZMURfMVZPY3lwSjVESGNMV2hoME1zOHVTbGlIdDYxdzhQQzZLMlV1MEp6Rm8teTRyTG9hRkZ0NGhNZzZocUp6NjdxbzNrQ3RfeW9jMzhPbGdtWlE?oc=5",
-   "published": "2026-12-16T07:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVZrZE1IRXZQM0dxbFI5ZVMzQ1BfMEUyTXZXMnVLLVNlNmVnaWNqQjNQMmxqZ0VSWUlIV1kxQlRmaFpLekllSzVxTV9NazlRNmdWRGRQWlRWR0xRRTJmWG5SdUZUOG9WWXM5aXFxS0tpeDF2TXQwQWlHcmFHNzZYZ29MVzlRaDE3Rk9XT1N3cW9Wa1pXVjExWENOcWw?oc=5",
+   "published": "2026-12-16T16:00+09:00",
    "holdings": [
     "soxl"
    ],
@@ -171,38 +183,42 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가, 2025년 5월 이후 최저치 기록",
-   "title": "Nvidia stock hits lowest level since May 2025",
+   "summary": "MU, SKHY, SNDK는 Micron 수익에 앞서 밤새 상승: Sam Altman은 AI가 '많은 저렴한 RAM'을 만들 수 있다고 말합니다.",
+   "title": "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPXzl6SmVsOWNHNUlsVi15VmNEYmdmSDhqX25NWkIyaElXeFB2dG5rSEtzRkJ6OTFCaWF5cnN6aFA3aHRLTDI3NUVqQ1hpbjJLTUVmSTltcHhKeUw1dWFBVkxxQlduaTVmVlVPd0VCLTNkdXJHZkJjUWFnRmM1OE9LZDU0V2s3MWJ4Uk1PdGZHamxQZzNScWpZ?oc=5",
-   "published": "2026-12-16T06:58+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYnpLZXNDSHBwQ1ZpMEJRTE9mdkFNcVRCYUdibDk0ekZ3ejdPWjJpNE1NdFdJZXlQMER5aXBLN1RGaS1vbFpkMXh1YmFUbEJIRUNGVV9VdTlEeXRXMmRwOXJEaHV1cDJFWEozYmltRkM2RVh3VFI2YjNyY3E4Mkkwc3FpV1lITVliSEpMbE5mQ2dZQjdYS2c?oc=5",
+   "published": "2026-12-16T14:56+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.26,
      "asOf": "2026-12-14"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가는 3% 하락해 10월 정점 이후 시가총액의 50%가 사라졌습니다.",
-   "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak",
+   "summary": "Micron 결과: 메모리 붐이 내구성 테스트에 직면함에 따라 분석가들은 1분기 보고서를 앞두고 가격 목표를 인하했습니다.",
+   "title": "Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
-   "published": "2026-12-16T06:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXR3RHZYZGRxOWQ2Ty1BS29NQ181MUhUbElJYVZyWF9LdzRWT1oxVm5aOTR3MTMyUzBDNkVfajB5LXBIZkh0Q0ctbV9URVNMLTNRZkFoVGtBRGY2a1QyUkM1ZzNBMVEwUWRyNzMyVExlQ1ZXMU54ZVlJbFc4LWZHUmhtZzdfbjdtQjljYXNEdlUwd1pMaGFDa0dpaUo1N00?oc=5",
+   "published": "2026-12-16T14:37+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -3.07,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.26,
      "asOf": "2026-12-14"
     }
    ]
