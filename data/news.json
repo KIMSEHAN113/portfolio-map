@@ -1,80 +1,13 @@
 {
- "updatedAt": "2026-12-18T04:32:16+09:00",
+ "updatedAt": "2026-12-18T06:02:31+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
-   "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
-   "published": "2026-12-18T03:45+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stocks Surge as AI Optimism Lifts Chipmakers",
-   "title": "Stocks Surge as AI Optimism Lifts Chipmakers",
+   "summary": "2027년 주식시장 붕괴가 걱정되나요? 제가 방금 더 많이 구입한 실전 테스트를 거친 주식은 다음과 같습니다.",
+   "title": "Worried About a Stock Market Crash in 2027? Here's the Battle-Tested Stock I Just Bought More Of.",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQ01zN0h1VTRONHg4SWJidjVCUkxpOFZieWdIY1pwS2Z0REhDTnhLWERlOUdwaEFaYkM1cTdMZ3B3cjFaRTJ2Zm5JZW1oMlVLbVozVDAyNlV1VC1QYUJhelNpSmgxMzBjSEpIam53QmROUkw1c0VmRkFuTGtRUQ?oc=5",
-   "published": "2026-12-18T02:57+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
-   "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGhXdFhFV0lEVjh5QTd1UWQ3OGE2MGVrVm5YZ2J2RVE4QUI3Z0p1VHBTTXgyblAwOUxpZWxNWGJjdGx4SjRQeWM3SEtDcUhzUEgtZ1dQZUllS3hjVEYwMXhSd3F1dVlWRHhreWs5eWY3N2RaQUNvR3A1SE8yUFJUblJhZFBvelh3WVZtR0VpcjhiUzZYX0dleVh5OGJ1d09QZjcxaG14QWZIZnNZ?oc=5",
-   "published": "2026-12-18T02:42+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmRIZERrTTk4Q0JiMXlGTE14QlNzdVF4dWtuTVl0Ync3RWVQMEZPTlluVTM4bFB5WGJGM1Rxc004M2RuNi1qNklxdVI3eVRuekwzWVdlaU92OHRUSTB0Y2hNRnpjWmlTWXl5U08yYThYa1kyd1VJNE9JZFBhRDg0NVlpWFNoQTBFbHppQzAzWGdJSGRMblNvWlk5RmltWFczWTY0QUYzSzBLc21BUnAydDhpLUo?oc=5",
-   "published": "2026-12-17T23:03+09:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWhIRGVRaXFDcWgwSjZpSDRNMEU0SVQ2cEMyaWFURlRmcVVnRGxpRzVQX0VaRFVhV2gxMlBoV2JUeEw5SE5CTTJDM3JPYUZldDd5dTBsSTJDNXNTYnR5OGpjSTNETHV2dC00X1k3dU0yeHM1TFpDcWxmSUVlWFdCa0hkcEpOYTJkLTYtTGN2OVJzRHpkU1hyclhRRUlmQWctd0wtTXZlUTVsbkdrNEFIZmpCZFA?oc=5",
+   "published": "2026-12-18T05:48+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -91,7 +24,70 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Stock Market News for Dec 17, 2026",
+   "summary": "미 국채는 월스트리트의 반등 속에 상당한 하락세를 이어가고 있습니다.",
+   "title": "Treasuries Extend Significant Pullback Amid Rally On Wall Street",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSWQ0ZFhDbzJDOEhXWEJzQlFYV3VfeDJ5WWpXOXlsZmhjUy1sVUgxWnRYcmRHaVpqa3pTd0Z4T2Y0X1RRS0h2LVNrUUtmRXJ4N3Q1WFRRVGFBa3ZnRkdCYzJEYjZMR1BKb1Jucmd0YUVLUDlycUstWlg0REFIZDBQTzRmRnJPX2trTi0tLTVqQ2NlbXhmdDZVaA?oc=5",
+   "published": "2026-12-18T05:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Howard Lutnick의 증언으로 상원의원들은 좌절했지만 월스트리트는 안심했습니다.",
+   "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street reassured",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlBibE9kTjFzMTdOS19xLTkwaThYZnI3V05FeXQ3ekJhX2RIdFQzQllNQnBneUFNTHAxMWRqMUMwaEEtNEhRUnZDdURPSWMyRnBrcXZlUEkxcTB5VHh1cFZzOXc5am1FM29Xd21pNDNrVTdJbV80ZHRhQ0hrWjNiV2dIZ1JNWlA0Y0tqMVF0Z1pKOS0wVFlEVEE4Mm1BQnVI?oc=5",
+   "published": "2026-12-18T05:09+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "나스닥은 2026년 다시 녹색으로 돌아왔지만 기술주는 여전히 최고치에서 22% 하락했습니다.",
+   "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXRGS2h0a1JQcFp1Qm5EeHpOQ3FmMUNNSW1wUnJyWV9MZDJKNV82b3BGaWRmLTFBWmZDYVVHZWxHRDQ2M3djUmRQQ3RTRE5pd19YX3o0d1cyN0E5TnBPaW51b3ZnZHd3bWRvWHYwVTZVdU9kY0RiMS13b01KSWZ1TS15V3dZOVVudVkyR0hHZkJWXzFaTGFj?oc=5",
+   "published": "2026-12-18T04:58+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.48,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2026년 12월 17일 주식시장 뉴스",
    "title": "Stock Market News for Dec 17, 2026",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOENtd0FGaTF4NUVVWnVSaEo4a2RzaTRyRzBISFk0QlhxT3Q0bk16bFNnaEc4aHByQTBHeGN6c2dXVU1wX1JuVzBhZTZvbkptb3N5ZjR4bjJGeE01d0pQODNtNllVWWtFOTY5dnhBbURhSWlIS2lMTnpQcHF3X01FaF9GSS1FQWRyejlpRVRUZ3BybFE?oc=5",
@@ -112,7 +108,74 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "summary": "Nvidia 또는 Anthropic? 2027년 말까지 더 나은 성과를 낼 것으로 예상되는 주식 분석가는 다음과 같습니다.",
+   "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWpnYkJSQ2JWUTZ1SndVMUFzeFF0dC1ZVzREYXdiTXJnbVVvNzFhRlBWcmVLc3NxYUVWMnFIcnJEMEh3SWZzVWpEVXZ2S0F6ZUZDMGxGXzQ4czk4SlUwbVk2UXQ3R1JfUnJRdG9HaUJUU2poZ3FUUnFPbEJMRk04Z0RFbWE3eFBOM3haa1NMaFNMZmhmSHN6ZmdLdmhybWdMVUU5Vw?oc=5",
+   "published": "2026-12-18T05:36+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "투자자들이 Lutnick의 증언에 무게를 두면서 Nvidia 주가는 클라우드 비즈니스 모델 보고서에서 11% 상승, Micron 실적은 불투명",
+   "title": "Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+   "published": "2026-12-18T04:51+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.87,
+     "asOf": "2026-12-16"
+    },
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron Stock (MU)은 1분기 실적을 앞두고 Wells Fargo의 하향조정에 직면해 있습니다. 목표 가격은 860달러로 인하",
+   "title": "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5",
+   "published": "2026-12-18T04:46+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.87,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Lutnick이 Nvidia 칩이 중국으로 직접 수출될 가능성이 없다고 말한 후 기술 주식 가치가 1조 5천억 달러 증가했습니다.",
    "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
    "source": "NBC News",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
@@ -133,7 +196,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
+   "summary": "Jason Katz는 Lutnick의 증언 속에서 Nvidia 주식에 반응합니다. 여기에는 몇 가지 중요한 사항이 있습니다.",
    "title": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
    "source": "Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUmhjNWU4NWhVaTkyejM0eS1fUWd5UVVUUVZ6RWlxNVJ6aVNHUm1Rd0xia0ttNGlnV09tTUo5ZER1dUlRTTh2OU1mTVdsNUU1LTJzNGZEV0NNc28?oc=5",
@@ -146,63 +209,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Dan Niles Exits Nvidia, Once His Largest Stock Holding, Says 'Buy Low, Sell High' as He Awaits Earnings Reset",
-   "title": "Dan Niles Exits Nvidia, Once His Largest Stock Holding, Says 'Buy Low, Sell High' as He Awaits Earnings Reset",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRjJNQ0R5TnViaU43VjQ3V2Vsbm44dzUwNk1ZMHRubTNscEtia1NGbDNPSnpEdmNDRUFlOVhwY01uTGNLZHpKNVdka0VoQWVTaldaSWl0Rl9TN1JNWTZONDZHYnduZWpwR3JrYk03anczbGpydk5od01kZmZrUmVSdmpfZlFBRHJLUEJud0pUekRxcnJZOTBz?oc=5",
-   "published": "2026-12-18T02:30+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
-   "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5",
-   "published": "2026-12-18T02:22+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
-   "title": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUURGNncyMUdJcWp0bmFTQUVZQldCdkYxbHBweFM1V3ZLNmFPNWp4NS1SY0duZGt6TzBwTFROSC0zbTY3alJUaWRJYlNpZlVzVmo2RVpfd1BfeTZES1l2ZFpxU0dlMi02RTNJNEtaRk11X1lGRHBEYlc1bDBGRE9fV3MxclVjQ1d4X0laNjZUMGNJRjNzWnJB?oc=5",
-   "published": "2026-12-18T02:22+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 6.57,
      "asOf": "2026-12-16"
     }
    ]
