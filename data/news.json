@@ -1,50 +1,59 @@
 {
- "updatedAt": "2026-12-18T01:32:37+09:00",
+ "updatedAt": "2026-12-18T03:32:27+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "GM은 월요일에 나스닥 100에 합류했습니다. 내가 2027년에도 여전히 구매하고 있는 이유는 다음과 같습니다.",
-   "title": "GM Joins the Nasdaq-100 on Monday. Here’s Why I’m Still Buying in 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFpGWUxPbzY1UzlienZ3NUdIem9XellscWF3T090RTUyakhfczdFQVg0bVg3aHFPbmNtM3c1amlpUGRpcE1ab1pNSDJoZ1RWZlNjYXhmTzBGMzhLWlFjd25OaXJWT3FBZjR6NUpTT21WeEcza0xOOVc5dFBFZnk1SWh3d2ZFV1dxa0MyemdVRl9GNmk4dWc?oc=5",
-   "published": "2026-12-18T00:37+09:00",
+   "summary": "AI 낙관론이 칩 제조사를 끌어올리면서 주가 급등",
+   "title": "Stocks Surge as AI Optimism Lifts Chipmakers",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQ01zN0h1VTRONHg4SWJidjVCUkxpOFZieWdIY1pwS2Z0REhDTnhLWERlOUdwaEFaYkM1cTdMZ3B3cjFaRTJ2Zm5JZW1oMlVLbVozVDAyNlV1VC1QYUJhelNpSmgxMzBjSEpIam53QmROUkw1c0VmRkFuTGtRUQ?oc=5",
+   "published": "2026-12-18T02:57+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.48,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
      "asOf": "2026-12-16"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트 선물은 기술주가 상승하고 실업수당 청구가 감소함에 따라 추가 이익을 지적합니다: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&P, Nasdaq",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS29OTTNtTGVxOUhSRDVPZUhiZWhYZmR3RklLeVE5RjZTTTFwVW1yNjV4d3lOaENkd1Bjc3lrTWZXRTdtVWJySTNNc0FEa0VhZXd5Mmc2eXNDWmVjc2h2VmhlR3ltSHdtOFJjb2xOMGh1aW9yc0Rudk03UXFjRlgtTWxpZHhwTU1EVFFYRXF5SjVmUXptdy14dGVsQmplVTA?oc=5",
-   "published": "2026-12-17T23:20+09:00",
+   "summary": "12월 17일 정오: 기술주가 칩 낙관론에 반등하면서 시장이 반등했습니다.",
+   "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGhXdFhFV0lEVjh5QTd1UWQ3OGE2MGVrVm5YZ2J2RVE4QUI3Z0p1VHBTTXgyblAwOUxpZWxNWGJjdGx4SjRQeWM3SEtDcUhzUEgtZ1dQZUllS3hjVEYwMXhSd3F1dVlWRHhreWs5eWY3N2RaQUNvR3A1SE8yUFJUblJhZFBvelh3WVZtR0VpcjhiUzZYX0dleVh5OGJ1d09QZjcxaG14QWZIZnNZ?oc=5",
+   "published": "2026-12-18T02:42+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.48,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
      "asOf": "2026-12-16"
-    },
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "이번 Dunesday 주말에 주목해야 할 5가지 인기 주식",
+   "title": "5 Hot Stocks to Watch This Dunesday Weekend",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lV2hrVzVjaTZ5c0s4TC1TeWlyX1cwNGFoNlF6ck9hdllfRHkwMndjNXMya3NrWW9ZZVJCVTVBVllXZXFWaXZuZGtyREIyYjZkeXQ3NWJ6N19OTmJLTFZBQWxrYWlZT1NZeGxJWG9ESUFjZWsyYWc?oc=5",
+   "published": "2026-12-18T02:39+09:00",
+   "holdings": [],
+   "moves": [
     {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": 0.43,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
      "asOf": "2026-12-16"
     }
    ]
@@ -92,54 +101,12 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "월스트리트는 세 가지 지수 선물이 모두 발전함에 따라 기술 랠리를 확장합니다 — MU, BB, RKLB, WULF 주식에 초점",
-   "title": "Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEhkbGhGUnZRVHJNdEo0WkNDQW1FRVNuOWlteVAtNGk4b1VkWV9xcVZtUHprNE5ySWZHSlNCOXl0dHZVbk1lZzRkcy16TzdUM1FzS3lhVWxCTl8tZGpfTUc2bThKSEl4ZVhVUkFVYWFoMW9xZnBMX2xmNXprMThqc05scTVjNnI2M0JqT3VNQVAtY0hJRWNuTHBaOA?oc=5",
-   "published": "2026-12-17T19:41+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "뉴욕 제조업에 250억 달러 투자 발표 후 마이크론 주가 상승",
-   "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5",
-   "published": "2026-12-18T00:19+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.87,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia는 Lutnick 청문회를 통해 주요 중국 칩에 대한 우려가 해소된 후 3000억 달러를 추가합니다.",
-   "title": "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHMxNEp5cVlHcnNWTW9JazBZRHdjekgtQlhiSUNkTWxQM2pvV3lFdjJ1bDRIaGhyazNQZVN0VHJlY0hIWmxGTGpFUWZDRG12cWNCQTQzSTN0TUpuU2pNVkVadUN4d0Etc1NYNzBUbDlFN3hSX2ZaTkJzeWVwUVBJNDVSSEVYNDVZa3UzYlNBczY2Nm02blRUQkE4Yy0?oc=5",
-   "published": "2026-12-18T00:16+09:00",
+   "summary": "Nvidia 주가는 Lutnick 장관의 상원 증언 이후 급등했습니다. 이것이 회사에 의미하는 바는 다음과 같습니다.",
+   "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5",
+   "published": "2026-12-18T02:40+09:00",
    "holdings": [
     "soxl"
    ],
@@ -154,11 +121,30 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "투자자들이 Lutnick 청문회, Micron 실적을 주목하면서 Nvidia 주가 급등",
-   "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
+   "summary": "Goldman Sachs에 따르면 엄청난 상승 여력이 있는 5가지 멈출 수 없는 AI 및 칩 주식",
+   "title": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUURGNncyMUdJcWp0bmFTQUVZQldCdkYxbHBweFM1V3ZLNmFPNWp4NS1SY0duZGt6TzBwTFROSC0zbTY3alJUaWRJYlNpZlVzVmo2RVpfd1BfeTZES1l2ZFpxU0dlMi02RTNJNEtaRk11X1lGRHBEYlc1bDBGRE9fV3MxclVjQ1d4X0laNjZUMGNJRjNzWnJB?oc=5",
+   "published": "2026-12-18T02:22+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 6.57,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "투자자들이 Lutnick의 청문회와 Micron의 실적을 주목하면서 Nvidia 주가는 10% 상승했습니다.",
+   "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
-   "published": "2026-12-17T23:52+09:00",
+   "published": "2026-12-18T01:49+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -181,11 +167,30 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jim Cramer의 신탁은 그가 '마이크론에서 나가라'고 말하기 며칠 전에 마이크론 주식을 추가했습니다. 올해 주식은 여전히 ​​184% 급등했습니다.",
-   "title": "Jim Cramer’s Trust Added Micron Shares Days Before He Said ‘Get Out of Micron.’ The Stock Has Still Soared 184% This Year",
+   "summary": "엔비디아 주가가 급등한 이유",
+   "title": "Why Nvidia Stock Just Popped",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTBGOUtVeXpKSHZKS2JLQzJDcl9HcnBIbWxuUHhhak90Q05lNU55M3ZyRDNOUVYzbGVXTWY5bDVidGhnTmthOXBrTW4yZmZiLTYxemh3Y05rcC1ubmk3SEJSYzFhUkxBb3p6VFpxZHRLZFZyd3RSNDRGem1qZ0Rwa2xwdHpSX1lIcDgtM1loTGpKTkljODhfc1R3?oc=5",
-   "published": "2026-12-17T23:17+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3ctV3lXTmtWT2Y1TjM1bUdlaXA3eWd3TGUteDltRVJlTl9UY01yTHp2ZURVLVZiTWdzVHVfWG9DQkdPWVQ1UnBBNkpmcUtvaUowN0ZtZHlRcWNJQ3U1aHZHUnB4ZEFpUllGUnNIQnp5ZWMxZkEyNjRWZU0xNTZ1Y2s0SWp2NlpFX042ekVzazNSMl9GMzFzYg?oc=5",
+   "published": "2026-12-18T00:56+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "뉴욕 제조업에 250억 달러 투자 발표 후 마이크론 주가 상승",
+   "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5",
+   "published": "2026-12-18T00:19+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -196,25 +201,6 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": 7.87,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "IREN 주가 급등 프리마켓 – Neocloud 회사의 첫 번째 Nvidia B300 기반 관리형 AI 클라우드 배포 개시",
-   "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWs3YmUtSEhCYTN3dFFWQ1hpNHEyWm51cHk3NVF0QlB1akFwNXMyWGpJVG1McUg3V1RaRWpmaTE3cWJyV3RkVU0zT1ZpczJIb0dfbW11U1VhTXdFX3o0Nk9LeDUtYnJpekVvMkNUUjgyelZ6UENQRkZMMmNmUnY2WlJadTZtRnJfQ3lHdnhUdXdtMndHUEhmeU1RX3JVcGU0OGc?oc=5",
-   "published": "2026-12-17T23:12+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
      "asOf": "2026-12-16"
     }
    ]
