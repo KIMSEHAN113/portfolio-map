@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:02:25+09:00",
+ "updatedAt": "2026-12-18T00:32:39+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -93,11 +93,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "2026년 12월 17일 주식시장 뉴스",
-   "title": "Stock Market News for Dec 17, 2026",
+   "summary": "월스트리트 분석가들은 Jumia Technologies(JMIA)가 좋은 투자라고 생각합니다. 그렇습니까?",
+   "title": "Wall Street Analysts Think Jumia Technologies (JMIA) Is a Good Investment: Is It?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOENtd0FGaTF4NUVVWnVSaEo4a2RzaTRyRzBISFk0QlhxT3Q0bk16bFNnaEc4aHByQTBHeGN6c2dXVU1wX1JuVzBhZTZvbkptb3N5ZjR4bjJGeE01d0pQODNtNllVWWtFOTY5dnhBbURhSWlIS2lMTnpQcHF3X01FaF9GSS1FQWRyejlpRVRUZ3BybFE?oc=5",
-   "published": "2026-12-17T21:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHcxN012T2ZlMm1KeGp5UnZrOXpsSkZvUU9ialFpZ2RGclpsQ0xoZ0N3REJxQWtMNXRMRHUwQ2lySE1qTXVVamtVT2hidGhEX3ZTclpwVjBHSWdNSFdCLUlwcWp6YmxHcnY3SThpYThyd3RQZE9oVkhPdDR3QXY5M1FScW1ZR05BMVZIazR4aWRvTHV0SXZKeFgzeFZMZw?oc=5",
+   "published": "2026-12-17T22:30+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -114,7 +114,49 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "투자자들이 Lutnick 청문회, Micron 실적을 주목하면서 Nvidia 주가 급등",
+   "summary": "뉴욕 제조업에 250억 달러 투자 발표 후 마이크론 주가 상승",
+   "title": "Micron stock gains after unveiling $25 billion investment in New York manufacturing",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5",
+   "published": "2026-12-18T00:19+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.87,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Stacy Rasgon에 따르면 칩 투자자들은 AI 지출이 최고조에 달했다고 \"완전히 믿고 있습니다\". 마이크론의 2030년 계약이 반론이다",
+   "title": "Chip Investors Are “Fully in Belief” That AI Spending Has Peaked, per Stacy Rasgon. Micron’s 2030 Contracts Are the Counterargument",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmpISUxuUHZ6VjdXaXZ3T21fNWdzSC1Bclp6akUxT205RWFCelJINEg3bzctdXZ6bm9rWVprRFB2NUozaTBoMU1GTWVwSUktNi1WVVlKSW9JT3dHMW5PSUVHb1pqdTZScHpPeU1XYmw4eXZQbEtsYmNyS2J5cnZuNmpvYlJUd3hEMjF3ZVlqbmtTZjJYMVpsS0M5cw?oc=5",
+   "published": "2026-12-17T23:55+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.87,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "투자자들이 Lutnick 청문회, Micron 실적에 주목하면서 Nvidia 주가 급등",
    "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
@@ -173,59 +215,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "투자자들이 Lutnick 청문회, Micron 실적을 주목하면서 Nvidia 및 기타 칩 제조업체 주식 상승",
-   "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
-   "published": "2026-12-17T22:36+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.87,
-     "asOf": "2026-12-16"
-    },
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava 등 목요일의 가장 큰 분석가 통화는 다음과 같습니다.",
-   "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTRpZnFXQkRKdFRpWTRleGV3MGRFUWdRU1dqbWp5UXNUTkdtUkNIX0NfWG1qN0RUQS1QTmZibkJJV2pPTXRrVGFnM1F6RFNJOEs5bXIydXYwSi1QLVRXQ0I5NEVveElZQ21XeHBnUUpWZE8xT2VXVjB5MEVkbE9HTG5ZdWZ4S0JDYkJ0ck1jelVlLUozRjhoQnpqY2kxbXlSX1NF?oc=5",
-   "published": "2026-12-17T22:28+09:00",
-   "holdings": [
-    "soxl",
-    "orcl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    },
-    {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 3.79,
      "asOf": "2026-12-16"
     }
    ]
