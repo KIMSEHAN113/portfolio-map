@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-17T08:00:36+09:00",
+ "updatedAt": "2026-12-17T10:48:12+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "오늘, 12월 16일 주식 시장: 자금 문제로 인해 FCC가 이리듐 인수를 승인한 후 Rocket Lab이 하락했습니다.",
-   "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVXQ1TC02eElfM2ktVncwOGMxSFpXMkFjNXlFZEozcHZuTzVaS1JlNnkzSXhGV21pMFFVMEljNjhlM0ljblJPNGFmZEI3OFpsMUhHWXlmWm55Q0dPUnh1VHNnQlJHQlBUUFA4YUtzNjBzRDEyYzlqQzJlYnNDaW45ekF6TzhLMTNSbzN5V0dmaWE1NHU5NjVaU2Vzbzhyakx5MHBmVlEyUUFnNFdPYzg2Y3pUMTdlR21PZzJqNzd3bzRZaGhnb0xXLW1HbjZMTTVjUFlKVFpJS0V0OS1xd2JRQnlwOHdEZFhGRHJDa1ltYm5tbm1GLXdKeA?oc=5",
-   "published": "2026-12-17T07:32+09:00",
+   "summary": "Hundreds of students participate in Junior Achievement Stock Market Challenge",
+   "title": "Hundreds of students participate in Junior Achievement Stock Market Challenge",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGUwcUJTZDZCeU12R2lzNE81cktUd1dXVDA1djhsb0JoZ2lIM2FiS2laNjNnY2VVLXNSaU16bl9CQ1hzR1FENTg5amhjM200VVNhRVBBbm45WU40WnJvakZYVE82RFNuMHA5N05IclFEeDY3X2JHTVhQNUtBajdWeFNtY2thMVRveFVKc2RoZ2tjcGRiUk1tRg?oc=5",
+   "published": "2026-12-17T10:17+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,49 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "나스닥-100 예측: 기술 중심 지수가 2030년까지 계속해서 좋은 성과를 낼 수 있을까요?",
-   "title": "Nasdaq-100 Forecast: Could the Tech-Heavy Index Keep Outperforming by 2030?",
+   "summary": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
+   "title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemNGXzdGM1NQSGo5cEZQeGFWSnozdkh3elFiaXRxQTh1MlVQbGg2eFFRQkhKLV9MUHg2ZmFaYWwxSmE1eTZiSV9KaWZzSFdwLThOemgxaW9YRllibFFXbUhLVHAwR19zVnAzeHRqWXhrNXd6Q2dnVndBSVRqRzQtcjEwTmVfcENzWVBZcVphLXVXa3lYZnFYVFhISQ?oc=5",
-   "published": "2026-12-17T06:30+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.48,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "기술주에 힘입은 미국 증시 랠리",
-   "title": "US stocks rally, powered by tech shares",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
-   "published": "2026-12-17T06:24+09:00",
-   "holdings": [],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "2026년 이익이 하락하면서 압박을 받는 월스트리트",
-   "title": "Wall Street under pressure as 2026 gains slip away",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CTFNUNFhDNzlfZXJZTXBZV0JneGJkQmx5S01RcHFkcHdKYno0NU1vUVBDWFJmWVI1ekdlU3ctWExrbTBjUkRPd0VIRFllX0FJNDNBa20teTZJa245XzM3cjRVQUhJVFlQRGl0YnFIeFBncDFFVElLNXl3UnB2d9IBgwFBVV95cUxQZFdlSkotZnh5Q0ZFRXF1SkxSZlpPaGZ0cHRoazh2U1BvY0R1ejE1YjZuTU5ZUDhLaHA3X0w2WU9vT0lzNGRoSTBscnJoS1FabFpFdVJBMHlpcHY1eWoyN3NaYWNKbndRb2gyeDg1c1dWVXI4dk9qTkIxWjhEZTUycmlBQQ?oc=5",
-   "published": "2026-12-16T21:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGlBcHJQOU91Tk5QWHNsajFvY3lWR1YxcUlwUVJ5bWw3enhsYzBvWlJsNTlqMjVXX19SdTI0MVpEMHlmejdCelNuMWhONFJka0VUTzJOc01BTkxkTTZkNU1uSTdfX3VvTGJTOUs4ei1Id2huaWRZRkpmbUtPRUM0dlE0dkNGMUhTZlp0Umc3TXhmdw?oc=5",
+   "published": "2026-12-17T10:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -83,57 +45,99 @@
   },
   {
    "category": "미국 지수",
-   "summary": "다우와 나스닥은 2026년 상승분을 지웠습니다. 이 시장은 아직 앞서 있습니다.",
-   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5",
-   "published": "2026-12-16T19:12+09:00",
+   "summary": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+   "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc201ajJHRjNXaHUzS2Q4LTJDUG5rRnhDc1IyNURReEFhbm8tTEQ2MW94OUZsT2xnbW1Ya0FtbmR3djZ5UjZpSG9idjBkRWJySFAybVpNWk9ra2JUdlVUMDRmWC1hRjA2bWlkekpZdS1MQ1o3MGlvbWhJVUxEbE0zSkdsU3BDQndGWk44ald5ZWJNWEhl?oc=5",
+   "published": "2026-12-17T09:34+09:00",
    "holdings": [
+    "soxl",
     "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "qqqm"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.48,
-     "asOf": "2026-12-16"
+     "symbol": "META",
+     "name": "메타",
+     "chgPct": -0.22,
+     "asOf": "2026-12-15"
     },
     {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": 0.43,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.48,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+   "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY05IWUJBTEp5bWk5cTdZTnF6SE1MREg1clJfLTkyLXF4SzBhYnVRU3RhaE96U2xTd2JESllneWEyUVNLRTlEZFFMQlBVNDNWamtWdFdBSVphOVpFME1rVGpubTd6TEh1Mi1BYnhadldrcmhXdXBiZVpOQU5NaTNWNXhDeWE5SWp6V0hYeGw2U01zcmUzWVE?oc=5",
+   "published": "2026-12-17T08:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHRvRTFVRDVIN1NiN203WDZLNEhjZGtpUW1OeHBLWjJZRUVZa09xRmNmTXh1ckVMS1VoSXQyZnNDREpqbnFtRjFoT1Z1WHM5Z0FmdmIyUVAzdWRCMk1XcG5lamU3LWp0dlhlZEhyTEljZy02ckwxaHdNYXVaOTJYRm9EbGRicmJaN2pzN24tNWpRMEcwMDh0dkh6YVhuTlMwRWZXRNIBqgFBVV95cUxQMmw2WWFqQ2JnUENPc1FOcE1memtRYVlNVGxDWUdDTEE3clVpdFhCLWJzVUM2UXMtTHBIWVp1MDlvT0ZWczJMbVExdXM4N2dyY1o1cGItVzFaYld1MHFUcExqS3dCTzhEMWlwYXVOYUxsenY1QnByZklLUkQyWmdxRm92RTZwRzE2cVNBR2lweGR4Zy1ueFJfdEE0TExPYmxrM3R6VkFlc09lQQ?oc=5",
+   "published": "2026-12-17T08:14+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
      "asOf": "2026-12-16"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 역사상 최악의 분기 중 하나를 기록하고 있습니다. 지금 주식에 대한 나의 의견은 다음과 같습니다.",
-   "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+   "summary": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+   "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBfUWpXSjAyVlV2b3p0eTFfT0xmZDZmUzdwWXVfS1dkZE1QNm1YbnF5c1VBdUM4dGd0OEdDc1g2TnJISkNWcXlfT0ZJWWRWT1pGNnFtR0t5VVByT2xPaUNlMEF2TTdISlhGeWVIS1lfNE9hTUdQd0QySWFBbWZtU2FsWWd1RTA5Sl96SEVVOEI4S0hobU9GNk5B?oc=5",
-   "published": "2026-12-17T06:39+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVTdGxhdkRaclQzX3pOV1dsUkRhWXR1Ujl0UmZXdHlocnBwbVhVMHRJd2RqdjYtZDBfSzc0SG5ZSHRvRXQwWmdxYmUwZWZVUDVUYVdyRndBN1R5ZlRZczRfVXVaMU5OOXFQWnVJQnNFVHNEZ2FEay0xc0RISnlvVGQzc21YdzZEY05WTXhFbUZ4QzNGVUVJMkJPNDlwaUFHZEsybkhB?oc=5",
+   "published": "2026-12-17T09:52+09:00",
    "holdings": [
     "soxl"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": -1.79,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "마이크론·SK하이닉스 주식 지금 '터무니없이 싸다'. 구매할 시간인가요?",
-   "title": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
+   "summary": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+   "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlFYVE1SbmhibEZvOXp2NVNqTXRfajRSV1p6RTJnclo3V01zUHczSGh4MmNMMWllWmtQYkE3UlVUeG4yRUdxaDhhbVVoclhWY0JYeGI5dkpfZVF6ZjBoTExBV0FuUHQtTFRMcER5MW1oZ3hObEt1OHJEQUFNZkpqdENxSGRad2ZpR01Xd3ZkVkstRnBxa0lHSFY2QzI?oc=5",
-   "published": "2026-12-17T06:21+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0ljNnRYZFkwV2VKUHBEb0ZOYjBUUmx2ZlBhVmpXOEdlbmFfdkNIMWIzUnZ2R0Y3N0tBUmVIX2V5a2o4UjB1Z2xPU3lDN1RaZHh6cVNDYll6UUZoM25iQ3FreVJnUm1TVzBsWkRhcU9ubXBtUUh6enl6cTJSRHJPQU5UZXRHUTFKR2dOR1M3elBTVS1vVE9tVEg5SkpjU0c2LWxMZGR4ZDNsRFU?oc=5",
+   "published": "2026-12-17T08:53+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -143,24 +147,39 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": 7.87,
-     "asOf": "2026-12-16"
-    },
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 1.82,
-     "asOf": "2026-12-16"
+     "chgPct": 0.49,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아는 중국이 트럼프가 칩 부문에서 '협력'하겠다고 다짐한 후 반도체 주식을 상승세로 이끌었습니다.",
-   "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+   "summary": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+   "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaG1DUm5mMC13QWRoNnFHd1V0Q0s1bE1jMFlxNTZXR3Y0bmdabU54WmYtTEtfa1JkSDRlekUzXzhXUEN3bzdFMzdTbkZRYld5dDF5YnE4WmtEUElhVzdLMThjcEVRTkc5TGktSkw0dngzWW1odTVwSzdraEwyeTFHR3Vkcw?oc=5",
+   "published": "2026-12-17T08:22+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 0.49,
+     "asOf": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+   "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-   "published": "2026-12-17T06:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk1FZm5WbmdkWGRaUnk0Y2dzSFpUMVBrOWZ4d0c5S3dNdUZ5X3Z3enFHRkZJek5xSno3WUhkaEFYVTVoazhveVRLbGVkdmFNSUtCRjE3STdmUjZ1VDNQZWJhcXpVTkVPcjRKcF9FeHphZUlKMXpxUGZaZG50M3pCdUo4bEpSZlFmSWFqR1lQcm1wRWFKaC1nNFFhODhxdkNKeU1LY0Z5OU9pRlRDbi1tYjhvbjZtaGhHVlNOdjFERV9ZU19KN3MxMDg2dkltSXRFN1RpUQ?oc=5",
+   "published": "2026-12-17T08:21+09:00",
    "holdings": [
     "soxl"
    ],
@@ -168,46 +187,29 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
+     "chgPct": -3.56,
+     "asOf": "2026-12-15"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "이 이름없는 반도체 주식은 시장이 하락하는 동안 계속해서 상승세를 보이고 있습니다.",
-   "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzZoQ0twX1VnZ0RYcDFVeUZrX2poWi1vcnZvRlhnNnNETXRJdWNEMEVKRVhKUU5YUUN0RmM2NENaNTJpaUhyQ2QxNTlraVpiR2RnclhPNUlRRDRtQjluVWVnV1pPOVIxUkliNUh2UlVkXzhDOVRTdnRmZEgzcURMQk9Jc2t1S1ZkMkJlZ0gyRWM1alZKVkdUZFhHRTJsSUJCd1FKZkp4S3RzZw?oc=5",
-   "published": "2026-12-17T05:37+09:00",
+   "summary": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+   "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+   "published": "2026-12-17T06:44+09:00",
    "holdings": [
-    "soxl"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
      "symbol": "SOXX",
      "name": "반도체지수",
-     "chgPct": 6.57,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아는 2027년에도 다시 5조 달러 규모의 주식이 될까요?",
-   "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczZjUGRRa3R1ajNfVTVZeTFieHF2T0ZTZk1Za2dvbU5jR0lWaV80UUJKRzJlVlo1c01sM0VqSXBfS2Vxa3ZaS19BUi1KSDhGMGdjWmxSR1dzcWtQUjY3WENxZlhpZFhrV3Q3aFBHZVJYcGNpSkFPV3N0c0NMZ1pXOEJWbFZobEswdHAydWhPUXhyNTNjUXEtREF3?oc=5",
-   "published": "2026-12-17T04:25+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
+     "chgPct": -0.59,
+     "asOf": "2026-12-15"
     }
    ]
   }

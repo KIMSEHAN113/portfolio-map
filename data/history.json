@@ -22890,9 +22890,9 @@
   },
   {
    "date": "2026-12-17",
-   "updatedAt": "2026-12-17T08:00:29+09:00",
+   "updatedAt": "2026-12-17T10:48:05+09:00",
    "fx": {
-    "usdkrw": 1354.61,
+    "usdkrw": 1353.06,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -22906,8 +22906,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 776,
-     "price": 23195.0,
-     "chgPct": 0.0,
+     "price": 23580.0,
+     "chgPct": 1.66,
      "asOf": "2026-12-17",
      "dca": "매주 월 +2"
     },
@@ -22921,8 +22921,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 613,
-     "price": 20295.0,
-     "chgPct": 0.0,
+     "price": 20510.0,
+     "chgPct": 1.06,
      "asOf": "2026-12-17",
      "dca": "매주 월 +2"
     },
@@ -22936,8 +22936,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 174800.0,
-     "chgPct": 0.0,
+     "price": 177400.0,
+     "chgPct": 1.95,
      "asOf": "2026-12-17"
     },
     {
@@ -22950,8 +22950,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 6820.0,
-     "chgPct": 0.0,
+     "price": 6900.0,
+     "chgPct": 1.02,
      "asOf": "2026-12-17"
     },
     {
@@ -23104,8 +23104,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11315.0,
-     "chgPct": 0.0,
+     "price": 11455.0,
+     "chgPct": 1.24,
      "asOf": "2026-12-17"
     },
     {
@@ -23118,8 +23118,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 140,
-     "price": 21050.0,
-     "chgPct": 0.0,
+     "price": 21275.0,
+     "chgPct": 1.07,
      "asOf": "2026-12-17"
     },
     {
@@ -23132,8 +23132,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 23195.0,
-     "chgPct": 0.0,
+     "price": 23580.0,
+     "chgPct": 1.66,
      "asOf": "2026-12-17"
     },
     {
@@ -23146,8 +23146,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 14035.0,
-     "chgPct": 0.0,
+     "price": 14170.0,
+     "chgPct": 0.96,
      "asOf": "2026-12-17"
     }
    ]
