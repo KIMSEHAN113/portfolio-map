@@ -1,6 +1,33 @@
 {
- "updatedAt": "2026-12-18T04:02:29+09:00",
+ "updatedAt": "2026-12-18T04:32:16+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
+   "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+   "published": "2026-12-18T03:45+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
+     "asOf": "2026-12-16"
+    },
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Stocks Surge as AI Optimism Lifts Chipmakers",
@@ -32,23 +59,6 @@
     "rise-sp500",
     "irp-kodex-sp500"
    ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "5 Hot Stocks to Watch This Dunesday Weekend",
-   "title": "5 Hot Stocks to Watch This Dunesday Weekend",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lV2hrVzVjaTZ5c0s4TC1TeWlyX1cwNGFoNlF6ck9hdllfRHkwMndjNXMya3NrWW9ZZVJCVTVBVllXZXFWaXZuZGtyREIyYjZkeXQ3NWJ6N19OTmJLTFZBQWxrYWlZT1NZeGxJWG9ESUFjZWsyYWc?oc=5",
-   "published": "2026-12-18T02:39+09:00",
-   "holdings": [],
    "moves": [
     {
      "symbol": "^GSPC",
@@ -102,13 +112,15 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
-   "title": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUmhjNWU4NWhVaTkyejM0eS1fUWd5UVVUUVZ6RWlxNVJ6aVNHUm1Rd0xia0ttNGlnV09tTUo5ZER1dUlRTTh2OU1mTVdsNUU1LTJzNGZEV0NNc28?oc=5",
-   "published": "2026-12-18T03:29+09:00",
+   "summary": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
+   "published": "2026-12-18T03:50+09:00",
    "holdings": [
-    "soxl"
+    "soxl",
+    "kodex-nasdaq100",
+    "qqqm"
    ],
    "moves": [
     {
@@ -121,11 +133,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
-   "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5",
-   "published": "2026-12-18T02:40+09:00",
+   "summary": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
+   "title": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUmhjNWU4NWhVaTkyejM0eS1fUWd5UVVUUVZ6RWlxNVJ6aVNHUm1Rd0xia0ttNGlnV09tTUo5ZER1dUlRTTh2OU1mTVdsNUU1LTJzNGZEV0NNc28?oc=5",
+   "published": "2026-12-18T03:29+09:00",
    "holdings": [
     "soxl"
    ],
@@ -159,6 +171,25 @@
   },
   {
    "category": "반도체 · 메모리",
+   "summary": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
+   "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5",
+   "published": "2026-12-18T02:22+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
    "summary": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
    "title": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
    "source": "Yahoo Finance",
@@ -172,33 +203,6 @@
      "symbol": "SOXX",
      "name": "반도체지수",
      "chgPct": 6.57,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
-   "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
-   "published": "2026-12-18T01:49+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.87,
-     "asOf": "2026-12-16"
-    },
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
      "asOf": "2026-12-16"
     }
    ]
