@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-18T00:32:39+09:00",
+ "updatedAt": "2026-12-18T01:32:37+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "GM은 월요일에 나스닥 100에 합류했습니다. 내가 2027년에도 여전히 구매하고 있는 이유는 다음과 같습니다.",
+   "title": "GM Joins the Nasdaq-100 on Monday. Here’s Why I’m Still Buying in 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFpGWUxPbzY1UzlienZ3NUdIem9XellscWF3T090RTUyakhfczdFQVg0bVg3aHFPbmNtM3c1amlpUGRpcE1ab1pNSDJoZ1RWZlNjYXhmTzBGMzhLWlFjd25OaXJWT3FBZjR6NUpTT21WeEcza0xOOVc5dFBFZnk1SWh3d2ZFV1dxa0MyemdVRl9GNmk4dWc?oc=5",
+   "published": "2026-12-18T00:37+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.48,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "월스트리트 선물은 기술주가 상승하고 실업수당 청구가 감소함에 따라 추가 이익을 지적합니다: Dow Jones, S&P, Nasdaq",
@@ -51,32 +72,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트의 목요일 최대 배당주 호출: Microsoft, Wells Fargo, Devon Energy 등",
-   "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
+   "summary": "2026년 12월 17일 주식시장 뉴스",
+   "title": "Stock Market News for Dec 17, 2026",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMU1XNkNXTDNmbmR5cGxmM194UXhRd09ETzMtSUs0TzFrbUhVNlVEcWp1T3R3Rm5Wa0p4ZlMtU3NqWjlaRTUzck5fOUJrVVAxVERvVTU0Vmh3TlZJaWRMUWxaMWNVMGI1SEczVGJKSk1QRDBpaWliRVhjVzc1VDJKVlppeDg1X3NrSlAwbnk1Y016ZnhzZElzbFlMa1lVRHBLR21Wcw?oc=5",
-   "published": "2026-12-17T22:59+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "MSFT",
-     "name": "마이크로소프트",
-     "chgPct": 0.0,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500은 2011년 이후 가장 긴 월별 연속 하락세를 보이고 있습니다.",
-   "title": "The S&P 500 Is on Track for Its Longest Monthly Losing Streak Since 2011",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVloMUpSbDNTemt1VW9EMFoyM0VYcFI3bUJhREZ6aWRGcmt4X3E0QTVVdEU3TU1SdHdtUGV6bVpzOHlQRWh6OFhyUXUwaGFMQlp1bXV4RFRPZkVWbkgwQlhVallXbVdibk40MmNrVnlxaFcyWkZVWi1JZHA5RHNrT2hwbG9KWlpNRHJNdEdCVnllS0tDMUVN?oc=5",
-   "published": "2026-12-17T22:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOENtd0FGaTF4NUVVWnVSaEo4a2RzaTRyRzBISFk0QlhxT3Q0bk16bFNnaEc4aHByQTBHeGN6c2dXVU1wX1JuVzBhZTZvbkptb3N5ZjR4bjJGeE01d0pQODNtNllVWWtFOTY5dnhBbURhSWlIS2lMTnpQcHF3X01FaF9GSS1FQWRyejlpRVRUZ3BybFE?oc=5",
+   "published": "2026-12-17T21:57+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -93,11 +93,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 Jumia Technologies(JMIA)가 좋은 투자라고 생각합니다. 그렇습니까?",
-   "title": "Wall Street Analysts Think Jumia Technologies (JMIA) Is a Good Investment: Is It?",
+   "summary": "월스트리트는 세 가지 지수 선물이 모두 발전함에 따라 기술 랠리를 확장합니다 — MU, BB, RKLB, WULF 주식에 초점",
+   "title": "Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVHcxN012T2ZlMm1KeGp5UnZrOXpsSkZvUU9ialFpZ2RGclpsQ0xoZ0N3REJxQWtMNXRMRHUwQ2lySE1qTXVVamtVT2hidGhEX3ZTclpwVjBHSWdNSFdCLUlwcWp6YmxHcnY3SThpYThyd3RQZE9oVkhPdDR3QXY5M1FScW1ZR05BMVZIazR4aWRvTHV0SXZKeFgzeFZMZw?oc=5",
-   "published": "2026-12-17T22:30+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEhkbGhGUnZRVHJNdEo0WkNDQW1FRVNuOWlteVAtNGk4b1VkWV9xcVZtUHprNE5ySWZHSlNCOXl0dHZVbk1lZzRkcy16TzdUM1FzS3lhVWxCTl8tZGpfTUc2bThKSEl4ZVhVUkFVYWFoMW9xZnBMX2xmNXprMThqc05scTVjNnI2M0JqT3VNQVAtY0hJRWNuTHBaOA?oc=5",
+   "published": "2026-12-17T19:41+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -135,28 +135,26 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Stacy Rasgon에 따르면 칩 투자자들은 AI 지출이 최고조에 달했다고 \"완전히 믿고 있습니다\". 마이크론의 2030년 계약이 반론이다",
-   "title": "Chip Investors Are “Fully in Belief” That AI Spending Has Peaked, per Stacy Rasgon. Micron’s 2030 Contracts Are the Counterargument",
+   "summary": "Nvidia는 Lutnick 청문회를 통해 주요 중국 칩에 대한 우려가 해소된 후 3000억 달러를 추가합니다.",
+   "title": "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmpISUxuUHZ6VjdXaXZ3T21fNWdzSC1Bclp6akUxT205RWFCelJINEg3bzctdXZ6bm9rWVprRFB2NUozaTBoMU1GTWVwSUktNi1WVVlKSW9JT3dHMW5PSUVHb1pqdTZScHpPeU1XYmw4eXZQbEtsYmNyS2J5cnZuNmpvYlJUd3hEMjF3ZVlqbmtTZjJYMVpsS0M5cw?oc=5",
-   "published": "2026-12-17T23:55+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHMxNEp5cVlHcnNWTW9JazBZRHdjekgtQlhiSUNkTWxQM2pvV3lFdjJ1bDRIaGhyazNQZVN0VHJlY0hIWmxGTGpFUWZDRG12cWNCQTQzSTN0TUpuU2pNVkVadUN4d0Etc1NYNzBUbDlFN3hSX2ZaTkJzeWVwUVBJNDVSSEVYNDVZa3UzYlNBczY2Nm02blRUQkE4Yy0?oc=5",
+   "published": "2026-12-18T00:16+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.87,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
      "asOf": "2026-12-16"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "투자자들이 Lutnick 청문회, Micron 실적에 주목하면서 Nvidia 주가 급등",
+   "summary": "투자자들이 Lutnick 청문회, Micron 실적을 주목하면서 Nvidia 주가 급등",
    "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
@@ -183,30 +181,32 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "IREN 주가 급등 프리마켓 – Neocloud 회사의 첫 번째 Nvidia B300 기반 관리형 AI 클라우드 배포 개시",
-   "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
+   "summary": "Jim Cramer의 신탁은 그가 '마이크론에서 나가라'고 말하기 며칠 전에 마이크론 주식을 추가했습니다. 올해 주식은 여전히 ​​184% 급등했습니다.",
+   "title": "Jim Cramer’s Trust Added Micron Shares Days Before He Said ‘Get Out of Micron.’ The Stock Has Still Soared 184% This Year",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWs3YmUtSEhCYTN3dFFWQ1hpNHEyWm51cHk3NVF0QlB1akFwNXMyWGpJVG1McUg3V1RaRWpmaTE3cWJyV3RkVU0zT1ZpczJIb0dfbW11U1VhTXdFX3o0Nk9LeDUtYnJpekVvMkNUUjgyelZ6UENQRkZMMmNmUnY2WlJadTZtRnJfQ3lHdnhUdXdtMndHUEhmeU1RX3JVcGU0OGc?oc=5",
-   "published": "2026-12-17T23:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTBGOUtVeXpKSHZKS2JLQzJDcl9HcnBIbWxuUHhhak90Q05lNU55M3ZyRDNOUVYzbGVXTWY5bDVidGhnTmthOXBrTW4yZmZiLTYxemh3Y05rcC1ubmk3SEJSYzFhUkxBb3p6VFpxZHRLZFZyd3RSNDRGem1qZ0Rwa2xwdHpSX1lIcDgtM1loTGpKTkljODhfc1R3?oc=5",
+   "published": "2026-12-17T23:17+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.87,
      "asOf": "2026-12-16"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 주식은 절반으로 줄었고 채권 시장은 이를 예상했습니다: 오늘의 차트",
-   "title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day",
+   "summary": "IREN 주가 급등 프리마켓 – Neocloud 회사의 첫 번째 Nvidia B300 기반 관리형 AI 클라우드 배포 개시",
+   "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5",
-   "published": "2026-12-17T23:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWs3YmUtSEhCYTN3dFFWQ1hpNHEyWm51cHk3NVF0QlB1akFwNXMyWGpJVG1McUg3V1RaRWpmaTE3cWJyV3RkVU0zT1ZpczJIb0dfbW11U1VhTXdFX3o0Nk9LeDUtYnJpekVvMkNUUjgyelZ6UENQRkZMMmNmUnY2WlJadTZtRnJfQ3lHdnhUdXdtMndHUEhmeU1RX3JVcGU0OGc?oc=5",
+   "published": "2026-12-17T23:12+09:00",
    "holdings": [
     "soxl"
    ],
