@@ -1,13 +1,61 @@
 {
- "updatedAt": "2026-12-18T06:02:31+09:00",
+ "updatedAt": "2026-12-18T07:42:50+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "2027년 주식시장 붕괴가 걱정되나요? 제가 방금 더 많이 구입한 실전 테스트를 거친 주식은 다음과 같습니다.",
-   "title": "Worried About a Stock Market Crash in 2027? Here's the Battle-Tested Stock I Just Bought More Of.",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWhIRGVRaXFDcWgwSjZpSDRNMEU0SVQ2cEMyaWFURlRmcVVnRGxpRzVQX0VaRFVhV2gxMlBoV2JUeEw5SE5CTTJDM3JPYUZldDd5dTBsSTJDNXNTYnR5OGpjSTNETHV2dC00X1k3dU0yeHM1TFpDcWxmSUVlWFdCa0hkcEpOYTJkLTYtTGN2OVJzRHpkU1hyclhRRUlmQWctd0wtTXZlUTVsbkdrNEFIZmpCZFA?oc=5",
-   "published": "2026-12-18T05:48+09:00",
+   "summary": "오늘, 12월 17일 주식 시장: Nvidia, Micron 수익에 앞서 AI 칩 수요 재개",
+   "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMk1vdHhhbmR3UDNnZGxCTG5lZEUzb2p6LW93bTNqbXlQR0hIb0dMdHByWUVMbnZkRjZyRnpzdElKN05GU2FrY3BCbWVjeFBPLTN3Z3gzSnIzcndkMHZhWkVuN3VWS0hiWmNtd21ibzh2WUxRckk2ci0zMm9valgzWmw4eTA2alZXX1RYeUN6OUstTGhX?oc=5",
+   "published": "2026-12-18T07:06+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
+     "asOf": "2026-12-17"
+    },
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 11.75,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "마이크론, 매출과 수익에서 월스트리트 추정치를 상회",
+   "title": "Micron beats Wall Street estimates on revenue and earnings",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM1VxQ1g4QVFka3BNb1RDSkxBX3hfSVdUZnhUSmtEenlJeGJnU1FlY0h3ZFI3YXJxZEd3blhUREt4ZFB6WjlkeVk0eEZfTDU2UkZnNXZHTFgySHBIdlJtUm93LW1IU0owMFZWaThXUEYzeGRfWEtJdTZfeHZaekdQTGlNWkpWWmt2T3dzQ195TUFqbzlXX3FsUjk2UGp3cE90N3VJ?oc=5",
+   "published": "2026-12-18T06:46+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "AI 주식이 계속 상승한 후 S&P 500은 3.2% 급등하고 다우 지수는 1,000포인트 이상 급등했습니다.",
+   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+   "published": "2026-12-18T06:46+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -17,39 +65,24 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "미 국채는 월스트리트의 반등 속에 상당한 하락세를 이어가고 있습니다.",
-   "title": "Treasuries Extend Significant Pullback Amid Rally On Wall Street",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSWQ0ZFhDbzJDOEhXWEJzQlFYV3VfeDJ5WWpXOXlsZmhjUy1sVUgxWnRYcmRHaVpqa3pTd0Z4T2Y0X1RRS0h2LVNrUUtmRXJ4N3Q1WFRRVGFBa3ZnRkdCYzJEYjZMR1BKb1Jucmd0YUVLUDlycUstWlg0REFIZDBQTzRmRnJPX2trTi0tLTVqQ2NlbXhmdDZVaA?oc=5",
-   "published": "2026-12-18T05:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
+     "chgPct": 3.19,
+     "asOf": "2026-12-17"
+    },
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": 2.21,
+     "asOf": "2026-12-17"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Howard Lutnick의 증언으로 상원의원들은 좌절했지만 월스트리트는 안심했습니다.",
-   "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street reassured",
+   "summary": "Howard Lutnick의 증언으로 상원의원들은 좌절했지만 월스트리트는 안도했습니다.",
+   "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
    "source": "NBC News",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlBibE9kTjFzMTdOS19xLTkwaThYZnI3V05FeXQ3ekJhX2RIdFQzQllNQnBneUFNTHAxMWRqMUMwaEEtNEhRUnZDdURPSWMyRnBrcXZlUEkxcTB5VHh1cFZzOXc5am1FM29Xd21pNDNrVTdJbV80ZHRhQ0hrWjNiV2dIZ1JNWlA0Y0tqMVF0Z1pKOS0wVFlEVEE4Mm1BQnVI?oc=5",
-   "published": "2026-12-18T05:09+09:00",
+   "published": "2026-12-18T06:37+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -59,29 +92,8 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "나스닥은 2026년 다시 녹색으로 돌아왔지만 기술주는 여전히 최고치에서 22% 하락했습니다.",
-   "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXRGS2h0a1JQcFp1Qm5EeHpOQ3FmMUNNSW1wUnJyWV9MZDJKNV82b3BGaWRmLTFBWmZDYVVHZWxHRDQ2M3djUmRQQ3RTRE5pd19YX3o0d1cyN0E5TnBPaW51b3ZnZHd3bWRvWHYwVTZVdU9kY0RiMS13b01KSWZ1TS15V3dZOVVudVkyR0hHZkJWXzFaTGFj?oc=5",
-   "published": "2026-12-18T04:58+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.48,
-     "asOf": "2026-12-16"
+     "chgPct": 3.19,
+     "asOf": "2026-12-17"
     }
    ]
   },
@@ -101,75 +113,8 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 또는 Anthropic? 2027년 말까지 더 나은 성과를 낼 것으로 예상되는 주식 분석가는 다음과 같습니다.",
-   "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWpnYkJSQ2JWUTZ1SndVMUFzeFF0dC1ZVzREYXdiTXJnbVVvNzFhRlBWcmVLc3NxYUVWMnFIcnJEMEh3SWZzVWpEVXZ2S0F6ZUZDMGxGXzQ4czk4SlUwbVk2UXQ3R1JfUnJRdG9HaUJUU2poZ3FUUnFPbEJMRk04Z0RFbWE3eFBOM3haa1NMaFNMZmhmSHN6ZmdLdmhybWdMVUU5Vw?oc=5",
-   "published": "2026-12-18T05:36+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "투자자들이 Lutnick의 증언에 무게를 두면서 Nvidia 주가는 클라우드 비즈니스 모델 보고서에서 11% 상승, Micron 실적은 불투명",
-   "title": "Nvidia stock jumps 11% on cloud business model report as investors weigh Lutnick testimony, Micron earnings loom",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
-   "published": "2026-12-18T04:51+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.87,
-     "asOf": "2026-12-16"
-    },
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron Stock (MU)은 1분기 실적을 앞두고 Wells Fargo의 하향조정에 직면해 있습니다. 목표 가격은 860달러로 인하",
-   "title": "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5",
-   "published": "2026-12-18T04:46+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.87,
-     "asOf": "2026-12-16"
+     "chgPct": 3.19,
+     "asOf": "2026-12-17"
     }
    ]
   },
@@ -179,7 +124,7 @@
    "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
    "source": "NBC News",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
-   "published": "2026-12-18T03:50+09:00",
+   "published": "2026-12-18T06:31+09:00",
    "holdings": [
     "soxl",
     "kodex-nasdaq100",
@@ -189,18 +134,60 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
+     "chgPct": 11.75,
+     "asOf": "2026-12-17"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jason Katz는 Lutnick의 증언 속에서 Nvidia 주식에 반응합니다. 여기에는 몇 가지 중요한 사항이 있습니다.",
-   "title": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUmhjNWU4NWhVaTkyejM0eS1fUWd5UVVUUVZ6RWlxNVJ6aVNHUm1Rd0xia0ttNGlnV09tTUo5ZER1dUlRTTh2OU1mTVdsNUU1LTJzNGZEV0NNc28?oc=5",
-   "published": "2026-12-18T03:29+09:00",
+   "summary": "마이크론 주가는 높은 기대 속에 추정치를 가볍게 상회했음에도 불구하고 하락",
+   "title": "Micron stock falls despite handily topping estimates amid high expectations",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanhINTgweExfc3N4VTFrWXRkSEg4czB2dVdjZGpVamUtcHlUX1N1M2dRVVByakhWRG44MU9EUDBZcjVXcWl0ZF9meld2RkdPUkxKV0FvV3ppMmZ4cmxOX3pLR1NPRDM0TjVZb2FtZ1BQc01FanFHTzBpeUN3WWtKYmpITkpfQTFhRFlrR2dVUE85QlBJelRnd09OeFp4aDlBRk5NTXNRQjBlWFR3ZW56allPZU9Ud2tfcmxuQWthTkJ1NXR0ZHJFTXQyRHdoUG5ZdUpfaEdR?oc=5",
+   "published": "2026-12-18T06:21+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "마이크론 주가는 기록적인 분기와 360억 달러의 자사주 매입에도 불구하고 5% 하락",
+   "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5",
+   "published": "2026-12-18T06:13+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "AI 무역 랠리가 다시 시작됨에 따라 Nvidia 주가는 클라우드 비즈니스 모델 보고서에서 거의 12% 상승했습니다.",
+   "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+   "published": "2026-12-18T06:07+09:00",
    "holdings": [
     "soxl"
    ],
@@ -208,8 +195,29 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 3.41,
-     "asOf": "2026-12-16"
+     "chgPct": 11.75,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "마이크론은 매출이 4배 이상 증가하면서 수익을 앞질렀습니다.",
+   "title": "Micron beats on earnings as revenue more than quadruples",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5",
+   "published": "2026-12-18T06:06+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
+     "asOf": "2026-12-17"
     }
    ]
   }
