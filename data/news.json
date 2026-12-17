@@ -1,6 +1,75 @@
 {
- "updatedAt": "2026-12-17T23:32:32+09:00",
+ "updatedAt": "2026-12-18T00:02:25+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트 선물은 기술주가 상승하고 실업수당 청구가 감소함에 따라 추가 이익을 지적합니다: Dow Jones, S&P, Nasdaq",
+   "title": "Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&P, Nasdaq",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS29OTTNtTGVxOUhSRDVPZUhiZWhYZmR3RklLeVE5RjZTTTFwVW1yNjV4d3lOaENkd1Bjc3lrTWZXRTdtVWJySTNNc0FEa0VhZXd5Mmc2eXNDWmVjc2h2VmhlR3ltSHdtOFJjb2xOMGh1aW9yc0Rudk03UXFjRlgtTWxpZHhwTU1EVFFYRXF5SjVmUXptdy14dGVsQmplVTA?oc=5",
+   "published": "2026-12-17T23:20+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.48,
+     "asOf": "2026-12-16"
+    },
+    {
+     "symbol": "^DJI",
+     "name": "다우",
+     "chgPct": 0.43,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Jim Cramer가 목요일 주식 시장에서 주목해야 할 10가지 항목",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmRIZERrTTk4Q0JiMXlGTE14QlNzdVF4dWtuTVl0Ync3RWVQMEZPTlluVTM4bFB5WGJGM1Rxc004M2RuNi1qNklxdVI3eVRuekwzWVdlaU92OHRUSTB0Y2hNRnpjWmlTWXl5U08yYThYa1kyd1VJNE9JZFBhRDg0NVlpWFNoQTBFbHppQzAzWGdJSGRMblNvWlk5RmltWFczWTY0QUYzSzBLc21BUnAydDhpLUo?oc=5",
+   "published": "2026-12-17T23:03+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.17,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트의 목요일 최대 배당주 호출: Microsoft, Wells Fargo, Devon Energy 등",
+   "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMU1XNkNXTDNmbmR5cGxmM194UXhRd09ETzMtSUs0TzFrbUhVNlVEcWp1T3R3Rm5Wa0p4ZlMtU3NqWjlaRTUzck5fOUJrVVAxVERvVTU0Vmh3TlZJaWRMUWxaMWNVMGI1SEczVGJKSk1QRDBpaWliRVhjVzc1VDJKVlppeDg1X3NrSlAwbnk1Y016ZnhzZElzbFlMa1lVRHBLR21Wcw?oc=5",
+   "published": "2026-12-17T22:59+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "MSFT",
+     "name": "마이크로소프트",
+     "chgPct": 0.0,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "S&P 500은 2011년 이후 가장 긴 월별 연속 하락세를 보이고 있습니다.",
@@ -44,64 +113,28 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "월스트리트는 세 가지 지수 선물이 모두 발전함에 따라 기술 랠리를 확장합니다 — MU, BB, RKLB, WULF 주식에 초점",
-   "title": "Wall Street Extends Tech Rally As All Three Index Futures Advance — MU, BB, RKLB, WULF Stocks In Focus",
+   "category": "반도체 · 메모리",
+   "summary": "투자자들이 Lutnick 청문회, Micron 실적을 주목하면서 Nvidia 주가 급등",
+   "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEhkbGhGUnZRVHJNdEo0WkNDQW1FRVNuOWlteVAtNGk4b1VkWV9xcVZtUHprNE5ySWZHSlNCOXl0dHZVbk1lZzRkcy16TzdUM1FzS3lhVWxCTl8tZGpfTUc2bThKSEl4ZVhVUkFVYWFoMW9xZnBMX2xmNXprMThqc05scTVjNnI2M0JqT3VNQVAtY0hJRWNuTHBaOA?oc=5",
-   "published": "2026-12-17T19:41+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+   "published": "2026-12-17T23:52+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.87,
      "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식시장은 지난 50년 동안 단 14번만 이런 일을 했으며, 2027년에 다음에 무슨 일이 일어날지는 역사에서 분명합니다.",
-   "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTlnNFI3emRwRkUyRlVIQzR6R3lTR1dWUGNTQ0w2RXRHRzJINno1LWFsQzltbFdsY0daaWNPbk1IYjk2cTJBY3phMmhKOXBBYkxXczF5ZE93QThFb0FfeUN2dUFCcUdyYTlKaks0U0dTY1gybmozNThYc3lSMUJucHQzVTBtb0FYSmdVR3g3U1VZZi0x?oc=5",
-   "published": "2026-12-17T19:13+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
+    },
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트가 몇 주 만에 최고치로 랠리를 펼친 후 기술주 주도로 아시아 증시 상승",
-   "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUxLOVNaYW9aT0NyVU9VVHpQcXpVelJGdjlSRW9LZVptZHZ4QXhlVXNEZzlIV05xeXdFX0hLN1BYZUJfUXdrMnNKbFVPX2x5aTZwR3J3cmptV0o1ODRXY3ZKSkV2U0xxTjZvcXA0OExHMkotTDlrM0xBNmV0cFFIbVJUd1otQkE0X05hTU9EdENuU2VsT09hUVZBZVDSAaIBQVVfeXFMT2prZHR2NTREVEhfMTV3NGI1Q0x0M19wY2o3NlFDMUhZUVQzak84MkpHbUZKcV9OcjRldjkyYkpaTTdDYXJCT2l3R25UWjhlMjF1Y3JjaVU3VDdzVi1TMzhWZmM0UndmMTdIZTAwQUVjNWRuNGlIWTE3RmFCekJKMllLT1VwM0F5MlhKbzdzSnB2bWVnajNqdDAyYXdwcmJ2VDFB?oc=5",
-   "published": "2026-12-17T17:07+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.17,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
      "asOf": "2026-12-16"
     }
    ]
@@ -113,6 +146,25 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWs3YmUtSEhCYTN3dFFWQ1hpNHEyWm51cHk3NVF0QlB1akFwNXMyWGpJVG1McUg3V1RaRWpmaTE3cWJyV3RkVU0zT1ZpczJIb0dfbW11U1VhTXdFX3o0Nk9LeDUtYnJpekVvMkNUUjgyelZ6UENQRkZMMmNmUnY2WlJadTZtRnJfQ3lHdnhUdXdtMndHUEhmeU1RX3JVcGU0OGc?oc=5",
    "published": "2026-12-17T23:12+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 3.41,
+     "asOf": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주식은 절반으로 줄었고 채권 시장은 이를 예상했습니다: 오늘의 차트",
+   "title": "Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5",
+   "published": "2026-12-17T23:10+09:00",
    "holdings": [
     "soxl"
    ],
@@ -174,46 +226,6 @@
      "symbol": "ORCL",
      "name": "오라클",
      "chgPct": 3.79,
-     "asOf": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "칩주 반등에 SK하이닉스 보유를 위한 3가지 ETF",
-   "title": "3 ETFs For Owning SK hynix As Chip Stocks Rebound",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGZDbHRQNkMxZnlpQ3Y3LWROZ1VRWVFFbW5VX2l5T190Rm5aYlRabUw0WkNtN2pySUxmVEdYWllFRmpfaENvZm0tbWIwYk1rWVVlWnpKOS1FU3JlU0lCN2d6bC1xNllsTlBMejhVeGY3YjRSMDBkYTRydF9nNzNOYXVRSzJ6WUV4Q1BrN3Q2MUg?oc=5",
-   "published": "2026-12-17T22:11+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 4.08,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "반도체 주식은 계속 '반등'할 수 있지만 2028년 가시성은 제한적이라고 Wells Fargo는 말합니다 — NVDA, INTC, SNDK 목표 축소",
-   "title": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3Y3NFVodUJ4Q2dLOExiN2J2d2lPcThEQ0M2MmxkeGtTUWh6dWF4NkgxNklpSmpYcV96MUNQWXRSQUZoNFFSTlRPOUNQdnhGSWF0RkRGWllOdW5DWm5fWkNsazdYbURMNDM2b0NMa2hTMVlqZGhuOE5YNUVqZmRDdDNObGpTVWowM014czRDSTRxblJWdjhHSTdMRmU0MFZaeUVUZDlvczg?oc=5",
-   "published": "2026-12-17T21:32+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 6.57,
      "asOf": "2026-12-16"
     }
    ]
