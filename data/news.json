@@ -1,82 +1,13 @@
 {
- "updatedAt": "2026-12-19T00:34:25+09:00",
+ "updatedAt": "2026-12-19T07:42:34+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq",
-   "title": "Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq",
+   "summary": "Bragg Gaming Group은 최소 입찰가 부족에 관한 NASDAQ 알림을 받았습니다.",
+   "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1A0WXFuUnNvbGJ2eFFGOU4yZ1pORWxYVkh4LV9hdE1EYlhOSmFVNVRGdmU2QlQ2NHJtbzNNTTVZQW1FT1NwakpqbHNBNmZ5Nk44S29GTmRSNFFaejhfUzZJa21McDFtRS1aT2dDVjVQa3BTaFY2LUpPNE5BMk1YT090S1RyT1NRSlZ0ME1IcXN5Qm1lTmVMby04SXA?oc=5",
-   "published": "2026-12-18T23:20+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.24,
-     "asOf": "2026-12-17"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 4.14,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Market News for Dec 18, 2026",
-   "title": "Stock Market News for Dec 18, 2026",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbE5Qc2h4ajREZVQzOVdrRkJ6cGpXOFRJaDdJUG5TX0gwR0VPVVdNc3NuNnZFSDJHVUtTeE51aWY5MElNTmduQjFMbWt0OEhEN1lWZDU5dkVKYWtuQlhFY3NpbzFLUVVWQ3lOb2xxVEhXRjdGOTdsNFltdWxHaEFOOGtiTzY0YzhzcTN6LW10N3VxVE0?oc=5",
-   "published": "2026-12-18T23:08+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 3.19,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Our top 10 things to watch in the stock market Friday",
-   "title": "Our top 10 things to watch in the stock market Friday",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm9qUHNNQ1hLdU4yejNBNERSYmpIQy0yaVVVWTJJMDl2MkJySW1mMDRfNVUyTTQ1ODlUQkx5ZldHNlQ5OG94TGNUNnppeDVYQXZPa1pJVldyNlZaQVN1ZmNhWnRhNnBXYkVmM0RfN3ItZExiMDdyYVl1dEJTVTVLdGl1R291dm9ZblZvdGU5cUdlaUF4NTZ5d3FYa3RyWWFFZjh1OGZ0VQ?oc=5",
-   "published": "2026-12-18T23:02+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 3.19,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week",
-   "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdEFpZnNaUFg2VkhQajVfX3hINVFIeVV6MkV2T252NWFsNVJqYUVDc0RGNEpzMV9pNnREdW9SUFlSVGFDbFRjbl96SEJXdWRDcVc3R1dmVDRpb1Q4VFBEUFhFbnhJY3ZnU1dCRTdGLXozQ21pQ3Vnc1g2VGtuMjVJLS1oS3g2X2IwOEJNU01kaEY4X1Y5RlItdl83WU9COHg2NGJ6b3ppNVhTc0QzVTNGMDNBS2pFbHdN0gG-AUFVX3lxTE5TaVZGTlJrTDJPNFg3S3JoLW9YU0syQ1JzaUttbUxTbzJwal9FNXdxd1Z2NHN5MGRXbkxEY0RPYkZzd3luaHFZQndHOU5MS3liRUEtNTBib1h1TlJMU29sbGd5MU53cUEyamFQTzhDRENXZUhTekdNTHZWNVVFbVV2SU95a2xrcVB3RnVQcUp5eXRtckJoTy02R2FLUU14VnJKYmZ4amdUZUZEXzJKQ254bGt1UjlHYWU5QzhRbkE?oc=5",
-   "published": "2026-12-18T22:25+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5",
+   "published": "2026-12-19T07:00+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -86,18 +17,60 @@
     {
      "symbol": "^IXIC",
      "name": "나스닥",
-     "chgPct": 4.14,
-     "asOf": "2026-12-17"
+     "chgPct": 1.92,
+     "asOf": "2026-12-18"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite",
-   "title": "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite",
+   "summary": "Nasdaq-100 진입 60분 전 Anthropic의 Amodei Charms",
+   "title": "Anthropic’s Amodei Charms on 60 Minutes Before Nasdaq-100 Entry",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXpMMVpaRlIxLXJpUDJjTjZNa2JFSXdBYy0zUzJ3U21HT2dCazJhX0V6SktUQUZQUnFUWkFqNGs3eUpnRVVvX0xZX011dkd3WmRWbktYaEVWVllMUzZxR1pOV0laSFAxUGRreC1vd0wtVmo5aEVEYlZVay1rYUpHMDdiZ3lsNV9kV1V4NkYtYzI1Zw?oc=5",
-   "published": "2026-12-18T22:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlhIOFpZc0N0U2s3SVBtLTJJM1luVXFNa0NYNDRZVlJsMGQ0Qm96Qm5GYnFOZUdNSlNlSFNfZGFIQl9nMkhIQU5Qc0duSGNtRFpOcmZoSkpTdURpUjVuN2JvY1V3YjdwUUc5T1lCeURyZExUb1BpandaMEg1WmNSWVdCQkVPaFF3dUZodG92UkpmR0ZLTGhQbS1NbFdqT2sz?oc=5",
+   "published": "2026-12-19T06:16+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.92,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트가 일부 지침이 '압도적이지 않다'고 말하면서 마이크론 주가 하락",
+   "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5",
+   "published": "2026-12-19T02:15+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트 주가 랠리 시작",
+   "title": "Wall Street stocks rally rolls on",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5",
+   "published": "2026-12-19T02:08+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -107,37 +80,102 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 3.19,
-     "asOf": "2026-12-17"
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
     }
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
-   "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX2hRbjJIUGVDTGd5WVhNWE1wWU5nZlNKVFFXbDh5c3BiWDcxZkM0SE1MVXhFLXlDWVVLYWdiaGFqWVZjc0xjUV9meUZOd1R5SWhiMlVhZTBGWmZGZTBzRFZycVlUVmxzMks4Sk9ZNnU0V3VqbEZoYXJDS2JlTW5YbkE2TF9leGc4VExITkoxazdkVGZ0aGs0Z2JnbGdKdGJJX2Exa2dKX25jQTA4UU8tb1JVNEEtU3p1WTFtbWdNTU9TcGZ4U3RRbUNtM3VWV3A3RjMxTl80U1Exa2J5S0dBU0VVZ0FxMkZYNkh3ZjlWUG9Mb21TZUh6ZnZScDdIWGtVUmc?oc=5",
-   "published": "2026-12-19T00:04+09:00",
+   "category": "미국 지수",
+   "summary": "Anthropic, Nasdaq 100에 합류: 알아야 할 사항은 다음과 같습니다.",
+   "title": "Anthropic to join Nasdaq 100: Here's what you need to know",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHAxTEhEaHBRNmUzUEIxZEdhbEh3ZEpPcTdpZDVNa0JXV1pvUzFPejk0ckFpQjNycXZfOWlQal8wLV9RZlpSYVNuRFRNdnEyT0JnUXF0bjV2cTIxaUkzOXg1aTEwZUpDZFR1RGktbTQxYlh6dzU5LXFEOHpvdzV0Z3A3TzBTR3kyNzdsZGVlMUNNQXhFQUZRU2U0c3JORUFX?oc=5",
+   "published": "2026-12-19T01:43+09:00",
    "holdings": [
-    "soxl"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 8.73,
-     "asOf": "2026-12-17"
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.92,
+     "asOf": "2026-12-18"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
-   "title": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
+   "summary": "마이크론, 실적 후 급락. 주식은 지금 매수인가요?",
+   "title": "Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm40ZlI5M0xmZmJHQXM3YmtYWVBkRm5MejdMaXQzSWgxTk5iRkJpMEhITm93dW1aNjdsU1B0ZkQxSFF6aW8zWS1kT0tnWDZ6ZWNMcWQ2TWFTaVVaRmJkMVBwQUR4TnpRN1Fmak80TndEWDhkQm5XamZfbFpzQllRYWFybjBBTzNMY1I5TQ?oc=5",
-   "published": "2026-12-18T23:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWtoVHFZSXMwWXhyM3JFUFNEV0JJVUcwbF9GbjlWcW5FUWplZ193ZE9yZURfMlY3UHJBcmZhZGROaVVTbkYyd0NyZDNoSlZIYXNUNjNXWXJZcUZfUUVBbk9wZTdyc0lpVmJNMUpmS3llZzg2TVlUU3hISWEwRDR2S25HTldveEh5UWRqSzloU0xmb001alBhZkk4SkZma3hOaFFJ?oc=5",
+   "published": "2026-12-19T03:30+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "오늘 마이크론 주식이 하락한 이유",
+   "title": "Why Micron Stock Is Down Today",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1FidFEzdmJHMFQ5dUF3bjJRNC1sakwyRWw0WkdRUlBWb3VLTHhsNHA2dm9WV2xuenpEQ0RiM0RZMlJzS0lTSlliYVEwT2xZNy02Yk5MUmRJRU5qMGc0LVZSYjEwY19HN2l5N3ZtUzBmdTMzeXZOVXZpWUg1UFJveXZBd2VyZ1c3ZVlPb092VFV4VWg2eDhv?oc=5",
+   "published": "2026-12-19T03:19+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "마이크론의 몬스터 쿼터는 AI 투자자들에게 끔찍한 놀라움을 선사했습니다.",
+   "title": "Micron's monster quarter came with a nasty surprise for AI investors",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5",
+   "published": "2026-12-19T02:45+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "“자본주의 역사상 가장 빠른 상승”: AI 수익이 4000억 달러에 도달할 수 있습니다. Nvidia의 고객은 비용을 지불할 수 있습니다",
+   "title": "“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMk9NQldUekJ3cS1keTE3ZjBhTnY1dFZTdUhzZ2RBVENVNi1QVTFwTG9Pbm9TUmhneWl1STQxb2FleXpHQTdseThkNXhLektHdDB1dXFmZjVkRDAwcEpldDRTYllORGxMa1lldjN6cDdoZjg1T2hROWNDOG5CaW1TWlB3ZVNvRVl4dUM1LXY0QTBhLXhNZmhkYVRrM0pkazA?oc=5",
+   "published": "2026-12-19T02:08+09:00",
    "holdings": [
     "soxl"
    ],
@@ -145,18 +183,18 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 11.75,
-     "asOf": "2026-12-17"
+     "chgPct": 2.5,
+     "asOf": "2026-12-18"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron's monster quarter came with a nasty surprise for AI investors",
-   "title": "Micron's monster quarter came with a nasty surprise for AI investors",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5",
-   "published": "2026-12-18T22:35+09:00",
+   "summary": "Melius의 Ben Reitzes, Micron 자사주 매입: 회사가 계속된다면 주가는 고르게 상승할 것입니다.",
+   "title": "Melius' Ben Reitzes on Micron buybacks: If company continues, the stock will even out and appreciate",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEs4ZG5fdkNhamk3RTdfT2NnbVFuamphRlhjVGcyUVpqbHFwV1lxd0ZQVy1iYkhkOXBpNVdjY1A3Q0p4WUNxSWpmUmJMM1RlQXdzT055WWFfYWlERVhvSVNGLTlWVWk2V1VPY1E0U3FjQVFndEw0VTdEUENGWElScXdvckIzMC1HODFJa1pvMjg3VTBvQWtiWDNuV0N0NmRLWnk5ZnVpRW5mb29HbjRCZk1ydGRLd2tjZlVnX2VQZWt6X0tEYXZMN1VRVzVoa3phY0Q0SUhzQQ?oc=5",
+   "published": "2026-12-19T01:02+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -166,50 +204,8 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": 7.24,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Why Is SK hynix Stock Falling Today?",
-   "title": "Why Is SK hynix Stock Falling Today?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFpiLTJhRUJwd29jb0prZ1d4RnZTbktITWcyZ013SWVVbnBBdk1id2VQdlh0ekN0UGd3VGE3QzlSeWdLcTE2b0UySmJQMXNqd3dwc2Q0ZzZpekxDOWRBSGRzd2xGYUkzaHhEdUdYV18xTzNkdjJmVGlEejFBYkZ6NXc1MXRhQkUxSUhEd0dmajdDRkx3U3c?oc=5",
-   "published": "2026-12-18T22:27+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 4.08,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
-   "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNXX21XbWZWTkVrYm42WFFOVm91anlFWjZxdC1MLVpvZ0w4STVWeThSRVgxWURISVNLY0tYV29XaEo2YmYxenBCcVkyM1NJMWEwZ1BvSklfRUV0bklDRG9CdnhxclQ2aWh2azBWUldtTWxpbmgyZW93UnZIN2czT1NzelNnNVR5UjNQeU12Qmk2TG5faGF0eXhxQ1BxNDhvOWZQZXFR?oc=5",
-   "published": "2026-12-18T21:55+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.24,
-     "asOf": "2026-12-17"
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
     }
    ]
   }
