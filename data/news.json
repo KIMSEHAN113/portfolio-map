@@ -1,55 +1,76 @@
 {
- "updatedAt": "2026-12-18T09:42:08+09:00",
+ "updatedAt": "2026-12-18T22:10:40+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Singapore Stock Market May Find Traction On Friday",
-   "title": "Singapore Stock Market May Find Traction On Friday",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaUszelF5SF9XRUt5dlBGR0J0bUNEclZYSGFLWGw1LWF6bGpUbnUtTURmYnV5cHhtaER6T0IwdFVxaVB1TjhhWU1ib3NVbG1kelNLMFZac2ZNMDZNNm5HeVlNam1CdWdVV0lGQi12eV9yOUlrNlg4bWJTUHBsUlFtaGwzbnlzQQ?oc=5",
-   "published": "2026-12-18T08:59+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 3.19,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-   "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWdnbXptNkNlTTh4T3NBUWRVajBVU2NNcWxLa3ZSbm93OHdDWDJxWTIzV3ZCYW1TWkpYS2oyQkVybGl3ZzFwRldDTGtKNU9fdF96OFFOWkZvTUZXc2N4SG9HWFg1T1YyNk0wRWd1elV5Y0JXQU5JY1kzaFZ2QUNrRWl1empvYmtVZURPX2J1aGRoUlVHMjRlQU9WY2NULWlF0gGmAUFVX3lxTE1yVDgxNzdmN3NxX3pJY0Jveno4Nm9nbkhGS3d6UTQ4NW9ZYU12T3BZQXhSeG90NkZxb2E2WUVTakh6akFiMVUxSUxvb3E3cU1qSVVra0dzM1R0YzlNV0ZHZ3ljbEZqa2N1NUQtR3FPUUFtRkQ1LUEtamFlY3ZlcV82NVczamhPSUpHei0xaU5WZkpNRGltdUdEUDVOeXBhNVFUVll5NWc?oc=5",
-   "published": "2026-12-18T08:15+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 3.19,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
-   "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+   "summary": "The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak",
+   "title": "The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMk1vdHhhbmR3UDNnZGxCTG5lZEUzb2p6LW93bTNqbXlQR0hIb0dMdHByWUVMbnZkRjZyRnpzdElKN05GU2FrY3BCbWVjeFBPLTN3Z3gzSnIzcndkMHZhWkVuN3VWS0hiWmNtd21ibzh2WUxRckk2ci0zMm9valgzWmw4eTA2alZXX1RYeUN6OUstTGhX?oc=5",
-   "published": "2026-12-18T07:06+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkdYN3NVWjBFQjFoaTlnWms2SlhCeHIxQVBqSW9iWF81eVJFRkhnTUUxT3AyeHAwS1I5UTFpZkNMUFJNVUFRZkhJcExkMW90Z1BSSW56blo5M3V5NnhKbVVCTndNbHhYR3dJMHZldUdGdmpwTUMyU2pmSm51T01HVDJpREN3WkRGWER2Tzl3cw?oc=5",
+   "published": "2026-12-18T21:07+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 3.19,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "CytoSorbents Regains Compliance with Nasdaq Financial Listing Requirements",
+   "title": "CytoSorbents Regains Compliance with Nasdaq Financial Listing Requirements",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXhCT19HT1FiN3QwU0tmZlpZdWZST3pwa0V4MjhpeXR5NEZvV0VadUhqWm42UUVQZTNnc1F5Sk9kSUZfdThvU1BxeGpPSC1ja0cxemt1LV9ieUhscHhfd3UybGM5MTdUc1A2UXIydmgteEtTSklIRGYwa3hiM1dQZWp2aFRKY3U3Ny1NTTJPRHRPYjRGR00wcGNKVlpORWZEajI2Y3c3Q09yMlRMNFp4RzN3NA?oc=5",
+   "published": "2026-12-18T21:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 4.14,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic's ride to the Nasdaq-100: Here's what to know",
+   "title": "Anthropic's ride to the Nasdaq-100: Here's what to know",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDY0SzBTRlk4dzNxRHhxSURGZFNaMkxLYi1iUjdXWS03Wl9hWC01bkZnTC1wS1hGVUI1cDFNd2lJd19rLUM1MzJoZ1UxUmdOcFNUNlRUckExbmxMNTljR0Fvd0otSjB6YloxQkxSN3Z6RDhqS20xV2MwWk1QdDFOSUV2TkNWZlVadWw3Xzl3a202UmZWMmZIUXdmaw?oc=5",
+   "published": "2026-12-18T20:54+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 4.14,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump",
+   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXFRWFl1U3dtQWJpZWFpNTdGa2ZOTWlqc3NIQnl5TmpNZXJmbnJQenFNOEF2Nk9mWElpc1VrVFUwNlU1elNyLXlad1doQU0tRjl0ZHVVR2o3anZuWWlhMDBCMkZDbjU2X3VzY0ZOZEk2N0xnZTFpdlpObFFiV2p3YWRSaENRM2pQY2FZSEdwXzFkUXFxWlFkTnZJdmZ2eUFnR2pTLU5QVms1TDJoQ2VqSmt3?oc=5",
+   "published": "2026-12-18T20:53+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -63,68 +84,41 @@
      "asOf": "2026-12-17"
     },
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 11.75,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 4.14,
      "asOf": "2026-12-17"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
-   "published": "2026-12-18T06:46+09:00",
+   "summary": "Micron earnings test tech-fueled stock market rally",
+   "title": "Micron earnings test tech-fueled stock market rally",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5",
+   "published": "2026-12-18T20:14+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 3.19,
-     "asOf": "2026-12-17"
-    },
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": 2.21,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
-   "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlBibE9kTjFzMTdOS19xLTkwaThYZnI3V05FeXQ3ekJhX2RIdFQzQllNQnBneUFNTHAxMWRqMUMwaEEtNEhRUnZDdURPSWMyRnBrcXZlUEkxcTB5VHh1cFZzOXc5am1FM29Xd21pNDNrVTdJbV80ZHRhQ0hrWjNiV2dIZ1JNWlA0Y0tqMVF0Z1pKOS0wVFlEVEE4Mm1BQnVI?oc=5",
-   "published": "2026-12-18T06:37+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 3.19,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
      "asOf": "2026-12-17"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
-   "title": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+   "summary": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+   "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlY1UWJ3eXRwUXJ2a1laSTBld1F5SWluUllvMWZ3Tmlmdkc2aWlqUlU5QXpqQm95T291MkJOTVRCVzlaU1pubHZUcEdKakotQkJxZ3ZqdnBZQW1OcjR5NFcteHI3eGxtS2tpRmJKSVJsTDBoaGF3bU83YUhvOVFlT1I2WWJRTHBYb3BmMFZNbENDQQ?oc=5",
-   "published": "2026-12-18T09:26+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOG9Xd2ZNd0gxSThiMUxPNElUOGV4YktZRGZqdTR1NG9TRnBUQzN1V1FfWnBsZEdLamg5ZjV2ZXFwUjFUZGF4SkRqUGR0bFgwSU04azVKb1lDSWk3RFp1ZW9ORG5TaUhMRmhPdWtod2xjbEphZ0VRX1F4bGowcmZtRVUxT1NEZjZVY29iUENvR0htUGVKSUVpb2lBQQ?oc=5",
+   "published": "2026-12-18T21:53+09:00",
    "holdings": [
     "soxl"
    ],
@@ -134,68 +128,41 @@
      "name": "엔비디아",
      "chgPct": 11.75,
      "asOf": "2026-12-17"
-    },
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron keeps cashing in on AI, but its stock falls",
+   "title": "Micron keeps cashing in on AI, but its stock falls",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQTdKMmd1eGpHUUdpWnJZQzg5Y1FQcndHeU5lUDJIYVZGSThybjlXLTJycVl2M3RYNlcxLW1KUXFNRHFYWjNGTHNyTFZHTlZfZ3M2ekN3Uk40RzBvMGpkUGNXelNybnJt?oc=5",
+   "published": "2026-12-18T21:13+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
     {
-     "symbol": "INTC",
-     "name": "인텔",
-     "chgPct": 9.21,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
      "asOf": "2026-12-17"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron Technology Q1 Earnings Call Highlights",
-   "title": "Micron Technology Q1 Earnings Call Highlights",
+   "summary": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
+   "title": "Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1BXMEMyV1ZKd1A5cWRKcjRPa0JvS3lFWDlYRWs2dk9uWXpQMXB1MDJaMW5aTUZ6TndrbVJRNjlxbjBwc3R3V2pLZVpTcmRzOHVXenBBbjE0eW00ak94QmlJLWpMeGRlQmc3RU0xMFp6UEI2cXBHYm43eWd6LXBMWDk2MVpxQnNPMGMxUUE3SGsxVzI3UmRmcWtaOFhsZ09B?oc=5",
-   "published": "2026-12-18T09:12+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.24,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron beats Wall Street estimates on revenue and earnings",
-   "title": "Micron beats Wall Street estimates on revenue and earnings",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM1VxQ1g4QVFka3BNb1RDSkxBX3hfSVdUZnhUSmtEenlJeGJnU1FlY0h3ZFI3YXJxZEd3blhUREt4ZFB6WjlkeVk0eEZfTDU2UkZnNXZHTFgySHBIdlJtUm93LW1IU0owMFZWaThXUEYzeGRfWEtJdTZfeHZaekdQTGlNWkpWWmt2T3dzQ195TUFqbzlXX3FsUjk2UGp3cE90N3VJ?oc=5",
-   "published": "2026-12-18T06:46+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.24,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-   "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
-   "published": "2026-12-18T06:31+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUlZNlRBWlVQdkNCMV9OTHNvaUJHM1JjcGV2MHhTeng2a2J0VmFhOHVyU1M2bXE1a3NqaUp3aS1YZFU0bERNYjFQRl9yU2pOcWphXzA4RUFBQ004cXZmVm1xUkhrWTJfR2VyY0Y2Uk00TmQzX1pqcDlQT3FueUZ0Qkx1T0NKXzduSHhFZDFhUjZJNjlTbjdjM2VZN2lka1Yy?oc=5",
+   "published": "2026-12-18T20:50+09:00",
    "holdings": [
     "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
@@ -208,11 +175,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron stock falls despite handily topping estimates amid high expectations",
-   "title": "Micron stock falls despite handily topping estimates amid high expectations",
+   "summary": "Micron Technology Shares Fall 6% as Second-Quarter Revenue Outlook Falls Short of Some Analyst Expectations",
+   "title": "Micron Technology Shares Fall 6% as Second-Quarter Revenue Outlook Falls Short of Some Analyst Expectations",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanhINTgweExfc3N4VTFrWXRkSEg4czB2dVdjZGpVamUtcHlUX1N1M2dRVVByakhWRG44MU9EUDBZcjVXcWl0ZF9meld2RkdPUkxKV0FvV3ppMmZ4cmxOX3pLR1NPRDM0TjVZb2FtZ1BQc01FanFHTzBpeUN3WWtKYmpITkpfQTFhRFlrR2dVUE85QlBJelRnd09OeFp4aDlBRk5NTXNRQjBlWFR3ZW56allPZU9Ud2tfcmxuQWthTkJ1NXR0ZHJFTXQyRHdoUG5ZdUpfaEdR?oc=5",
-   "published": "2026-12-18T06:21+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTld0NFNfZXpEU3ZPNm05ZUIydXpUUjNYeGNQaUdYNGhlVzZncUhreWxkVTQ1VlYtS3BCMko2Zm1FSVRvRFlJQ1QxanFXZWJzOXNIT3BxTWNuS0Q5aTFySE1ieHpqM0t5dkh1a1VEajNQQXdIeXUzdDlSTUVOakxudG1Rd0oxX2ZNYW9QNkplcXFvdnVmY0VDd0xRX3Q?oc=5",
+   "published": "2026-12-18T20:14+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -223,6 +190,25 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": 7.24,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
+   "title": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX2hRbjJIUGVDTGd5WVhNWE1wWU5nZlNKVFFXbDh5c3BiWDcxZkM0SE1MVXhFLXlDWVVLYWdiaGFqWVZjc0xjUV9meUZOd1R5SWhiMlVhZTBGWmZGZTBzRFZycVlUVmxzMks4Sk9ZNnU0V3VqbEZoYXJDS2JlTW5YbkE2TF9leGc4VExITkoxazdkVGZ0aGs0Z2JnbGdKdGJJX2Exa2dKX25jQTA4UU8tb1JVNEEtU3p1WTFtbWdNTU9TcGZ4U3RRbUNtM3VWV3A3RjMxTl80U1Exa2J5S0dBU0VVZ0FxMkZYNkh3ZjlWUG9Mb21TZUh6ZnZScDdIWGtVUmc?oc=5",
+   "published": "2026-12-18T20:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": 8.73,
      "asOf": "2026-12-17"
     }
    ]
