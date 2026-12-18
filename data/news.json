@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T07:42:34+09:00",
+ "updatedAt": "2026-12-19T08:00:52+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -108,6 +108,31 @@
   },
   {
    "category": "반도체 · 메모리",
+   "summary": "Apple과 Nvidia가 동일한 P/E 가치로 거래된다면 Nvidia의 주식 가치는 얼마나 될까요?",
+   "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSi1xQ3lDN0hMNUxBZkIzcjR3dkREWWhOMzhJR1kyYnpOdmRXdmgxbTgxeUVTY3dQU3IzZlhTMmFfMTh6dE9yOURlUnJtUVBMbERqaFluVko1amEweDl6aWd2RjlGb281Zzd3Y2hrWHp5bHNkT25ZcFJDeHJKY3EzVDBTNFpNTFpEM0puNHloZ2Y5Y18wRkE?oc=5",
+   "published": "2026-12-19T06:32+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.5,
+     "asOf": "2026-12-18"
+    },
+    {
+     "symbol": "AAPL",
+     "name": "애플",
+     "chgPct": 2.75,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
    "summary": "마이크론, 실적 후 급락. 주식은 지금 매수인가요?",
    "title": "Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?",
    "source": "Yahoo Finance",
@@ -184,27 +209,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Melius의 Ben Reitzes, Micron 자사주 매입: 회사가 계속된다면 주가는 고르게 상승할 것입니다.",
-   "title": "Melius' Ben Reitzes on Micron buybacks: If company continues, the stock will even out and appreciate",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEs4ZG5fdkNhamk3RTdfT2NnbVFuamphRlhjVGcyUVpqbHFwV1lxd0ZQVy1iYkhkOXBpNVdjY1A3Q0p4WUNxSWpmUmJMM1RlQXdzT055WWFfYWlERVhvSVNGLTlWVWk2V1VPY1E0U3FjQVFndEw0VTdEUENGWElScXdvckIzMC1HODFJa1pvMjg3VTBvQWtiWDNuV0N0NmRLWnk5ZnVpRW5mb29HbjRCZk1ydGRLd2tjZlVnX2VQZWt6X0tEYXZMN1VRVzVoa3phY0Q0SUhzQQ?oc=5",
-   "published": "2026-12-19T01:02+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.22,
      "asOf": "2026-12-18"
     }
    ]
