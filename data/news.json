@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T00:32:35+09:00",
+ "updatedAt": "2026-12-19T00:34:25+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -152,33 +152,6 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-   "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5",
-   "published": "2026-12-18T22:55+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": 7.24,
-     "asOf": "2026-12-17"
-    },
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 11.75,
-     "asOf": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
    "summary": "Micron's monster quarter came with a nasty surprise for AI investors",
    "title": "Micron's monster quarter came with a nasty surprise for AI investors",
    "source": "Yahoo Finance",
@@ -215,6 +188,27 @@
      "symbol": "000660.KS",
      "name": "SK하이닉스",
      "chgPct": 4.08,
+     "asOf": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+   "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNXX21XbWZWTkVrYm42WFFOVm91anlFWjZxdC1MLVpvZ0w4STVWeThSRVgxWURISVNLY0tYV29XaEo2YmYxenBCcVkyM1NJMWEwZ1BvSklfRUV0bklDRG9CdnhxclQ2aWh2azBWUldtTWxpbmgyZW93UnZIN2czT1NzelNnNVR5UjNQeU12Qmk2TG5faGF0eXhxQ1BxNDhvOWZQZXFR?oc=5",
+   "published": "2026-12-18T21:55+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": 7.24,
      "asOf": "2026-12-17"
     }
    ]
