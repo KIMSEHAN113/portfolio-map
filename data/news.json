@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-20T08:21:28+09:00",
+ "updatedAt": "2026-12-20T08:54:32+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
+   "summary": "시장 대패에서 랠리까지: 우리가 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
@@ -108,25 +108,6 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "2027년 더 나은 AI 주식: Nvidia vs. Anthropic",
-   "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGFmNF95MnZiQll4WDJaeFJEQkxKVUg0VmVxTTh1cDZvVWNQUkZjdFdpeEZnUjFTdWdMUkxXczM4T2dMUlo4cnFHRlhQYU10ZHNkMllBNmQ5b1VycVN0NEpwTktPUWxTc21kOWpGMVlZUXRsZFU0UmRwdHJqY1hjY2h1U1Njb2RRVzhrb1l1bklJc3gxNTlF?oc=5",
-   "published": "2026-12-20T08:05+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
    "summary": "2027년 말까지 Nvidia의 주가는 어떻게 될까요?",
    "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
    "source": "Yahoo Finance",
@@ -207,6 +188,25 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Selloff는 Palo Alto Networks 주식 및 AI 소프트웨어 성장을 다시 감시합니다.",
+   "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVUtbVliclRZQ0FqclBHOVdnVVE0NkVPczVLb0dGU2RLSWNvVzVUaFBLQkU5Q2VocTM3MENLSXl4ZkxnVzRhVnk5Q0JILWxjOThMQkRralRoRWg0WjJfX29pcFRTQTM2a1J1VnJPQW9hUFpvUXVlU2xneWlGcXZNM1V1eUVsMDVDUXV5cHhIVXhRQ1haT0VUVg?oc=5",
+   "published": "2026-12-20T00:09+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.5,
      "asOf": "2026-12-18"
     }
    ]
