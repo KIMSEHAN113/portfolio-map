@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:00:52+09:00",
+ "updatedAt": "2026-12-19T09:36:29+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -24,11 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Nasdaq-100 진입 60분 전 Anthropic의 Amodei Charms",
-   "title": "Anthropic’s Amodei Charms on 60 Minutes Before Nasdaq-100 Entry",
+   "summary": "Grandstand, 최저 가격 부족에 관한 Nasdaq 통지서 접수 발표",
+   "title": "Grandstand Announces Receipt of Nasdaq Notification Letter Regarding Minimum Price Deficiency",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlhIOFpZc0N0U2s3SVBtLTJJM1luVXFNa0NYNDRZVlJsMGQ0Qm96Qm5GYnFOZUdNSlNlSFNfZGFIQl9nMkhIQU5Qc0duSGNtRFpOcmZoSkpTdURpUjVuN2JvY1V3YjdwUUc5T1lCeURyZExUb1BpandaMEg1WmNSWVdCQkVPaFF3dUZodG92UkpmR0ZLTGhQbS1NbFdqT2sz?oc=5",
-   "published": "2026-12-19T06:16+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXBUXzBvWmZCQV9rZHBLTk5EQm5tdGxBNkZIUmkzUFhCMk1UUUJiaFZGV0ZfVEpVcjVNd2lwZ3VJV0RZV0hadGxlVk0xWk92WHN4N2xrSkc2YkFCSEZMWDlFU0lLUWVjXzBQbDZGTi1JQndOZEVNVGN6S1lPT0NMNHl5OS1pN09QM2xHbWJvX2F2ZXdISFpBM3JyQ0R6R05VX05TZEFGUVZDTnVkTkJfakN1TQ?oc=5",
+   "published": "2026-12-19T06:15+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -45,7 +45,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트가 일부 지침이 '압도적이지 않다'고 말하면서 마이크론 주가 하락",
+   "summary": "월스트리트가 일부 지침이 '압도적'이라고 말하면서 마이크론 주식이 폭락했습니다.",
    "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5",
@@ -87,21 +87,42 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic, Nasdaq 100에 합류: 알아야 할 사항은 다음과 같습니다.",
-   "title": "Anthropic to join Nasdaq 100: Here's what you need to know",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHAxTEhEaHBRNmUzUEIxZEdhbEh3ZEpPcTdpZDVNa0JXV1pvUzFPejk0ckFpQjNycXZfOWlQal8wLV9RZlpSYVNuRFRNdnEyT0JnUXF0bjV2cTIxaUkzOXg1aTEwZUpDZFR1RGktbTQxYlh6dzU5LXFEOHpvdzV0Z3A3TzBTR3kyNzdsZGVlMUNNQXhFQUZRU2U0c3JORUFX?oc=5",
-   "published": "2026-12-19T01:43+09:00",
+   "summary": "오늘의 S&P 500: 주식 시장 개장 시 투자자들이 알아야 할 사항",
+   "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYm5FOEM1NWMyeGdET1hxNFVVSUY4RUxfVTB4eGtxdzdhMTdieWtGSHNYMm5SYmdhLXNWaDFzTFQ2aGlRLWRlSXBvVVlHM0haTS1PMjFYWWtsMWY3RnBfU2NERzhkbWZtNHctZkJ2RWUzNVY5SDIzRC1Id083VjhKVHVOaXZNa0FtZ0tSd0JpOHZpWWE2NEE?oc=5",
+   "published": "2026-12-19T00:09+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.92,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "1분기 실적이 사이클 피크 우려를 만나면서 마이크론(MU) 주가 하락",
+   "title": "Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BVUZlYkQxWGVablRmS1dPWnFvTmVpT1pKWU9Mb3dNb3R3ek8yWDcwUVJONVlrTzZjaVZSbHZQYXlmdEZZdlRGc000X0g1RzhENzQybHl0Z1gtam84aGlMYUM0eGw5RHBNZHhTdS1EVklYM3FKNlBvckdWSzlZUQ?oc=5",
+   "published": "2026-12-19T08:14+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
      "asOf": "2026-12-18"
     }
    ]
@@ -127,6 +148,32 @@
      "symbol": "AAPL",
      "name": "애플",
      "chgPct": 2.75,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Michael Burry는 Nvidia와 Oracle 주식에 대한 새로운 위험을 보고 있습니다.",
+   "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+   "source": "Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTN4RjEzMUpLbG85NDB6MlAzLTFHaTZMQ29mSi1lUGo2eU0xMjQwSjhWU0NrNm9YQ3RuUFpucjZIN2Zoc1BVR1pUZE1HTTFrVFNPNXNTelBXUDJRU0RFd2NyVXlYRzZDQUpoM2lQc3VjM2o0ZW96MUs2SnpucHVUeno0SmtRZw?oc=5",
+   "published": "2026-12-19T06:07+09:00",
+   "holdings": [
+    "soxl",
+    "orcl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.5,
+     "asOf": "2026-12-18"
+    },
+    {
+     "symbol": "ORCL",
+     "name": "오라클",
+     "chgPct": 0.37,
      "asOf": "2026-12-18"
     }
    ]
@@ -169,46 +216,6 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": -6.22,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "마이크론의 몬스터 쿼터는 AI 투자자들에게 끔찍한 놀라움을 선사했습니다.",
-   "title": "Micron's monster quarter came with a nasty surprise for AI investors",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5",
-   "published": "2026-12-19T02:45+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.22,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "“자본주의 역사상 가장 빠른 상승”: AI 수익이 4000억 달러에 도달할 수 있습니다. Nvidia의 고객은 비용을 지불할 수 있습니다",
-   "title": "“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMk9NQldUekJ3cS1keTE3ZjBhTnY1dFZTdUhzZ2RBVENVNi1QVTFwTG9Pbm9TUmhneWl1STQxb2FleXpHQTdseThkNXhLektHdDB1dXFmZjVkRDAwcEpldDRTYllORGxMa1lldjN6cDdoZjg1T2hROWNDOG5CaW1TWlB3ZVNvRVl4dUM1LXY0QTBhLXhNZmhkYVRrM0pkazA?oc=5",
-   "published": "2026-12-19T02:08+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
      "asOf": "2026-12-18"
     }
    ]
