@@ -1,76 +1,13 @@
 {
- "updatedAt": "2026-12-19T09:36:29+09:00",
+ "updatedAt": "2026-12-20T07:55:18+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Bragg Gaming Group은 최소 입찰가 부족에 관한 NASDAQ 알림을 받았습니다.",
-   "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5",
-   "published": "2026-12-19T07:00+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.92,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Grandstand, 최저 가격 부족에 관한 Nasdaq 통지서 접수 발표",
-   "title": "Grandstand Announces Receipt of Nasdaq Notification Letter Regarding Minimum Price Deficiency",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXBUXzBvWmZCQV9rZHBLTk5EQm5tdGxBNkZIUmkzUFhCMk1UUUJiaFZGV0ZfVEpVcjVNd2lwZ3VJV0RZV0hadGxlVk0xWk92WHN4N2xrSkc2YkFCSEZMWDlFU0lLUWVjXzBQbDZGTi1JQndOZEVNVGN6S1lPT0NMNHl5OS1pN09QM2xHbWJvX2F2ZXdISFpBM3JyQ0R6R05VX05TZEFGUVZDTnVkTkJfakN1TQ?oc=5",
-   "published": "2026-12-19T06:15+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.92,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트가 일부 지침이 '압도적'이라고 말하면서 마이크론 주식이 폭락했습니다.",
-   "title": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5",
-   "published": "2026-12-19T02:15+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.22,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트 주가 랠리 시작",
-   "title": "Wall Street stocks rally rolls on",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5",
-   "published": "2026-12-19T02:08+09:00",
+   "summary": "시장 대패에서 랠리까지: 우리가 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
+   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
+   "published": "2026-12-20T03:19+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -87,11 +24,74 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘의 S&P 500: 주식 시장 개장 시 투자자들이 알아야 할 사항",
-   "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+   "summary": "어-오! 월스트리트의 가장 큰 거품(아니요, AI 아님)이 투자자 눈앞에서 터질 것 같습니다.",
+   "title": "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYm5FOEM1NWMyeGdET1hxNFVVSUY4RUxfVTB4eGtxdzdhMTdieWtGSHNYMm5SYmdhLXNWaDFzTFQ2aGlRLWRlSXBvVVlHM0haTS1PMjFYWWtsMWY3RnBfU2NERzhkbWZtNHctZkJ2RWUzNVY5SDIzRC1Id083VjhKVHVOaXZNa0FtZ0tSd0JpOHZpWWE2NEE?oc=5",
-   "published": "2026-12-19T00:09+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGg0OVhlN3J5eTlkMmJuR3RCMFdQZ1B5N2Jyc2xBT1ZMNkVBWDNnWWM2dnk0dVVvUGZHWHRXbkxxWGIyZVFGcXMtRzNncnVFdWNxdVFzVnpjQW1lWG1INUFLbXo1Y1pLRHpiaWpUN3EtNEFDUnhLV3RtSUhNcnBBazJCLVJTdjVvWDk1QTQ5OGZiOTkzelE?oc=5",
+   "published": "2026-12-19T23:26+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Joe Terranove는 2026년 주식 시장을 '비정상'하고 '탄력적'으로 만드는 요인에 대해 자세히 설명합니다.",
+   "title": "Joe Terranove dives into what makes 2026's stock market 'abnormal' and 'resilient'",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaGR1cTdhZ2RjdzRqRkxVNWxCM3dQUDREeEFzRS1OekVYdjJfYmxpQTZCV205NXdFOVpCSlVGUHhBS3dGc0ZRMDQxamVVZ0ZXTHU4cnF0T1JsTFhPUjA0dE11Z3pnU25FSU90dDVubXA3ak5Xcm9sUFdURlJvS3EwUm5Wck9tdE45STBoY2M3b1BkQjNVWXJkbi01cEthWnpYMGh0dXNkM1ZCVGtsS2dMa2tZVTBrVE04cHhQeg?oc=5",
+   "published": "2026-12-19T23:15+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "5개 월스트리트 은행은 2027년 S&P 500이 8,700+를 기록할 것으로 예상하며 역사가 이를 뒷받침합니다.",
+   "title": "5 Wall Street Banks See the S&P 500 at 8,700+ in 2027 — and History Backs Them Up",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalluNFRZYUhPSUN5d2Jhdy1JVlhmQkRyYmxqWXpvYk9NSnp0amVuYUxuR0w2SmtNeUsxdnBDaTQzai14d0F0Z2paTlpZQ3JVaF9jRlVFMzdZNllFQlEzbDh4Zzc3MVMtQmp2OFllREdhR1A5Q3RYUU5DaGgtMkgxTGVQMjUtQ25td1VSeFNINXNTZw?oc=5",
+   "published": "2026-12-19T19:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "주식시장은 155년 동안 단 두 번 목격된 일을 하고 있습니다. 역사는 이것이 다음에 올 수 있다고 제안합니다.",
+   "title": "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVVWUE1RYXg5Yk5IdGNYV0hEaGdSNlU3T2NwdzZsSjlLVmVxVDlVaWJvbjd2bDR5RkU3MUVLMTc5Mm5uTndmUWlUWGhudW9zLUxUc1VNZ0pwRXQyYXBZcVR1SXB2b21VZkRjdElscGVHZTZXQmtxT0JkSy10b2M1Y25td1c4RFNScTg3Nm54LXBBRDFrN1gzYTd4MVRLOFU?oc=5",
+   "published": "2026-12-19T19:10+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,32 +108,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "1분기 실적이 사이클 피크 우려를 만나면서 마이크론(MU) 주가 하락",
-   "title": "Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BVUZlYkQxWGVablRmS1dPWnFvTmVpT1pKWU9Mb3dNb3R3ek8yWDcwUVJONVlrTzZjaVZSbHZQYXlmdEZZdlRGc000X0g1RzhENzQybHl0Z1gtam84aGlMYUM0eGw5RHBNZHhTdS1EVklYM3FKNlBvckdWSzlZUQ?oc=5",
-   "published": "2026-12-19T08:14+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.22,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Apple과 Nvidia가 동일한 P/E 가치로 거래된다면 Nvidia의 주식 가치는 얼마나 될까요?",
-   "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+   "summary": "2027년 말까지 Nvidia의 주가는 어떻게 될까요?",
+   "title": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSi1xQ3lDN0hMNUxBZkIzcjR3dkREWWhOMzhJR1kyYnpOdmRXdmgxbTgxeUVTY3dQU3IzZlhTMmFfMTh6dE9yOURlUnJtUVBMbERqaFluVko1amEweDl6aWd2RjlGb281Zzd3Y2hrWHp5bHNkT25ZcFJDeHJKY3EzVDBTNFpNTFpEM0puNHloZ2Y5Y18wRkE?oc=5",
-   "published": "2026-12-19T06:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONTZRMzZhaEhJOGN4Y04wa1dwWmZyZkJpc1pPc2RweUtyaEFVMWh6OW5lRXZhdUhBT0hhcWNZV05KZWFvbXdIeG1VcnV2NzRaQjJwUi0tYllrOWZxMVV6ZVNvQm85M1kxZkNzRnZ6Sjcxb0JpRWlUdFQtRFZQWDZqOGRhNjZfWG1ESzVYX2p6MHZGeG5JaGpUU3BCV3g?oc=5",
+   "published": "2026-12-20T06:12+09:00",
    "holdings": [
     "soxl"
    ],
@@ -143,79 +122,91 @@
      "name": "엔비디아",
      "chgPct": 2.5,
      "asOf": "2026-12-18"
-    },
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Qualcomm Stock은 AI 인프라 분야에서 미국 칩 승자를 찾는 데 앞장서고 있습니다.",
+   "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm1XRTNLUFZ4MTZBOXc5aG5vcm84bW5fenZZcmpNVlpLM0hCMDM0endaV25UVlM5QVM0NVFidDFKaG9uTGJJbTZGM0ptaWJvWklzTW8zcGVwR0JtU01VMlBiVGx6Mlo1OHlfUWc0M0EzVWVqOEMtRmQ0QXlLSWI3Y3V1bDdnN21OQi03REVUNXFFZmpHQU83SHln?oc=5",
+   "published": "2026-12-20T06:08+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
     {
-     "symbol": "AAPL",
-     "name": "애플",
-     "chgPct": 2.75,
+     "symbol": "QCOM",
+     "name": "퀄컴",
+     "chgPct": 0.5,
      "asOf": "2026-12-18"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Michael Burry는 Nvidia와 Oracle 주식에 대한 새로운 위험을 보고 있습니다.",
-   "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
-   "source": "Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTN4RjEzMUpLbG85NDB6MlAzLTFHaTZMQ29mSi1lUGo2eU0xMjQwSjhWU0NrNm9YQ3RuUFpucjZIN2Zoc1BVR1pUZE1HTTFrVFNPNXNTelBXUDJRU0RFd2NyVXlYRzZDQUpoM2lQc3VjM2o0ZW96MUs2SnpucHVUeno0SmtRZw?oc=5",
-   "published": "2026-12-19T06:07+09:00",
+   "summary": "마이크론의 중국 매출은 '한 자릿수 범위'에 그쳤다고 CEO가 밝혔습니다. 중국, SK하이닉스 대신 타깃 주문 삭감",
+   "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWHRRNVdDM0VabmJrX1QwanFTQ2lpeEF2b2c0QlhRamxmZWx0UnhBTm9DY1JZc3RibnplX3c0bzNrMnV2YjZYa1F1a0ViNFpYUU9xT3hhb1lHdFlLQ1c5T0hmWV93YnA5ME1hNW81V2NqNEhSYktYMjd2dUxhSDBwOHlGVUp1MERlcmtCREFJMDdEdTl5U3ZoOEd6cw?oc=5",
+   "published": "2026-12-20T04:21+09:00",
    "holdings": [
-    "soxl",
-    "orcl"
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    },
+    {
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": 0.08,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Goldman의 Ben Snider에 따르면 시장에서는 메모리 이익이 오늘날과 \"같지 않을 것\"이라고 말합니다. 마이크론의 2028년 계약에 동의하지 않음",
+   "title": "The Market Says Memory Profits Won’t “Look Anything Like” Today’s, per Goldman’s Ben Snider. Micron’s 2028 Contracts Disagree",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdW1xam9QaldmWVczbVpWc2ltTm1OclI0LXY4RzNUR0dCUk9KcTlPTU9rU2xRUXJZWHVPVTQtaUdJaTVYWTVua2ZJRHBTU2VwWkdLMHZlRlFFc1JqQkpQT1p5VDU3SHFka0RKN1hTTEFnOWNmTmdXeGpoRUNDOUdJVUhONGR4b0RfbWNNakdLbEFWY2p1WGphU2t6NA?oc=5",
+   "published": "2026-12-20T03:07+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Selloff는 Palo Alto Networks 주식 및 AI 소프트웨어 성장을 다시 감시합니다.",
+   "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVUtbVliclRZQ0FqclBHOVdnVVE0NkVPczVLb0dGU2RLSWNvVzVUaFBLQkU5Q2VocTM3MENLSXl4ZkxnVzRhVnk5Q0JILWxjOThMQkRralRoRWg0WjJfX29pcFRTQTM2a1J1VnJPQW9hUFpvUXVlU2xneWlGcXZNM1V1eUVsMDVDUXV5cHhIVXhRQ1haT0VUVg?oc=5",
+   "published": "2026-12-20T00:09+09:00",
+   "holdings": [
+    "soxl"
    ],
    "moves": [
     {
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    },
-    {
-     "symbol": "ORCL",
-     "name": "오라클",
-     "chgPct": 0.37,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "마이크론, 실적 후 급락. 주식은 지금 매수인가요?",
-   "title": "Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWtoVHFZSXMwWXhyM3JFUFNEV0JJVUcwbF9GbjlWcW5FUWplZ193ZE9yZURfMlY3UHJBcmZhZGROaVVTbkYyd0NyZDNoSlZIYXNUNjNXWXJZcUZfUUVBbk9wZTdyc0lpVmJNMUpmS3llZzg2TVlUU3hISWEwRDR2S25HTldveEh5UWRqSzloU0xmb001alBhZkk4SkZma3hOaFFJ?oc=5",
-   "published": "2026-12-19T03:30+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.22,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "오늘 마이크론 주식이 하락한 이유",
-   "title": "Why Micron Stock Is Down Today",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1FidFEzdmJHMFQ5dUF3bjJRNC1sakwyRWw0WkdRUlBWb3VLTHhsNHA2dm9WV2xuenpEQ0RiM0RZMlJzS0lTSlliYVEwT2xZNy02Yk5MUmRJRU5qMGc0LVZSYjEwY19HN2l5N3ZtUzBmdTMzeXZOVXZpWUg1UFJveXZBd2VyZ1c3ZVlPb092VFV4VWg2eDhv?oc=5",
-   "published": "2026-12-19T03:19+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -6.22,
      "asOf": "2026-12-18"
     }
    ]
