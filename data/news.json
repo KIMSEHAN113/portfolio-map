@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-20T07:55:18+09:00",
+ "updatedAt": "2026-12-20T07:56:47+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "시장 대패에서 랠리까지: 우리가 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
+   "summary": "시장 대패에서 랠리까지: 월스트리트의 주식 폭락 주간을 헤쳐나간 방법",
    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
@@ -194,19 +194,21 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Selloff는 Palo Alto Networks 주식 및 AI 소프트웨어 성장을 다시 감시합니다.",
-   "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+   "summary": "투자자가 Micron의 1분기에 대해 알아야 할 3가지",
+   "title": "3 Things Investors Should Know About Micron's Q1",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVUtbVliclRZQ0FqclBHOVdnVVE0NkVPczVLb0dGU2RLSWNvVzVUaFBLQkU5Q2VocTM3MENLSXl4ZkxnVzRhVnk5Q0JILWxjOThMQkRralRoRWg0WjJfX29pcFRTQTM2a1J1VnJPQW9hUFpvUXVlU2xneWlGcXZNM1V1eUVsMDVDUXV5cHhIVXhRQ1haT0VUVg?oc=5",
-   "published": "2026-12-20T00:09+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSjlDb2I2WDk1Q09rMVFXWEtIZmhIOWNQMHJjbDdMTEhIdXV1Q3dKdE12My1xUzl5clZoZVV3MHZZOUNNTWhMUHdpNWtpSng5NHBMckE2UU9raVBtVl9uUl92RWhQaXVIMDFNaS1qY0NrdUVrWjl1bi1ZZVhVNzVwaUtkNHhJdFlSQWRGYzBTa180QThHMnpfM1d3Wmc?oc=5",
+   "published": "2026-12-20T02:02+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -6.22,
      "asOf": "2026-12-18"
     }
    ]
