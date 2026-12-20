@@ -1,34 +1,13 @@
 {
- "updatedAt": "2026-12-20T22:13:25+09:00",
+ "updatedAt": "2026-12-21T07:44:15+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "올해 배당금 투자는 S&P 500을 압도했습니다. 2027년 소득 쇼핑 목록은 다음과 같습니다.",
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbExObm9ZT29nam80elJ0NmF0T3NNWHhkWDYyNEotOTZHVUlsWGhibWRBNksta0hSX1djLVM0Ry1IRVlrd20tdzg3dVNVbGdsNUNaenNOSUFYajBiOE1jNDE5UEtxNC1hUGstZ2FaMmxqRU5w0gF6QVVfeXFMTy1aVzREcFIzQkRZRC1HU2lqSTN3Y0FSQV9DczJ5MHpnRDFuYWd4LUtTUWR2ZnRBRFg2UWV2c1hERUI1RG9JUUVHVEpPaDJmV3hIN0Rkb0xSUzZGU2g0MExoamJlSWxWNUo0UFA3em1vY19jYTh6QU93b1E?oc=5",
-   "published": "2026-12-20T21:45+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.46,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "역사가 반복된다면 주식시장은 2027년에 크게 움직일 것이다(힌트: 좋은 소식이다)",
-   "title": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
+   "summary": "오늘 호주 주식 시장: 월스트리트 랠리와 인플레이션 초점에서 ASX 선물 상승",
+   "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkplWlJ3QldqS1k1UUd2eW1TRFVER1VjRnZld185eVE2RlBEU2N0ZGljVkFSZ0lSbkxsbHlQYkV1UnBIWUZRdllmckt5MENUTUlkaGJhSEZjREFQdlNSU005N2o4OU9zZHhGUm04QW1Ubjc1S3huWjU3TnRJN2pmLUFuVWRhSnB0My0xWGRYTXMwZTcxMnc?oc=5",
-   "published": "2026-12-20T19:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUC1xdUpQelBJQWR3MnREakY5RmpDZGpFakh1eTloR1VOY0s5U28tVElCbzJ4dWJQamlnSWdmQ195djBYMktPcGJkQlRLck1GTlFqQ3pCcVpDei1CN2JONFBaNlZVN2RIRzdmeldSRi1oZTZDaTh4ZVR6Y0RDLVB3YlRtQWVkSmJSSTVCQUd3NENja05BcHAwOWZCWnRYVnc?oc=5",
+   "published": "2026-12-21T06:08+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,11 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "워렌 버핏은 주식시장이 붕괴한다면 이것이 투자자들이 할 수 있는 가장 현명한 조치라고 말했습니다.",
-   "title": "If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make",
+   "summary": "JPMorgan은 월스트리트의 경기 침체 위험이 거의 45%에 달하며 이는 경제학자들의 예측인 26%보다 훨씬 높다고 말합니다. 은행 주식이 나타내는 신호는 다음과 같습니다.",
+   "title": "Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUFTdEloeHoyZE1oTUJ4VUpfaUh3ME5zZUxfZ1lLREJ4M1MxaF9YSFFoS0lPaUdHZGdJYUI1bkkyLWFMXzRXb0s1VncwVEh1TVZLQklPdWRMOWJnSmpjaWNHcWpGV1RiRHZMeUF3cEZIc29yQ3ZicDltT0ZKeWJ3RDRibVFvOFBGdGhUamhqVi1tbEQ2WTlzYUlVc2tUaHFTVVE?oc=5",
-   "published": "2026-12-20T19:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVNmTVFRX3QxNGNzVmNseHlUNnpveFhVMDU2S09IcG5lNWM3MmJRUU9HSUZMRlEzcnluZWJDN1NCdlEtZ1M3X1dlZTkxaUZHN2pjTFh4WHpta3pCeGFjeFh0X2hRRTZ1M1hvb3BlaXllVHdiWGxsNXRxOWZYczNFV09sZGtmOHUyYkQwUk5pU2Y?oc=5",
+   "published": "2026-12-21T04:00+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,11 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "여기 2027년 주식 시장 플레이북이 있습니다",
-   "title": "Here’s my stock market playbook for 2027",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNllUbGpWWV9OdzZQOFpVem5NaVUxUHNERDZrWGhCYXBPNW85cmViRzVnQUxrQWZYTEExVnVjeDRNNmRwQnBGbnRkY2pXdWFBVFZTOTlXeExFQi1RTmt3WHZVd21uX0tsTmVNVHYyeUxMOV9YaG9JN3lpRlVlckdlNg?oc=5",
-   "published": "2026-12-20T17:06+09:00",
+   "summary": "'결국 성탄절 불빛': 월스트리트는 최근 AI 거래 불안 속에서 산타클로스 랠리 가능성을 주목",
+   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
+   "published": "2026-12-21T03:29+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -87,11 +66,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "몬트리올 은행 S&P 500 일일 위험 통제 지수 원금 보호 예금 채권, 시리즈 290(F 클래스) NL(743098A2)(BMBJVXX)",
-   "title": "Bank of Montreal S&P 500 Daily Risk Control Index Principal Protected Deposit Notes, Series 290 (F-Class) NL (743098A2) (BMBJVXX)",
-   "source": "Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5veTdCSFFVYXpFZmx2a04xMVJvWUktX3ZRNmdWdWozNDNtNi1pTVdnc1U3eHdaODhGd1hqUGZxUEVRWFJ0RDJhczY0ZTJXclZjT0dVc2F5dnlZZHZJ?oc=5",
-   "published": "2026-12-20T16:44+09:00",
+   "summary": "월스트리트는 Devon Energy를 매수로 생각합니다. 여기에 누락된 번호가 있습니다.",
+   "title": "Wall Street Thinks Devon Energy Is a Buy. Here’s the Number It’s Missing.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUUw2NlptYkFsdVpNMGVBcVFNdWdLR291M19uOVd2Q0Znck85TWlzNzNtTnJETU9SeVZFMjNYUXJ4M2djTUd6M204YVV6WE40UnlXLWRLT2p5MVFsd2pWTFFjd3NMZmZoOEROay13aDNadGMyalF5NXNWMDRiaV94OXlRWW5UWV8yd0dMVWFUSlg3dw?oc=5",
+   "published": "2026-12-21T02:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "끔찍한 새로운 인플레이션 보고서는 도널드 트럼프 대통령의 경제와 월스트리트의 AI 기반 주식 시장에 재앙을 초래합니다.",
+   "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU5RbVBLZ2E4VVNmbkV6Wlk0eTJ6V1hxNVl5T0dDaWVlSEx5aXV2N3VXNnhtSzBkY3U3VnFmTzRYaHI4R3kwVF9jSVNqUEpmWEdqa2lUb1JmV0NpajM1WmJ3YjQwR3RjN3BsMVBDdnVCaU52Z3ctTGxpWWFZa19wVFJkUTdZREpmaE1panYyRmFobTQtSWZZOUp0MTdoX2o3S1U3UEMxd2M?oc=5",
+   "published": "2026-12-21T01:21+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,38 +108,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia, AMD, Arm은 2,000억 달러 규모의 AI 칩 기회에 큰 투자를 하고 있다고 Beth Kindig는 말합니다: '월스트리트는 당황하고 있습니다'",
-   "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+   "summary": "Nvidia(NVDA), 상원이 수출 억제 조치를 통과함에 따라 AI 칩 수익 공유 공개",
+   "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
-   "published": "2026-12-20T17:16+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 1.12,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아는 메가캡보다 \"밈 주식에 더 가깝게\" 거래하고 있습니다. 수익 추정치는 그렇지 않습니다.",
-   "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDlPMC1FSXp0al91el9ITjN5cHgzR2FxWklsWDNoZlVWN3RVeW1vaERzbE5LSTJERWVlVll6TTRjWHJldXpzZjBibWRWQW9BZllaU2wwLVZYNDNzaTJBSWx5UVJmcmM4YWdBTlJaWXY5Q1h0Uml6dFVjN09oTGg3cHB2Mk5LOFREWDR2eVl1WFdsclpONWZpRFpZbUphZjA?oc=5",
-   "published": "2026-12-20T17:02+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+   "published": "2026-12-21T06:07+09:00",
    "holdings": [
     "soxl"
    ],
@@ -154,30 +127,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가는 141달러입니다. 2027년에 240달러로 돌아갈 수 있을까?",
-   "title": "Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?",
+   "summary": "마이크론 주가는 사상 최고치보다 34% 하락했습니다. 딥을 매수할 시간인가?",
+   "title": "Micron Stock Is Down 34% From Its Record. Time to Buy the Dip?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUlNlRGJJOXpUaTRkMUp0VjE5aU5XNnpxSk9xemE5bndFTTFQMDNST1RzUXR1TjVnZ3pqS05LR1lncjNFeTFnZ2xPWTB2VnB3MzdLNzBrWU56N3BxME5fXzVWSUloaDhYUEhQcTdzUkEwbXh3RkZZSkZwVU01b09SR01vd3EwYzNrTzJja29fSExxOEJH?oc=5",
-   "published": "2026-12-20T11:50+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron 주가 밤새 거의 7% 하락: Sanjay Mehrotra는 2028년까지 메모리 시장이 '완전히 공급 부족'이라고 말합니다.",
-   "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market ‘Totally Undersupplied’ Through 2028",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTBRS3ZPV1hHNlNVUG1icENzYUpoQ0NfWm5kdjdSNFhiWUh2aXlZS1hIcWdGWjVYSGpMUnZqRTVWVmc2bmtMSnN3N3BLX2ZYdzNkV00zc2NUMU5La1B2Q2o4SWNlSE5kRGdvLTVDcmFHUEk3N2tOczBVX3NTcUZjTzRoRjdHQXdjZ2I3QzRPY2tVenpyY2JGTQ?oc=5",
-   "published": "2026-12-20T11:30+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmFNamdFMklKSXNjakN4OWh6cHd4RGxBcjJHdHZWLWRzUjVMT19RdjRRa1FNbUpZY1JTaEprTjY0MFdBQTc4dEk0eExfek9IYUdLWmQzcTM0anJIOTMyUmlkVTdfeFMybm5pUl9HZkVZNGtucmtaSlI2VFF3UGhPbkdhbTB4aG5SVkpXVjRFaVZqbTFWTWM4?oc=5",
+   "published": "2026-12-21T01:57+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -194,11 +148,49 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "2027년 더 나은 AI 주식: Nvidia vs. Anthropic",
-   "title": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+   "summary": "상원이 칩 수출 통제 법안을 통과시키고, 하원에 패키지를 보냅니다.",
+   "title": "Senate passes chip export control legislation, sends package to House",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGFmNF95MnZiQll4WDJaeFJEQkxKVUg0VmVxTTh1cDZvVWNQUkZjdFdpeEZnUjFTdWdMUkxXczM4T2dMUlo4cnFHRlhQYU10ZHNkMllBNmQ5b1VycVN0NEpwTktPUWxTc21kOWpGMVlZUXRsZFU0UmRwdHJqY1hjY2h1U1Njb2RRVzhrb1l1bklJc3gxNTlF?oc=5",
-   "published": "2026-12-20T08:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+   "published": "2026-12-21T01:22+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": -0.03,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "역사에 따르면 만약 이런 일이 일어난다면 Nvidia의 주식 가치는 2027년에 10조 달러 이상이 될 것이라고 합니다(현재 가치는 3조 3000억 달러 미만입니다)",
+   "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGRLNjBTOEp5X1VxbTBWcW41cE1XNVJNLXJLaThrV29BeER2UnVwR0VuZDRSUzgzVUVkQXVvX21lQ0k1WHN0R3NLN3F0T3YxNFF5WWo1SjROa05jeUdhR2VRYXdfdzFKcFQwRDhNUi1aVExJTEFCV0VoNzlkcWR6RDk4VFIyZG9xV284UmRjUFdFQ29tMWZDdVJGZVlNUQ?oc=5",
+   "published": "2026-12-20T23:51+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.5,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Cathie Wood는 방금 Nvidia를 팔고 이 칩 스톡을 샀습니다. 그녀의 지시를 따라야합니까?",
+   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
+   "published": "2026-12-20T20:05+09:00",
    "holdings": [
     "soxl"
    ],
