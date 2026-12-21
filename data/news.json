@@ -1,27 +1,6 @@
 {
- "updatedAt": "2026-12-22T07:43:22+09:00",
+ "updatedAt": "2026-12-22T08:00:54+09:00",
  "items": [
-  {
-   "category": "미국 지수",
-   "summary": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
-   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjA4MGcyby04aVIzMEROTXhLNDd4SExsTXc2Q0VtUUFGelJ0YVZzVFVZR2sxd0NIYjAxQkFVT3EwOUlaYnZkTXhYckZLQ1p3aEZuOGZfbERTRmc0SjVtQlMyN0x6ODhKUHhmUTNXUUhIRlkzR2pjOVVDV2daUlk5QlNJaVdsOE0yM0lOMTRjS3NpcU9DS0Y1elV1Z0wtZw?oc=5",
-   "published": "2026-12-22T07:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
   {
    "category": "미국 지수",
    "summary": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
@@ -87,11 +66,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
-   "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk9DMjZFZlNlbDhBbzl3bVVSTGl1Nm9abDU5WlhCdlJXQmpGSkRRVHhHNXpabW1wS0Zqdlc2cjd5MnV5VmRSQWxEQ2JzdkVPVFVwX3VlcE1VTDJudllPZkJZelR5MEhySzkyVEpaYWNONU14UzJ6WGVUVXozdXVNWVI5Skk5YnYyOFlUMFJPZVV4MnBNNElidGNSWVBfdTQ?oc=5",
-   "published": "2026-12-22T06:10+09:00",
+   "summary": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3lJLUVzdG42RE51NzRaUkFobFhFek15bXJia2Q5UFlJVVZFbzEzYVpHQ001TWJMS05RQ2NRcXlaemNIamxqRlhnWmNLWFQ4YWdUdkNXclh1a2tEQzhzcFZFWWc4YUZ1c25FQ3pYX19lMnEzT2dBeVl0bXFXU2JsQmtJY0FaUTRXSjNVb1h2T1hUY0dSYnpBb0VSbTl2LTdEd1N6bWRMUWZHaVVnVE0wUTZubUtWa0U?oc=5",
+   "published": "2026-12-22T05:21+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -102,6 +81,27 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlVPSm1TU3laOVhrb1VOMDVtTmRpYUVqV3JhUERoWjA2QjBuMnB3MmhoR1pTM281eTBWZENZWGZUaTZqWWhvUEUyRzRNVUpzbHYzeW80ZDNlRTkxMW1NVEVENE8tU0VER1BmbDNYQTJLTTdjWFYwUU9Rb0d3UVp1UjNHempka0ZhSG9aQnBhSE9MUlJQeGdxU2djLVdfUQ?oc=5",
+   "published": "2026-12-22T05:00+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.52,
      "asOf": "2026-12-21"
     }
    ]
@@ -148,25 +148,6 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
-   "published": "2026-12-22T04:15+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
    "summary": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
    "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
    "source": "Yahoo Finance",
@@ -186,6 +167,27 @@
      "symbol": "AVGO",
      "name": "브로드컴",
      "chgPct": 2.24,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
+   "title": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVE9wUDB3cjFNMzVhelRhWXU3bnQzaGt2RU5rUFRiQndNaUNzMEd2bFoycldhazRoRlBaYlZETkJZXy1PMjljSTZaRmtvOFBZRm5CeDlkRHo3QXQtYnZVcWt1QzdNTHJia0MxSnRnSFI1eVNNODF5MS1naE1xcE4wenJFV0tDTnFSeG1DaHU4bVNza0szWTZsdDhLWQ?oc=5",
+   "published": "2026-12-22T02:50+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -0.79,
      "asOf": "2026-12-21"
     }
    ]
