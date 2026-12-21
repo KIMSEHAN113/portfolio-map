@@ -1,13 +1,34 @@
 {
- "updatedAt": "2026-12-21T12:33:01+09:00",
+ "updatedAt": "2026-12-21T22:11:28+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Gilead의 78억 달러 암 투자, 3개의 FDA 마감일 및 새로운 S&P 500 진입자 — 이번 주 주목해야 할 생명공학 주식",
-   "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+   "summary": "Is the stock market open on Christmas Eve, Christmas, and New Year's?",
+   "title": "Is the stock market open on Christmas Eve, Christmas, and New Year's?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0p1UVhfMVgtUHlETElkaFM4NEhobjhQS1BZSXhUOUNwbW1PTy1ycldNZFA3c29fdVJnam5PTk41ejVOYUJxalVKM2FaaWZKQ04yRkdTTU9IN0RkS0k5eERJZUVRSVVLa1ZaS1ExQm9xcE9UbVNRV05ZSjRSTlhRR0hXeUpqdnJkTDJz?oc=5",
-   "published": "2026-12-21T11:29+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXdaVDItd3lKNGJac1A5d2tIZGc5ZFY2RVhobkhjbzQ4OXNIeHJfMVlOWHJ3Q0g0RUZWRUJoSklsQ0ZBdXJYMHFETGkyWkVwZE0tbXRGLUxnSWIwQmxtemhsTUpHVWVXM2VfUkQ3RjNrSV82a0JMbDUyQVpqSE50SUVKWEZOVy1hUVRia3RfRU85TVQ2M0h3bElsWWgtR1VQb3dGbmt2NDlReXp0M0YtZ0lvb1RXeDJ5dXowU2EzZWtWb1FWanR4cEtmbE1EbUc5ck5GMUdxNnU?oc=5",
+   "published": "2026-12-21T22:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
+   "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamRYU2pXRzBoTUx2ZXBiSDV3R3lVWDBHZ1JZaTFqWmo1SnlCMjlReUFfUGV5TmNkT2l6ZnI1RnNaVE40bXFYUUlITmlRQUNEa0RmTEtZdHhhOXlPcGdLTTZMM2FDUkpZVkszTjc5bTg4Y1liaFdPdlg1VmduZmw5UEY3RmNDdm5Pbmxfc2NkOVh3Sm5xdkww?oc=5",
+   "published": "2026-12-21T21:52+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -15,20 +36,20 @@
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.46,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.92,
      "asOf": "2026-12-18"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "오늘 호주 주식 시장: 월스트리트 랠리와 인플레이션 초점에서 ASX 선물 상승",
-   "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUC1xdUpQelBJQWR3MnREakY5RmpDZGpFakh1eTloR1VOY0s5U28tVElCbzJ4dWJQamlnSWdmQ195djBYMktPcGJkQlRLck1GTlFqQ3pCcVpDei1CN2JONFBaNlZVN2RIRzdmeldSRi1oZTZDaTh4ZVR6Y0RDLVB3YlRtQWVkSmJSSTVCQUd3NENja05BcHAwOWZCWnRYVnc?oc=5",
-   "published": "2026-12-21T06:08+09:00",
+   "summary": "What is the 'January Barometer' and can it predict the stock market in 2027?",
+   "title": "What is the 'January Barometer' and can it predict the stock market in 2027?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHBldVRVRzRWRnZfWXMyUTVFU3NKZUtraXRyRmpHME11RGFFSnY4UGQ3LVlQNFFLamEyU1FhME5vSkMzam95WkozUHJySGVBV000S3FNU3d5TmFVNWZobW5rVGpXVExZYWVGUG1OeDV2bUU5cE9GYWkycVlGSzYxSDhYdmhiMGFNdWhRaWl5cEM?oc=5",
+   "published": "2026-12-21T21:50+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,11 +66,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "JPMorgan은 월스트리트의 경기 침체 위험이 거의 45%에 달하며 이는 경제학자들의 예측인 26%보다 훨씬 높다고 말합니다. 은행 주식이 나타내는 신호는 다음과 같습니다.",
-   "title": "Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVNmTVFRX3QxNGNzVmNseHlUNnpveFhVMDU2S09IcG5lNWM3MmJRUU9HSUZMRlEzcnluZWJDN1NCdlEtZ1M3X1dlZTkxaUZHN2pjTFh4WHpta3pCeGFjeFh0X2hRRTZ1M1hvb3BlaXllVHdiWGxsNXRxOWZYczNFV09sZGtmOHUyYkQwUk5pU2Y?oc=5",
-   "published": "2026-12-21T04:00+09:00",
+   "summary": "Wall Street's word of the year",
+   "title": "Wall Street's word of the year",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPYWNUWTlXcDJDUHhTbnc4STZYdnN0X3NlRVVHLXc0V1RSSHFlYWZUakpXamQwWS1wOHVITFlmM09WRHJCRmw2amYtVFhVNHhlTXRObllJdEJybDF0clRBaHhPN3lrY0hu?oc=5",
+   "published": "2026-12-21T21:20+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,38 +87,23 @@
   },
   {
    "category": "미국 지수",
-   "summary": "'결국 성탄절 불빛': 월스트리트는 최근 AI 거래 불안 속에서 산타클로스 집회 가능성을 주목",
-   "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+   "summary": "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
+   "title": "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
-   "published": "2026-12-21T03:29+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3N6M2JtVkhGb3ZVTTdNbDV5Qlp3NlVQbGxPOEhENjE4WEl5aEgweWJvQXVhc2l4VHljZVhJcmRDWU9JdkFQVXdGajQyN3gzSzdUb09jYW1jc19DeFpMQ3VwaXhFcVdrRGw4RURVRkVBa3RpNXZyNDVreDI0RmY3MEtZWlZvTmhOazZOdHdUYmVZSDNYVlBlWm1R?oc=5",
+   "published": "2026-12-21T21:07+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.46,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 1.92,
      "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 Devon Energy를 매수로 생각합니다. 여기에 누락된 번호가 있습니다.",
-   "title": "Wall Street Thinks Devon Energy Is a Buy. Here’s the Number It’s Missing.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUUw2NlptYkFsdVpNMGVBcVFNdWdLR291M19uOVd2Q0Znck85TWlzNzNtTnJETU9SeVZFMjNYUXJ4M2djTUd6M204YVV6WE40UnlXLWRLT2p5MVFsd2pWTFFjd3NMZmZoOEROay13aDNadGMyalF5NXNWMDRiaV94OXlRWW5UWV8yd0dMVWFUSlg3dw?oc=5",
-   "published": "2026-12-21T02:50+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
+    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
@@ -108,11 +114,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아(NVDA), 상원이 수출 억제 조치를 통과함에 따라 AI 칩 수익 공유 공개",
-   "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+   "summary": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
+   "title": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
-   "published": "2026-12-21T06:07+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDYxc1RyN0VhOG8tRjY4SFNpN250YWU5MzMxeXJuekEzVEhZWkw1SzRlWXdZRFRvLUw5T0RJa2xTUUR5empaMWt5YW9DWk1RZDIyQ1p0TnBicUMzSWM2V0hGS1dRR1hrVnFrOFBUUHNPNXZsOU51UkI0MU9oNjR6WUlUTVhyb253bURpWG1wMi1ZUm1CbDhSdDk1U1k?oc=5",
+   "published": "2026-12-21T20:06+09:00",
    "holdings": [
     "soxl"
    ],
@@ -127,11 +133,51 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "마이크론 주가는 사상 최고치보다 34% 하락했습니다. 딥을 매수할 시간인가?",
-   "title": "Micron Stock Is Down 34% From Its Record. Time to Buy the Dip?",
+   "summary": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
+   "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmFNamdFMklKSXNjakN4OWh6cHd4RGxBcjJHdHZWLWRzUjVMT19RdjRRa1FNbUpZY1JTaEprTjY0MFdBQTc4dEk0eExfek9IYUdLWmQzcTM0anJIOTMyUmlkVTdfeFMybm5pUl9HZkVZNGtucmtaSlI2VFF3UGhPbkdhbTB4aG5SVkpXVjRFaVZqbTFWTWM4?oc=5",
-   "published": "2026-12-21T01:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
+   "published": "2026-12-21T19:45+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.5,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia turned £100 into more than £5k! What are the stock market lessons?",
+   "title": "Nvidia turned £100 into more than £5k! What are the stock market lessons?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyN21kRXE0eWRJU19QUlVkWFJNYVNqQkcyNUg2Y1hYbFlPQUNnenhXLUFoTGE0dUVQUHl3anY3NzNnWGV5cUtvTUluUm9qUDF3N3ZtUEhlUTBJbzZFYVJWNlRLYnFQdkR2YXFvSVc2NHh5dmlZTUpuZkVaN3k4U0E?oc=5",
+   "published": "2026-12-21T18:33+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 2.5,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "After Micron's Latest Earnings, Here's My Prediction for the Stock Price by the End of 2027",
+   "title": "After Micron's Latest Earnings, Here's My Prediction for the Stock Price by the End of 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXJieE52QXYzQjcySzhNb21lanlhb3RQSXJ4X1gxZnJxZnpwWFZJbzdlN041dXBDSk5lVHJMV0VIOURsc25Pb0RDa2VwbDNzWEk4NVc1QkNHbDMtYXN0UGtENmstUXpFeV83dmgyQ2dHeHBTeXE4SGh4MS0yWXlSQjVBYUp5T2Y4LUdJY2s5bkw4TnZITW1IMWJHYVFiRUNwem1FVE5wZTU?oc=5",
+   "published": "2026-12-21T18:26+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -148,58 +194,22 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "상원이 칩 수출 통제 법안을 통과시키고, 하원에 패키지를 보냅니다.",
-   "title": "Senate passes chip export control legislation, sends package to House",
+   "summary": "Is SK Hynix (KOSE:A000660) Cheap Enough To Justify Its Earnings?",
+   "title": "Is SK Hynix (KOSE:A000660) Cheap Enough To Justify Its Earnings?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
-   "published": "2026-12-21T01:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0Q0d2U2OFFIU0hZSnhRTHFkd0dwX1hHSG1ITThDY0gtemJFak9lVUZ5UDlyUm1yQmtOZ3BaX1lXazNIc3Z5Q2JpLWlQTXE0SkdMOFAxMnhTeGtrTTloSXF6YjBudjJoRUVqUy1nX2FkNERMdElBM0tHTzdXU0I2RWV3SVdPckxlS1dPUExzelVRR2dvWFdj?oc=5",
+   "published": "2026-12-21T16:08+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": -0.03,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "역사에 따르면 만약 이런 일이 일어난다면 Nvidia의 주식 가치는 2027년에 10조 달러 이상이 될 것이라고 합니다(현재 가치는 3조 3000억 달러 미만입니다)",
-   "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGRLNjBTOEp5X1VxbTBWcW41cE1XNVJNLXJLaThrV29BeER2UnVwR0VuZDRSUzgzVUVkQXVvX21lQ0k1WHN0R3NLN3F0T3YxNFF5WWo1SjROa05jeUdhR2VRYXdfdzFKcFQwRDhNUi1aVExJTEFCV0VoNzlkcWR6RDk4VFIyZG9xV284UmRjUFdFQ29tMWZDdVJGZVlNUQ?oc=5",
-   "published": "2026-12-20T23:51+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Cathie Wood는 방금 Nvidia를 팔고 이 칩 스톡을 샀습니다. 그녀의 인도를 따라야 할까요?",
-   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
-   "published": "2026-12-20T20:05+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": 1.8,
+     "asOf": "2026-12-21"
     }
    ]
   }
