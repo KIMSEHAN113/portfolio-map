@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-21T22:11:28+09:00",
+ "updatedAt": "2026-12-22T07:43:22+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Is the stock market open on Christmas Eve, Christmas, and New Year's?",
-   "title": "Is the stock market open on Christmas Eve, Christmas, and New Year's?",
+   "summary": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXdaVDItd3lKNGJac1A5d2tIZGc5ZFY2RVhobkhjbzQ4OXNIeHJfMVlOWHJ3Q0g0RUZWRUJoSklsQ0ZBdXJYMHFETGkyWkVwZE0tbXRGLUxnSWIwQmxtemhsTUpHVWVXM2VfUkQ3RjNrSV82a0JMbDUyQVpqSE50SUVKWEZOVy1hUVRia3RfRU85TVQ2M0h3bElsWWgtR1VQb3dGbmt2NDlReXp0M0YtZ0lvb1RXeDJ5dXowU2EzZWtWb1FWanR4cEtmbE1EbUc5ck5GMUdxNnU?oc=5",
-   "published": "2026-12-21T22:00+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjA4MGcyby04aVIzMEROTXhLNDd4SExsTXc2Q0VtUUFGelJ0YVZzVFVZR2sxd0NIYjAxQkFVT3EwOUlaYnZkTXhYckZLQ1p3aEZuOGZfbERTRmc0SjVtQlMyN0x6ODhKUHhmUTNXUUhIRlkzR2pjOVVDV2daUlk5QlNJaVdsOE0yM0lOMTRjS3NpcU9DS0Y1elV1Z0wtZw?oc=5",
+   "published": "2026-12-22T07:20+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -17,18 +17,60 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 1.46,
-     "asOf": "2026-12-18"
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
-   "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
+   "summary": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
+   "title": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5",
+   "published": "2026-12-22T06:49+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500 found a good trading bottom, says Rick Bensignor",
+   "title": "S&P 500 found a good trading bottom, says Rick Bensignor",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEo0NUxKUUZTejdqVW8zM0VUcTlaUjJrbmtHWWVDQ2h6MDJPVW5BRlZBQ2g2SlNHZVVRcFVVQWl4SWxlTFFhalpSN0tRU1U1RDFfcUEta1VGcE8yX19aTzhwdDJaNDVMQ2VkMzhIVE5KNVBUYUVnR1NCaHhfRFBRX01FblpzZWl4TTZJNFRkYlRWTzlrVkpnVkRmT21LQQ?oc=5",
+   "published": "2026-12-22T06:48+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamRYU2pXRzBoTUx2ZXBiSDV3R3lVWDBHZ1JZaTFqWmo1SnlCMjlReUFfUGV5TmNkT2l6ZnI1RnNaVE40bXFYUUlITmlRQUNEa0RmTEtZdHhhOXlPcGdLTTZMM2FDUkpZVkszTjc5bTg4Y1liaFdPdlg1VmduZmw5UEY3RmNDdm5Pbmxfc2NkOVh3Sm5xdkww?oc=5",
-   "published": "2026-12-21T21:52+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
+   "published": "2026-12-22T06:43+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -38,18 +80,18 @@
     {
      "symbol": "^IXIC",
      "name": "나스닥",
-     "chgPct": 1.92,
-     "asOf": "2026-12-18"
+     "chgPct": 0.52,
+     "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "What is the 'January Barometer' and can it predict the stock market in 2027?",
-   "title": "What is the 'January Barometer' and can it predict the stock market in 2027?",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHBldVRVRzRWRnZfWXMyUTVFU3NKZUtraXRyRmpHME11RGFFSnY4UGQ3LVlQNFFLamEyU1FhME5vSkMzam95WkozUHJySGVBV000S3FNU3d5TmFVNWZobW5rVGpXVExZYWVGUG1OeDV2bUU5cE9GYWkycVlGSzYxSDhYdmhiMGFNdWhRaWl5cEM?oc=5",
-   "published": "2026-12-21T21:50+09:00",
+   "summary": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+   "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk9DMjZFZlNlbDhBbzl3bVVSTGl1Nm9abDU5WlhCdlJXQmpGSkRRVHhHNXpabW1wS0Zqdlc2cjd5MnV5VmRSQWxEQ2JzdkVPVFVwX3VlcE1VTDJudllPZkJZelR5MEhySzkyVEpaYWNONU14UzJ6WGVUVXozdXVNWVI5Skk5YnYyOFlUMFJPZVV4MnBNNElidGNSWVBfdTQ?oc=5",
+   "published": "2026-12-22T06:10+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -59,125 +101,18 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": 1.46,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street's word of the year",
-   "title": "Wall Street's word of the year",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPYWNUWTlXcDJDUHhTbnc4STZYdnN0X3NlRVVHLXc0V1RSSHFlYWZUakpXamQwWS1wOHVITFlmM09WRHJCRmw2amYtVFhVNHhlTXRObllJdEJybDF0clRBaHhPN3lrY0hu?oc=5",
-   "published": "2026-12-21T21:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.46,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
-   "title": "The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&P 500 Next?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3N6M2JtVkhGb3ZVTTdNbDV5Qlp3NlVQbGxPOEhENjE4WEl5aEgweWJvQXVhc2l4VHljZVhJcmRDWU9JdkFQVXdGajQyN3gzSzdUb09jYW1jc19DeFpMQ3VwaXhFcVdrRGw4RURVRkVBa3RpNXZyNDVreDI0RmY3MEtZWlZvTmhOazZOdHdUYmVZSDNYVlBlWm1R?oc=5",
-   "published": "2026-12-21T21:07+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 1.92,
-     "asOf": "2026-12-18"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.46,
-     "asOf": "2026-12-18"
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
-   "title": "Nvidia (NVDA) Stock Looks Like A Bargain On Earnings",
+   "summary": "Here’s Why Micron's Profits Could Be Near Their Peak",
+   "title": "Here’s Why Micron's Profits Could Be Near Their Peak",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDYxc1RyN0VhOG8tRjY4SFNpN250YWU5MzMxeXJuekEzVEhZWkw1SzRlWXdZRFRvLUw5T0RJa2xTUUR5empaMWt5YW9DWk1RZDIyQ1p0TnBicUMzSWM2V0hGS1dRR1hrVnFrOFBUUHNPNXZsOU51UkI0MU9oNjR6WUlUTVhyb253bURpWG1wMi1ZUm1CbDhSdDk1U1k?oc=5",
-   "published": "2026-12-21T20:06+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-   "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
-   "published": "2026-12-21T19:45+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia turned £100 into more than £5k! What are the stock market lessons?",
-   "title": "Nvidia turned £100 into more than £5k! What are the stock market lessons?",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyN21kRXE0eWRJU19QUlVkWFJNYVNqQkcyNUg2Y1hYbFlPQUNnenhXLUFoTGE0dUVQUHl3anY3NzNnWGV5cUtvTUluUm9qUDF3N3ZtUEhlUTBJbzZFYVJWNlRLYnFQdkR2YXFvSVc2NHh5dmlZTUpuZkVaN3k4U0E?oc=5",
-   "published": "2026-12-21T18:33+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "After Micron's Latest Earnings, Here's My Prediction for the Stock Price by the End of 2027",
-   "title": "After Micron's Latest Earnings, Here's My Prediction for the Stock Price by the End of 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXJieE52QXYzQjcySzhNb21lanlhb3RQSXJ4X1gxZnJxZnpwWFZJbzdlN041dXBDSk5lVHJMV0VIOURsc25Pb0RDa2VwbDNzWEk4NVc1QkNHbDMtYXN0UGtENmstUXpFeV83dmgyQ2dHeHBTeXE4SGh4MS0yWXlSQjVBYUp5T2Y4LUdJY2s5bkw4TnZITW1IMWJHYVFiRUNwem1FVE5wZTU?oc=5",
-   "published": "2026-12-21T18:26+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSW9kRlBfbXc2ZllIUjBaQUU5bmlfcGZEZXV4X3d3RVdwVmNuVVQ1WmVuTXRkeWxVM0kyNkFkYW0xbzdoWm5vbFVFb0xnMzJPX1JPbU1uYTJ4NVNPWVdQcHFSX1BoNHBETXFnQWowb2p0TEJ0TXZCNnoyTkNHVERQZG1IYnEzZ0RpcFRoNWdMOEZXZ3pBa0lXNVU3RQ?oc=5",
+   "published": "2026-12-22T05:50+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -187,28 +122,89 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -6.22,
-     "asOf": "2026-12-18"
+     "chgPct": -0.79,
+     "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Is SK Hynix (KOSE:A000660) Cheap Enough To Justify Its Earnings?",
-   "title": "Is SK Hynix (KOSE:A000660) Cheap Enough To Justify Its Earnings?",
+   "summary": "28 of 30 Chip Stocks Are Now Beating Nvidia",
+   "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0Q0d2U2OFFIU0hZSnhRTHFkd0dwX1hHSG1ITThDY0gtemJFak9lVUZ5UDlyUm1yQmtOZ3BaX1lXazNIc3Z5Q2JpLWlQTXE0SkdMOFAxMnhTeGtrTTloSXF6YjBudjJoRUVqUy1nX2FkNERMdElBM0tHTzdXU0I2RWV3SVdPckxlS1dPUExzelVRR2dvWFdj?oc=5",
-   "published": "2026-12-21T16:08+09:00",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckozZWdzMDFqUVlhS1hQU0YxV2tmY1dkWnRORGRwcWNoU2pBd2VjZnhrMVp2d3BZdDdGVDVILU56cWRfZGdjT01KbUxNZ01iSTAxdjJ4N1RZZkVfRlY1ZmlQdHM3ZXlTTkFBaDhOTmhZbWZ5U0xxYjh3Q1pFVE15RF9KZEVldDM0UHlnUzhZMA?oc=5",
+   "published": "2026-12-22T04:32+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": 1.8,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+   "published": "2026-12-22T04:15+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
+   "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTA1TS1tajFtUmxFYW9XSVJDdFhnNEhtZWU3MGgzeGVBUXQ1azlrTkQ0Q2drWmJ1cGl3WGhMSGR0QUYzbm4wWVVvYzFELTZLQ0hQLU4zd1BFM3J4R1VOWWtjRzk2cTNlZmVobEU5V0pVemplUUhVQThRTUphWGxfTEtGMlg3Z0NEN3FGeTVPT05ON0pFRnJV?oc=5",
+   "published": "2026-12-22T03:12+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    },
+    {
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": 2.24,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
+   "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5",
+   "published": "2026-12-22T02:11+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
      "asOf": "2026-12-21"
     }
    ]
