@@ -1,6 +1,27 @@
 {
- "updatedAt": "2026-12-21T09:27:30+09:00",
+ "updatedAt": "2026-12-21T12:33:01+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Gilead의 78억 달러 암 투자, 3개의 FDA 마감일 및 새로운 S&P 500 진입자 — 이번 주 주목해야 할 생명공학 주식",
+   "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0p1UVhfMVgtUHlETElkaFM4NEhobjhQS1BZSXhUOUNwbW1PTy1ycldNZFA3c29fdVJnam5PTk41ejVOYUJxalVKM2FaaWZKQ04yRkdTTU9IN0RkS0k5eERJZUVRSVVLa1ZaS1ExQm9xcE9UbVNRV05ZSjRSTlhRR0hXeUpqdnJkTDJz?oc=5",
+   "published": "2026-12-21T11:29+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 1.46,
+     "asOf": "2026-12-18"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "오늘 호주 주식 시장: 월스트리트 랠리와 인플레이션 초점에서 ASX 선물 상승",
@@ -86,27 +107,6 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "운동화가 인기를 끌고 있습니다. 월스트리트는 팔리지 않는다",
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Q0JHVUF3YVRBcUowTTlyNy1sM25FV2FMckpoVnlQZklJOV9EN3FrSlRMeXliUUJ4QXEyYWxPbG93YThqT3JzSnkxX0xKM2ZROHFoR3prNGtZOHdVUXV6a1RqNUhhY3ZJczZ6emFnSzBtRlFmT1ZBNnZYYUHSAYIBQVVfeXFMTjd4RGdLTDdGTUxsWE5JU1V4TFhrOUkwS0sxS1I2WWFEUWJuQThUSDNSWGVXNUtrUW1MWFd6REw1WExTM3RSNjVPTExweXNhb0YyUFVxLWF3dkxOTkhQT1RHX0hKMlRTYjRTZmREaEZQQW9aVmNCNWJjMGtwOVduVnF0Zw?oc=5",
-   "published": "2026-12-20T22:00+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 1.46,
-     "asOf": "2026-12-18"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
    "summary": "엔비디아(NVDA), 상원이 수출 억제 조치를 통과함에 따라 AI 칩 수익 공유 공개",
    "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
@@ -167,11 +167,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Cathie Wood는 방금 Nvidia를 팔고 이 칩 스톡을 샀습니다. 그녀의 인도를 따라야 할까요?",
-   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
+   "summary": "역사에 따르면 만약 이런 일이 일어난다면 Nvidia의 주식 가치는 2027년에 10조 달러 이상이 될 것이라고 합니다(현재 가치는 3조 3000억 달러 미만입니다)",
+   "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
-   "published": "2026-12-20T20:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGRLNjBTOEp5X1VxbTBWcW41cE1XNVJNLXJLaThrV29BeER2UnVwR0VuZDRSUzgzVUVkQXVvX21lQ0k1WHN0R3NLN3F0T3YxNFF5WWo1SjROa05jeUdhR2VRYXdfdzFKcFQwRDhNUi1aVExJTEFCV0VoNzlkcWR6RDk4VFIyZG9xV284UmRjUFdFQ29tMWZDdVJGZVlNUQ?oc=5",
+   "published": "2026-12-20T23:51+09:00",
    "holdings": [
     "soxl"
    ],
@@ -186,27 +186,19 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia, AMD, Arm은 이 2천억 달러 규모의 AI 칩 기회에 큰 투자를 하고 있다고 Beth Kindig는 말합니다: '월스트리트가 당황하고 있습니다'",
-   "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
+   "summary": "Cathie Wood는 방금 Nvidia를 팔고 이 칩 스톡을 샀습니다. 그녀의 인도를 따라야 할까요?",
+   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
-   "published": "2026-12-20T17:16+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
+   "published": "2026-12-20T20:05+09:00",
    "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
+    "soxl"
    ],
    "moves": [
     {
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 2.5,
-     "asOf": "2026-12-18"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 1.12,
      "asOf": "2026-12-18"
     }
    ]
