@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:44:15+09:00",
+ "updatedAt": "2026-12-21T09:27:30+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -45,7 +45,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "'결국 성탄절 불빛': 월스트리트는 최근 AI 거래 불안 속에서 산타클로스 랠리 가능성을 주목",
+   "summary": "'결국 성탄절 불빛': 월스트리트는 최근 AI 거래 불안 속에서 산타클로스 집회 가능성을 주목",
    "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
@@ -87,11 +87,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "끔찍한 새로운 인플레이션 보고서는 도널드 트럼프 대통령의 경제와 월스트리트의 AI 기반 주식 시장에 재앙을 초래합니다.",
-   "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU5RbVBLZ2E4VVNmbkV6Wlk0eTJ6V1hxNVl5T0dDaWVlSEx5aXV2N3VXNnhtSzBkY3U3VnFmTzRYaHI4R3kwVF9jSVNqUEpmWEdqa2lUb1JmV0NpajM1WmJ3YjQwR3RjN3BsMVBDdnVCaU52Z3ctTGxpWWFZa19wVFJkUTdZREpmaE1panYyRmFobTQtSWZZOUp0MTdoX2o3S1U3UEMxd2M?oc=5",
-   "published": "2026-12-21T01:21+09:00",
+   "summary": "운동화가 인기를 끌고 있습니다. 월스트리트는 팔리지 않는다",
+   "title": "Running shoes are booming. Wall Street isn't sold",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Q0JHVUF3YVRBcUowTTlyNy1sM25FV2FMckpoVnlQZklJOV9EN3FrSlRMeXliUUJ4QXEyYWxPbG93YThqT3JzSnkxX0xKM2ZROHFoR3prNGtZOHdVUXV6a1RqNUhhY3ZJczZ6emFnSzBtRlFmT1ZBNnZYYUHSAYIBQVVfeXFMTjd4RGdLTDdGTUxsWE5JU1V4TFhrOUkwS0sxS1I2WWFEUWJuQThUSDNSWGVXNUtrUW1MWFd6REw1WExTM3RSNjVPTExweXNhb0YyUFVxLWF3dkxOTkhQT1RHX0hKMlRTYjRTZmREaEZQQW9aVmNCNWJjMGtwOVduVnF0Zw?oc=5",
+   "published": "2026-12-20T22:00+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,7 +108,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia(NVDA), 상원이 수출 억제 조치를 통과함에 따라 AI 칩 수익 공유 공개",
+   "summary": "엔비디아(NVDA), 상원이 수출 억제 조치를 통과함에 따라 AI 칩 수익 공유 공개",
    "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
@@ -167,11 +167,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "역사에 따르면 만약 이런 일이 일어난다면 Nvidia의 주식 가치는 2027년에 10조 달러 이상이 될 것이라고 합니다(현재 가치는 3조 3000억 달러 미만입니다)",
-   "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
+   "summary": "Cathie Wood는 방금 Nvidia를 팔고 이 칩 스톡을 샀습니다. 그녀의 인도를 따라야 할까요?",
+   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcGRLNjBTOEp5X1VxbTBWcW41cE1XNVJNLXJLaThrV29BeER2UnVwR0VuZDRSUzgzVUVkQXVvX21lQ0k1WHN0R3NLN3F0T3YxNFF5WWo1SjROa05jeUdhR2VRYXdfdzFKcFQwRDhNUi1aVExJTEFCV0VoNzlkcWR6RDk4VFIyZG9xV284UmRjUFdFQ29tMWZDdVJGZVlNUQ?oc=5",
-   "published": "2026-12-20T23:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
+   "published": "2026-12-20T20:05+09:00",
    "holdings": [
     "soxl"
    ],
@@ -186,19 +186,27 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Cathie Wood는 방금 Nvidia를 팔고 이 칩 스톡을 샀습니다. 그녀의 지시를 따라야합니까?",
-   "title": "Cathie Wood Just Sold Nvidia and Bought This Chip Stock. Should You Follow Her Lead?",
+   "summary": "Nvidia, AMD, Arm은 이 2천억 달러 규모의 AI 칩 기회에 큰 투자를 하고 있다고 Beth Kindig는 말합니다: '월스트리트가 당황하고 있습니다'",
+   "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdU9tYW1tTENGTnZGdGZqVFB5UVNicXYwejhnWTVtX3lJZTV6ZGgwbnhvYWEtOVo2N2Nrc0hBSVFfbGs1NkZjdHRnM0NxWUptOThWeE9RLS1yb2RZdGxhM2N5TlVXVTVOSldYY1J5R0Z0djhhYW1iM1gzX01QZ1AzMEJFR0JwX2VLTFBzSGgweUFXUGlIY1pGNw?oc=5",
-   "published": "2026-12-20T20:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
+   "published": "2026-12-20T17:16+09:00",
    "holdings": [
-    "soxl"
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 2.5,
+     "asOf": "2026-12-18"
+    },
+    {
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 1.12,
      "asOf": "2026-12-18"
     }
    ]
