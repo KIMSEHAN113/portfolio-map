@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-22T13:32:54+09:00",
+ "updatedAt": "2026-12-22T22:12:19+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Jim Cramer는 월스트리트의 놀라운 전환 뒤에 숨은 촉매제를 분석합니다.",
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "summary": "2027년 월스트리트에 떠오르는 4가지 투자 테마",
+   "title": "Four investing themes emerging on Wall Street for 2027",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGVVZUcxNHRIQmpBOU0xb3RSdWlxcU14YnI5aDFQSVdfNW1fa192NTRaeVFxVkVQZWdLbm1kMFVEcFluQWhTeUVpTjNaaFBDcGdXUmNwNlRYWnU0RUVCY3dVV1lUWnFGa2NITklqSUEyVWtrU1RqMGdjeFdzMWFPcnNKLS1JcEJFUzN1SVJ4MGF3cnpLYThzYldHYjRhQkZDbV8tNGRKSmzSAa4BQVVfeXFMUGw1a1YxWktmLUt0T0p2VHd3QlJtUnZFeGVmTVhmajg5UUR1V01NUDlTdWlXcS13SVk1d0VIdnpaWF8wNEhFYnZqU3oxQXF1NGpBV3FYV3dUbTdQYjFkSGR3cWNwbVZET3h1MmVWcVJaYTlZeWtoQTVoT2dWaS0tekluTW9rNURKd3MwaDA5blRQbzY4TW1ILUdwWW1aS25MSE1XMkRjYzQtMDlTVnJB?oc=5",
-   "published": "2026-12-22T08:25+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DN0Y0RGZTbE50TnVRTU1la0tUeWQyWDlwS3RuOFdmQXJUcjJjZzFwS0VaWEg2UEluWjJfVWFWQWtFcUtDVlk3OWhiX19fWFE3WjgzM1pOUGRqSmM5cGRaaHRqVzM2MDhrRTAxaGNEcDdBVTdHUzU5enBB?oc=5",
+   "published": "2026-12-22T21:39+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,53 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "워렌 버핏은 주식 시장 붕괴가 다가오고 있다면 이것이 투자자들이 해야 할 첫 번째 조치라고 말했습니다.",
-   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjA4MGcyby04aVIzMEROTXhLNDd4SExsTXc2Q0VtUUFGelJ0YVZzVFVZR2sxd0NIYjAxQkFVT3EwOUlaYnZkTXhYckZLQ1p3aEZuOGZfbERTRmc0SjVtQlMyN0x6ODhKUHhmUTNXUUhIRlkzR2pjOVVDV2daUlk5QlNJaVdsOE0yM0lOMTRjS3NpcU9DS0Y1elV1Z0wtZw?oc=5",
-   "published": "2026-12-22T07:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘, 12월 21일 주식 시장: AST SpaceMobile이 통신업체 합작 투자에 뛰어들어 Direct-to-Device 파트너로 명명",
-   "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFVBRlY2bTgwRW5QaXBIa3JPN3FiRWNKdU9nRUNqeHpSWmxoSjdHSW9qS1RRRm8weFduMjlvcDdRdlA0VldiMVFxSTRoMTF6TlFSZzNpZXBRWEpwbV9sWVRZdnBSSUozMEt0eXRYQWlFbEtBc0IyTU5nRzlEOU9ON1hLUjhzbGdWMDNSd1JWNUY4MkFl?oc=5",
-   "published": "2026-12-22T07:05+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "인류주가 나스닥-100 상장 첫날 4% 하락",
-   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
-   "published": "2026-12-22T06:43+09:00",
+   "summary": "투자자들이 기술 랠리의 지속력을 평가함에 따라 나스닥 선물은 하락",
+   "title": "Nasdaq futures fall as investors assess the tech rally’s staying power",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDhLbzNXeWZFNGhSQm9oTzhWVFZndUszZWszM2JKSkxzSDM0WjB1UkVXNWkwT2JiVlhfX0hlLXhSa2FnQ01fRDVTZUNld2FWMDBfNXc1VUJJdFNhdmUtR2Rac1I0LTZRdEV1dloyM1Z4X0FReEpsZGdfVmlOVi1XVFlWZ3JsU3FZOHJrWnkxQTRLWEhmMmpUZENkTHhyYW5XVjlJUlNOX1l0MXp4SVB5elJn?oc=5",
+   "published": "2026-12-22T21:03+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -87,11 +45,53 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Nasdaq-100에 진입하는 Anthropic은 AI 시대에 이익이 기다릴 수 있음을 증명합니다.",
-   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+   "summary": "2026년 월스트리트의 호황은 주식이 33% 급락했던 1987년 이후 볼 수 없었던 드문 시장 반전으로 바뀌었습니다.",
+   "title": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
-   "published": "2026-12-22T00:40+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5",
+   "published": "2026-12-22T20:15+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2027년 주식시장은 붕괴될 것인가? 데이터가 제안하는 일은 다음과 같습니다.",
+   "title": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUxUWlB6VUFZcDQyYldrQVVPVUl2NlduVUZRaUJYb0ZrYklzSEhZQjVUN0Rva2o3cWEzRWVSM3U4bTlkcWFNYmlSNDJ3eGx4U21QRkxKWWFNRDhkVHRMTENyMmtRWnN5N2tFajlmNE5CMnJTR3l2U2pTTDBRVEtLRzcteG5uS1Y4Uk00cWNsLXMtYlU2SjI0eGx3?oc=5",
+   "published": "2026-12-22T19:35+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Invesco NASDAQ Next Gen 100 ETF(QQQJ)가 귀하의 투자 레이더에 포함되어야 합니까?",
+   "title": "Should Invesco NASDAQ Next Gen 100 ETF (QQQJ) Be on Your Investing Radar?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnNucHBpSzljRVAxNWVYX3I1NjJqY1VqSWpka0tEVFlqeDBtZnVCRFdZRnFmRG04dFZvZy1XQjY0VHVOUENXTVh1TllmWC1NUlZNSUE5ZDl2REJXUExJaTlydjJWZEFBemd3UDl6TmtBTEdSSTRRTS1laFJPVVpqWVJ3dnk1QkpCT05IM3pPUDVEQkdKWVpN?oc=5",
+   "published": "2026-12-22T19:20+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -108,14 +108,41 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia와 Palantir는 ARK에서 얼굴을 팔고 있지만 Cathie Wood는 이 하락한 항공 택시 주식을 두 배로 늘리고 있습니다.",
-   "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+   "summary": "의회가 트럼프에게 중국 칩 법안을 보내면서 SK 하이닉스, 삼성, TSMC 주식이 하락했습니다.",
+   "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVJbGNlSmNjNUtFOWxXc0RsM09KUmVfbzJrYUdtd3gxZmctUkpIa1FzdkVYT3EzUmlxRDJZdmhSOEc4bW96OHY3TFpSOFEwbl9PSGNYdjVkVVhscWJiZjhFYUZtVk1KM3VnLVliX2RsejNZeTZFLTRaLTVib3J0YUtFQ05QLXVGd1Qwdk5LWVN2dTM1bkxFb1VlU0h6QQ?oc=5",
-   "published": "2026-12-22T13:07+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0l0OG11TGhubVhteWRqRDh4NDRJUDU5Q3pxLTd0LWs4bFFDRjBwNkNpUFdudEd6S205SHB0eklwV3J2WXhLbWZuVmpqMEttOXFNcmhnS19oRV9LNmRHVU1TRVBib19CLU82LUtGT1NwTE5LWmhYcm12S1BsMUFWRVYwZlhrS2hzaEN4N2JCUGRPdDJsSXY5TQ?oc=5",
+   "published": "2026-12-22T21:43+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": 0.84,
+     "asOf": "2026-12-21"
+    },
+    {
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": -5.21,
+     "asOf": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "2027년 더 나은 AI 주식 할인: Nvidia vs. Alphabet",
+   "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaUY5Z2ZuVGptbFc4R21wcnJqcEw0UVR3R2JxV1VxeVdlTjZTck8xeElJcGR3c3lrZnB0bEI0ek1ReklpNzd3V3I1b0FwSG43S19OYkdpbU1MUktZTFRWZGJMMC1ZTTh1NXZPRUdFWkJFV1VhTVo0My16MXpnbjNaNWV6LU10MUxFTTl0SGZqbzBtdF93RDg4NA?oc=5",
+   "published": "2026-12-22T19:30+09:00",
    "holdings": [
     "soxl",
-    "pltr"
+    "googl"
    ],
    "moves": [
     {
@@ -125,79 +152,20 @@
      "asOf": "2026-12-21"
     },
     {
-     "symbol": "PLTR",
-     "name": "팔란티어",
-     "chgPct": 1.36,
+     "symbol": "GOOGL",
+     "name": "알파벳",
+     "chgPct": 2.72,
      "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "하원은 엔비디아 청문회 후 수출 통제 법안을 만장일치로 통과시켰고, 법안은 트럼프 책상으로 향했습니다.",
-   "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
+   "summary": "Nvidia 주식 투자자들은 Broadcom CEO Hock Tan으로부터 나쁜 소식을 받았습니다.",
+   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
-   "published": "2026-12-22T06:40+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron의 이익이 정점에 근접할 수 있는 이유는 다음과 같습니다.",
-   "title": "Here’s Why Micron's Profits Could Be Near Their Peak",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSW9kRlBfbXc2ZllIUjBaQUU5bmlfcGZEZXV4X3d3RVdwVmNuVVQ1WmVuTXRkeWxVM0kyNkFkYW0xbzdoWm5vbFVFb0xnMzJPX1JPbU1uYTJ4NVNPWVdQcHFSX1BoNHBETXFnQWowb2p0TEJ0TXZCNnoyTkNHVERQZG1IYnEzZ0RpcFRoNWdMOEZXZ3pBa0lXNVU3RQ?oc=5",
-   "published": "2026-12-22T05:50+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -0.79,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "칩 주식 30개 중 28개가 이제 Nvidia를 이겼습니다.",
-   "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckozZWdzMDFqUVlhS1hQU0YxV2tmY1dkWnRORGRwcWNoU2pBd2VjZnhrMVp2d3BZdDdGVDVILU56cWRfZGdjT01KbUxNZ01iSTAxdjJ4N1RZZkVfRlY1ZmlQdHM3ZXlTTkFBaDhOTmhZbWZ5U0xxYjh3Q1pFVE15RF9KZEVldDM0UHlnUzhZMA?oc=5",
-   "published": "2026-12-22T04:32+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia vs. Broadcom: 2027년에 더 나은 AI 칩 주식은 무엇입니까?",
-   "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTA1TS1tajFtUmxFYW9XSVJDdFhnNEhtZWU3MGgzeGVBUXQ1azlrTkQ0Q2drWmJ1cGl3WGhMSGR0QUYzbm4wWVVvYzFELTZLQ0hQLU4zd1BFM3J4R1VOWWtjRzk2cTNlZmVobEU5V0pVemplUUhVQThRTUphWGxfTEtGMlg3Z0NEN3FGeTVPT05ON0pFRnJV?oc=5",
-   "published": "2026-12-22T03:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdm9SbDgxU0J4VmpKSHpvc205WU90UFppZUlDQkhKRVFidVVvb3NHM2JyajdSLTdpUE1tUjIwNHM2RFBBTzJFWXJROU1uSVBqWno4WDVuY2FWSHJaVThqZmE0V041TG1jVTRoSk5HdUN0dFVyWkJjbm9EUk5zcEVSckNOc3AtRWtHNDZKcFI3dy1BSUQwQ3VPMEZEVjY?oc=5",
+   "published": "2026-12-22T19:08+09:00",
    "holdings": [
     "soxl"
    ],
@@ -212,6 +180,50 @@
      "symbol": "AVGO",
      "name": "브로드컴",
      "chgPct": 2.42,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "트럼프는 조사가 강화되고 주식이 설립되기 직전에 Nvidia에서 수백만 달러를 보유했습니다.",
+   "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM0hHT1R5YmM4V1ozQnBVMGxwMWVWRFRBdEFhZTd1c1d3ZkF0OGhobGZ0RVlKbmZZd3dSTUkxeGJ6ZlFkRTZCR2RwWG1tMVlieTBnQ0NQUm1Lb1p4VFVyLVI1QzFYZWgxOUljOGVkQUpmTUdLX3p1YnV1WkJEMHRGdkx4STZqRGh1bm9SUkVQREdPYzNQdG9BNjlFdndXbWVvdC03aGRZekdnRndEay12ZDdYanlTblF0NTVfY0hJM0ZFaUhRcEZhV1pZZmJmbjBraHVTMFd3?oc=5",
+   "published": "2026-12-22T19:00+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "INTC, NVDA 주식에 초점: Nvidia의 중국 좌절로 인해 Intel에 200억 달러의 문이 열린 것으로 알려짐",
+   "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWdBaVBDVEstaVJ5WkcwV3pFN3Q2OHptSVY1NmRmeXRaZXo0WjZ2SFpzYUM4UmpPcy1nZUxWbnNzZzNLWmpybmxEVVA4VTY2WV9qczktaVh5akxHNTRJZjU2NXVib0lWTHM1dURVQlVCTjhybXpxWXdRUktaR1JZcF9XM1RNRFBKTHRkUk05c0FPd19aRFZLaFpR?oc=5",
+   "published": "2026-12-22T18:27+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    },
+    {
+     "symbol": "INTC",
+     "name": "인텔",
+     "chgPct": 0.68,
      "asOf": "2026-12-21"
     }
    ]
