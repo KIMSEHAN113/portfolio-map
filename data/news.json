@@ -1,34 +1,13 @@
 {
- "updatedAt": "2026-12-22T22:13:46+09:00",
+ "updatedAt": "2026-12-22T23:32:39+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Four investing themes emerging on Wall Street for 2027",
-   "title": "Four investing themes emerging on Wall Street for 2027",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DN0Y0RGZTbE50TnVRTU1la0tUeWQyWDlwS3RuOFdmQXJUcjJjZzFwS0VaWEg2UEluWjJfVWFWQWtFcUtDVlk3OWhiX19fWFE3WjgzM1pOUGRqSmM5cGRaaHRqVzM2MDhrRTAxaGNEcDdBVTdHUzU5enBB0gF_QVVfeXFMT08wYUllRW8wZ3VlQ3lMM09lcGFpV3FVMlA3dUZHb3p6Vm9BTk9IRUQzMUtJdzNPRm0tSFJFWEV1LTNLU1dqQUpCeWRCdUpLTGZxOXpUR3VSZ1g2dS04LTZFdXdPR05QT19Qc1NHUm9mWDFZM19hSkNnZlA2WXZwVQ?oc=5",
-   "published": "2026-12-22T21:39+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "투자자들이 기술 랠리의 지속력을 평가함에 따라 나스닥 선물은 하락",
-   "title": "Nasdaq futures fall as investors assess the tech rally’s staying power",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDhLbzNXeWZFNGhSQm9oTzhWVFZndUszZWszM2JKSkxzSDM0WjB1UkVXNWkwT2JiVlhfX0hlLXhSa2FnQ01fRDVTZUNld2FWMDBfNXc1VUJJdFNhdmUtR2Rac1I0LTZRdEV1dloyM1Z4X0FReEpsZGdfVmlOVi1XVFlWZ3JsU3FZOHJrWnkxQTRLWEhmMmpUZENkTHhyYW5XVjlJUlNOX1l0MXp4SVB5elJn?oc=5",
-   "published": "2026-12-22T21:03+09:00",
+   "summary": "RedCloud는 Nasdaq 최소 입찰 가격 요구 사항을 다시 준수합니다.",
+   "title": "RedCloud Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHY3QkRqaXVHbm01M0FXd1dHdnlqZXZKVUNKOE11WGJBOGJVb05QOTAtNV90Z18zZEZmelNqcUhTMDB6Ul9HcUJNbWJiQXlNRGRsR3hMY2FLNG5MTFBWTXNMaDdtelU5SVRrYnFFSVBScHpxVkRkeVBScWdNdG9QcUk1SXcwODZZWk8tN3d4bDZ0LXYwOC1Ob3ZvSGhuclFrVHVJdTNveWF4MVU?oc=5",
+   "published": "2026-12-22T23:15+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -45,11 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "2026년 월스트리트의 호황은 주식이 33% 급락했던 1987년 이후 볼 수 없었던 드문 시장 반전으로 바뀌었습니다.",
-   "title": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5",
-   "published": "2026-12-22T20:15+09:00",
+   "summary": "Jim Cramer가 화요일 주식 시장에서 주목해야 할 10가지 항목",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmhpNXQyZzZHaXBMU1c5OHkwMnRKWnhpX1FBR1ZpMTFFRS1BY0lxWTREYzhOVmhvMHNjSm1LdDZualNUTUxWSkhFR25IV3g5OFc3UmNEV3I0cFc1Mk5QMnV1dGNWakJhQmVIVk5KRVFQT0o3eXlLcTVCY2I2d1k5RHJQbFgwSmJXWHZBYWNwTElkeWNzd3VSUF9OOUZsVzh6Wk9GMmZxRTVqdmtIQlJCZTV6MA?oc=5",
+   "published": "2026-12-22T23:06+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,32 +45,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "2027년 주식시장은 붕괴될 것인가? 데이터가 제안하는 일은 다음과 같습니다.",
-   "title": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
+   "summary": "Anthropic 주식은 제품 발표의 난무에도 불구하고 Nasdaq-100 데뷔 후 손실을 확대합니다.",
+   "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUxUWlB6VUFZcDQyYldrQVVPVUl2NlduVUZRaUJYb0ZrYklzSEhZQjVUN0Rva2o3cWEzRWVSM3U4bTlkcWFNYmlSNDJ3eGx4U21QRkxKWWFNRDhkVHRMTENyMmtRWnN5N2tFajlmNE5CMnJTR3l2U2pTTDBRVEtLRzcteG5uS1Y4Uk00cWNsLXMtYlU2SjI0eGx3?oc=5",
-   "published": "2026-12-22T19:35+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Should Invesco NASDAQ Next Gen 100 ETF (QQQJ) Be on Your Investing Radar?",
-   "title": "Should Invesco NASDAQ Next Gen 100 ETF (QQQJ) Be on Your Investing Radar?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnNucHBpSzljRVAxNWVYX3I1NjJqY1VqSWpka0tEVFlqeDBtZnVCRFdZRnFmRG04dFZvZy1XQjY0VHVOUENXTVh1TllmWC1NUlZNSUE5ZDl2REJXUExJaTlydjJWZEFBemd3UDl6TmtBTEdSSTRRTS1laFJPVVpqWVJ3dnk1QkpCT05IM3pPUDVEQkdKWVpN?oc=5",
-   "published": "2026-12-22T19:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
+   "published": "2026-12-22T23:00+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -107,109 +65,54 @@
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "의회가 트럼프에게 중국 칩 법안을 보내면서 SK 하이닉스, 삼성, TSMC 주식이 하락했습니다.",
-   "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
+   "category": "미국 지수",
+   "summary": "2027년 비트코인 ​​하락이 주식으로 확산될까? 두 개의 월스트리트 뷰",
+   "title": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0l0OG11TGhubVhteWRqRDh4NDRJUDU5Q3pxLTd0LWs4bFFDRjBwNkNpUFdudEd6S205SHB0eklwV3J2WXhLbWZuVmpqMEttOXFNcmhnS19oRV9LNmRHVU1TRVBib19CLU82LUtGT1NwTE5LWmhYcm12S1BsMUFWRVYwZlhrS2hzaEN4N2JCUGRPdDJsSXY5TQ?oc=5",
-   "published": "2026-12-22T21:43+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZIX2lhV2NNa1FGQWtvazhLOW5BRGp4bmRuSHVhQnRGSUd1SEF4b2FtTXc4azVjcFhXZWJMRHU1TUk1X1lHRC1iMko2SUk4MWRRXzhWc1BPTDFPMWJJQTBGU1c3NV80MEZ3M3ZGeDVBNzBIVVFrQ1QySGszU2tKMmhrX2t2dXZJY3k4azBKeExueV9oVS1kWmIxUU0yT3dmTHc?oc=5",
+   "published": "2026-12-22T22:40+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": 0.84,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
      "asOf": "2026-12-21"
-    },
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": -5.21,
-     "asOf": "2026-12-22"
     }
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
-   "title": "Better Bargain AI Stock For 2027: Nvidia vs. Alphabet",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaUY5Z2ZuVGptbFc4R21wcnJqcEw0UVR3R2JxV1VxeVdlTjZTck8xeElJcGR3c3lrZnB0bEI0ek1ReklpNzd3V3I1b0FwSG43S19OYkdpbU1MUktZTFRWZGJMMC1ZTTh1NXZPRUdFWkJFV1VhTVo0My16MXpnbjNaNWV6LU10MUxFTTl0SGZqbzBtdF93RDg4NA?oc=5",
-   "published": "2026-12-22T19:30+09:00",
+   "category": "미국 지수",
+   "summary": "월스트리트 멘탈리스트 오즈 펄먼, 'Squawk Box' 제작진을 다시 기절시키다",
+   "title": "Wall Street Mentalist Oz Pearlman stuns 'Squawk Box' crew again",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY29SWm4wYl9WNXRUSjIwSmxjbHBhLW14cEZlRjY0RDV4Sk9LcWVqQW41d2xodU0wbE0tVnFaTUlLWTh5cmZKeXQtZ3FpTWtWRW0yWTZUazB3WUc0MEh4ejd6UHBra3ZJUEk0bkVzZ29tYnVWOFBzMldYV1JxVmdCVVpvSEN4cU9TT1NsaDg0UVhHNzAxcWduOTZZQkxraUoxWjg3cm5fYw?oc=5",
+   "published": "2026-12-22T22:38+09:00",
    "holdings": [
-    "soxl",
-    "googl"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    },
-    {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": 2.72,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
      "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
-   "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
+   "summary": "중국 기업들은 곧 엔비디아 대신 인텔 AI 칩을 구입할 수도 있습니다.",
+   "title": "Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdm9SbDgxU0J4VmpKSHpvc205WU90UFppZUlDQkhKRVFidVVvb3NHM2JyajdSLTdpUE1tUjIwNHM2RFBBTzJFWXJROU1uSVBqWno4WDVuY2FWSHJaVThqZmE0V041TG1jVTRoSk5HdUN0dFVyWkJjbm9EUk5zcEVSckNOc3AtRWtHNDZKcFI3dy1BSUQwQ3VPMEZEVjY?oc=5",
-   "published": "2026-12-22T19:08+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": 2.42,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "트럼프는 조사가 강화되고 주식이 설립되기 직전에 Nvidia에서 수백만 달러를 보유했습니다.",
-   "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM0hHT1R5YmM4V1ozQnBVMGxwMWVWRFRBdEFhZTd1c1d3ZkF0OGhobGZ0RVlKbmZZd3dSTUkxeGJ6ZlFkRTZCR2RwWG1tMVlieTBnQ0NQUm1Lb1p4VFVyLVI1QzFYZWgxOUljOGVkQUpmTUdLX3p1YnV1WkJEMHRGdkx4STZqRGh1bm9SUkVQREdPYzNQdG9BNjlFdndXbWVvdC03aGRZekdnRndEay12ZDdYanlTblF0NTVfY0hJM0ZFaUhRcEZhV1pZZmJmbjBraHVTMFd3?oc=5",
-   "published": "2026-12-22T19:00+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
-   "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWdBaVBDVEstaVJ5WkcwV3pFN3Q2OHptSVY1NmRmeXRaZXo0WjZ2SFpzYUM4UmpPcy1nZUxWbnNzZzNLWmpybmxEVVA4VTY2WV9qczktaVh5akxHNTRJZjU2NXVib0lWTHM1dURVQlVCTjhybXpxWXdRUktaR1JZcF9XM1RNRFBKTHRkUk05c0FPd19aRFZLaFpR?oc=5",
-   "published": "2026-12-22T18:27+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkJ3Ukt3V1NHd3BDOHRNY1JfNU1hay1OWEQtWFFlUnp2ZjdRc0tKcGp1Z3J0Y1hnbzdfcWdoeGdjZE1FWjBYTm94N1lOaXpnVXVKSU9HaTBCUktWbThZcnNPWXloeV94ek0wOW9xb2VRclNRRHRNdk8zZVpnTms0YkU1NmdNWGhkaURubVFHM0tXQWNpRXNkdFdn?oc=5",
+   "published": "2026-12-22T23:11+09:00",
    "holdings": [
     "soxl"
    ],
@@ -224,6 +127,84 @@
      "symbol": "INTC",
      "name": "인텔",
      "chgPct": 0.68,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "ON Semiconductor는 투자자가 예상하는 것보다 더 큰 회복세를 보일 수 있습니다.",
+   "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3lWRm1fUnVYcHhPcERXOE9sdHRaeWJBV2doUGJNODZxR0U2UEdxN25BU3ZFVHdXSWRXTERETjBDOGNSbEo1dEw1VWZJYW8wbVBVR1ZCNlBncWpXdTY5ZUdwZ1owbkw1NG1WU3ZwN3V4SnkzUkVCdTNFUEN6V2lkOVlOZkxneVpRMkh3QXU3dklvSFJhR3V0ckVFalotc2RxTkV4SzhmZ09uWTZHRDBMUQ?oc=5",
+   "published": "2026-12-22T23:04+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": -0.82,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "마이크론은 예상치를 깨고 하루 만에 53달러 하락했습니다. 12월 28일 배당을 앞두고 매수를 멈출 수 없는 이유",
+   "title": "Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec. 28 Dividend",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVGMta1lxS0xBaEVxWmp0aC1vNjVlU2h3THZ1Z3RWZ2VwdlEzQkxSTWx4eGRKTTVUZ2tZWkNZSDVSQUgxelJRWGRfblUzNUZoWmNzOTBZSGp5blN1OUd2U0tPaVdXcVJ5UWY2VkZvai1tN0R3UEFhT3A0WVR4UmZPM0lfVHlIOXdXWHdIaENJTEVYUTM5?oc=5",
+   "published": "2026-12-22T22:56+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -0.79,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주가가 하락하여 수출 법안이 Trump의 책상으로 향함에 따라 칩 부문이 하락했습니다.",
+   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+   "published": "2026-12-22T22:55+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "워싱턴이 AI 수출 통제를 강화함에 따라 칩 주식이 폭락했습니다.",
+   "title": "Chip stocks tumble as Washington moves to tighten AI export controls",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNERzcngxVmJlRWNDVnZ2cUNlbmtDMF9WRV94dHl2bDVqSVI1aWptWXBFSUJkclBid3p3OWhMczIzaEF2VlY4TlNibWctdUtUdDJlSXRqdHZSa2hadWVRVF91dUtYWkgyNWJMeUV0Q29oeC0wbWd6T2dHLVpyWDQ5cXowRFhLR2RNOGU4ckZHbE9uZUxkNktKNUljZVlVQTdU?oc=5",
+   "published": "2026-12-22T22:34+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "SOXX",
+     "name": "반도체지수",
+     "chgPct": -0.82,
      "asOf": "2026-12-21"
     }
    ]
