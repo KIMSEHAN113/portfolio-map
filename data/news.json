@@ -1,34 +1,13 @@
 {
- "updatedAt": "2026-12-22T08:00:54+09:00",
+ "updatedAt": "2026-12-22T11:42:21+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-   "title": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5",
-   "published": "2026-12-22T06:49+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500 found a good trading bottom, says Rick Bensignor",
-   "title": "S&P 500 found a good trading bottom, says Rick Bensignor",
+   "summary": "Jim Cramer는 월스트리트의 놀라운 전환 뒤에 있는 촉매제를 분석합니다.",
+   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEo0NUxKUUZTejdqVW8zM0VUcTlaUjJrbmtHWWVDQ2h6MDJPVW5BRlZBQ2g2SlNHZVVRcFVVQWl4SWxlTFFhalpSN0tRU1U1RDFfcUEta1VGcE8yX19aTzhwdDJaNDVMQ2VkMzhIVE5KNVBUYUVnR1NCaHhfRFBRX01FblpzZWl4TTZJNFRkYlRWTzlrVkpnVkRmT21LQQ?oc=5",
-   "published": "2026-12-22T06:48+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGVVZUcxNHRIQmpBOU0xb3RSdWlxcU14YnI5aDFQSVdfNW1fa192NTRaeVFxVkVQZWdLbm1kMFVEcFluQWhTeUVpTjNaaFBDcGdXUmNwNlRYWnU0RUVCY3dVV1lUWnFGa2NITklqSUEyVWtrU1RqMGdjeFdzMWFPcnNKLS1JcEJFUzN1SVJ4MGF3cnpLYThzYldHYjRhQkZDbV8tNGRKSmzSAa4BQVVfeXFMUGw1a1YxWktmLUt0T0p2VHd3QlJtUnZFeGVmTVhmajg5UUR1V01NUDlTdWlXcS13SVk1d0VIdnpaWF8wNEhFYnZqU3oxQXF1NGpBV3FYV3dUbTdQYjFkSGR3cWNwbVZET3h1MmVWcVJaYTlZeWtoQTVoT2dWaS0tekluTW9rNURKd3MwaDA5blRQbzY4TW1ILUdwWW1aS25MSE1XMkRjYzQtMDlTVnJB?oc=5",
+   "published": "2026-12-22T08:25+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -45,7 +24,28 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+   "summary": "워렌 버핏은 주식 시장 붕괴가 다가오고 있다면 이것이 투자자들이 해야 할 첫 번째 조치라고 말했습니다.",
+   "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjA4MGcyby04aVIzMEROTXhLNDd4SExsTXc2Q0VtUUFGelJ0YVZzVFVZR2sxd0NIYjAxQkFVT3EwOUlaYnZkTXhYckZLQ1p3aEZuOGZfbERTRmc0SjVtQlMyN0x6ODhKUHhmUTNXUUhIRlkzR2pjOVVDV2daUlk5QlNJaVdsOE0yM0lOMTRjS3NpcU9DS0Y1elV1Z0wtZw?oc=5",
+   "published": "2026-12-22T07:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "인류주가 나스닥-100 상장 첫날 4% 하락",
    "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
@@ -66,32 +66,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3lJLUVzdG42RE51NzRaUkFobFhFek15bXJia2Q5UFlJVVZFbzEzYVpHQ001TWJMS05RQ2NRcXlaemNIamxqRlhnWmNLWFQ4YWdUdkNXclh1a2tEQzhzcFZFWWc4YUZ1c25FQ3pYX19lMnEzT2dBeVl0bXFXU2JsQmtJY0FaUTRXSjNVb1h2T1hUY0dSYnpBb0VSbTl2LTdEd1N6bWRMUWZHaVVnVE0wUTZubUtWa0U?oc=5",
-   "published": "2026-12-22T05:21+09:00",
+   "summary": "Nasdaq-100에 진입하는 Anthropic은 AI 시대에 이익이 기다릴 수 있음을 증명합니다.",
+   "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
+   "published": "2026-12-22T00:40+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.66,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.52,
      "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlVPSm1TU3laOVhrb1VOMDVtTmRpYUVqV3JhUERoWjA2QjBuMnB3MmhoR1pTM281eTBWZENZWGZUaTZqWWhvUEUyRzRNVUpzbHYzeW80ZDNlRTkxMW1NVEVENE8tU0VER1BmbDNYQTJLTTdjWFYwUU9Rb0d3UVp1UjNHempka0ZhSG9aQnBhSE9MUlJQeGdxU2djLVdfUQ?oc=5",
-   "published": "2026-12-22T05:00+09:00",
+   "summary": "Anthropic이 Nasdaq-100에 합류했습니다. 인덱스 펀드 투자자에게 의미하는 바",
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGc21kM0c3SFpRd1YydFI3R1h6MkY3SVJ4bmRBUjlydGp3eGlZN3dlMnRMaHdXeDJIaDRoU2k2ZDg3RzJSTFZ0N0FEcE1BQkF6Q3hIZDhCV2JEQ3lqT25qZC0zU0E3ajVCWHp5bGlhaWNSSndZemJuaNIBfkFVX3lxTE1ob1JPUlNZM3kwMmd3bWI4aTlaSUJIMnQwamF5VGMwY0p4cXVXNFJ4YjVJU1hpUTBweWx3S1lzRWZjb3drNTJMdzQ4c1R3UWVhR09GWEVCeElOWnlocWRoZk45MVAzdVJUWXZUSFRCZVQyZGFPMmtvOTlXdzRrQQ?oc=5",
+   "published": "2026-12-21T22:15+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -108,7 +108,26 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Here’s Why Micron's Profits Could Be Near Their Peak",
+   "summary": "하원은 엔비디아 청문회 후 수출 통제 법안을 만장일치로 통과시켰고, 법안은 트럼프 책상으로 향했습니다.",
+   "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
+   "published": "2026-12-22T06:40+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron의 이익이 정점에 근접할 수 있는 이유는 다음과 같습니다.",
    "title": "Here’s Why Micron's Profits Could Be Near Their Peak",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSW9kRlBfbXc2ZllIUjBaQUU5bmlfcGZEZXV4X3d3RVdwVmNuVVQ1WmVuTXRkeWxVM0kyNkFkYW0xbzdoWm5vbFVFb0xnMzJPX1JPbU1uYTJ4NVNPWVdQcHFSX1BoNHBETXFnQWowb2p0TEJ0TXZCNnoyTkNHVERQZG1IYnEzZ0RpcFRoNWdMOEZXZ3pBa0lXNVU3RQ?oc=5",
@@ -129,7 +148,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "28 of 30 Chip Stocks Are Now Beating Nvidia",
+   "summary": "칩 주식 30개 중 28개가 이제 Nvidia를 이겼습니다.",
    "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckozZWdzMDFqUVlhS1hQU0YxV2tmY1dkWnRORGRwcWNoU2pBd2VjZnhrMVp2d3BZdDdGVDVILU56cWRfZGdjT01KbUxNZ01iSTAxdjJ4N1RZZkVfRlY1ZmlQdHM3ZXlTTkFBaDhOTmhZbWZ5U0xxYjh3Q1pFVE15RF9KZEVldDM0UHlnUzhZMA?oc=5",
@@ -148,7 +167,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
+   "summary": "Nvidia vs. Broadcom: 2027년에 더 나은 AI 칩 주식은 무엇입니까?",
    "title": "Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTA1TS1tajFtUmxFYW9XSVJDdFhnNEhtZWU3MGgzeGVBUXQ1azlrTkQ0Q2drWmJ1cGl3WGhMSGR0QUYzbm4wWVVvYzFELTZLQ0hQLU4zd1BFM3J4R1VOWWtjRzk2cTNlZmVobEU5V0pVemplUUhVQThRTUphWGxfTEtGMlg3Z0NEN3FGeTVPT05ON0pFRnJV?oc=5",
@@ -166,35 +185,14 @@
     {
      "symbol": "AVGO",
      "name": "브로드컴",
-     "chgPct": 2.24,
+     "chgPct": 2.42,
      "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
-   "title": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVE9wUDB3cjFNMzVhelRhWXU3bnQzaGt2RU5rUFRiQndNaUNzMEd2bFoycldhazRoRlBaYlZETkJZXy1PMjljSTZaRmtvOFBZRm5CeDlkRHo3QXQtYnZVcWt1QzdNTHJia0MxSnRnSFI1eVNNODF5MS1naE1xcE4wenJFV0tDTnFSeG1DaHU4bVNza0szWTZsdDhLWQ?oc=5",
-   "published": "2026-12-22T02:50+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -0.79,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
+   "summary": "수출 통제로 인해 중국 노출이 재편됨에 따라 AI 칩의 Nvidia 주식 대안",
    "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5",
