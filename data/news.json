@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-22T11:42:21+09:00",
+ "updatedAt": "2026-12-22T13:32:54+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Jim Cramer는 월스트리트의 놀라운 전환 뒤에 있는 촉매제를 분석합니다.",
+   "summary": "Jim Cramer는 월스트리트의 놀라운 전환 뒤에 숨은 촉매제를 분석합니다.",
    "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGVVZUcxNHRIQmpBOU0xb3RSdWlxcU14YnI5aDFQSVdfNW1fa192NTRaeVFxVkVQZWdLbm1kMFVEcFluQWhTeUVpTjNaaFBDcGdXUmNwNlRYWnU0RUVCY3dVV1lUWnFGa2NITklqSUEyVWtrU1RqMGdjeFdzMWFPcnNKLS1JcEJFUzN1SVJ4MGF3cnpLYThzYldHYjRhQkZDbV8tNGRKSmzSAa4BQVVfeXFMUGw1a1YxWktmLUt0T0p2VHd3QlJtUnZFeGVmTVhmajg5UUR1V01NUDlTdWlXcS13SVk1d0VIdnpaWF8wNEhFYnZqU3oxQXF1NGpBV3FYV3dUbTdQYjFkSGR3cWNwbVZET3h1MmVWcVJaYTlZeWtoQTVoT2dWaS0tekluTW9rNURKd3MwaDA5blRQbzY4TW1ILUdwWW1aS25MSE1XMkRjYzQtMDlTVnJB?oc=5",
@@ -29,6 +29,27 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjA4MGcyby04aVIzMEROTXhLNDd4SExsTXc2Q0VtUUFGelJ0YVZzVFVZR2sxd0NIYjAxQkFVT3EwOUlaYnZkTXhYckZLQ1p3aEZuOGZfbERTRmc0SjVtQlMyN0x6ODhKUHhmUTNXUUhIRlkzR2pjOVVDV2daUlk5QlNJaVdsOE0yM0lOMTRjS3NpcU9DS0Y1elV1Z0wtZw?oc=5",
    "published": "2026-12-22T07:20+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘, 12월 21일 주식 시장: AST SpaceMobile이 통신업체 합작 투자에 뛰어들어 Direct-to-Device 파트너로 명명",
+   "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFVBRlY2bTgwRW5QaXBIa3JPN3FiRWNKdU9nRUNqeHpSWmxoSjdHSW9qS1RRRm8weFduMjlvcDdRdlA0VldiMVFxSTRoMTF6TlFSZzNpZXBRWEpwbV9sWVRZdnBSSUozMEt0eXRYQWlFbEtBc0IyTU5nRzlEOU9ON1hLUjhzbGdWMDNSd1JWNUY4MkFl?oc=5",
+   "published": "2026-12-22T07:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -86,22 +107,27 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Anthropic이 Nasdaq-100에 합류했습니다. 인덱스 펀드 투자자에게 의미하는 바",
-   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGc21kM0c3SFpRd1YydFI3R1h6MkY3SVJ4bmRBUjlydGp3eGlZN3dlMnRMaHdXeDJIaDRoU2k2ZDg3RzJSTFZ0N0FEcE1BQkF6Q3hIZDhCV2JEQ3lqT25qZC0zU0E3ajVCWHp5bGlhaWNSSndZemJuaNIBfkFVX3lxTE1ob1JPUlNZM3kwMmd3bWI4aTlaSUJIMnQwamF5VGMwY0p4cXVXNFJ4YjVJU1hpUTBweWx3S1lzRWZjb3drNTJMdzQ4c1R3UWVhR09GWEVCeElOWnlocWRoZk45MVAzdVJUWXZUSFRCZVQyZGFPMmtvOTlXdzRrQQ?oc=5",
-   "published": "2026-12-21T22:15+09:00",
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia와 Palantir는 ARK에서 얼굴을 팔고 있지만 Cathie Wood는 이 하락한 항공 택시 주식을 두 배로 늘리고 있습니다.",
+   "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVJbGNlSmNjNUtFOWxXc0RsM09KUmVfbzJrYUdtd3gxZmctUkpIa1FzdkVYT3EzUmlxRDJZdmhSOEc4bW96OHY3TFpSOFEwbl9PSGNYdjVkVVhscWJiZjhFYUZtVk1KM3VnLVliX2RsejNZeTZFLTRaLTVib3J0YUtFQ05QLXVGd1Qwdk5LWVN2dTM1bkxFb1VlU0h6QQ?oc=5",
+   "published": "2026-12-22T13:07+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "soxl",
+    "pltr"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.52,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    },
+    {
+     "symbol": "PLTR",
+     "name": "팔란티어",
+     "chgPct": 1.36,
      "asOf": "2026-12-21"
     }
    ]
@@ -186,25 +212,6 @@
      "symbol": "AVGO",
      "name": "브로드컴",
      "chgPct": 2.42,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "수출 통제로 인해 중국 노출이 재편됨에 따라 AI 칩의 Nvidia 주식 대안",
-   "title": "Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtKQXpZZ0plY0hHZzJOUEpyN3J4SUpWZVBGVnc4YTFHMmM1czRzOVgxbHlKblhoTlpWXzZwal9KN09UUERfSmZYa1FNZGo0a2VrcjhxcWFEMFhaLTRyTS1WVERTWnp5TVB2dDNEZWNHREhGVmhzbC1rWHA2WjRxNHZieGZ3OFRQMnRtQWRrU2hvVnlkSXA1THNOa25OLU0?oc=5",
-   "published": "2026-12-22T02:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
      "asOf": "2026-12-21"
     }
    ]
