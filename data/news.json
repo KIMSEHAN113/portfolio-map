@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-22T23:32:39+09:00",
+ "updatedAt": "2026-12-23T00:02:13+09:00",
  "items": [
   {
    "category": "미국 지수",
    "summary": "RedCloud는 Nasdaq 최소 입찰 가격 요구 사항을 다시 준수합니다.",
    "title": "RedCloud Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHY3QkRqaXVHbm01M0FXd1dHdnlqZXZKVUNKOE11WGJBOGJVb05QOTAtNV90Z18zZEZmelNqcUhTMDB6Ul9HcUJNbWJiQXlNRGRsR3hMY2FLNG5MTFBWTXNMaDdtelU5SVRrYnFFSVBScHpxVkRkeVBScWdNdG9QcUk1SXcwODZZWk8tN3d4bDZ0LXYwOC1Ob3ZvSGhuclFrVHVJdTNveWF4MVU?oc=5",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHFzN1VZWFJYTDY1Z3NxNnR5dExkUUsxY3UyekhQR0MzUVlGa05ONU51UGF3N0lnZ2diSDBzNnpIYnFJMGJZTjFfNUtEZ0F3RkNaWE1TNzBlNExYWFZ4RmdCZFJpcE1kejVOU0xwc21kS2h1cXdMNGtmMVprb3otR09BMDVrSFVhVUgzTnc5bkdMUjhzU2c?oc=5",
    "published": "2026-12-22T23:15+09:00",
    "holdings": [
     "kodex-nasdaq100",
@@ -66,11 +66,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "2027년 비트코인 ​​하락이 주식으로 확산될까? 두 개의 월스트리트 뷰",
-   "title": "Will Bitcoin's Decline Spread to Stocks in 2027? Two Wall Street Views",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZIX2lhV2NNa1FGQWtvazhLOW5BRGp4bmRuSHVhQnRGSUd1SEF4b2FtTXc4azVjcFhXZWJMRHU1TUk1X1lHRC1iMko2SUk4MWRRXzhWc1BPTDFPMWJJQTBGU1c3NV80MEZ3M3ZGeDVBNzBIVVFrQ1QySGszU2tKMmhrX2t2dXZJY3k4azBKeExueV9oVS1kWmIxUU0yT3dmTHc?oc=5",
-   "published": "2026-12-22T22:40+09:00",
+   "summary": "월스트리트 멘탈리스트 오즈 펄먼(Oz Pearlman), 'Squawk Box' 제작진을 다시 놀라게 하다",
+   "title": "Wall Street Mentalist Oz Pearlman stuns 'Squawk Box' crew again",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY29SWm4wYl9WNXRUSjIwSmxjbHBhLW14cEZlRjY0RDV4Sk9LcWVqQW41d2xodU0wbE0tVnFaTUlLWTh5cmZKeXQtZ3FpTWtWRW0yWTZUazB3WUc0MEh4ejd6UHBra3ZJUEk0bkVzZ29tYnVWOFBzMldYV1JxVmdCVVpvSEN4cU9TT1NsaDg0UVhHNzAxcWduOTZZQkxraUoxWjg3cm5fYw?oc=5",
+   "published": "2026-12-22T22:38+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -87,11 +87,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트 멘탈리스트 오즈 펄먼, 'Squawk Box' 제작진을 다시 기절시키다",
-   "title": "Wall Street Mentalist Oz Pearlman stuns 'Squawk Box' crew again",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY29SWm4wYl9WNXRUSjIwSmxjbHBhLW14cEZlRjY0RDV4Sk9LcWVqQW41d2xodU0wbE0tVnFaTUlLWTh5cmZKeXQtZ3FpTWtWRW0yWTZUazB3WUc0MEh4ejd6UHBra3ZJUEk0bkVzZ29tYnVWOFBzMldYV1JxVmdCVVpvSEN4cU9TT1NsaDg0UVhHNzAxcWduOTZZQkxraUoxWjg3cm5fYw?oc=5",
-   "published": "2026-12-22T22:38+09:00",
+   "summary": "월스트리트 분석가들이 낙관적으로 보이므로 JD.com(JD)을 매수해야 합니까?",
+   "title": "Is JD.com (JD) a Buy as Wall Street Analysts Look Optimistic?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUViSk9TM0E5NjNEU1pfSjdHVW5ROXRVYVNXaUhDTHNPVU9SSWpEOGNzVUp0bGJLWjJ4c2tPWjVjZG1tN2FrRFVZZXNmWDFSRnNxV3lEamxDTXp3NzBXcjJFdkJGYlc2OTY2QXZLY0pYRU1hY2k1VmZhWExhMUQ4Y3NpeFhySDYtMXI4?oc=5",
+   "published": "2026-12-22T22:30+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -102,6 +102,25 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia 주가가 하락하여 수출 법안이 Trump의 책상으로 향함에 따라 칩 부문이 하락했습니다.",
+   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+   "published": "2026-12-22T23:38+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
      "asOf": "2026-12-21"
     }
    ]
@@ -133,19 +152,25 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "ON Semiconductor는 투자자가 예상하는 것보다 더 큰 회복세를 보일 수 있습니다.",
-   "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect",
+   "summary": "Intel China 주문 후 Nvidia와 2개의 AI 칩 주식에 주목",
+   "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3lWRm1fUnVYcHhPcERXOE9sdHRaeWJBV2doUGJNODZxR0U2UEdxN25BU3ZFVHdXSWRXTERETjBDOGNSbEo1dEw1VWZJYW8wbVBVR1ZCNlBncWpXdTY5ZUdwZ1owbkw1NG1WU3ZwN3V4SnkzUkVCdTNFUEN6V2lkOVlOZkxneVpRMkh3QXU3dklvSFJhR3V0ckVFalotc2RxTkV4SzhmZ09uWTZHRDBMUQ?oc=5",
-   "published": "2026-12-22T23:04+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlozQjQ1MF9nSFNqUktxeUlZMTRvNnRMdVRqRS1qeWNQeGl6bzQzME9zRUQxMjJjd3hVbTZael9xNE5Xd240ZXJaV2JNTlV3SjcxQUlKU3lId1Y1Wmt5RXUyNTZYbzhxRVlUYW9QcWRfbGJtcVFsRDRHX3ZlcG5oMDRETy1ZZ2hOR1RjR0U1Qng?oc=5",
+   "published": "2026-12-22T23:10+09:00",
    "holdings": [
     "soxl"
    ],
    "moves": [
     {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": -0.82,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    },
+    {
+     "symbol": "INTC",
+     "name": "인텔",
+     "chgPct": 0.68,
      "asOf": "2026-12-21"
     }
    ]
@@ -167,25 +192,6 @@
      "symbol": "MU",
      "name": "마이크론",
      "chgPct": -0.79,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Nvidia 주가가 하락하여 수출 법안이 Trump의 책상으로 향함에 따라 칩 부문이 하락했습니다.",
-   "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
-   "published": "2026-12-22T22:55+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
      "asOf": "2026-12-21"
     }
    ]
