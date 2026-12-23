@@ -24474,9 +24474,9 @@
   },
   {
    "date": "2026-12-23",
-   "updatedAt": "2026-12-23T10:01:59+09:00",
+   "updatedAt": "2026-12-23T10:27:05+09:00",
    "fx": {
-    "usdkrw": 1335.38,
+    "usdkrw": 1336.75,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -24490,8 +24490,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 778,
-     "price": 24375.0,
-     "chgPct": -0.87,
+     "price": 24355.0,
+     "chgPct": -0.96,
      "asOf": "2026-12-23",
      "dca": "매주 월 +2"
     },
@@ -24505,8 +24505,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 615,
-     "price": 21205.0,
-     "chgPct": -0.59,
+     "price": 21210.0,
+     "chgPct": -0.56,
      "asOf": "2026-12-23",
      "dca": "매주 월 +2"
     },
@@ -24520,8 +24520,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 183600.0,
-     "chgPct": 2.63,
+     "price": 182500.0,
+     "chgPct": 2.01,
      "asOf": "2026-12-23"
     },
     {
@@ -24534,8 +24534,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 7000.0,
-     "chgPct": 1.01,
+     "price": 6990.0,
+     "chgPct": 0.87,
      "asOf": "2026-12-23"
     },
     {
@@ -24688,8 +24688,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11510.0,
-     "chgPct": 1.23,
+     "price": 11465.0,
+     "chgPct": 0.84,
      "asOf": "2026-12-23"
     },
     {
@@ -24716,8 +24716,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 24375.0,
-     "chgPct": -0.87,
+     "price": 24355.0,
+     "chgPct": -0.96,
      "asOf": "2026-12-23"
     },
     {
@@ -24730,8 +24730,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 14330.0,
-     "chgPct": -0.52,
+     "price": 14340.0,
+     "chgPct": -0.45,
      "asOf": "2026-12-23"
     }
    ]
