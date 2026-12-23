@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-23T10:27:12+09:00",
+ "updatedAt": "2026-12-23T22:11:28+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "월스트리트는 2027년 S&P 500 대비 15% 상승할 것으로 예상합니다. 분석가들은 이 5개 주식에서 그 두 배를 예상합니다",
-   "title": "Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 5 Stocks",
+   "summary": "The Hidden Risk in Owning an S&P 500 ETF Right Now",
+   "title": "The Hidden Risk in Owning an S&P 500 ETF Right Now",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2RBUHpTelR4X3pNeEZmNURpdmI2OFBjMC12T2xDa2c3eHcwcTJSV3BZUmFoQzJDWWFLZDRuVUoyV3pwajMxcDlKUThNSWxFYjl0ZWh6R0w2c2FMcnkwNFZ4NEhKaFYzeF9ubHlVM1hnQVpVRUN2Nm16YkZnak1mcGRoNzJjZHc2NXJhcTdTdnJzSGc?oc=5",
-   "published": "2026-12-23T09:47+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFFJaFlBNXNKOXFCLUNLTXZnVmthbFc3MG5MU3BsV1Ftam4xaHBtc3J6V25Eazh6UFlsMk1uUEJDQ3dqbWg5T0dTU24xUlZuRWI4b2NZLW00bTlXVnZHU3lkblRua1FtZ2o2TnJnNkFyNjBFUkthaDJVTVNnTUNEUlY1dmlXeUE3OUpTZHh0cmE4U3M?oc=5",
+   "published": "2026-12-23T21:55+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -17,66 +17,18 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -0.42,
-     "asOf": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500, Nasdaq 하락 온 칩 수출 불안, 선물이 PCE 데이터보다 앞서는 동안 — NVDA, SPCX, BAC, INFQ, COHR 초점",
-   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnBpS1pCNF9zcnQ5aU1GeHlrdTNOZlg3M2RXLTZDcEFSdmRpQkdDaGxJVWFCLVhmU1A4VXVUSmFyaWhtdU1lT00yTWNqajRlWHlmbmczcXQwV28zZVFlWWY1TWZqT3kxNEtMY3BNRTVoQ0lqT1pnV0dlTERncG9wVDhFVjhobXFlVWtoZVpvM24?oc=5",
-   "published": "2026-12-23T09:30+09:00",
-   "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.08,
-     "asOf": "2026-12-22"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.42,
-     "asOf": "2026-12-22"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "TSMC의 주식 시장 지배력은 무시하기 어려워지고 있습니다",
-   "title": "TSMC’s Stock Market Dominance is Getting Hard to Ignore",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0tnWGN0bWpHNEdqMWRrWXpxVldOYTZ3bnp1MkFuRkhXNkFxQ2p2SnFDU1Q4NjNQa2h3NTZMb0hzelg1QmZuLVlYU3hDal9ZTUV4ZE4tSVJLR3JNV2hGTmNyUXVySEtlYnpwZUlVeWFGcGE4c3M1V1p0T2ZMbzZ4aTZrR0lteHB5ZFZ5V2FMVG1YeVJWcEVCSl85NHFBSjd1S0E?oc=5",
-   "published": "2026-12-23T09:03+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": 0.84,
+     "chgPct": 0.66,
      "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "짐 크레이머(Jim Cramer)는 투자자들이 피해야 할 주식시장 '비행 금지 구역' 5곳을 식별합니다.",
-   "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDdmNnRiV1U1ZF9GM3NUTWtXazRVaG9YN0lsUzl5aFFnTmE4QmhJd1N4NDNyOEhZYnI1LWNnRVVyQ2VHZGtQN21RbDNTZmtmY29JaFlTbXEyWTFGbUh0dUN2RlE3OEtud0pfeUdXajgzWDBHdW4zQXlxNVRSQlVOXzdJYU5SX0w1YlRMUm1TRDNmUEEweDFROW5QU0ZZejjSAaQBQVVfeXFMTW5nd1p3WWJEYlNydmRHS0hUR0U1ZFpJQnQ5S25zRGFNSXpoRXRwX29Vc3EwdXVhUmJMZWZTejM0Uk1RNUFocXVlN0hNQU9MZEc4OEY3d2RfT2E3aktqSi1YdDFHaEdSSnk5aE9fdUxYVS0yMy1LaXBJUmxtazFGczBfMTExRnE5M0E1cmg2Yjl3V3QyYVY2V0phdlpsVl8yeU4zcy0?oc=5",
-   "published": "2026-12-23T08:12+09:00",
+   "summary": "Wall Street banks' bumper year is ending on a sober note",
+   "title": "Wall Street banks' bumper year is ending on a sober note",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMS1neHVzS0pFRGxhXzFtUnVKRTFmRmNuVUN1bWYxLThJSXhpalFjdnVFcmNuclpGZ29GY18xRHZ2UFY3R0ZPazlZalJ5MHFFV0Z3VElYV1ZYSUNWSEdQRzJvQ3ZrZzJ4Ny1XcFE5TXFJbFpCQ2plbmdWUTNjRmJqRW56NWM4dURMQ0J2N3ZwaXlLcklsdUlaZUJWU2IyQTZXcE5wc1VwQmRVMFV3OGlxXzdfZ0FLeXJfZlZz?oc=5",
+   "published": "2026-12-23T21:00+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -86,22 +38,102 @@
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
-     "chgPct": -0.42,
-     "asOf": "2026-12-22"
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "S&P 500, Nasdaq은 칩 수출 억제로 인해 하락, Nvidia 다운그레이드",
-   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "summary": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors?",
+   "title": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
-   "published": "2026-12-23T06:27+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORHBoeXU5M3NQSDVrRExHU0J5RVJ5LXRoOVE3dUo2bFFwOGVFRVB6RVQtUU9Cb3NtN3JTMjgxRkJTTk1uRVNDTmlOLXVjU1h2NlhGQXJlOFpGVTdSWkRncDBfOTBFWHVWR2RnRmdlcVpYUmc3WDl1UVQtbENjV2MtTE5wUy10WGYtdmtadS1oNlBQSGF0S3Y2ZQ?oc=5",
+   "published": "2026-12-23T20:20+09:00",
    "holdings": [
-    "soxl",
-    "kodex-nasdaq100",
-    "qqqm"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027.",
+   "title": "The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHJlcWFxekxWNU1hQzQxYktTajZjUk1DN1p2SF9FajN0YmdnR0g2RjQyNHQ1VWVVMEFlVVJTY1Y2enFrVHpkcFh2TDcwNlRzZnhQRWFTeEsyNDBIc19SYy1oVXNtem55TkN6XzViWUcxZS1uRUY3M2JBLWtOU18xd1hXT1N6TXl1bmc5UEw3NGI?oc=5",
+   "published": "2026-12-23T20:05+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Chasing income on the US stock market: could Nike be a 2027 recovery story?",
+   "title": "Chasing income on the US stock market: could Nike be a 2027 recovery story?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZk1Hb24yY09JeTJZakE4RnRJUmJNeC1CcVJTYWhxTExIZFp4dnZJanpxbWpVc3lWQlhCY3pra0lUdGVneWplc2tROE9leFB1MVQ0eUwzU094aHRvWE4wZ1lTN0lCaUp1TmhrUm1GTWkxa2F0QjEtazJuNThPSU40MExJTUdQdw?oc=5",
+   "published": "2026-12-23T19:32+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.66,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+   "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5",
+   "published": "2026-12-23T21:47+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.16,
+     "asOf": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
+   "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5",
+   "published": "2026-12-23T20:10+09:00",
+   "holdings": [
+    "soxl"
    ],
    "moves": [
     {
@@ -111,20 +143,20 @@
      "asOf": "2026-12-21"
     },
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -1.08,
-     "asOf": "2026-12-22"
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": -1.54,
+     "asOf": "2026-12-21"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Michael Burry는 Nvidia의 반등에 베팅하고 있습니다. Astera Labs (ALAB)가 주목할만한 차세대 AI 주식입니까?",
-   "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+   "summary": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO",
+   "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmJfZ0VDRFViSzBNc1g5R2J6TlVDTTM2MzhmN0ZJTDM5WE5NcHJ5OU9wbnA0TktvR2pYT0tOeFU0NmRMdFo0Y1Q4Uno4cTFhR3Bjb2dxT28yNk1Oc2FLbUF1ay1LaDlOTTJzN011Ml9URFlIRmV6RTVoZC03Wkt5eXUzNEswTFF4bTlrVS1VVG50LV9McFF5dWN4Rkc3cDhKTnc?oc=5",
-   "published": "2026-12-23T09:40+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblpiSmY1Z05ZZ21mMFF3WEY3clQtbjNEUlB2OWd3cG95Z09nMC1ud0hEQmN2azdZOG45dEVCYzNEZlRDTkx0QkJqUnlvOVg4ZHg5ekVpMUZCdnQtaDFST3NmV3NzbENvbEFGOXFlSmFpV29nVEw1M091UjFYZE50R2RSaWg0Z1RyVEZ6TnctelVIckJFZ3lDaEZlNzJjekhHMExB?oc=5",
+   "published": "2026-12-23T18:26+09:00",
    "holdings": [
     "soxl"
    ],
@@ -139,30 +171,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "TSM(Taiwan Semiconductor Manufacturing) 주식은 텍사스 칩 캠퍼스에도 불구하고 상당한 가치를 지닌 것으로 보입니다.",
-   "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus",
+   "summary": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
+   "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVVOOWpFMUpfQ2VsekU2YUlCbFVPc1JuQ1ZlZEd2VFJPVDJ0Q2d6UENLTTZaaUR6c3ZEN3h4QVNUQ3dMNmpLajlRc2h5OXgzMjNKcVF2ZmJ0bndpSkxydWZqYURfYU5aOVVlak56S0o2M3FaanRlOEJoZEhTNFg3UTBOc2Zyck40T1hsY05vcWxXYXhRQUh0enRLSWNUTW1vS0FMMHI1Qzdma3pfckE?oc=5",
-   "published": "2026-12-23T09:12+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": 0.84,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "의견: Dan Niles에 따르면 Nvidia의 추정치는 \"최종 수요가 너무 높을 가능성이 높습니다\". 단점 시나리오는 다음과 같습니다.",
-   "title": "Opinion: Nvidia’s Estimates Are “Likely Too High on End-Demand,” per Dan Niles. Here’s the Downside Scenario",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTFXY2VVM29vS1BoYmxlRmRaNjZSenlLdS1mYlZXX3VRUllVUnExZGRuM3lTd24zeFBnY3VQNTF4ZFQwdXQtVnFVWThLWUpZMmlXcUVOMXpJYnhMOF9waWo2c0c1OGZzTnZZQ3FJaERmeDlsR1VmX0txdHVJTjNxdkVTRndWMUlhQk1vOTVscnRGNVdaQ2lneG1UTWZ6LTB4a3c?oc=5",
-   "published": "2026-12-23T08:56+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWk9oTXhQUjMtQUdlVHdlZzFHdnVwT3hNR3JTaEJBbU1tR2JMUjJRSkFKTG90dGdHb2YwaHdDb2ctY1l0Ql9LMjdZMDktUmpVeVRaT0RmZmZqMnJYbHJUYnk0dFpmVUl3cHlhYngwMTQ1cUNFYnNvRDBWczFlcTBBWm9TdTJjZGptaTMzYWFaZGxNNGpXMWE4V1BNREVQZw?oc=5",
+   "published": "2026-12-23T18:10+09:00",
    "holdings": [
     "soxl"
    ],
@@ -177,38 +190,21 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 수출 규정으로 인해 미국 AI 인프라 주식이 주목을 받고 있습니다.",
-   "title": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+   "summary": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked",
+   "title": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0szS0J6aFdPNjRkR0xsOXB6MjNJZDdpMHRjWWoxM2g4S0lBUHNTdy1nNUFMRE51LVJMSlZWWGpta2Rac1VBYkFWVUlrRjB1Q2VsZElIYnR5MDZ5dER5S19kTmpkcUpUV1hPd1Fkd3haM2tjQkViT1dWcWNfMzR4Z3k3UzI0TVRiVzZSZWFJR1NlMjdQ?oc=5",
-   "published": "2026-12-23T06:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0VzQkROakF4T3dxc2NGR3hHMU1UMUVHTTZZUm5PLTFPVFItbFZDZHg1TER2WUJFLUtYQm56VjROc01rNDNQaFpYTWFvN1RvMzZuVnFxVmh6YVNxaVBpNTZ2d0tIRUlMRWtKdEVEdjI3ZUkzX2ZNUkZma0oxX0pBc1Y1VnVpbFBFT0hpcDk5dzRna1ltS2VEeHNHbjc3QQ?oc=5",
+   "published": "2026-12-23T17:31+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
-     "asOf": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "S&P가 칩 대기업의 신용 등급을 인하하면서 엔비디아 주가는 4% 하락했습니다.",
-   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
-   "published": "2026-12-23T06:07+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.16,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -0.79,
      "asOf": "2026-12-21"
     }
    ]
