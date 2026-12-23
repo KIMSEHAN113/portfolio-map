@@ -1,33 +1,6 @@
 {
- "updatedAt": "2026-12-24T07:43:55+09:00",
+ "updatedAt": "2026-12-24T08:00:41+09:00",
  "items": [
-  {
-   "category": "미국 지수",
-   "summary": "오늘, 12월 23일 주식 시장: 다우지수가 50,000을 넘어섰고, 나스닥은 유가 하락으로 인해 휴일 시장 반등에 힘입어 급등했습니다.",
-   "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNLWlVCaEdwNG02VWFaeEpxUlRyaGdTVWphS0RGeDNpMkJlUkt6NWZpSEUzTGZUSUJWVEV2cGdlYkRRWUtnejhKNHB1eEJnNHVnc2MtUy1VTkstYmZnRzdEay12MHRycWlQelB5UzdmOHhaS2lna0VZaG9KZW95RzAyX0sxSlFEY3FvUWQyUVUzZjR6?oc=5",
-   "published": "2026-12-24T07:19+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": 0.05,
-     "asOf": "2026-12-23"
-    },
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": 0.62,
-     "asOf": "2026-12-23"
-    }
-   ]
-  },
   {
    "category": "미국 지수",
    "summary": "파이퍼 샌들러(Piper Sandler)의 크레이그 존슨(Craig Johnson)은 S&P 500이 2027년에 6,800으로 떨어질 수 있다고 말했다.",
@@ -93,11 +66,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "현재의 S&P 500: 금리 인상에 대한 우려가 커지면서 투자자들이 알아야 할 사항",
+   "summary": "오늘날의 S&P 500: 금리 인상에 대한 우려가 커지면서 투자자들이 알아야 할 사항",
    "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOFhpQkJnenhvVjl1Tm12dzNCQzZpbVlPdF9pcUtBaFBFSVhvVkE0c1lKUTJVZWY3S3l5OXctVF9ybmlna3ZRczdjQWNlZWMzUmdhMVlrRmhsaGN2MEZxYzI3WkpjdGpzY3RKOXZsaV96ZXM0SDBVUHFPMEhPVjFRd1dLYTdUaXg0UnpmQzBGR3BESEVCQnc?oc=5",
    "published": "2026-12-23T23:59+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.4,
+     "asOf": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "수요일 주식시장에서 주목해야 할 10가지",
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUFoNE1FQU9ZaXpqYURJQzlmdjBoX3B1U2xKM1gxaVVZelRsajVaWldvTE9UbHFoMExLeUlRNjNXU0Q2M3VUSW53LVhYdmE0bkFJOEpPSVRIR2JjT2lpNmg1X3RqOThybUVwQ0VlZVY5MTZ0Z3VrRjB4UmRrN2F4RDZOTWwtLUVPUkFuVlZtaElPUlp4VFNFQmdqTkZDMG41UXpZQ19JX2VYMms?oc=5",
+   "published": "2026-12-23T23:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
