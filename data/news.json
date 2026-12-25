@@ -1,9 +1,51 @@
 {
- "updatedAt": "2026-12-25T10:24:12+09:00",
+ "updatedAt": "2026-12-25T17:31:28+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "summary": "에어비앤비(ABNB)는 단순한 예약 플랫폼 그 이상이 될 수 있습니다. 월스트리트가 상승세를 보이는 이유는 다음과 같습니다.",
+   "title": "Airbnb (ABNB) Could Become More Than a Booking Platform. Here’s Why Wall Street Sees Upside",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQW1VTlVQQTIzeEpQb0hDcFBwTHdlRlpucWROYWpXUWJpSk1RZTA0VzI1WlJLcW9JX1hEaU9Rb3FmcmlydXB5c0RhbV9tdTM5VXo1bnAtX1N0cmNBemp3aGhCREZXVktHeW5aTndVMk5rQjFCdldjbkQ4SG9GMmJhWjQ0bV9GNEdJeENpVGIySVRDM3ZLdmpNazJR?oc=5",
+   "published": "2026-12-25T11:14+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "투자자들이 연말 랠리를 준비함에 따라 S&P 500은 2주 연속 상승했습니다 — SPCX, MRNA, ANT, BE, VKTX 집중",
+   "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5",
+   "published": "2026-12-25T08:48+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘, 12월 24일 주식 시장: SpaceX가 2,500억 달러 규모의 AI 칩 지출 계획을 발표함에 따라 Nvidia 주가가 상승했습니다.",
    "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5",
@@ -17,14 +59,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 4.36,
-     "asOf": "2026-12-23"
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
+   "summary": "아스트라제네카(AZN)가 오늘 주식 시장을 앞지른 이유",
    "title": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
    "source": "Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVFvci1OQldkSmhRZE53QWV0NFdkMkkwR2RxejJKcjdtQ1RydnZMTTJtVUZ6bVJ3WnlGUXNHem9QWWVlSU54dDFtSTRrbXVHd1RQcjFtRkhHNnhEdTUxYXBSY3A1OWE1Yi01TFlMYnpFSUp0YnVjYUl1QnE3X0RzZnhrSGZidE5CU3hn?oc=5",
@@ -45,28 +87,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Deckers (DECK) Outpaces Stock Market Gains: What You Should Know",
-   "title": "Deckers (DECK) Outpaces Stock Market Gains: What You Should Know",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTdVOEUzVnRsT3FPcDlsZ254NEgwQl91eEY1N1RiNTJ0dWFwdDc2MDNYRi1rYk82dmY1dDVrWkxjQzgzYmJJUTN4TVJ1LWtvdDg0TjhnZnY2Tkd1RVdCcFF4REJKc09JWFZxTW95STJVQ3FNRllCSWRjNEFjSlg1ZkxncXh3S1U3bUZlcWVJTnF5R2FtREEwUDB2SXVlQTFk?oc=5",
-   "published": "2026-12-25T06:50+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Ares Capital (ARCC) Beats Stock Market Upswing: What Investors Need to Know",
+   "summary": "Ares Capital(ARCC)이 주식 시장 상승세를 이겼습니다: 투자자가 알아야 할 사항",
    "title": "Ares Capital (ARCC) Beats Stock Market Upswing: What Investors Need to Know",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSXFaNUd3STcyQ2x0UVBKQ1g3SWdXNGtrUXdBT2dUSzlQNjd4X3Z3RFB3cjV5SGF6bjQxb3VBNnhfY29mY1lLb0xlOU9fWHp1R2hZVVhwYnZPcXpMWDQyVkRHWnFidWw3dnN0dTZYQTdaZE5vWmlyWW43QXNhUnR2dENjN1E2MVBLQWFGTGg0MTZrUmtwdHZyWWtn?oc=5",
@@ -86,29 +107,8 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "DraftKings (DKNG) Outpaces Stock Market Gains: What You Should Know",
-   "title": "DraftKings (DKNG) Outpaces Stock Market Gains: What You Should Know",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXo2aS00M3dxTGY1LXBwbGpEYUE3QjRTNVF4VVNKNXJFcndiNm84cDdPMi1DQ1c3RV91aGlheGhWd0ZsTFJHUXY0dlFWWEt3RE4tNGRMYmpxT001SDlxR05BU1pTRFJTWE1NamhPOVl3NTFNM2ZYQTV5cUpIWnppRUJHanVmN0pCenlUWE92UnNzRDJ4Tm14TzBWb3hYTG10VnJNbg?oc=5",
-   "published": "2026-12-25T06:50+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+   "summary": "Jim Cramer, CEO에게 직설적인 경고로 Nvidia와 AMD 주식 분할",
    "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFqa1BSMnkyOGY4WV9yRzBGVk1pcUo5NFVleXJEU25wdTRoVzZNNFoySTZ4TkRQci1JUERCUWNOdnJFWEV4YjRlb082bW1GV21IS3lYMGNXZjYtYXpKXzhOMjZabUtCVkJtbFRscDlOTVVTNmJlNVlLd0JVZEYwQ2RYREQ1eERwMU4tc2ZQdUZuUkRnYnUwTg?oc=5",
@@ -120,20 +120,20 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 4.36,
-     "asOf": "2026-12-23"
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
     },
     {
      "symbol": "AMD",
      "name": "AMD",
-     "chgPct": 2.52,
-     "asOf": "2026-12-23"
+     "chgPct": -1.34,
+     "asOf": "2026-12-24"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+   "summary": "엔비디아가 아닙니다. 브로드컴이 아닙니다. 이 주식은 AI 칩 전쟁에서 어느 쪽이든 지급됩니다.",
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
@@ -145,20 +145,20 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 4.36,
-     "asOf": "2026-12-23"
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
     },
     {
      "symbol": "AVGO",
      "name": "브로드컴",
-     "chgPct": 2.75,
-     "asOf": "2026-12-23"
+     "chgPct": -0.32,
+     "asOf": "2026-12-24"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
+   "summary": "이 주유소 피자 체인점은 Nvidia보다 가격이 더 높습니다: Casey의 주가는 43% 상승했습니다",
    "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnBtVFdLbU9FSWVTNWRuMU53c0hHLUtYclV6YUlsN1BDZHlNaWhXUXo4TlpkcmlwZUcxYzVvck1NclM2Y0huNU9wOW1VV1FtelhPTTcwY2x6VDNkNXBPd3RqYl9kVUlQRDFDMDU0V3FwSHA1UUhsTlJPRWNTN3dfUXpQWmx1UVVaVmlBcDVtRjVuZFNfOXVyUkV5SQ?oc=5",
@@ -170,17 +170,17 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 4.36,
-     "asOf": "2026-12-23"
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
+   "summary": "NVIDIA를 잊어버리셨나요? Marvell 주식이 2027년에 급등할 수 있는 3가지 이유",
    "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkx5RTIyYkNvYzZOSmRhcjUtT28zWlRHakVZVXE1WnVIRW5mNUltYk9aUXZHeDB4LWVYTXIzQlpPZ0NxZjBqRXVNaDdnTnY0TlFxUWVmTERzUm9zSFdNNnlJYVRNRDZlVjdNZ1Q4OUVsY2ltUGR4M1F3S1BLY2lQejZycHFMelk?oc=5",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlh1eUw5bHlhVktONnNHUHdMUTNTT21FS1JHbnlldEtsUWlrMGpad0RzTXhTRjVoX0pyR0lsQk93cmRuUzQ3bTdtWmdWTzJIV0gwNmxUdGNfMW9nS2dxcDY5V1R4NXVxU2UxZm1WSDdTb2dHdm9Bbi1HOWRTZzJnQV84R21Ybi16OEc4eVJrdnliVTNnQmVRMGEyOVo?oc=5",
    "published": "2026-12-25T04:00+09:00",
    "holdings": [
     "soxl"
@@ -189,20 +189,20 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 4.36,
-     "asOf": "2026-12-23"
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
     },
     {
      "symbol": "MRVL",
      "name": "마벨",
-     "chgPct": 1.89,
-     "asOf": "2026-12-23"
+     "chgPct": -2.41,
+     "asOf": "2026-12-24"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+   "summary": "Nvidia에 큰 문제가 있을 수 있습니다(아니요, Jensen Huang 스캔들이나 수출 통제 위반과는 아무 관련이 없습니다).",
    "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczdQSW9VdkVwb2JlVV9iOXU5WUZPdW5WV29XM29JeUczaV9tMTRvVGFldF9IVi1MTkU4UFR4QlJtenRuTmNfa2VuWnNZQnh5bTY5dTlSQTJHSDhzeHJ6ZWIyNDU5UUFPUkV2ZTJVQVAxenA3ajJpS1ZiVXFHcm9RQkQ5bHl0cHlDS1NVSDE1NGhQU2U4?oc=5",
@@ -214,8 +214,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 4.36,
-     "asOf": "2026-12-23"
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
     }
    ]
   }
