@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T07:42:31+09:00",
+ "updatedAt": "2026-12-26T08:00:36+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -8,6 +8,27 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaU5wU2xDWXpuWERfTW40ZXVGUHRWa2xuNmtYMV9Sb0NFVUdoOGdpZmU4aWRFMkxpQXgxb0N2M1NFUU1GcW5acjhVUEdBRTRQUllnZURlLXc5RFlkMHc3VmdvUU9qY3F4VXlBbHIzM0NkMzU4WWhIVzVfbVNWWVdWdGtoMloyQTJ6QjZWOWg5SW1MUQ?oc=5",
    "published": "2026-12-26T06:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트가 2027년 SpaceX 주식의 56% 반등을 예측하는 이유",
+   "title": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHRyTFNaTGFOcnI0ZUpOOTFtZV9FM2ZPZmNpNkpBVWJ5ZjV3akVTb1VyVWlQbU9xYXFKY2M0akdJMTJEQ2NlOG9lM0hSOEZwWEJVNW9WSlFWZWFrdW1rd01YLW0tODVBN2g4b21zYUVxN0hJbzY1VlliT3NRa1pQR2w5bWJPNlVpMlR6bTZlLS1FYjdYZmo4?oc=5",
+   "published": "2026-12-26T06:04+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -86,27 +107,6 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "월스트리트 분석가들은 키사이트(KEYS)가 25.96% 급등할 수 있다고 생각합니다: 베팅하기 전에 이 글을 읽어보세요",
-   "title": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjRpZXpQT3FnNF85a0szalFKV0l5OE1HZXZWSVMzby0yTzRURlFzTDMtMVNUaHFpcEpiTVN4anNqTDczODNfMVNOOGcwYTQ4Y0hMdmNaRGNjY1I5U3FHcDlLZzhGcUxJY3AzOEZ5Rnhra1FmWFZSLW9KRjFHVFkydTYwbVBqOGdRSzkybzdXMnBObmtWOXRUZGZ4REVnLTZaMFE?oc=5",
-   "published": "2026-12-25T22:55+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
    "summary": "2,500억 달러 규모의 Nvidia 수요 보고서 이후 주목해야 할 3가지 AI 칩 주식",
    "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
@@ -167,7 +167,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아가 아닌 2027년에 보유해야 할 최고의 주식 4개",
+   "summary": "Nvidia가 아닌 2027년에 보유해야 할 최고의 4개 주식",
    "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmRBckpTRUwzQmt5SEQ1NmM0ZjIxTVFSRWdhaTgzM08yWkR3TXlrLUxtQ1kzSnYydGxPeXBlQnktUm5HT1d5RUQ5clVoUG1YRm8wQWs1OTNtMFZvdGhBTEhtdzA5Q2E1Tm8xNm5CSHFJaWZpVVZEYUFmU3M1ZDVZeXQ2VHN1VWpjSDN1N2lfUS0?oc=5",
@@ -186,11 +186,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Jensen Huang은 '우리는 본질적으로 제품을 임대할 것입니다.'라고 말합니다. NVIDIA는 일주일 만에 15% 상승했습니다. NVDA가 150,000달러인 65세 노인에게 의미하는 바는 다음과 같습니다.",
-   "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+   "summary": "Jensen Huang이 AI 칩에 대한 새로운 주요 비즈니스 모델을 공개할 때 Nvidia 주식을 활용하는 방법",
+   "title": "How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbG1CQTlxTHJGc3FNcVVyclI4aVNxYkpmWWFBZjl2OVUzREhFc1ZPTzV3RGh6M1duR3RsX0k4VXRCMGxQemIxMy1NUVB6WTlmQVRtYkdJUU1UWTZya2dmQTcwbDduOFVMUm5mV2dMVFRkZ1NEUHBIejJvVVNPSElCMGljRllJTnItN2RXdDVMSG1kNW8tdGVwdUxHRzN0eWdyaFpCWE5B?oc=5",
-   "published": "2026-12-26T01:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbURmUDF1VC1fQUdZT2VyZkxrQTRLd25KSjhWdmVLRWJDMWhCZ3VYbERoSGJMSGlKY2FYZEZyQkpXdGM5eWlHWUhqS3cxTE5oU3dvTjVVaHo3bGRQX3FXWUhFTTNwZGFnT0JGLVhPa3ZncWJsWHpFT0dpRHhFYlNMVTNPZm1BQmRFdkJhaDFjQV9TREpSVGVJWGxR?oc=5",
+   "published": "2026-12-26T01:30+09:00",
    "holdings": [
     "soxl"
    ],
