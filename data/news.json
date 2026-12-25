@@ -1,76 +1,34 @@
 {
- "updatedAt": "2026-12-25T08:00:38+09:00",
+ "updatedAt": "2026-12-25T10:24:12+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "산타클로스가 마침내 월스트리트에 환호할 만한 일을 선사했습니다.",
-   "title": "Santa Claus Is Finally Giving Wall Street Something to Cheer About",
+   "summary": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWHBsNTdQeGI0ME5kRDdrUjQ2SkRwZkY1aG8zQ0Z4Nk5OMjB3MjVJb3pkT3hCRGYtMjFSQ1ZuN2Y2cUFIRC1OS2ZOUlJMb3FRZlU1ZmQ1YnhTRV9aemV6R3ltQVFlTnlIb3pfcjVJNmZ0Tmp3V0pCbUFVVDZFaHB0NlFTb3RSdnFfQ3ZsLUU1LXZMVmhKR3RrbTVlUWI?oc=5",
-   "published": "2026-12-25T03:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5",
+   "published": "2026-12-25T07:24+09:00",
    "holdings": [
+    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 4.36,
+     "asOf": "2026-12-23"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "S&P 500, 기술주가 연말 랠리를 주도하면서 연승 행진을 이어가다",
-   "title": "S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFRKazI3NzYwSHF0LXZEQ1FEVnB5SkFuR2NzUXdneDhFUDRJYzJfcVNZWjRWTWRjRkxTY3dJaVlteGZET1pBRUhEajgxTklsSGk4bzhZTWFjNEt3TGVSTExkTGkxVnFTVUloSFhFc1hQejh3TjBldnBvS19pY2t2ZjQtdFJQWXBJUThROHNfU08tY2ZGNUhEcw?oc=5",
-   "published": "2026-12-25T02:37+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "다우지수 400포인트 뛰어오르고 월스트리트는 투자자들이 산타 랠리에 베팅하면서 승리의 한 주를 맞이할 것입니다.",
-   "title": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ29kSHVRazNMVlpsR1FITnZqS1N5VHQtalFfaVd6bC1uQkdiRjVwM04ydVpkaWxVcG5EamxDV3FIbTUwYjNrYThkU25lNUNDMkswcVdsdzg0d0czZGNMYXZSdXhacXhoWk9EYjlfOWh3aWxlbnc0dHp6TEdOQ3ZTbzdpWkdMSjU1Q2ttV1RCLWQ2eklY?oc=5",
-   "published": "2026-12-25T01:04+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^DJI",
-     "name": "다우",
-     "chgPct": 0.86,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500(^GSPC) 차트, 데이터 및 뉴스",
-   "title": "S&P 500 (^GSPC) charts, data and news",
+   "summary": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
+   "title": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
    "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zUXRoQTV5QjZCMVpNN0h3cHVnamhMR2tFN09nVjhvX0JEQUhSdnFyUmhScWp1N2xOejF2SzFOYkI1a1JDejl2SEJZWHdGUXFtZVVaNG9n?oc=5",
-   "published": "2026-12-24T23:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVFvci1OQldkSmhRZE53QWV0NFdkMkkwR2RxejJKcjdtQ1RydnZMTTJtVUZ6bVJ3WnlGUXNHem9QWWVlSU54dDFtSTRrbXVHd1RQcjFtRkhHNnhEdTUxYXBSY3A1OWE1Yi01TFlMYnpFSUp0YnVjYUl1QnE3X0RzZnhrSGZidE5CU3hn?oc=5",
+   "published": "2026-12-25T07:15+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -87,11 +45,53 @@
   },
   {
    "category": "미국 지수",
-   "summary": "목요일 주식시장에서 주목해야 할 10가지",
-   "title": "Our top 10 things to watch in the stock market Thursday",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2VsUWJaQUltSVJobzJjNktMWGJBSmNqTXlidWt6VkNwZGlRTGpDMk1QVC1nUHlMUzVTY1daN2h2WkQwYzBJNzVUemhIel9pazc5VzZsZjhacUx5TmJyMVhUZkVmM0pseDFVdjg5RElDa3IxdXVzSnFPd0NZTGZOU1pQb0FmN2lOMGJDMUZPSzFWbzR1SS1KdG1CUzhBR1UzM1JkdGs1YkF4QQ?oc=5",
-   "published": "2026-12-24T23:26+09:00",
+   "summary": "Deckers (DECK) Outpaces Stock Market Gains: What You Should Know",
+   "title": "Deckers (DECK) Outpaces Stock Market Gains: What You Should Know",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTdVOEUzVnRsT3FPcDlsZ254NEgwQl91eEY1N1RiNTJ0dWFwdDc2MDNYRi1rYk82dmY1dDVrWkxjQzgzYmJJUTN4TVJ1LWtvdDg0TjhnZnY2Tkd1RVdCcFF4REJKc09JWFZxTW95STJVQ3FNRllCSWRjNEFjSlg1ZkxncXh3S1U3bUZlcWVJTnF5R2FtREEwUDB2SXVlQTFk?oc=5",
+   "published": "2026-12-25T06:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Ares Capital (ARCC) Beats Stock Market Upswing: What Investors Need to Know",
+   "title": "Ares Capital (ARCC) Beats Stock Market Upswing: What Investors Need to Know",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSXFaNUd3STcyQ2x0UVBKQ1g3SWdXNGtrUXdBT2dUSzlQNjd4X3Z3RFB3cjV5SGF6bjQxb3VBNnhfY29mY1lLb0xlOU9fWHp1R2hZVVhwYnZPcXpMWDQyVkRHWnFidWw3dnN0dTZYQTdaZE5vWmlyWW43QXNhUnR2dENjN1E2MVBLQWFGTGg0MTZrUmtwdHZyWWtn?oc=5",
+   "published": "2026-12-25T06:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "DraftKings (DKNG) Outpaces Stock Market Gains: What You Should Know",
+   "title": "DraftKings (DKNG) Outpaces Stock Market Gains: What You Should Know",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXo2aS00M3dxTGY1LXBwbGpEYUE3QjRTNVF4VVNKNXJFcndiNm84cDdPMi1DQ1c3RV91aGlheGhWd0ZsTFJHUXY0dlFWWEt3RE4tNGRMYmpxT001SDlxR05BU1pTRFJTWE1NamhPOVl3NTFNM2ZYQTV5cUpIWnppRUJHanVmN0pCenlUWE92UnNzRDJ4Tm14TzBWb3hYTG10VnJNbg?oc=5",
+   "published": "2026-12-25T06:50+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,7 +108,32 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아가 아닙니다. 브로드컴이 아닙니다. 이 주식은 AI 칩 전쟁에서 어느 쪽이든 지급됩니다.",
+   "summary": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+   "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlFqa1BSMnkyOGY4WV9yRzBGVk1pcUo5NFVleXJEU25wdTRoVzZNNFoySTZ4TkRQci1JUERCUWNOdnJFWEV4YjRlb082bW1GV21IS3lYMGNXZjYtYXpKXzhOMjZabUtCVkJtbFRscDlOTVVTNmJlNVlLd0JVZEYwQ2RYREQ1eERwMU4tc2ZQdUZuUkRnYnUwTg?oc=5",
+   "published": "2026-12-25T07:17+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 4.36,
+     "asOf": "2026-12-23"
+    },
+    {
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": 2.52,
+     "asOf": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
@@ -120,20 +145,20 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 0.72,
-     "asOf": "2026-12-24"
+     "chgPct": 4.36,
+     "asOf": "2026-12-23"
     },
     {
      "symbol": "AVGO",
      "name": "브로드컴",
-     "chgPct": -0.32,
-     "asOf": "2026-12-24"
+     "chgPct": 2.75,
+     "asOf": "2026-12-23"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "이 주유소 피자 체인점은 Nvidia보다 가격이 더 높습니다: Casey의 주가는 43% 상승했습니다",
+   "summary": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
    "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnBtVFdLbU9FSWVTNWRuMU53c0hHLUtYclV6YUlsN1BDZHlNaWhXUXo4TlpkcmlwZUcxYzVvck1NclM2Y0huNU9wOW1VV1FtelhPTTcwY2x6VDNkNXBPd3RqYl9kVUlQRDFDMDU0V3FwSHA1UUhsTlJPRWNTN3dfUXpQWmx1UVVaVmlBcDVtRjVuZFNfOXVyUkV5SQ?oc=5",
@@ -145,14 +170,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 0.72,
-     "asOf": "2026-12-24"
+     "chgPct": 4.36,
+     "asOf": "2026-12-23"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NVIDIA를 잊어버리셨나요? Marvell 주식이 2027년에 급등할 수 있는 3가지 이유",
+   "summary": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
    "title": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
    "source": "Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkx5RTIyYkNvYzZOSmRhcjUtT28zWlRHakVZVXE1WnVIRW5mNUltYk9aUXZHeDB4LWVYTXIzQlpPZ0NxZjBqRXVNaDdnTnY0TlFxUWVmTERzUm9zSFdNNnlJYVRNRDZlVjdNZ1Q4OUVsY2ltUGR4M1F3S1BLY2lQejZycHFMelk?oc=5",
@@ -164,24 +189,24 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 0.72,
-     "asOf": "2026-12-24"
+     "chgPct": 4.36,
+     "asOf": "2026-12-23"
     },
     {
      "symbol": "MRVL",
      "name": "마벨",
-     "chgPct": -2.41,
-     "asOf": "2026-12-24"
+     "chgPct": 1.89,
+     "asOf": "2026-12-23"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "투자자는 CEO에게 집착해서는 안 된다. 엔비디아(Nvidia)와 아메리칸 익스프레스(American Express)를 보세요.",
-   "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+   "summary": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+   "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzViazZfenFsaXM4OUoyZ3pUY25FVGhKSVFuUDFSdXIyMDJVN29HV21NX1A1Nk9zVW9vRThPb0JOV0dOTEFrdzNYOFprOHpVQ1pTX3d1TGhTd284VGVMWUJFMFRFUDc4eDEzLUZnSFRpdFZrUGRxNHR3TWxHMng5SUVBeENzVWNwTzY5aUFEUlZ4Q1ZGY2k5UjBvRExkWDgyd3Z6TjJrZ1FqbF9HVGVaXzJ5UlhDdlhjMmc?oc=5",
-   "published": "2026-12-25T03:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczdQSW9VdkVwb2JlVV9iOXU5WUZPdW5WV29XM29JeUczaV9tMTRvVGFldF9IVi1MTkU4UFR4QlJtenRuTmNfa2VuWnNZQnh5bTY5dTlSQTJHSDhzeHJ6ZWIyNDU5UUFPUkV2ZTJVQVAxenA3ajJpS1ZiVXFHcm9RQkQ5bHl0cHlDS1NVSDE1NGhQU2U4?oc=5",
+   "published": "2026-12-25T03:20+09:00",
    "holdings": [
     "soxl"
    ],
@@ -189,27 +214,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": 0.72,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "트럼프, AI 칩 수출 법안에 서명할 것",
-   "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
-   "published": "2026-12-25T03:33+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": -0.96,
-     "asOf": "2026-12-24"
+     "chgPct": 4.36,
+     "asOf": "2026-12-23"
     }
    ]
   }
