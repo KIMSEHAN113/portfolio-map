@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T07:42:45+09:00",
+ "updatedAt": "2026-12-27T09:53:41+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -108,27 +108,6 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron 주식은 2026년에 160% 이상 상승했습니다. 매도하려면 1월까지 기다려야 합니까?",
-   "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd09HbG1EZjAtWmtxTm5kVGhXeEpteEVIeHdaci1XV210elk1Q3BBbmFRUk9rZVVzbVcxck9vb0tiMDN1VFNUVjcxSDNVU3IwbVdoT2NWcVFqTzhCX0VMRTlKVjZvSWozcWFBbUZ3cXFiMFRWVVJ4aWxmTmZWNTJGeDIzTlg1LVkxRndUZFNCSk5fTzVkNUE?oc=5",
-   "published": "2026-12-27T06:47+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.41,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
    "summary": "Micron을 잊어버리고 대신 다른 AI 메모리 주식을 구매해야 할까요?",
    "title": "Should You Forget Micron and Buy This Other AI Memory Stock Instead?",
    "source": "Yahoo Finance",
@@ -201,6 +180,25 @@
    "source": "Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdxcXcxaVZndGEwRVZLY3NvaVRReUxDTUU4WXZQcDZtU2RFUC1sb0hnVkpVZWQtRExIZFE4UjVPWWtxdHB4Z1ZMd1kwbWtMUlg3OFlYN0pjRXFnZ3ZJSkdncUF0enBIVGZiSGdaUzNTYzRzVWVhc1JTWi11MEhSYWRpcFd0emM?oc=5",
    "published": "2026-12-26T17:36+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.72,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Walmart 주식은 1달러의 이익에 대해 Nvidia 주식의 약 3배에 해당합니다. 내가 생각하는 가치는 다음과 같습니다.",
+   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjI4Qno0OEFTY3JEclZlZWtlSFEwZTBCY0hzdERPZ0dxRHl5RnZQWHFmM043V2dNV3VyVllPREpJYm1BcmF0YU1QcDRmbS1QTlhWS2lmNTdIY1k4YnUtdW42QjhpeDA0bnFRMnQ4b1l0ckZfaHc1UlFQT05pTE9uYlFxdzcwY1B2U1FDNExrd3VLSGVQb0tz?oc=5",
+   "published": "2026-12-26T14:24+09:00",
    "holdings": [
     "soxl"
    ],
