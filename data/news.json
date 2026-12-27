@@ -1,6 +1,90 @@
 {
- "updatedAt": "2026-12-27T09:53:41+09:00",
+ "updatedAt": "2026-12-27T22:25:03+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "2026년 월스트리트의 금 예측이 틀린 이유",
+   "title": "Why Wall Street’s Gold Prediction Went Wrong in 2026",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjVZRElFZFVESGRvcGVQZ242eHAyVGtSMjJtZWFEZGtOTExPdUhiLWkwWGtmMzFQU19tNFI2RnBPeGpobFhRZUJfTElOYjlhNm10X0x6c2RCalZVeDNYNlljX0RfS1pBU095RU9obThaTDIwcURpaFlFeWNVZkVicnZVZ3E2dndJc0cxNkdqck5yUnFvZDJqNkxmTTZXT0NVcWVF?oc=5",
+   "published": "2026-12-27T21:11+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2027년 주식시장의 가장 큰 함정은 S&P 500 랠리 뒤에 숨어 있을 수 있다",
+   "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
+   "published": "2026-12-27T21:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "워렌 버핏은 \"로빈스를 기다리면 봄은 끝날 것이다\"라고 썼습니다. 역사는 주식시장이 일반적으로 경기 침체기에 바닥을 칠 때를 말해줍니다.",
+   "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV3Z2VHNremtncXduX3JaWkRNaUxYcGVhVWFLZ3dTaFI1d1VzbkxWc29scTZ2Mmx6TWNER0x0RERaUFJGR25jel9kTFJXSG5GbW5RQ0laWjNrdmxIRVF2MHJUTjJMS3Y3cVRiM0pmQzZ0VFVzdm0wMEJwZVRVeDVsbjE0YjN3Q09iWnJZZU9wMkdzVEp3aUJRbV9mR2xtQQ?oc=5",
+   "published": "2026-12-27T15:03+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": 0.71,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "TORM (CPSE:TRMD A) 주가는 Nasdaq IPO 가격 업데이트 후 늘어난 것처럼 보일 수 있습니다.",
+   "title": "TORM (CPSE:TRMD A) Stock May Look Stretched After Nasdaq IPO Pricing Update",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3l5cjVxT3JIenM0bHFjMG5abVE4aGMzcnUzX3NTdDlHa3E5dzZueTdfUkRoaVpiUVJqaktwekdlQ1UzcDNUMDZLaDJxMENFNXd5N083NW1TbHBEMjhuLVQ1alRhODVZdzA5LXNxbk02cFF4N2FhbWtRRjBoMDdOamlORmE2TnN0VFdWZFhnMlZqczA?oc=5",
+   "published": "2026-12-27T12:10+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.63,
+     "asOf": "2026-12-24"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "주식시장은 과대평가되어 있는가? 헤지펀드에 따르면 저렴한 주식 5개",
@@ -23,96 +107,39 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Greg Abel은 월스트리트가 모르는 것을 알고 있습니까? Berkshire Hathaway의 주식 매입 애널리스트의 13%만이 매수를 평가합니다.",
-   "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
+   "category": "반도체 · 메모리",
+   "summary": "SK하이닉스(나스닥GS:SKHY), 100억 달러 규모 AI 및 반도체 펀드 공개",
+   "title": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2tsWU9nLVJXMVA3RFFaelRWZV9ZT285MHgtTUFiR0labWpoSllFd2p2UHNwZmg2TnI1OEplWWZVZXdSX0s2clBSRE80ald3V2F1UGhFZmd2dXU2b1g2WnVBekRkSnFDNmlKd0pDYnI3alhtQ3RpWW5KME5WSjh2S05QRXlDQl9yR1VrSE5wX2I2ODZLR0ZyMnJR?oc=5",
-   "published": "2026-12-27T02:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHVudWd6VnkwV3kySktzUUQ2REwyYzBxakJvQnZwY2FvVUJfekxxVmdNZjFfamJBRzBfVUtpZmRHRGk4MzF3RHU5RzFoN1VLWHRwTndIQ0ZSRDFmYTJKLU1Vd2xFZ0tvZTlvTWFybEZBeUlGbmF1MVducjZBT1RIbEU1YnBzZVZPd1FlYUxlT0tKM19PdW9DdklB?oc=5",
+   "published": "2026-12-27T21:07+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": 0.08,
      "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 2027년에 너무 낙관적인가?",
-   "title": "Is Wall Street too bullish for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5",
-   "published": "2026-12-27T01:21+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
+    },
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "올해 S&P 500 주식 중 41%가 국채를 이길 수 없었습니다.",
-   "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNkVmdhMkZWYjhJbVp5dUxfMlFMdlQ4MHdkYkJKV3FWTGFQSFRMUWlkUzZDalhva2s5bmJzMlFaSm1FdzBGTENaOFpjLWRlVTF0MURoQVFyRG5IaUVvck9fRGVMOXRReTRDbWcxU3hxd25MZmhhdnlOd19vWDBpY2RWQVZKNzQ2UThkblpYb2Y?oc=5",
-   "published": "2026-12-27T00:08+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "2027년 도널드 트럼프 대통령 하에서 주식시장이 붕괴될 것인가? 역사는 불쾌한 대답으로 가득 차 있습니다.",
-   "title": "Will the Stock Market Crash Under President Donald Trump in 2027? History Weighs In With an Unpleasant Answer.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTRHOEFvaThuOW5kVkU1UWs4OU03RDA2T1BPdVZyZ2dIT0lSTy0wMVZJMjY0a18tSjdlLURzZDNJTUNqSGhfYllJMVNHbVh0LTBDT3VXbkhGTXVKWXJUcnhYRnUyY25vR0JZZ0dsN290RnFXcU85cS03NUs5WkpUNVF6ZEZxQzB2cHZMeF93XzZEeDZlOGRCeC0tMlA4MzRZ?oc=5",
-   "published": "2026-12-26T23:21+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": 0.63,
      "asOf": "2026-12-24"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Micron을 잊어버리고 대신 다른 AI 메모리 주식을 구매해야 할까요?",
-   "title": "Should You Forget Micron and Buy This Other AI Memory Stock Instead?",
+   "summary": "미국의 칩 봉쇄는 중국의 \"희토류에 대한 초크홀드\"를 불러옵니다. Micron의 30억 달러 공급망 계획은 스마트 보험처럼 보입니다.",
+   "title": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFJzZUZNZjhzcWtlMHdxQlVqUUZQMjktMWJwMlVUMnduVVM5LWNncVl2S01WbGVJMUExZFV3X01LVmVMSG9HVExJWVV0b2NFZXBPSk5IX1U2eTQ2NGxoSV9VUzVRSWVSTWpyOTFNOFUzWWg4eC1KRHlZMjV5Q09lZV9vZV9meWJ1LXlJZUw1bFdmSG1p?oc=5",
-   "published": "2026-12-27T02:35+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWxRYjNjN0R3QUd1R1BMVVRXbVdqc3NESnpHMnhzVFRGQVdqT3RsWWlDbjVqWkRNRmk4Q2NremVwd2JtR21xbjc0OTBPVU51amlHQnpNVnRObnhFY1RpN1JXUU1USG5pQXlxYnAtZURJN2xaaGFMMmFJNVYzekFWaHRKVUVnVDc4N095UUJ3MEdYc0RNaVFydDNzdw?oc=5",
+   "published": "2026-12-27T20:25+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -129,11 +156,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia를 잊어버리고 대신 다른 AI 반도체 주식을 구매해야 할까요?",
-   "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+   "summary": "Nvidia 주식은 1월 큰 가격 변동의 역사를 가지고 있습니다. 2027년에 예상되는 사항은 다음과 같습니다.",
+   "title": "Nvidia Stock Has a History of Big January Price Swings. Here's What to Expect for 2027.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXd2eU00UGNyT0M0eEVGMGcyQkRwQWMyOWs4UGVWYUF1ZDN2aDRsU2gyT0VlNHl0amRVeGlRdkc1WmxNbGo0TGhYd2xRdjhkLUJxalY1WXV3WXk0Y1FIaUZSOUNEOHpvb3QwY2t3SFE4TGRXVmVpcVBya0F0SElscEVIV3lZYzkzRTBfSjN2c0tzLUFk?oc=5",
-   "published": "2026-12-26T19:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWplc0U4VGlBZE9tU0VWOWlmR1p5MFl4empoMmotMFZ1MXFUbU1kVXVlRUlYVDlBdWNYWDRXSTZfNFRhU0d3Z0NGYnBFRW1HdElyaU14RjZYeEpCeWFRWkZGaDh4aTF1YlRuMFl3cFF0UmNaWlQwdUZWQjc5d29LLW9qM0RQSGltQnBnQ1UxQm55ei1URjZrZDRPS3VUQQ?oc=5",
+   "published": "2026-12-27T18:26+09:00",
    "holdings": [
     "soxl"
    ],
@@ -148,38 +175,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "2027년 엔비디아 주가가 63.7% 상승하고 S&P 500을 이길 수 있는 3가지 이유",
-   "title": "3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzNVNlV1TUc0Sm5mSWRUbnVpQnpObnpZWnBWeTczVnhENldCZXZlM1I4Y250b2gxajFNVldYZUhCU2xITDB4VEhmV0ROUkZxWDRqaFV3VHdhclloWTBhMVdiMzZjdTBXVm9rR0FyQjFFTUNReFdJaHgxdExqMy1ZQw?oc=5",
-   "published": "2026-12-26T18:45+09:00",
-   "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": 0.72,
-     "asOf": "2026-12-24"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": 0.71,
-     "asOf": "2026-12-24"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "나는 ChatGPT에게 다음 'Nvidia 주식'을 찾아달라고 요청했고 이것이 나에게 주어졌습니다…",
-   "title": "I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdxcXcxaVZndGEwRVZLY3NvaVRReUxDTUU4WXZQcDZtU2RFUC1sb0hnVkpVZWQtRExIZFE4UjVPWWtxdHB4Z1ZMd1kwbWtMUlg3OFlYN0pjRXFnZ3ZJSkdncUF0enBIVGZiSGdaUzNTYzRzVWVhc1JTWi11MEhSYWRpcFd0emM?oc=5",
-   "published": "2026-12-26T17:36+09:00",
+   "summary": "Nvidia 주식은 손실을 입은 해를 마감하고 있습니다. 3년 후에는 여기가 될 것이라고 생각합니다.",
+   "title": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmVJQmFWSDBzc29Fb2ZLSEdzejNmNkRPbHNrMmpWRFRTVUFiSXRuYmFSN19nMHQ5UXRCSnpTTzkxNVBvTlhheGJjYS16N282ak9lWXNOdi1ZZE5hUW8yNUhsUXBtcEJjeENWWi1nZXdNWUZVSDBoamY5NFdpMXJwVjI3YWRVZzh4RW1vaXZyUVFoeS16eXdzbjBNUFotMnM?oc=5",
+   "published": "2026-12-27T17:57+09:00",
    "holdings": [
     "soxl"
    ],
@@ -194,11 +194,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Walmart 주식은 1달러의 이익에 대해 Nvidia 주식의 약 3배에 해당합니다. 내가 생각하는 가치는 다음과 같습니다.",
-   "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+   "summary": "Cathie Wood는 방금 Nvidia 주식을 팔고 Archer Aviation을 샀습니다. 투자자들은 2027년에도 이를 따라야 할까요?",
+   "title": "Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjI4Qno0OEFTY3JEclZlZWtlSFEwZTBCY0hzdERPZ0dxRHl5RnZQWHFmM043V2dNV3VyVllPREpJYm1BcmF0YU1QcDRmbS1QTlhWS2lmNTdIY1k4YnUtdW42QjhpeDA0bnFRMnQ4b1l0ckZfaHc1UlFQT05pTE9uYlFxdzcwY1B2U1FDNExrd3VLSGVQb0tz?oc=5",
-   "published": "2026-12-26T14:24+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSnlXaW9ta24xNExOcHN5OFQ2VjJwZjh6d01IVGZMVFlLVFFJc1NZSWhiVmw0TDR3eEtpNEd4RVFfdk02RTNtbC1QZ055cjRWQjZNekdJU2Z5X0FCOHhXQ21jbnN2Qm15WUVma1Z0UkxUQ25xUk5fTGVzQnpsX0NDRGdHRUlxcXRuVmZUOEE2VFNkZGQ2NVBNVA?oc=5",
+   "published": "2026-12-27T11:52+09:00",
    "holdings": [
     "soxl"
    ],
