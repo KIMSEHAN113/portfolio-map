@@ -1,55 +1,34 @@
 {
- "updatedAt": "2026-12-29T07:43:08+09:00",
+ "updatedAt": "2026-12-29T08:00:41+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "Maison Solutions Inc., 이사 사임 및 결과적인 Nasdaq 비준수 보고",
+   "title": "Maison Solutions Inc. Reports Director Resignation and Resulting Nasdaq Noncompliance",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYW5HLWxhSUs0Ri04blFLTlN5WlhNTHBJNkxHOXl2QjkzeHdKVmVvelgwRmlrQXZqdkJ4Y3QyWnhVOXo2OFFQamFpSnlOUjFpek9zNTFTdW9lTy1jM1Q3WjNoOWwyYUFMMWlvZ2pXWFFSaFpaNGFWWDdya3ZYYVBjNFVReXRraC1URDVieWJ2SlYtaDlMQ2xBZFZabmVmOVM1bnc5OGJKOUlGeWEtTTNhR0E1RUZmdE0?oc=5",
+   "published": "2026-12-29T07:39+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.38,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "미국의 쿠바 공습으로 증시 하락",
    "title": "Stock market sinks after U.S. airstrikes against Cuba",
    "source": "CBS News",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
-   "published": "2026-12-29T06:17+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.16,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘 호주 주식 시장: 쿠바 파업과 안전 피난처 이동으로 ASX 선물 상승",
-   "title": "Australian Stock Market Today: ASX Futures Rise On Cuba Strikes And Safe Haven Shift",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTWEyd2VoWG5qWm43bWZRTVl2NGZxdWJaY0g4ZlhoQzFDaUVxc0IweHhfV0ZkbDFKZHEydXNpY2szVVM1RUl3VTJYY2xBRU1sa18ydy1QYWpXd1lkNmdUcjJRSkNET21SYUlFblRVcmlPbVJwQ0ViaUF0T3Azd0JFNG9ndGR1R1dDLWVHX1dHN2NqUXlGRE9fb21FTzVRaGs?oc=5",
-   "published": "2026-12-29T06:08+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.16,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "2022년 말에 S&P 500 펀드에서 JEPQ로 $500,000를 이전하면 수표로 약 $282,000를 지불하게 됩니다. 지금까지의 비용은 약 $36,000입니다.",
-   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGRzR3dtNDJyaGVFV3dPYllEcktDYllvNzRCS0l1WlFqdXVyRDc0Q21USUFHaUpzc29yNU1VSWlfZEFuRVMtTVBjUUlQbFg2VVhZS2NweENzaXUxZ1Q4RnVMVkNmbnVMUmVTLWJoSTBIUnRCTWpOdFl3a0YxU1A5RXRfcHpOcW1hdnZUbHNR?oc=5",
-   "published": "2026-12-29T05:06+09:00",
+   "published": "2026-12-29T07:22+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -92,6 +71,27 @@
    "source": "CBS News",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50dlhQNV8ybnhzOG5fSmt2UG5XWXNTSjYydW1mX0Q4S1hGMWI3SlNrVFlWdGJfVEVLeWlsTS1VbkFEak9HakJieGtzTURMT2VTS2dYWlRscDV4RjNWT25PRTFobkNENlQxRWdPYmIycEN6LUNWZFVmcl9VMFZ6YXc?oc=5",
    "published": "2026-12-29T04:25+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.16,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "크립토는 끔찍한 한 해를 보냈습니다. 어쨌든 월스트리트는 앞서 나가고 있다.",
+   "title": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3EwQ3VlWXFacE1lRk5aSlBGMzEtSXN3TWpwdnBRYjkxRFQyOWRoUlhzeUkzUlVFY1ptXzVCb0I5RUw0RzJfdjU5T2RZOVkwekNmVHlOemZRdkdQSXZRb1FydVMtdHZ5NmVPX29xQk44U2o2aXNtRmJubDdzUmRmS0dmQTFrRlhKMVYxSHA4UFRkWURoeVNBM0YzNWtVYVc0Si1LVjZaVGhwV2pWZWZRZkFwVXZNUHZZRDMxSnVtSEM4dHh1?oc=5",
+   "published": "2026-12-29T01:47+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
