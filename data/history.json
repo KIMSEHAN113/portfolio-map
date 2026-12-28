@@ -25830,9 +25830,9 @@
   },
   {
    "date": "2026-12-28",
-   "updatedAt": "2026-12-28T07:42:11+09:00",
+   "updatedAt": "2026-12-28T10:15:54+09:00",
    "fx": {
-    "usdkrw": 1332.78,
+    "usdkrw": 1337.78,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -25846,11 +25846,10 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 778,
-     "price": 24645.0,
-     "chgPct": 1.52,
-     "asOf": "2026-12-24",
-     "dca": "매주 월 +2",
-     "delayed": true
+     "price": 24675.0,
+     "chgPct": 0.12,
+     "asOf": "2026-12-28",
+     "dca": "매주 월 +2"
     },
     {
      "id": "rise-sp500",
@@ -25862,11 +25861,10 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 615,
-     "price": 21405.0,
-     "chgPct": 0.99,
-     "asOf": "2026-12-24",
-     "dca": "매주 월 +2",
-     "delayed": true
+     "price": 21510.0,
+     "chgPct": 0.49,
+     "asOf": "2026-12-28",
+     "dca": "매주 월 +2"
     },
     {
      "id": "samsung",
@@ -25878,10 +25876,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 183900.0,
-     "chgPct": 1.71,
-     "asOf": "2026-12-24",
-     "delayed": true
+     "price": 181500.0,
+     "chgPct": -1.2,
+     "asOf": "2026-12-28"
     },
     {
      "id": "lgdisplay",
@@ -25893,10 +25890,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 7040.0,
-     "chgPct": 0.86,
-     "asOf": "2026-12-24",
-     "delayed": true
+     "price": 6990.0,
+     "chgPct": -0.43,
+     "asOf": "2026-12-28"
     },
     {
      "id": "qqqm",
@@ -26058,10 +26054,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11465.0,
-     "chgPct": 0.35,
-     "asOf": "2026-12-24",
-     "delayed": true
+     "price": 11370.0,
+     "chgPct": -0.83,
+     "asOf": "2026-12-28"
     },
     {
      "id": "irp-kodex-sp500",
@@ -26073,10 +26068,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 140,
-     "price": 22210.0,
-     "chgPct": 1.0,
-     "asOf": "2026-12-24",
-     "delayed": true
+     "price": 22320.0,
+     "chgPct": 0.5,
+     "asOf": "2026-12-28"
     },
     {
      "id": "irp-kodex-nasdaq100",
@@ -26088,10 +26082,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 24645.0,
-     "chgPct": 1.52,
-     "asOf": "2026-12-24",
-     "delayed": true
+     "price": 24675.0,
+     "chgPct": 0.12,
+     "asOf": "2026-12-28"
     },
     {
      "id": "irp-ace-nasdaq-bond",
@@ -26103,10 +26096,9 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 14420.0,
-     "chgPct": 0.63,
-     "asOf": "2026-12-24",
-     "delayed": true
+     "price": 14435.0,
+     "chgPct": 0.1,
+     "asOf": "2026-12-28"
     }
    ]
   }
