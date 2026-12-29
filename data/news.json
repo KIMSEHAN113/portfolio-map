@@ -1,23 +1,23 @@
 {
- "updatedAt": "2026-12-30T07:43:31+09:00",
+ "updatedAt": "2026-12-30T08:00:48+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Compower Ltd., Nasdaq 최소 입찰 가격 요구 사항을 다시 준수",
-   "title": "Compower Ltd. Regains Compliance With Nasdaq Minimum Bid Price Requirement",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOam1NNXE4YTgwV3hsWG92NEpWbzIzNUROeFAtcUZSbF9NbElOa0M1VWl6T2MxSVBHaFZPSEdiRkY1RVVBSUJFWjIzUG1pcXF0ZHFmOFNoT2FXaDZXSXlUOUY3RGxrZDBnaGVuUzBkMlB3Ul93ZGpTRlhYdEpLWlFuN1N6OEZhcG9KcGxHenphZ242ZVZxVnJSWTdmM2hIeGhDYkE?oc=5",
-   "published": "2026-12-30T07:29+09:00",
+   "summary": "Aptiv는 S&P 500에서 벗어나 소형주 지수로 진입하고 있습니다.",
+   "title": "Aptiv Is Out of the S&P 500, and It’s Going Strait to the Small-Cap Index",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTdfTzJ0dGozNkFPdzk3WHFDT3ZOT0loYjBaTW00dHM4WnlSdWNTZndnV0pITTBYUlFsdkpnU1dENngwS0ZVS1F1bzNJeTg2emdxWjh6NVFacnFVZzhHX042QUoycWh3RE1PZXVPS1lJVDk1QUN5d1d6aE1teWVSbTFSU29tQS1xelRrUzhDOWxLamM?oc=5",
+   "published": "2026-12-30T06:02+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.61,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.34,
      "asOf": "2026-12-29"
     }
    ]
@@ -45,7 +45,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "대형 기술 및 여행 관련 주식의 하락으로 시장이 압박을 받으면서 월스트리트는 입지를 잃었습니다.",
+   "summary": "대형 기술주와 여행주 하락이 시장을 압박하면서 월스트리트는 입지를 잃었습니다.",
    "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
    "source": "AP News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
@@ -154,25 +154,6 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Nvidia 투자자는 Anthropic의 맞춤형 칩 거래에 대해 걱정해야 합니까?",
-   "title": "Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXpuLW5WVkp1TzFmcDl4Z0E1NU5KS2JLaVRETWtBUkczNHdEMHBkS3cybXdDdUwyM2J0c2Z5OE9CUVdGUTZpdko4dmwwNEhGcDhVNVkyd1RlQ0FRSkFXYXQ3MkRZdTBNUGZvbU92VDc3aUpZMUExOTk0MVBlbXpuVTJlck5rYVZacV82SjVmd3ZVWm0wRk9GUnRMRHp2ZUlRMU03ME12cW40dw?oc=5",
-   "published": "2026-12-30T04:59+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
    "summary": "Elon Musk는 SpaceX 할인에 대한 논의를 뒤로 미루며 'NVIDIA는 일관된 가격 정책을 엄격히 준수합니다'라고 말합니다. NVDA 주식은 올해 25% 하락했습니다",
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
    "source": "Yahoo Finance",
@@ -197,6 +178,25 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFJkTE5kQVNEeUgzVUF2YzlSNE9tUzV5WXJpbXNNUXNwVjYyVF9CYUNjSFJwTXM5aGdWenNZVHE2M25pbDN0X1puTVNIczc4Q2IxM0FPTUZQNndkSGRhTXdIalRYUDBPNzhVNl9LeC0ycXhCVHZDUEpyemk5Q3h6US1JR1k1eUZHdUM4T1RabU94bm1IS1RaTHZacHVzbk1lNENIM2h6UlVwcU5jZjhmX09jTXpqTW9iNkU3cEdCZmM5eFptQVF4MEpQMkUyU25tdjdxaQ?oc=5",
    "published": "2026-12-30T02:58+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -1.23,
+     "asOf": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Nvidia Bull vs. Bear: 2027년 주식에 옳은(또는 그른) 것",
+   "title": "Nvidia Bull vs. Bear: What Has to Go Right (or Wrong) for the Stock in 2027",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelk4dEpOVDFLN3FVX1ZRdUpUZHhNOUNKem15VndjaVF0OTEtc0cySVpqRzN5NWEzRDFSZTlST29LY0kxS201R1FUWkdnTW0yWi1BeS1ZbE1VWFZheElJNWhkNGFvaUxjS0dnVDdvd0tCRkJWVUZxZXVUNWR1WU92LUJXLXhrNmhyQXM1MmFBRWNRUVdK?oc=5",
+   "published": "2026-12-30T02:27+09:00",
    "holdings": [
     "soxl"
    ],
