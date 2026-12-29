@@ -1,82 +1,13 @@
 {
- "updatedAt": "2026-12-29T12:44:25+09:00",
+ "updatedAt": "2026-12-29T22:12:15+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "나스닥, Megan Holdings Limited 중단",
-   "title": "Nasdaq Halts Megan Holdings Limited",
+   "summary": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027",
+   "title": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWW9CU2tVRWNhZnVmcGVlOTJIZFpYdExNc3MyYlVMaGhtUzVOMmZtMW5JU2R6STlXejMydkR0MFNNTmZXc0ZId0lGVjBhYmRyZ0xEOTVnOXRKVHZfUVlEQ0pxR09nWlJWckt2X3Z3Yi1sOGFMQVNHZFR1dVBnWlBMbnJLSHJ1ZHVUUVZEeU85MHFaQk81c0NweWRiRExTUm1zeEE?oc=5",
-   "published": "2026-12-29T11:00+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.38,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "CoreWeave(CRWV)가 NASDAQ 100 지수에서 제거되었습니다.",
-   "title": "CoreWeave (CRWV) Was Removed From The NASDAQ 100 Index",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGlCSm1PbUp4Y3VCM3NnY0ptZ0JjWXZiVktpNzlEak0yTEh4SWh0T0dobWF3aHAyR1BRdUtZa2F1M0NEMU1ZZ1BzWnpqWXR2ZUhCc19VYThHQnllQ3BhWjBXY0NCZUNkZmtLRHNTUlJHVDVUMS0zcW5neWFLUTdRUV9nRHNhei1kelhFbXNkU3Z2WE5QeS1CeFh5RTNvUWs?oc=5",
-   "published": "2026-12-29T10:05+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.38,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "지정학이 중심이 되면서 S&P 500, 나스닥 선물 하락 — BE, NVDA, ASML, AAPL, IONQ 집중",
-   "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5",
-   "published": "2026-12-29T09:19+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "ASML",
-     "name": "ASML",
-     "chgPct": 4.28,
-     "asOf": "2026-12-28"
-    },
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.38,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "주식 시장 매도: 폭풍우를 헤쳐나가기 위해 만들어진 5개의 배당주",
-   "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzltNHRJeVVlWko2VTN5a2hiUzlnS0NnWWV0RTctREV3MWE0TFBSVGUyaHltcE9uSldZLTZqbk5IWk1lemJrQmtCckhFd0JCeUNVUFI5SGttcTh5SlJmWmFwYi15eTBjc3FveUtlZGlaY3pRWnlHbHR4N01OYUdya0FBaTFHd1h2NTRDUF82UUpQZw?oc=5",
-   "published": "2026-12-29T09:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRvT0JzdDRWNWJzSDZTZDJ3a19tcV9RdktsYV9JTzd3bGRlNTZvNF9mVGVtREhCVGRHbGthMXdPUThUWktrTWRrclJMaDlUNWdNMGM3Mm9xRml6NnlHMFhxa05fNGJwWk8xcmtJbzc4NzVSVndfQ0pVT0t1dVZMTWVwbXFiYk92cVdpODJwa3lIWUFpYS1iOQ?oc=5",
+   "published": "2026-12-29T21:31+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -93,11 +24,38 @@
   },
   {
    "category": "미국 지수",
-   "summary": "쿠바 공격으로 위험 선호도가 약화되면서 월가는 하락세로 마감",
-   "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "summary": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+   "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5",
+   "published": "2026-12-29T20:40+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "META",
+     "name": "메타",
+     "chgPct": -1.06,
+     "asOf": "2026-12-28"
+    },
+    {
+     "symbol": "AMZN",
+     "name": "아마존",
+     "chgPct": -0.06,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+   "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0dVRXptOTk3bmIwbnc3a05ka2xxR25YSjJXYXdFaEU5SE0zcU9PUUh4bzY1MW40RVhfODNtcFNBMl9TMFpaa0IzSXJhc0tDbW1TelNzM1dTT05nSG5pckhRSjYweFhBZVVlTkNGQzBOUzZwS3hBdEkwdk9kb3Rmb3QzaEpoSlh4VFppVDk5ZEMzYzNsVGc?oc=5",
-   "published": "2026-12-29T06:25+09:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+   "published": "2026-12-29T20:00+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -113,12 +71,54 @@
    ]
   },
   {
-   "category": "반도체 · 메모리",
-   "summary": "워렌 버핏이 지금 엔비디아를 사겠습니까?",
-   "title": "Would Warren Buffett Buy Nvidia Right Now?",
+   "category": "미국 지수",
+   "summary": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.",
+   "title": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWhVejJBdlFfVG1VM2VTcldkMnEwZ0Q2SE5BVmlESzUwM1AyWUhPMXZVR0hQVzNwMWJaS05GMUZFX1VXV1BmMWxYVThtOUU4Q0NTeGhZcy1ycGVLcHZIbU9kNUk2M3pwamMxcWNDYnFLX0NBNzlZYVNTXzludTA1SV9TaUZueHprUDRtR0szTW9KRVJEbndQMVpB?oc=5",
-   "published": "2026-12-29T08:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkhRYlQ2Vm9ha2doTnJXOEo1V2JUemdncWRwVDQ1X25YSFlxSUtFSk44cFJ1OVV1V2NoTXVSUThtbkhkN29uYlVic2p0R1RwVWZzbVlvbWRpbTBRLWVTak9xelMyNzVDR3Zzd0VwakkxWVZiX1BzZ1JIMEdhUkU4TnNzOTlhSE5mNDR2SV9DSDROY3VHZXREbkNR?oc=5",
+   "published": "2026-12-29T18:26+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.16,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
+   "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEhVeHFUWnBhTzBVM3diTF9URjBJdWkxdm1qekpJdzFEUll5QklieGJsTERJU3JhcUJrdlh0UnpvSHFNalRjV1dxc09DWnpoSGVkUkxyLTFoaUVuZTdnTVVjSU9qekJ2OGdWbU9weFQtd1FkREI2Z3B3TUM3dzdtYnotbHlIbXo1NTVHTEFCY0tJbTljaWNGUS1oTQ?oc=5",
+   "published": "2026-12-29T15:17+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.16,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
+   "published": "2026-12-29T21:36+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,11 +133,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NVIDIA는 잊어버리세요: 잘 알려지지 않은 AI 주식 5가지",
-   "title": "Forget NVIDIA: 5 Under-the-Radar AI Stocks",
+   "summary": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
+   "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTdJbWRZOGlfT2lTbEpMY3hqS0t2X2hCX0RMWVQxNFhPZnp4aURxbkVkdkxIWHFmMFY0LTFmSVVPRWdiUFlRMDRfQy02UHluUzZiUHhLdzdtSkhtcTR2N3RFMHZOQ1N6Mk41WEg4QzlfMnZsUUJFdDE2M2FUQXNBejNHUFc2QjhhWGxybEZCSFdEMTlxNmc?oc=5",
-   "published": "2026-12-29T07:10+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVp4N0hxby1SbVRqQW5XY2lSaVJjeHJfY0lueUdGcU4wODZoeEExT3NPM2VTOElndnhpSEhpZUVBYWZBbTFXQW9KYWZ1ZVVDbUVqMkY4aThSbzZMWGtSMmMzUDBLYXhJZ2x3bGNIYmV0aFRmQWw0dlhqbXd3VzNNZVc1YjRXeVQ5b1A0TXg1SHJvQmFWc0VPbnBvX08?oc=5",
+   "published": "2026-12-29T21:32+09:00",
    "holdings": [
     "soxl"
    ],
@@ -152,30 +152,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "반도체 주식은 닷컴 붕괴 이후 가장 격동적인 한 해를 보냈습니다.",
-   "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+   "summary": "Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027?",
+   "title": "Micron Stock Has Rallied 136% in 2026. Is There Another Big Year Ahead in 2027?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWI2R3Q4blQwLTBrNkpjSWdLRFNpOTZhNTVYUy0wSHNEQTk0eU1XaFN6Z0JPNDhtSEtiaDU5SExQSHlJX29IQ2RmUmlMd19GZHZXUFZocjZXLVdDTUhoZzRFNXhySXZCbUx0MXFubU5nWjBuM2x5UlZsTDdSc3lVQ3ZSNHJVSWJTc3NFYUc4YnAteWczMHRVLWhSUlZ4dGZoeEliSmlkR0c2Mm5DVHlDenRqRk80OHlKQTFyWUFYLXFlbWYzZ0tzMlFWZ1hUOF9B?oc=5",
-   "published": "2026-12-29T05:45+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": 0.6,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "오늘 마이크론이 하락하고 있습니다. 인공지능(AI) 주식은 2027년 매수인가?",
-   "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUdZVllRNk5jY1dqclRwU1R2bkx2V3MxWkZHRFlEbFRBMlNEdmloVzZjblpRa1BaVUpzb2FsQndLTGhYUlR3LW9sVWp2UEo4WGdxNFBqU0xMbEZXMmgtYmZ4UHR2SDJ4MUtYeFNqblNGcExyWC1XbTZEY0dQM2o1Y2N5aXhBVHZGTTdCTVlpZ2UtVFBCcDdZYUNobkQ1RXNid3gzVWlKM040WklPUWc?oc=5",
-   "published": "2026-12-29T05:05+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVpEN1BUVDFDZXpxaDBFYjJVVXE0b3VyYlNqZkRZaFJfTzEzZkl0VE52UWQwY2diUWpqYzBKR3FnOXRlNkdidkx2RjJab00weEo5QTlyam1PVUxZQlNxdzdtekZIbXZEODZ4THN6U2lmS0xOckdNNHJURWlSaGdCWVRROHV4dzlPUURjc3N5MExNVjlXSG5vNFFn?oc=5",
+   "published": "2026-12-29T21:17+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -192,23 +173,34 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "칩 주식 SanDisk, Micron, Nvidia 및 AMD는 오늘 프리마켓에서 하락하고 있습니다. 이유는 다음과 같습니다",
-   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+   "summary": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
+   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
-   "published": "2026-12-29T04:56+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEhLQzg2UHMyWXUxekRhbVF3eFJqRG9MOUwzd05YWmlTbUdibUhVcjRXZEluQ1pzcWNab1pheTJtWFVSMFAtRzdTODZGNG12bnNNQ3VFTGgyd25LYVR5VnNKc2lvbjQtVTZLTURQZGxqa2xUdXdnZkF0YmEyOWp3alJKdkFxVVJ1UXBqLWF4TGFwMUNVdnh2Vg?oc=5",
+   "published": "2026-12-29T21:04+09:00",
    "holdings": [
-    "dram",
-    "ram",
-    "samsung"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -1.81,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.01,
      "asOf": "2026-12-28"
-    },
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "After crashing 41%, is a V-shaped recovery on the horizon for Nvidia stock?",
+   "title": "After crashing 41%, is a V-shaped recovery on the horizon for Nvidia stock?",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFFxRFZ0TUZZS2RWVlpaSFNVOUVaZkV3cEJETGhxQnMyTzNnZXpxdWlLQVQ4ZUlYblNPU0p3QjhRUXZETnh5bDUwZEdUbExsX0pqZVNDWlRhdGsxakhJT3BtV0QwZExoWC12VzU5Z0VrekZQbkNvajRuNGRXbG1QZGFMWlM?oc=5",
+   "published": "2026-12-29T18:55+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
     {
      "symbol": "NVDA",
      "name": "엔비디아",

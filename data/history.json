@@ -26104,9 +26104,9 @@
   },
   {
    "date": "2026-12-29",
-   "updatedAt": "2026-12-29T12:44:18+09:00",
+   "updatedAt": "2026-12-29T22:12:10+09:00",
    "fx": {
-    "usdkrw": 1334.53,
+    "usdkrw": 1330.98,
     "source": "Yahoo Finance KRW=X"
    },
    "holdings": [
@@ -26120,8 +26120,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 780,
-     "price": 24720.0,
-     "chgPct": 0.55,
+     "price": 24645.0,
+     "chgPct": 0.24,
      "asOf": "2026-12-29",
      "dca": "매주 월 +2"
     },
@@ -26135,8 +26135,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 617,
-     "price": 21425.0,
-     "chgPct": 0.02,
+     "price": 21375.0,
+     "chgPct": -0.21,
      "asOf": "2026-12-29",
      "dca": "매주 월 +2"
     },
@@ -26150,8 +26150,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 2,
-     "price": 180900.0,
-     "chgPct": 1.23,
+     "price": 180400.0,
+     "chgPct": 0.95,
      "asOf": "2026-12-29"
     },
     {
@@ -26164,8 +26164,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 50,
-     "price": 7000.0,
-     "chgPct": 1.6,
+     "price": 7010.0,
+     "chgPct": 1.74,
      "asOf": "2026-12-29"
     },
     {
@@ -26318,8 +26318,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 110,
-     "price": 11490.0,
-     "chgPct": 1.73,
+     "price": 11480.0,
+     "chgPct": 1.64,
      "asOf": "2026-12-29"
     },
     {
@@ -26332,8 +26332,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 140,
-     "price": 22300.0,
-     "chgPct": 0.11,
+     "price": 22225.0,
+     "chgPct": -0.22,
      "asOf": "2026-12-29"
     },
     {
@@ -26346,8 +26346,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 120,
-     "price": 24720.0,
-     "chgPct": 0.55,
+     "price": 24645.0,
+     "chgPct": 0.24,
      "asOf": "2026-12-29"
     },
     {
@@ -26360,8 +26360,8 @@
      "market": "KR",
      "currency": "KRW",
      "qty": 100,
-     "price": 14130.0,
-     "chgPct": 0.25,
+     "price": 14070.0,
+     "chgPct": -0.18,
      "asOf": "2026-12-29"
     }
    ]
