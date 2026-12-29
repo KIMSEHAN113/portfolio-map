@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-29T08:00:41+09:00",
+ "updatedAt": "2026-12-29T12:44:25+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Maison Solutions Inc., 이사 사임 및 결과적인 Nasdaq 비준수 보고",
-   "title": "Maison Solutions Inc. Reports Director Resignation and Resulting Nasdaq Noncompliance",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYW5HLWxhSUs0Ri04blFLTlN5WlhNTHBJNkxHOXl2QjkzeHdKVmVvelgwRmlrQXZqdkJ4Y3QyWnhVOXo2OFFQamFpSnlOUjFpek9zNTFTdW9lTy1jM1Q3WjNoOWwyYUFMMWlvZ2pXWFFSaFpaNGFWWDdya3ZYYVBjNFVReXRraC1URDVieWJ2SlYtaDlMQ2xBZFZabmVmOVM1bnc5OGJKOUlGeWEtTTNhR0E1RUZmdE0?oc=5",
-   "published": "2026-12-29T07:39+09:00",
+   "summary": "나스닥, Megan Holdings Limited 중단",
+   "title": "Nasdaq Halts Megan Holdings Limited",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWW9CU2tVRWNhZnVmcGVlOTJIZFpYdExNc3MyYlVMaGhtUzVOMmZtMW5JU2R6STlXejMydkR0MFNNTmZXc0ZId0lGVjBhYmRyZ0xEOTVnOXRKVHZfUVlEQ0pxR09nWlJWckt2X3Z3Yi1sOGFMQVNHZFR1dVBnWlBMbnJLSHJ1ZHVUUVZEeU85MHFaQk81c0NweWRiRExTUm1zeEE?oc=5",
+   "published": "2026-12-29T11:00+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -24,74 +24,59 @@
   },
   {
    "category": "미국 지수",
-   "summary": "미국의 쿠바 공습으로 증시 하락",
-   "title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
-   "published": "2026-12-29T07:22+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.16,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "SCHD는 출시 이후 S&P 500을 가장 많이 앞섰습니다.",
-   "title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
+   "summary": "CoreWeave(CRWV)가 NASDAQ 100 지수에서 제거되었습니다.",
+   "title": "CoreWeave (CRWV) Was Removed From The NASDAQ 100 Index",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYUF6aDhnVmJNUVcxOEJtWF9laDFSLVhyTTM1Nkw5NkJNUEE0Xy0tQ2ZEX3luVGdMV254UTlBaDhMQmhWb2FYdVMwQnZKOG82NU5QdUd5R2FlUHY4dkJ3NU9PeHN4N1dfVjlzZFM1U1QwNURwTk9GblRRUnBrNmx6MGpHbVVoVUVpZXhBejhMSFBlZw?oc=5",
-   "published": "2026-12-29T04:32+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGlCSm1PbUp4Y3VCM3NnY0ptZ0JjWXZiVktpNzlEak0yTEh4SWh0T0dobWF3aHAyR1BRdUtZa2F1M0NEMU1ZZ1BzWnpqWXR2ZUhCc19VYThHQnllQ3BhWjBXY0NCZUNkZmtLRHNTUlJHVDVUMS0zcW5neWFLUTdRUV9nRHNhei1kelhFbXNkU3Z2WE5QeS1CeFh5RTNvUWs?oc=5",
+   "published": "2026-12-29T10:05+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.16,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.38,
      "asOf": "2026-12-28"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트, 미국의 쿠바 공습에 반응",
-   "title": "Wall Street reacts to U.S. airstrikes on Cuba",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50dlhQNV8ybnhzOG5fSmt2UG5XWXNTSjYydW1mX0Q4S1hGMWI3SlNrVFlWdGJfVEVLeWlsTS1VbkFEak9HakJieGtzTURMT2VTS2dYWlRscDV4RjNWT25PRTFobkNENlQxRWdPYmIycEN6LUNWZFVmcl9VMFZ6YXc?oc=5",
-   "published": "2026-12-29T04:25+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.16,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "크립토는 끔찍한 한 해를 보냈습니다. 어쨌든 월스트리트는 앞서 나가고 있다.",
-   "title": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
+   "summary": "지정학이 중심이 되면서 S&P 500, 나스닥 선물 하락 — BE, NVDA, ASML, AAPL, IONQ 집중",
+   "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3EwQ3VlWXFacE1lRk5aSlBGMzEtSXN3TWpwdnBRYjkxRFQyOWRoUlhzeUkzUlVFY1ptXzVCb0I5RUw0RzJfdjU5T2RZOVkwekNmVHlOemZRdkdQSXZRb1FydVMtdHZ5NmVPX29xQk44U2o2aXNtRmJubDdzUmRmS0dmQTFrRlhKMVYxSHA4UFRkWURoeVNBM0YzNWtVYVc0Si1LVjZaVGhwV2pWZWZRZkFwVXZNUHZZRDMxSnVtSEM4dHh1?oc=5",
-   "published": "2026-12-29T01:47+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5",
+   "published": "2026-12-29T09:19+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "ASML",
+     "name": "ASML",
+     "chgPct": 4.28,
+     "asOf": "2026-12-28"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.38,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "주식 시장 매도: 폭풍우를 헤쳐나가기 위해 만들어진 5개의 배당주",
+   "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzltNHRJeVVlWko2VTN5a2hiUzlnS0NnWWV0RTctREV3MWE0TFBSVGUyaHltcE9uSldZLTZqbk5IWk1lemJrQmtCckhFd0JCeUNVUFI5SGttcTh5SlJmWmFwYi15eTBjc3FveUtlZGlaY3pRWnlHbHR4N01OYUdya0FBaTFHd1h2NTRDUF82UUpQZw?oc=5",
+   "published": "2026-12-29T09:05+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -102,6 +87,46 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": -0.16,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "쿠바 공격으로 위험 선호도가 약화되면서 월가는 하락세로 마감",
+   "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0dVRXptOTk3bmIwbnc3a05ka2xxR25YSjJXYXdFaEU5SE0zcU9PUUh4bzY1MW40RVhfODNtcFNBMl9TMFpaa0IzSXJhc0tDbW1TelNzM1dTT05nSG5pckhRSjYweFhBZVVlTkNGQzBOUzZwS3hBdEkwdk9kb3Rmb3QzaEpoSlh4VFppVDk5ZEMzYzNsVGc?oc=5",
+   "published": "2026-12-29T06:25+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.16,
+     "asOf": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "워렌 버핏이 지금 엔비디아를 사겠습니까?",
+   "title": "Would Warren Buffett Buy Nvidia Right Now?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWhVejJBdlFfVG1VM2VTcldkMnEwZ0Q2SE5BVmlESzUwM1AyWUhPMXZVR0hQVzNwMWJaS05GMUZFX1VXV1BmMWxYVThtOUU4Q0NTeGhZcy1ycGVLcHZIbU9kNUk2M3pwamMxcWNDYnFLX0NBNzlZYVNTXzludTA1SV9TaUZueHprUDRtR0szTW9KRVJEbndQMVpB?oc=5",
+   "published": "2026-12-29T08:20+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": 0.01,
      "asOf": "2026-12-28"
     }
    ]
@@ -160,45 +185,34 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -1.83,
+     "chgPct": -1.81,
      "asOf": "2026-12-28"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NVIDIA(NVDA): AI 인프라 수요가 주가 반등을 촉진함에 따라 비중축소 입장이 약화됨",
-   "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+   "summary": "칩 주식 SanDisk, Micron, Nvidia 및 AMD는 오늘 프리마켓에서 하락하고 있습니다. 이유는 다음과 같습니다",
+   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
-   "published": "2026-12-29T04:33+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
+   "published": "2026-12-29T04:56+09:00",
    "holdings": [
-    "soxl"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.81,
+     "asOf": "2026-12-28"
+    },
     {
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": 0.01,
-     "asOf": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "AMD 주식 투자자들은 2027년에 훨씬 더 저렴한 대안을 가질 수 있습니다",
-   "title": "AMD Stock Investors May Have a Much Cheaper Alternative in 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlNqZ0UtZS1wWktjTS1jU0hPcFB4Nk81TTZLLVdMb21QNi1xOHBMYTloZjFBMlBtUFVsSUtiZUhWMEgwQ051eGJUYzNLVEwtZ2phc1ZhVXBkdi1NZjFhTW9XejZ0NHFGQlRRaWZfc0Y4b0J5SDM1YTNtN2gyVmowa2tLQUYxUnFQOE1xSXluUTJSWm5FTGRxXw?oc=5",
-   "published": "2026-12-29T02:59+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": 0.63,
      "asOf": "2026-12-28"
     }
    ]
