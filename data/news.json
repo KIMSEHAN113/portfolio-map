@@ -1,13 +1,181 @@
 {
- "updatedAt": "2026-12-30T22:10:42+09:00",
+ "updatedAt": "2026-12-31T07:42:48+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "월스트리트는 마이크론의 17% 하락에도 불구하고 81%의 상승 여력을 보고 있습니다",
-   "title": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
+   "summary": "주식시장이 경고 신호를 보내고 있다. 역사가 말하는 투자자들이 지금 해야 할 일은 다음과 같습니다.",
+   "title": "The Stock Market Is Flashing a Warning Sign. Here's What History Says Investors Should Do Now.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmJFelVEZXZSUGlrR3JsVWJtLWNGVXhTRGpON2dtQ2FFYVN5MUp0ajlnMmdzUVVsMTRQMi1BZFhEWUdjckswNW9aYVhmOGRGam16V2VrM2JJZHRVWl9ndks2Z2Ridk4tVWtzQXV6Mld5Rkw1Q1l3eXVFV0VtWUJGRVRKZGNCSmp5X1poM3BEUHpzYmRaeGc?oc=5",
-   "published": "2026-12-30T20:57+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JVanV5VGRndmRNZ2VocVI5bjR0MkRseVJQeEpsZEtUR1lBRnVOR0h0RE5yZDZrakc4V0NsajRjMmsydExDc1hOcWJOMnJEZHREU0YteV9KQ0pDUkVCMkc4RG1FZ29JR0cwS0x1U05McGMzUzBUSVpLVUtNVHh1MzZ6ZUZUdzNGZGYwT095eDE2WW5RWXdfdXVoVWVfSlRT?oc=5",
+   "published": "2026-12-31T06:50+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.84,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "미국 주식이 3일 연속 하락함에 따라 월스트리트의 손실은 2026년 마지막 기간에 증가합니다.",
+   "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
+   "source": "AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
+   "published": "2026-12-31T06:19+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.84,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘 호주 주식 시장: 미국 수익률 압력 상승으로 ASX 200 선물 하락",
+   "title": "Australian Stock Market Today: ASX 200 Futures Slip On Higher US Yield Pressure",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjlyMHhqV0UyRWZub1cxVm1GU2xKRlNqalJGcnRIVW5GSS1QMmVZWW5QZnVRZTZvbm5ZUGE5LWhwZFl5UGRLSmFLd3EtWWU0aHVJMVVScXFmUVdMaHBVcUZVemZpRW5IQTVKSzNKRWtDcklfUUpPZ19YN2F6TGE5XzRzVWJ1WDdJUVV2Yi12VWd1YUJoZktRX1A5djB4NDg?oc=5",
+   "published": "2026-12-31T06:09+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.84,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2027년 주식시장이 폭락한다면, 내가 아직 구매하고 있는 ETF 1개는 다음과 같습니다.",
+   "title": "If the Stock Market Crashes in 2027, Here's the 1 ETF I'm Still Buying",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQczdxV0lTM2kwYkZfb0xKd1R5Qk02ODZCVHJDM0E3cC1CV0JseDA3N3oyWDJCQ0xKdEVVMkpyaWRBNmtCbEFmUE5ZWUlmY2VlZElBTXM1T3pkYUVGQkFOaDNuXy1vbE5yYWM3TTYtSG85amhxLWEyRzhPX3ZKY0Exd0tWZ3p5ajFhUG4zZVoxMUpQMHJIWTBDcWR5S3E?oc=5",
+   "published": "2026-12-31T04:42+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.84,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "2026년 S&P 500을 압도하는 AI 주식 2개와 엄청난 상승 여력",
+   "title": "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead",
+   "source": "Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WM2JrNFFESEIxY3NrUFpJR2k5V1d5U1I5NV9CNVpveUFkSXhyREZiOXdRWGQ0VjFXdmtTMzNYRTV5Mkd6N1FZUTdQY2RmZ0RZRVkzaVowZHNiNzIzdE5DTzN0bF92RGt4LTM1ZXM0T2k5Z0s5aHVYVnVRcw?oc=5",
+   "published": "2026-12-31T04:00+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.84,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아가 아닙니다. AMD가 아닙니다. 제가 2027년에 주목하고 있는 AI컴퓨팅 주식입니다.",
+   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5",
+   "published": "2026-12-31T05:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
+    },
+    {
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": -0.82,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "머스크: SpaceX는 이제 \"120만 개 이상의 블랙웰\"을 운영합니다. Nvidia의 최대 구매자가 될 예정인 기업은 속도를 늦추지 않습니다",
+   "title": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjlXb1RSbUgzWDRhMXpzNWIzRTdfY3lQVFM0TkNkUTV1UEtXWWRiRnZkMUt5eElIam9zNENhZEx3ZUJwSk50V2ZZaTMySHdiV2hSblc0OUtYUi1OWFlvWUtGUU1RMXRzZFVhZ3cxRl9QTXBrbmt4cDdFQ0doZTVfYzY5M3dnSU84VGdaVUNwSFZWN3M?oc=5",
+   "published": "2026-12-31T05:48+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Anthropic을 잊어버리고 대신 Nvidia를 구입해야 할까요?",
+   "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbHhFSjJ2WGRmTEg0OGIyRUd1Y3lvSTQ5ZzNLdUxQZnEyLTFaOXZYMjlMNmRmNG95ZXM1Qkg1QzNFUm1GOHJxNkZZa0xDQ1U3TlFjeEhGdXI0Ylp1aUZtOXNPYU1fQmtlZzRfbGp5c1VfVjRUNzFIdFJjcmp0MlJfYVkxRERieUtkNmI2MThlc0dQNGdJWUQtczdSdG1pVWtvQkE?oc=5",
+   "published": "2026-12-31T05:34+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Micron의 2027년 이익이 \"50% 감소\"하더라도 여전히 Broadcom보다 더 많은 수익을 올릴 것입니다. 그렇다면 어느 것이 가격이 잘못 책정되어 있습니까?",
+   "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDFUWkwxWXNWS29tc0ZxSVdwalhxcThLWFQ0NXJxSm5KVVFsT3Y2dnp5SEFqX0JRRTJDSUV0RTl2UDRBUWxfczhOQy1PN09XZ1JYSEtqdjdQOUFxZGtRdFozamFORHJWUEJTUm4zbWdvV3BUZUU4dkRhUlZjTDdKNkFCSFp4aEo5clJ3eE9WTnFWbkRpYUFsbWFB?oc=5",
+   "published": "2026-12-31T05:15+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -17,149 +185,24 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -4.54,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "월스트리트는 다음 금리 인상에 대한 단서를 찾고 있습니다.",
-   "title": "Wall Street looks for clues on next rate hike",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-   "published": "2026-12-30T20:43+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.34,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "워렌 버핏은 주식시장이 참을성 없는 사람에게서 인내심 있는 사람에게 돈을 이체한다고 말한 적이 있습니다. 역사는 그가 매번 옳았다는 것을 보여줍니다.",
-   "title": "Warren Buffett Once Said the Stock Market Transfers Money From the Impatient to the Patient. History Shows He Was Right Every Single Time.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQko2NEpISElXZXVsNXdLYWFzMlJmT2F6bWZyQ0lWMUI2ZzRmVnRTbXFDWkx2dm1IcnB0X0tHRnZGVnVoRlhISGc2cGlwb0FqcGNTU2Rzcms0TzdkZWtZSXU2YjhRUmpnVjdYNDQ5Zjc3RE82TU1PRF92X1QyNDlZNGRPb1RvcnpQdFlIeDFXelE5cHpNa1N1ekJmNA?oc=5",
-   "published": "2026-12-30T20:20+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.34,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "iShares Nasdaq 100 ETF(IQQ)가 귀하의 투자 레이더에 포함되어야 합니까?",
-   "title": "Should iShares Nasdaq 100 ETF (IQQ) Be on Your Investing Radar?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVnlVaFZHM0VBX0tELUFDVnpKQXdhdjRBRWtOSU5CYW1KeHB3RHROckJ6VG5HQktIalJLMWlNNmktNmVYX3dCNVZSalpRMnlkSE9DWlpMd2tqQUlZMlhDZlZwRnpOSzQyZi1sSDluSWpFa0ttdXVyV0VzbHdTdloxQXpaWnJKTy1SbDJYZXRKWERfd0hfaEE?oc=5",
-   "published": "2026-12-30T19:20+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.61,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500은 트럼프 해방일 이후 처음으로 '데드 크로스'를 기록했습니다. 전략가는 2027년 AI 붐에 대한 더 큰 위협을 표시합니다.",
-   "title": "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVgzb1Z6MGt4MEVBMkU1SWtpVEZQOVZfa3RIenkzbWFDb3huYTNHRzRKbTE5OGRqX2lybHVyRUcwRlpLTzBqc3U4akhsWG54cEJsRHZVUXhZaVJCVWl0UjJKdTRyRHRvR0JzS0FKU0U5Sk1STHIwTzFEYVNFOXpILXFIb2o4eGVuX2ozb2JrLVgzc05D?oc=5",
-   "published": "2026-12-30T17:36+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.34,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "더 나은 양자 컴퓨팅 주식: Nvidia vs. Alphabet",
-   "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1NGU0ltM0lRX3ByNmd5TkQxYnljMm9XX0NGMmIweWpxS3lYNzA2SGFmQ0JCNWNSVkpLMXhlZFFPNnExSXRuRHpCNmRCS3R0OXRoTkJNV3JVekppVTlYVFBHTzFSSVBzUVdNTGtUWURaLW9xalFuSGc3NElzamZ1UXJfN0VYOEMwcTZsellRa2UzNUE2eDB2WXVQMlliSVpxNG5zTg?oc=5",
-   "published": "2026-12-30T20:57+09:00",
-   "holdings": [
-    "soxl",
-    "googl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
+     "chgPct": -1.98,
+     "asOf": "2026-12-30"
     },
     {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": -1.59,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "SK하이닉스(KOSE:A000660) 주가 하락, 최근 주목받는 이유는?",
-   "title": "SK hynix (KOSE:A000660) Stock Dropped, What Is Behind The Latest Attention?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVNXMVJ5cHB1MWxqMTVUODZDbzN5YU9oSDFlZkxNQzhoUE1ibFlGd21HMjZvN3RsREZwX2o4VGdLVGJzMzBwZmRSVW9FUHMyLVUyQVdIZGZFOENWY0dlbmhqYVpoMGlZdEhIc1Zvc0tFT1lwMTNZZDcyYzE3My1XRGg3Rzg3SVdnMTdvR29pVHZnVllnV1dZ?oc=5",
-   "published": "2026-12-30T18:07+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "000660.KS",
-     "name": "SK하이닉스",
-     "chgPct": -2.85,
+     "symbol": "AVGO",
+     "name": "브로드컴",
+     "chgPct": -1.08,
      "asOf": "2026-12-30"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아 주가는 10월 이후 40% 급락했다. 지금 투자해야 할까요?",
-   "title": "Nvidia shares have plunged 40% since October. Should I invest now?",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDI3NUFaaHJXVUY2MXFJc2ZIbTZ2NWR6Szd5Z0ttcG1BVm9yblVwSmZyTTdyN0hPUFczVy1Ja1ZKWC1BYzl3bmVqcXZKUDM5QlpwNTVfc2gyLWo4SUdObGxqb0l0TkRvZ1FFUjdnbXdzUWlOYTVZdVFES0NmZG1ROE5VdTBWZw?oc=5",
-   "published": "2026-12-30T16:21+09:00",
+   "summary": "AMD 주식은 올해 Nvidia 주식을 이겼습니다. 2027년에도 라이벌을 다시 한번 무너뜨릴 수 있을까?",
+   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGcycjFlMF9zbVN4dV90RWhOd1BmeUZzeXJoYVdTUTg3SjlDMTRRSUJ3Wmh4OXdPREZDd1c5WURRamxCTWtwaHhCSVJSTFpSbjRReWdGTHh6aXAwclVpLTEwalRRZHNlb3MyZUs3a3BkNlNfWmdFdDB4RElETU5Ma29IdkpwS01zVFh1TVlYelcxSHlyT3JWak9n?oc=5",
+   "published": "2026-12-31T04:42+09:00",
    "holdings": [
     "soxl"
    ],
@@ -167,54 +210,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Meta Stock, Oracle 및 Alphabet은 Nvidia를 넘어 AI를 플레이할 수 있는 새로운 방법을 제공합니다.",
-   "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkRuVTNEWU1VMGQxblBCcE5LblQ4eU9mVk02M0pPWkdLTDYzMGFYbGdkZEFKdy1RaE5YVFFsOWRmTGxfNTFaZGtHcnIwa0JrN3d6c1Q4OUNvRzJLVlpLTEt5elNaM18xOHZoOVdrM2pPLVVQRGNlalctdEN3ek1RenI4QTZ6OUVzTXBETEpaQlJtelNaUG1jTDMteUU?oc=5",
-   "published": "2026-12-30T12:08+09:00",
-   "holdings": [
-    "soxl",
-    "googl",
-    "orcl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     },
     {
-     "symbol": "GOOGL",
-     "name": "알파벳",
-     "chgPct": -1.59,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Rapid7 Stock, NVIDIA 거래로 새로운 AI 테스트 도구 확보",
-   "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVvMkd3c0pSTWVzLXJVRXBWMDlIVWRIa00tVkk5NGFnSkJnU0cwdnhsYTZRNDhNQ01HZzNkeW9SMXd5a0FmdVFuWlI4bFBZdnNZRWZTdEFtaEd4WHVUUDFqdFh2b1RMdS0yUkxwWmFGeWxocjdvVEpkdVEtWWtXc2JadXBiWlVmTVBtSWt2R25vbFRyLW5pag?oc=5",
-   "published": "2026-12-30T11:11+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
+     "symbol": "AMD",
+     "name": "AMD",
+     "chgPct": -0.82,
+     "asOf": "2026-12-30"
     }
    ]
   }
