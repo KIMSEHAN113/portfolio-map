@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-31T10:44:46+09:00",
+ "updatedAt": "2026-12-31T17:31:23+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "U.S. stock futures steady after Wall Street’s third straight decline",
-   "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+   "summary": "역사에 따르면 S&P 500은 2027년에 17% 상승할 수 있습니다. 투자자가 알아야 할 사항은 다음과 같습니다.",
+   "title": "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHdZSk9maUhETC1rSjh2cC14dUk4RHgxckltUFlVV05OMEs4dUMwTTFFSEl4bTdSSXhLMzhlTS1WT1VYYXcxODJvX2lPb29QVkpLOExoNkZvZGxLU3Y0dVBsRjU2SG10SU1jTmJOUlhXZWJaTl9jVUdKbHIzQUxWMjREdVdLaV9qby1rRi1XTVRpZldWNE5n?oc=5",
-   "published": "2026-12-31T10:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHU0Zk8ybUE5a0dtRGFRczV2UXQ2Zkh2ZjI2ZmRpdDdBOTN0ZzVqSERJZk5NaHlaTUVvMTktVzhaX3JoT1ZpLXU4akpQcjlYbmktZ3hqTDZJRWdvUGFDcDZ0Y2pBS28zcjVzWUdSaUZrOU1hWV9mLUFuS1hJdGg0amRMaEZ6eDQ3ZXpPN3dwXzNSd1g2c1FHbw?oc=5",
+   "published": "2026-12-31T16:20+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,32 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
-   "title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
+   "summary": "Anthropic은 Nasdaq-100에 합류하기 전에 13% 상승한 후 첫날 4.2% 하락했습니다.",
+   "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlYzUjEtSXJ5ZjU5MDNONmd1QUNFSDlJcEFoM3Z0dnJMV0xSRk11QS1GTGQ1QTFkV3c1c3RRd3p2SlZDeUgxOEdzQTAyWHVoZGUyNmlrU2JIaHU0TU5tQVlxN2dSN09lVkhXTWFrOU00ZW93dHBab19rWGtrS0NoTFVIT2pXQWU1ZDhnSTVVRnBoeVhfdU9j?oc=5",
-   "published": "2026-12-31T10:01+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.84,
-     "asOf": "2026-12-30"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-   "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3J5ODRhUXRrc0l5eFBNdHY4cHNqRkhHTmNMYWg1ZGMzcXA5a1RFd09GOHFzcml5SDdDaTBrWlBacGFCZFpLVlVBSGVzYzBodmw1QTZLZ3RsNzNEMzVzdHkza2dVRnlXMHNNekI3U0hubDFob0pGejF4TWw4dXpGQ2ZoQmJ0aGU1RERucmxES3RPQQ?oc=5",
-   "published": "2026-12-31T08:51+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUN0Tjg4TC0yVE1UbHduelBqRDVjSnFBd1hhZ1FPSk43b3NRM2ZkWUswbWo4b21KX3dhcVpUaDZCYk1TUncxZDJveS10RlFiX003bnp2WmVUNjBlSi15Yjg3LVJ4Qnk2WV9iMXROeEMtenhvVHZ3QmpBVXR2aFVLNzZRaDUxaDQ1Qk81M0lrSlBWbWp4SnVsMUZXOEZLZG9B?oc=5",
+   "published": "2026-12-31T15:50+09:00",
    "holdings": [
     "kodex-nasdaq100",
     "qqqm",
@@ -61,22 +40,37 @@
      "name": "나스닥",
      "chgPct": -0.83,
      "asOf": "2026-12-30"
-    },
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "EigenQ Holdings (EIGQ)가 Nasdaq Composite에 합류했습니다. 평가 격차가 너무 넓습니까?",
+   "title": "EigenQ Holdings (EIGQ) Joins The Nasdaq Composite, Is The Valuation Gap Too Wide?",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSU9jS2pMVk9xQzl0VEVsaGM3QWZZSU9JVzNndWl0a1c4YjA2bkRXcVRPUzRaVnpLbXNuN0xJYVhMZ0lhajJGUGpvOW1ta2tfdExXLUpuYWc5Ty1xbENEckFpSS1obG9YcXFMamFHZ1d5R3ZRZk9PY1RCZ0xvU2tseXB5M1ptbWszVjJ3X19FTEFLQ3lVZmRIVHY4bHh3YW8?oc=5",
+   "published": "2026-12-31T14:31+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.84,
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.83,
      "asOf": "2026-12-30"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 30: Grab Falls to 12-Month Low on Heavy Trading Volume",
-   "title": "Stock Market Today, Dec. 30: Grab Falls to 12-Month Low on Heavy Trading Volume",
+   "summary": "월스트리트는 Netskope(NTSK)에 큰 투자를 하고 있습니다. 이유는 다음과 같습니다",
+   "title": "Wall Street Is Betting Big on Netskope (NTSK). Here’s Why",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXlKU2lmUXE5U2x3RGRwNERlWnBTMHRacTV4bldXWjRsQUJMOFRyVUM0R3hKLVc1dEdscmUwY2oxVWE2TU5mcFhfakdBUUd0c0psVTJPeTduRkE4Ymo4TGQ0LTNvOHBna1pkVlZiakhkV1VVVXg4Z01HazNWTzBxUGNiSlZGX2wzMDRBZ18tcnpPMEVY?oc=5",
-   "published": "2026-12-31T07:11+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1B0WE04djhUZ2hUX3k5b1RNdDdfMmRaOFFXWmg3bllxZTNLOUllTzVTZUlBcDlIZkphRTlHaldpdHA1TEJ5MFRtcjlpVjhtZUlMaGtYS1R5M0hfc190MTZfTTNmVFMyQXdPeUgtQnhya3ZMc3R6OWRDWnhsRW1ER09pT0F5TVRpb1ZJRnR3aHBWSVNmQ2ptcEFKMGpjQQ?oc=5",
+   "published": "2026-12-31T12:57+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -93,11 +87,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "The Stock Market Is Flashing a Warning Sign. Here's What History Says Investors Should Do Now.",
-   "title": "The Stock Market Is Flashing a Warning Sign. Here's What History Says Investors Should Do Now.",
+   "summary": "2027년에 주식 시장이 붕괴된다면, 역사는 이런 종류의 한 해가 어떻게 끝나는 경향이 있는지 말해줍니다",
+   "title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JVanV5VGRndmRNZ2VocVI5bjR0MkRseVJQeEpsZEtUR1lBRnVOR0h0RE5yZDZrakc4V0NsajRjMmsydExDc1hOcWJOMnJEZHREU0YteV9KQ0pDUkVCMkc4RG1FZ29JR0cwS0x1U05McGMzUzBUSVpLVUtNVHh1MzZ6ZUZUdzNGZGYwT095eDE2WW5RWXdfdXVoVWVfSlRT?oc=5",
-   "published": "2026-12-31T06:50+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlYzUjEtSXJ5ZjU5MDNONmd1QUNFSDlJcEFoM3Z0dnJMV0xSRk11QS1GTGQ1QTFkV3c1c3RRd3p2SlZDeUgxOEdzQTAyWHVoZGUyNmlrU2JIaHU0TU5tQVlxN2dSN09lVkhXTWFrOU00ZW93dHBab19rWGtrS0NoTFVIT2pXQWU1ZDhnSTVVRnBoeVhfdU9j?oc=5",
+   "published": "2026-12-31T10:21+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -114,7 +108,93 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+   "summary": "중국 이외의 마이크론 주식 및 기타 AI 칩 이름 투자자들이 주목해야 할 사항",
+   "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUxEeDhCUU5qVmNuY0puTDRNUk9oNlZ3Z3U0STA0UDV6bDVzUmZmdm5MZkxjbWkxMnFVdG5JejNzTGNpUE94WVdyeVVGTUN5LTM1ZHdMWEx5R2JFQUdkcTY1d1NGQl9HREFnc2xWZnFCanNOWFkzaGczanJnX2pISUpxbFotUFo3OHBrUXVjVjgxdXVT?oc=5",
+   "published": "2026-12-31T12:31+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.98,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "SpaceX 또는 엔비디아? 2027년에 더 나은 성과를 낼 것으로 예상되는 주식 분석가는 다음과 같습니다.",
+   "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObG50SGRGcHVRQWRvSW1aV3VmSGJQNmhFODBtenFrTjI3d0dqS1c5MUdZQl9OV1d6T29iSXR3eUFzZjEwc2xNUTNRMUJZVHNOQXZIY3VuZlRWUFJ2OTlUNEJDd3VncnBtUTV5RGx1eUhjSXp2Y3lyVTlJQ2NpdGQwczEtUS1JVFNDbllVN1lSNWk1LVplaXN1TVhqc0ltZEhS?oc=5",
+   "published": "2026-12-31T11:33+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Chamath Palihapitiya, Micron, Samsung 및 SK Hynix 2026의 주요 우승자 — MU CEO가 투자자에게 거의 6000억 달러를 벌어들였다고 말합니다.",
+   "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWFjY3VkTDJSck53U3YtdTZZOS1xSUdrUHQtQWVYUzAtSnBzME5FOVU2TFdmUndCX1dzUXZaM3Q2YlQyN1pYYXpTWk9pSVI5Q3dQeWxrMzY0bm02Y1JPX1VQMllhTU91ZzJKaDh1Z2FWbk1uWHdoZXc0U0NJa25Bc2JEd1ROazZxLUNmRFpKaGUxbkxkMFQ0amQ0cmZFNnJ4LWdCaUtQakhFN00?oc=5",
+   "published": "2026-12-31T11:25+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -1.98,
+     "asOf": "2026-12-30"
+    },
+    {
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": -2.85,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아 관련 주식은 매출 감소에도 불구하고 52주 최고치를 기록했습니다.",
+   "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2RNVlhQYTVQUnVDZ2hwRHgteWR5cENaLVZRYUMzc0RxNmlSTG1YQzN0d09CZ09TTFZoamxiV0F5c0p0bnBFNklEN01KYjVGeDdLUl9ndkFFZDZDUHVucUtGNy1hZmItU3hkMDhMMGFRX1FHSTFvRVZfOEhnSW1GaDFxSmpHMDBmLUhwQjJIS0FraWhfeF9R?oc=5",
+   "published": "2026-12-31T10:42+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Google의 조용한 AI 칩 급증으로 Nvidia 주식에 경고가 표시됩니다.",
    "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaldQc0hncEtqVTAwTTdEbEFJbmh6Q1VDNVp1MFBJUzJSbVBtSmFnemtlZGZxem9yaXIwZ1VYVGpEYVFPc0w5WDJWa3E0R19pWUpGZk5oMERCbVFCMDMzQkNOYjIxaERIOFVDeURwWXgxcnZpMlZlM2U2anpUWG1xVVdTUjdUNG82OUZjWUhsSGdwaTVmUGc?oc=5",
@@ -127,98 +207,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     },
     {
      "symbol": "GOOGL",
      "name": "알파벳",
-     "chgPct": -1.59,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
-   "title": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVFvYzh1OHdhMjA5OE5NSDd5emFFdE5jS0g2UzNxeTNkQk9aV0twZXlFWXE5Z1dKckpoa2VReDlXRVhIMzZGTkQ5UWpOVUZLNGJFWDZ4SU5wcTAzQ1YwNGhsS0psMFltT2NsQnZsaTM5aVZTdHFKYThQVzBxQUxZMk1vdmZKczVOSDZMWndld0VjaEh2LTZuYnBlLTBfdw?oc=5",
-   "published": "2026-12-31T07:57+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
      "chgPct": -1.23,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron stock has a 2027 pricing problem",
-   "title": "Micron stock has a 2027 pricing problem",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0JUSGtqZFFuaG1uZks1UlFqd09EWFFFR3JrQnpFeEd3V0E3dUg1ZVc0WkpfaGZ5NHNVUXFycGRSbkY5aWgtT0lIN2s4Nkcxc1diWFVnQlM0a0xYelRGS3BUd1dSVGJwSWgxRHhhanZqNTdpX29zODhlVWVqeGhsTXdnY3NIUi1kRVE?oc=5",
-   "published": "2026-12-31T07:33+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -4.54,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
-   "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQW9iRVRvTU1QLUtJQVR1ZlFyY1pfbXNKZjU4ajlXVzBQblRYN3QyU0pPMnZUYkVqYlRFU3NiSlRMdmtneDlKZHcwQ1VSdTM4WGlWVld5QXJRTzh1TVRUX2xqOURRNkNYTUo0Rk5BeTRMQ2Z3R1F3QTZzTGE1WkM1T0JxaXEtTjNCNzRPeTJmaGlkcGVYU0o4?oc=5",
-   "published": "2026-12-31T07:10+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-   "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5",
-   "published": "2026-12-31T05:50+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.23,
-     "asOf": "2026-12-29"
-    },
-    {
-     "symbol": "AMD",
-     "name": "AMD",
-     "chgPct": -1.48,
-     "asOf": "2026-12-29"
+     "asOf": "2026-12-30"
     }
    ]
   }
