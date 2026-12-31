@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T07:43:17+09:00",
+ "updatedAt": "2027-01-01T08:00:36+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -87,7 +87,7 @@
   },
   {
    "category": "미국 지수",
-   "summary": "오늘의 주식 시장: 오늘 아침에는 다우(Dow), S&P 500, 나스닥(Nasdaq)에 초점이 맞춰져 있습니다.",
+   "summary": "오늘의 주식 시장: 오늘 아침의 초점은 Dow, S&P 500, Nasdaq입니다.",
    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFh3YzdTRjhXT1plWHlic3hUUy1kbkJBRVdlR05DTEJ5VjVEdTRESXhiUmduZjlaU2pRLVdGREFIRVlvQVBua0w5N3lCc2FyT1RwRUtaVzl4SUhVVXd0MkhnM3gtNHVQZzRiQkctZnBFcmNqbnREWEVZNE50ME9DZ21xZFl3empCMTV5ZUF5bEhaXzg?oc=5",
@@ -108,6 +108,25 @@
      "symbol": "^GSPC",
      "name": "S&P 500",
      "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "엔비디아(NVDA)는 시장보다 더 큰 하락세를 기록했습니다: 주목해야 할 중요한 사실",
+   "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDdKX0QzdTN1STNWSm5OazBkb3dZeXVoOThmZXRVU2NtYnFITnFJaHNxYXV3TGJsNkdKYWZaUUhRUGJpcjFoMlJKbXhhd3hsUjZSMUpXUXlQOXZTNnA0YkJlSVhvVjEwLVJyTGs5bmdkMFVXWndvaVNhUXRPUU5CeFRrR211d1h6RlpSN09LTzUzZlZLbl96aXhfbG5ZT3M?oc=5",
+   "published": "2027-01-01T06:45+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -1.33,
      "asOf": "2026-12-31"
     }
    ]
@@ -184,25 +203,6 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmc2LU5zYkg5b3pWTkRCQ1FlQWxFUWE3SVFhVEdtU1FwSlBNczNtdUw0a2N0NU1uNk9Lb0JiX2ZGRDZ1RTdCM0Zzd2VndjdBVVVzNDR1QzkydDQzUFpCT2tORWtFd0tvZENnRXJOOTV6aDBaeWVYVHpCUjRtempQOV9wQWRlWkQwOWJEcW84YmRKWGhS?oc=5",
    "published": "2027-01-01T02:32+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "엔비디아 주식은 145달러 이하에서 매수할 수 있나요?",
-   "title": "Is Nvidia Stock a Buy Below $145?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPczdVUXFCSW5INW5qY0l1bEtxd2tCVjlLWl9qeTRfMXc5dS1NOUd1dTNoWUxVY3A5cE5YSGNrTHRBSW1VU1hLZzc3aUFSUkVRRnJUbTIydDhqamd1OGFQSnhBcVJIZXNyQ0NsdFQ4X1R3eXhlcV96Tkk2R2VQN0ZoR1NHVzdFMDZuWWNfRjN1U2g1REpKSWc?oc=5",
-   "published": "2027-01-01T00:50+09:00",
    "holdings": [
     "soxl"
    ],
