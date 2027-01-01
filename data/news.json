@@ -1,19 +1,67 @@
 {
- "updatedAt": "2027-01-01T08:00:36+09:00",
+ "updatedAt": "2027-01-01T10:55:59+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "주식시장은 27년 동안 볼 수 없었던 패턴을 반복하고 있다. 역사는 이것이 다음에 올 수 있다고 말합니다.",
-   "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
+   "summary": "귀하의 S&P 500 인덱스 펀드는 SpaceX나 Anthropic을 소유하지 않습니다. 지금까지 $10,000당 예상 비용은 다음과 같습니다.",
+   "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjRKWjBjd1hvak9GZTVURGRJdmhZUmg1azJPd3otVGRTT2VtX2VUcHFsSi02VGhEWTVpTkhjek9lYWJaRGNuOHJYVzNOSmpvalhlV2doM3BmLXRnQ1FRbUNmNzB6b2FLU3M3N3VpWFpCNTh2RDFlNzdNU0o2eDEtOW5rbjNBR3JKUHN3dXJ2bzkxb2xLem84M3FfcUF4dw?oc=5",
-   "published": "2027-01-01T04:07+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGhJRXJra2Q3bzJpSlRsaVFBcjRzVkM5V1RKemJSSkJmRWJGcE5wT192ampxSzZKekNIVWk3UlNnMGRTcG9FYzdfR1FVblgxTlBJSWg3OG91SEtYNkhDZ192N3NLb29ZTXNBc05XVUNkTXhMcjBRNXVmSlVHOEw1bkI0alVTMjUxblFCU2RIemtoZw?oc=5",
+   "published": "2027-01-01T07:53+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
     "schd"
    ],
    "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트는 2022년 이후 최악의 한 해를 보냈습니다. 하지만 2026년에는 시장 승자가 많았습니다.",
+   "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV3BiY3g5ZzBjTHN1VTAwN01qUVZjd1NfUFp1aXRCVGdvRzVrMXNEMzYwRUkzLVdrYXVkWE9KX2JIVFcyMlhDakVLSDlCX2pFbGFBODA2MHhYUTl4ZFg4NFotWm8tX0Etek9uT25vYUtGNGxRRFlxNjJGaG5uSWJ3NHh2RUlCWkZtWVhVb3lXMHcxTl9DR1E?oc=5",
+   "published": "2027-01-01T07:31+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "오늘, 12월 31일 주식 시장: 2026년 마지막 거래일에 유가 급등과 구리 관세가 월스트리트를 뒤흔들면서 Dow, S&P 500, Nasdaq 지수가 하락했습니다.",
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS3c4Wm9QVTBGUzBsdVNEN3NxQWE5YTV4cjVlclZSeXVVX2ZuR3Vjb1NWWlBabHp0eUM3NDZMekxTaTVCV2NrRGZsNjdvSFo1Nk4xVnN4Y2lTOGkxYzRxNHppcTllUjZHc1FTWFBwR0IxemM4azNJNlhxRTdYSklkMV9ZRTI2Y0VqeHJDTW9UWHdwWHZX?oc=5",
+   "published": "2027-01-01T06:49+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.96,
+     "asOf": "2026-12-31"
+    },
     {
      "symbol": "^GSPC",
      "name": "S&P 500",
@@ -45,11 +93,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "월스트리트는 S&P 500이 2027년에 상승할 것으로 예상하지만, 얼마나 오를 수 있는지에 대해서는 의견이 갈립니다.",
-   "title": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
+   "summary": "주식 시장은 2026년 말에 전례 없는 일을 겪었고, 역사에 따르면 2027년 주식의 다음 단계는 분명합니다.",
+   "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
-   "published": "2027-01-01T00:45+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVJNOTNKdHd4UDA2RDhtSFZMcnNSZmxpZUJfcFYzRGRVT3A0WXJpaXdIYnU4ZUw2bXBsODNQUExFaER3ZU5hd29zNS1remFBWW4teGM0ZVRtNEU0aXczVVZaUVZqLXljdksycnBKa0k1eVdNbEFnX2t1X3FfT29UOVYyUTBUMEREYWJpR0ZqVnd2NFd3T0c3MmRnUi0?oc=5",
+   "published": "2027-01-01T02:55+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -65,50 +113,21 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "연준은 주식시장에 휴식을 주기 전에 1월에 다시 금리를 인상할 수 있습니다.",
-   "title": "Fed could hike rates again in January before giving the stock market a break",
+   "category": "반도체 · 메모리",
+   "summary": "SpaceX는 Nvidia의 최대 고객으로 알려졌습니다. SpaceX 주식에 대한 좋은 소식인가요 아니면 나쁜 소식인가요?",
+   "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
-   "published": "2027-01-01T00:38+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjlyT19xaUNUaFNpUUxMWEVpSzFSeWxyZjZ1T2tRREdGY3ByR2s2WmktZ04weW03QVBmanRhZldlTWZ6aXlQbGpVOVVQT2QxTFhDTml5OE9jRXZKUERrMVVnaXlrTUJYaHowdkV4c3cwcm5qc0g5RzJpakRDZkZPMWJ0T0J3eXpaODdtdE1ZZGJaN1dRclJXcnNxMnlEVkNCUVBQOVZfMTFLUQ?oc=5",
+   "published": "2027-01-01T09:22+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "soxl"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "오늘의 주식 시장: 오늘 아침의 초점은 Dow, S&P 500, Nasdaq입니다.",
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFh3YzdTRjhXT1plWHlic3hUUy1kbkJBRVdlR05DTEJ5VjVEdTRESXhiUmduZjlaU2pRLVdGREFIRVlvQVBua0w5N3lCc2FyT1RwRUtaVzl4SUhVVXd0MkhnM3gtNHVQZzRiQkctZnBFcmNqbnREWEVZNE50ME9DZ21xZFl3empCMTV5ZUF5bEhaXzg?oc=5",
-   "published": "2027-01-01T00:02+09:00",
-   "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
-   ],
-   "moves": [
-    {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.96,
-     "asOf": "2026-12-31"
-    },
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
-     "asOf": "2026-12-31"
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     }
    ]
   },
@@ -126,8 +145,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     }
    ]
   },
@@ -145,14 +164,14 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "엔비디아와 마이크론, 시장 하락 중 최고의 주식 매수로 선정",
+   "summary": "Nvidia와 Micron은 시장 하락 기간 동안 최고의 주식 매수로 선정되었습니다.",
    "title": "Nvidia and Micron named top stock buys during market dip",
    "source": "Fox Business",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pQjR1RTJCSFRuNlg1cDIzV2lyMVUtbTdpd3IxYmNxQmZLLUNJZHFDZkRITC1vYjJfRVVIYWVqM18yZnh3dExCdG1Qb3Iyd3VieFR0NnROU0FrT2s?oc=5",
@@ -166,14 +185,14 @@
     {
      "symbol": "MU",
      "name": "마이크론",
-     "chgPct": -2.61,
-     "asOf": "2026-12-31"
+     "chgPct": -1.98,
+     "asOf": "2026-12-30"
     },
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     }
    ]
   },
@@ -191,27 +210,8 @@
     {
      "symbol": "NVDA",
      "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "연준은 이제 AI 지출 감소를 경제에 대한 위험으로 나열하고 Nvidia 주식은 27% 하락했습니다.",
-   "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmc2LU5zYkg5b3pWTkRCQ1FlQWxFUWE3SVFhVEdtU1FwSlBNczNtdUw0a2N0NU1uNk9Lb0JiX2ZGRDZ1RTdCM0Zzd2VndjdBVVVzNDR1QzkydDQzUFpCT2tORWtFd0tvZENnRXJOOTV6aDBaeWVYVHpCUjRtempQOV9wQWRlWkQwOWJEcW84YmRKWGhS?oc=5",
-   "published": "2027-01-01T02:32+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
+     "chgPct": -2.46,
+     "asOf": "2026-12-30"
     }
    ]
   }
