@@ -1,13 +1,13 @@
 {
- "updatedAt": "2027-01-01T22:11:04+09:00",
+ "updatedAt": "2027-01-02T07:43:00+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "Should Invesco S&P 500 GARP ETF (SPGP) Be on Your Investing Radar?",
-   "title": "Should Invesco S&P 500 GARP ETF (SPGP) Be on Your Investing Radar?",
+   "summary": "Wall Street Mocked GameStop for Five Straight Years—The Quiet Balance-Sheet Shift Keeping Me Buying",
+   "title": "Wall Street Mocked GameStop for Five Straight Years—The Quiet Balance-Sheet Shift Keeping Me Buying",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOWI0UWlkNmd1MWJXUGxhY1hjZklMSWEwWkZaV2ppazZXclhhdVhONXZ1SkFwdGNYeTBmVVo3aElhZ2NBTjRaSnlhVkdQVTdJdU9QRUhFQkNMNXNzd1YwREpSMHhIVS12QVpERHZPMGQ1MHBqYTkyaXBaSXByS1h4ZEI1OFltaFc5V0FLNVJFcmU?oc=5",
-   "published": "2027-01-01T19:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1Q4dEFkaUhsRVpWazd6Vko3LVl0a2x0aGxZVVpnU3VhRl83Q1hNTjlzZlVVWXN1aThReHBWeThkYVE2MmtrS0h4MFFVSUJQR2RmVGJpVWZKZDJ2bGxZXzJ5YjB0UUE3cHdBUlZ1UmdBU3dKeU9rX09USXNzOUFWazF6VW15X29KZ3BoZVZZZ1JRbE5mMHpFLS1hMFA3UQ?oc=5",
+   "published": "2027-01-02T02:37+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,42 +24,63 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Should You Invest in the Invesco NASDAQ Internet ETF (PNQI)?",
-   "title": "Should You Invest in the Invesco NASDAQ Internet ETF (PNQI)?",
+   "summary": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+   "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNlh6RC1IbHF0bmw5TDZFMmkwX0psRHF3RVpoSkZTY0k0Y3lMcGduMVJhajVCeTFRM21wNHFhMnhmSzduamNiM0IwSzVRdkNhbEZfR0gwRGJVVlM5a1daOTZxUnlzYnVVVnFPTXJmTEEwYjFkWEVTSkRjMUVrcDZYX1lqenRfRGF0bTBvTUs4dWU4MDgzQzIzdHRVNUpEeHdG?oc=5",
-   "published": "2027-01-01T19:20+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjZTbEZTcjduZnpnTnVyODZNMXlpT2M1MzJEbkdzX25sT1RNU1hIR2VZUmNsZ0JhM19BRVYyU0NMd0E5dW14NW9EUTZqMU9iel9fMUdGbXBSS3VQTHAzYkIwc3NBcGEyMm1aOTl6aUJEUldGYWhxaUN3S0otMm1LWE5MUFE4TlAyWnNybm8xblBHM2xCV2lv?oc=5",
+   "published": "2027-01-02T01:26+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.96,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
      "asOf": "2026-12-31"
     }
    ]
   },
   {
    "category": "미국 지수",
-   "summary": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
-   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+   "summary": "Why Americans Missed Out on The European Stock Market Rally in 2026",
+   "title": "Why Americans Missed Out on The European Stock Market Rally in 2026",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS3c4Wm9QVTBGUzBsdVNEN3NxQWE5YTV4cjVlclZSeXVVX2ZuR3Vjb1NWWlBabHp0eUM3NDZMekxTaTVCV2NrRGZsNjdvSFo1Nk4xVnN4Y2lTOGkxYzRxNHppcTllUjZHc1FTWFBwR0IxemM4azNJNlhxRTdYSklkMV9ZRTI2Y0VqeHJDTW9UWHdwWHZX?oc=5",
-   "published": "2027-01-01T06:49+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGxPQ2JyWWEyNGNicGN4ZS01MG9XTFpxMDhFQjVUYTd5RDF6TFN6TG5uMkJQLXVlTHJNdjVFNDlNZmhXTVF4N3UxRUhRZkFEYjRPaGhQc3ZnUW5VYzVtSUF0WGhiZ0NZdlI3TmxZSU14X0x4U2ZpNFM4Z01PN2lyeFMzQ19YNElDWGFLVXNWUzBwQW1yOWNqQkdxZlAycmswTUJVUGNmYw?oc=5",
+   "published": "2027-01-02T01:03+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
    ],
    "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.96,
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+   "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWW1VVXJMUGtIUWYwSlJ2MllrbGRKbWNhYTJCYXNJYlh0NDZxcURhUjd1OFRJc09TMW5ETEx2bFVTZWFSWkNxQl9lOU9TSGxuaFh5YkdZRFFvS2ZpVlp3M3lJQzN5X1lUWmlqbzhoQ0JkRm4xc2R5dWlsUFktemVXWWhmOGYtbWRxdjhYdXNHejFoMGUw?oc=5",
+   "published": "2027-01-02T00:12+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "AAPL",
+     "name": "애플",
+     "chgPct": -0.78,
      "asOf": "2026-12-31"
     },
     {
@@ -72,53 +93,32 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-   "title": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0Z6TUE4elJDVlZTRmV4WEsyc3VRaUhjMzlOZXFla1c2eU5ZVFhuLVlQYUJQdWlNQW5JZzlmZE10dnR4TVU4WUZ2cUxfNFloLXp2dXZnTDRySkgzSm83ejFoRHRRUUJfSHdVQkQ2djNKb0RlQ2ZIWjhTRkt4WFh1UjNIbUFnNkJpeXRiMFFSVW9MTWJRYXc?oc=5",
-   "published": "2027-01-01T02:39+09:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
+   "published": "2027-01-01T23:37+09:00",
    "holdings": [
+    "soxl",
     "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "irp-kodex-sp500"
    ],
    "moves": [
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Is the stock market open on New Year's Eve and New Year's Day? Trading hours heading into 2027.",
-   "title": "Is the stock market open on New Year's Eve and New Year's Day? Trading hours heading into 2027.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbTVrTVFKWGI0U2ZBRWxoT3piTjZuaFU4TkVKWkV6QXNEalc3a0FPdUh3S2tsbE5BXzVoWnN6SFVFeHlBVnhRVGgyMHBxazVCaERzUTlfeDlHSm4zRmVYQjZGRWl4WEU1bXJyUXBSdEdnR1NtZzR0TWV1aFNrR3daTVFpU2M1WUtDYjZ6bzJNMmNpQ1ZSaWx2Q3BPNlpTTTFvUmEtZm92NEFnWklyZlY2Zlgzbmg2N2xUdEVaRWg1YnRVbzhhVlF3YzJlZ08xaExlUnIzbXJiQTlDMEdYZFJpdWhZYnAxX1RGUnZxYVlKQ1JOTk0yS1o5STgxdw?oc=5",
-   "published": "2026-12-31T22:34+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -1.33,
      "asOf": "2026-12-31"
     }
    ]
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
-   "title": "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15",
+   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+   "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEJUMlQ1RlQ1d0E5eWNpRnhjTTN5RTBJdjdnd3psMkwzUGdncTBzR1h5ZW1ablhJa2dORDVoYjMwRGtVZ0R2aUtIbWF5ZlVvNTJjcTM2WUxHVU13bVMzS2FXOVpDMGc0S3BXM243ME12MERwNEdlYnNzbDBQTDhXbG9aQmdwUVBvRlBvdnBwNmlaRXZEWXJDMA?oc=5",
-   "published": "2027-01-01T21:33+09:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmtjeHpad2RaRVdUS0o4M1ctclFUUzM0bF9JbmVZcVhiVWp1WHM0Z01BOE1VVjllVW81RVZkT0VVUkhFTXFuZm5wVXduekctdDZ1aXRLZlJ5WUNpTzlFMkp1eW80R24xYzRrVUc3czZILVNCVmpHS0U2dTJSUzM4T1czbjdaNktwem9MaFJTOW9PQnF4WE5yU2ltWVE4Nlhp?oc=5",
+   "published": "2027-01-02T01:20+09:00",
    "holdings": [
     "soxl"
    ],
@@ -133,30 +133,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
-   "title": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks",
+   "summary": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+   "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGtISkp6czMxUHBXWjZKM2dpN3pCb2pIdkdsNFdOUHpLMFpoWl9mNk5ZZHY4R2t0cDlQM1V1S2NjODJNUFhydVdldl9WdFFJX0xBXzkxaERHUjItcXprYTVtaWthRDV4OVhFOTlVSW9nWXM4ZEFoTVRyQTRnR1JNM0NCR1JSZUlHT1lxVC1tQ0RsUU44TE1vSEY0RlVTZw?oc=5",
-   "published": "2027-01-01T20:37+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "SOXX",
-     "name": "반도체지수",
-     "chgPct": -1.56,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
-   "title": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
-   "source": "Yahoo Finance Australia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWdlbTdkRElhLXZlS0hHMGhkWGszRGFuYlRxRzdlWWdUZUJMZmRHTklha0lScVQzd2VsaktuMlFndXZmSlhHNTEyZl9aWWtrS2U2VjhOakNydVZlQ2dMQ293VWVyc3RLbDdFcjhKRUJwZEs3cWE2TDZwSTY2NGxCeA?oc=5",
-   "published": "2027-01-01T14:09+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0hIcHhFd0dmYnFGOURnQndPN200YTc2c0ZrVFVSUXp2aW16N056WHpvQURwRE4yMUp6MDNRZnFpWXlCcGZtVTlKdW94TFEwd21MU3FCSEpBSDFTSWVWeThWaENIZHZiMFI1aEpGRUF4dVc0X2RRbjZVU3FIUUxNclRIeHMzWVlmeUJWSXQtdG9EYUxL?oc=5",
+   "published": "2027-01-02T01:07+09:00",
    "holdings": [
     "dram",
     "ram",
@@ -173,37 +154,11 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
-   "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+   "summary": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+   "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1dId3JPT2xlMFVWNFF2TkRwbEU1WEhaMlRJSTNPbndxRzB0azIycjFSa2VBYVZaRWpXaE9jYUthWGFlbllGUmZjVU9reTE4TXZEQlo5c3c4M1BHSFZrUnQ0YTdNWXphTmNuQ2Z2dHZRYzR1NTJDNFhRbGtuTGd5R0pMcVpTQWs5T29lTDJzYzM2d1lpUWpwWk03bm43VFNJX3Zz?oc=5",
-   "published": "2027-01-01T11:30+09:00",
-   "holdings": [
-    "soxl",
-    "googl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
-    },
-    {
-     "symbol": "AVGO",
-     "name": "브로드컴",
-     "chgPct": -1.74,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-   "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjlyT19xaUNUaFNpUUxMWEVpSzFSeWxyZjZ1T2tRREdGY3ByR2s2WmktZ04weW03QVBmanRhZldlTWZ6aXlQbGpVOVVQT2QxTFhDTml5OE9jRXZKUERrMVVnaXlrTUJYaHowdkV4c3cwcm5qc0g5RzJpakRDZkZPMWJ0T0J3eXpaODdtdE1ZZGJaN1dRclJXcnNxMnlEVkNCUVBQOVZfMTFLUQ?oc=5",
-   "published": "2027-01-01T09:22+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHRzZU52T0RsSFpkYzNNVzdLdnRucm51TS1fOEM4ZTBnSjVKc1pucWJxNUpNdmp3UmRNYUdpTE5yUU1wRDV6WG03WFFQaUloY3UwX090MENORlBfbndDR3l5VVRBaXR0VEEzRTlsRVlDS29RbWdxaFV0c2xNdXc2WTdJdWtBU2xOVVpQN0Z0X0VzSmdybmZn?oc=5",
+   "published": "2027-01-02T00:57+09:00",
    "holdings": [
     "soxl"
    ],
@@ -212,6 +167,52 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -1.33,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+   "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNG5GYlNhcVU3b01mQUtlV3NndHVuTGhyZG9LQ0VpMDhSZk9mZjl5WmpUMlFIQ3Y1WHFReENyVFdndTJpaFR4QVVvS1Y1M1NtMGYyZVZ1WVhvZDducFpFLVlwTnJiOGpSYUJpQlVPUl9DaU9wRnpMQXZjVmVoNlAyN0ZpWWVieUM5Ni1HOXdrSkxZQUs1ZnBzaU1CclNWMFZIYnlRa0thUk4?oc=5",
+   "published": "2027-01-02T00:45+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "TSM",
+     "name": "TSMC",
+     "chgPct": -0.67,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
+   "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdS1rYzhMempSY1RxQXhKUExmbW52MmVFUnQtMTBFUzVaOVpiSk9veno1OGRQU20xcnp3VFZtM1dRc0VNcllsclhVNF93M3pTWFl3NV9aTnNBRkhuVVJ3OE1EeFVnZjV3UnhIN2ZUbzhid3REc2NJZm1rWVR5R2FKYnhkbGpwNUVZbUdLZmtBYmJZZDVicHlmT010QmprZw?oc=5",
+   "published": "2027-01-01T23:51+09:00",
+   "holdings": [
+    "dram",
+    "ram",
+    "samsung"
+   ],
+   "moves": [
+    {
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.61,
+     "asOf": "2026-12-31"
+    },
+    {
+     "symbol": "SNDK",
+     "name": "샌디스크",
+     "chgPct": -2.08,
      "asOf": "2026-12-31"
     }
    ]
