@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T07:43:00+09:00",
+ "updatedAt": "2027-01-02T08:00:31+09:00",
  "items": [
   {
    "category": "미국 지수",
@@ -29,27 +29,6 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjZTbEZTcjduZnpnTnVyODZNMXlpT2M1MzJEbkdzX25sT1RNU1hIR2VZUmNsZ0JhM19BRVYyU0NMd0E5dW14NW9EUTZqMU9iel9fMUdGbXBSS3VQTHAzYkIwc3NBcGEyMm1aOTl6aUJEUldGYWhxaUN3S0otMm1LWE5MUFE4TlAyWnNybm8xblBHM2xCV2lv?oc=5",
    "published": "2027-01-02T01:26+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Why Americans Missed Out on The European Stock Market Rally in 2026",
-   "title": "Why Americans Missed Out on The European Stock Market Rally in 2026",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGxPQ2JyWWEyNGNicGN4ZS01MG9XTFpxMDhFQjVUYTd5RDF6TFN6TG5uMkJQLXVlTHJNdjVFNDlNZmhXTVF4N3UxRUhRZkFEYjRPaGhQc3ZnUW5VYzVtSUF0WGhiZ0NZdlI3TmxZSU14X0x4U2ZpNFM4Z01PN2lyeFMzQ19YNElDWGFLVXNWUzBwQW1yOWNqQkdxZlAycmswTUJVUGNmYw?oc=5",
-   "published": "2027-01-02T01:03+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -108,6 +87,33 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -1.33,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+   "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWF0R2FXYlB3Vno3dFhSQl9hcXNHVF9vR1pOMlFGNjlIc0lwZl9GR2V1bUNCVUtZdWUzQm9LRVJ6dHFZZjRjYUh0Y203bXplYTZrSkMxckRENnkzQ1kybjZDc0dMeVFVdDEyRl9wR0lwWXgtcXlBYjJUX2lONmk3YzhNZkUwcVpnYm9iSlNBUUVLeHY2SkduUHNtTloycHVN?oc=5",
+   "published": "2027-01-01T23:12+09:00",
+   "holdings": [
+    "kodex-nasdaq100",
+    "qqqm",
+    "tqqq"
+   ],
+   "moves": [
+    {
+     "symbol": "AMZN",
+     "name": "아마존",
+     "chgPct": -0.67,
+     "asOf": "2026-12-31"
+    },
+    {
+     "symbol": "^IXIC",
+     "name": "나스닥",
+     "chgPct": -0.96,
      "asOf": "2026-12-31"
     }
    ]
