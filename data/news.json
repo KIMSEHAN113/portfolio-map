@@ -1,6 +1,48 @@
 {
- "updatedAt": "2027-01-02T08:00:31+09:00",
+ "updatedAt": "2027-01-02T11:00:21+09:00",
  "items": [
+  {
+   "category": "미국 지수",
+   "summary": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+   "title": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzhzMjVnODFjWVowdXpvQjY4SVhaZVNQWmpPbXgxUWdWT2ZBc0NsS3gyLTdGYWpqM3U1QkhEeG9xc3N6MzUwc19FZ21XTEpPOWJiTGlWUl9YaWxTaWxNX1JnTFpRZGk4dENwYV90UE9vY2xnX2g0VnY0MjRyUjVlSHdlUHg5R1V6QWR5dTlSUzhVUlpJVVRNSHRXd08wVXNB?oc=5",
+   "published": "2027-01-02T10:42+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
+   "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeW0xVVJPTVlKbTNzUU5OVU9VaUVaUW9VaTVsc2hhcmxqME1CUVR3d2xtTEhOdGtVMFBvZFplUS1tNWFlTFZ1UWxEZHZObkFPNUVaSjU4ME9OVWN2RnhmcHAwekpyVWIwSWl5RmdVZkF2c01yNU1ZcXVndjFfSlBuaG1LZ3RTbHZSRFBTaDNkRnM?oc=5",
+   "published": "2027-01-02T03:05+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
   {
    "category": "미국 지수",
    "summary": "Wall Street Mocked GameStop for Five Straight Years—The Quiet Balance-Sheet Shift Keeping Me Buying",
@@ -8,6 +50,27 @@
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1Q4dEFkaUhsRVpWazd6Vko3LVl0a2x0aGxZVVpnU3VhRl83Q1hNTjlzZlVVWXN1aThReHBWeThkYVE2MmtrS0h4MFFVSUJQR2RmVGJpVWZKZDJ2bGxZXzJ5YjB0UUE3cHdBUlZ1UmdBU3dKeU9rX09USXNzOUFWazF6VW15X29KZ3BoZVZZZ1JRbE5mMHpFLS1hMFA3UQ?oc=5",
    "published": "2027-01-02T02:37+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
+   "title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEZRam03UGV4NzFPZm9pQnRUR25nQ0d5aDJYNDE0eGw2Y3hqeXNKeGdBczdfdmczRndURzh6UkNILUlqYlF2VEhBbXhqMk5jaVoxQVpLdGZZU2JIaGJxWlkxNnhZeW5kbVg5S2NmVlRyLVVmWFV1d3E1ZktmeHZ4di14ZGhNRUJTMkJCTmVLRWRiSEVfRkE?oc=5",
+   "published": "2027-01-02T01:57+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -44,43 +107,41 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
-   "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+   "category": "반도체 · 메모리",
+   "summary": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWW1VVXJMUGtIUWYwSlJ2MllrbGRKbWNhYTJCYXNJYlh0NDZxcURhUjd1OFRJc09TMW5ETEx2bFVTZWFSWkNxQl9lOU9TSGxuaFh5YkdZRFFvS2ZpVlp3M3lJQzN5X1lUWmlqbzhoQ0JkRm4xc2R5dWlsUFktemVXWWhmOGYtbWRxdjhYdXNHejFoMGUw?oc=5",
-   "published": "2027-01-02T00:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFF5SUhQdDVUYTVFSHJwemFqa3NSTkptMVhkSmlsMWF0elJ2aURHZnNBZE5LWUR6ajV0LWZ3M3Vzb1BmZ2dqX2NNODBxekJ6ZVBnRGlibXotczJZUmlKU1RkQktPMXB3a3FCX2NjMTlSdDJfTVdQUjQtUGVUOWd2bDFocUQxUjF3T01abmpUbnZzU3BDNWNOOURXZENuanpVdmFR?oc=5",
+   "published": "2027-01-02T10:53+09:00",
    "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "AAPL",
-     "name": "애플",
-     "chgPct": -0.78,
+     "symbol": "MU",
+     "name": "마이크론",
+     "chgPct": -2.61,
      "asOf": "2026-12-31"
     },
     {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
+     "symbol": "MSFT",
+     "name": "마이크로소프트",
+     "chgPct": -1.05,
      "asOf": "2026-12-31"
     }
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-   "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+   "category": "반도체 · 메모리",
+   "summary": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+   "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDZnUEx2ejZEZFhwOUhLVEFXcU5NQVlOOVBENnB5aEZzT2oyM0w3QnRrYkpfUzlkZUtrRHBQNXUxT2pTQUpTRFFJLWttYklVS0drdXdYU0tSUG1xMXlwTFFVUUtxVTBYYVRJMXhEUGd1NGdzUEx5WUZhSS01SnZSQ3I0aW9Ib2VlOW1jMXAzbHBQRHM?oc=5",
-   "published": "2027-01-01T23:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV21VdmlrNXJiUFppQ2p4WGEzMUFEbFRYTEtJOUJyS19sb0Vhdzh0ajE1Z0R0bzBqQXZfejRSazU0YXRDM1lfUHVGeWVaU2JCNk9SZlY0SFV4WWd4Sm5KUXA2WmQ2a200dzVsb2pkaDZSamdEVmFmZjBCQ2ZaWnRzdHNhSW5hUVE1SW5UbWpsWlptRTZuRWRTemhRTkg?oc=5",
+   "published": "2027-01-02T09:35+09:00",
    "holdings": [
-    "soxl",
-    "rise-sp500",
-    "irp-kodex-sp500"
+    "soxl"
    ],
    "moves": [
     {
@@ -92,28 +153,41 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
-   "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+   "category": "반도체 · 메모리",
+   "summary": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
+   "title": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWF0R2FXYlB3Vno3dFhSQl9hcXNHVF9vR1pOMlFGNjlIc0lwZl9GR2V1bUNCVUtZdWUzQm9LRVJ6dHFZZjRjYUh0Y203bXplYTZrSkMxckRENnkzQ1kybjZDc0dMeVFVdDEyRl9wR0lwWXgtcXlBYjJUX2lONmk3YzhNZkUwcVpnYm9iSlNBUUVLeHY2SkduUHNtTloycHVN?oc=5",
-   "published": "2027-01-01T23:12+09:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNE5xYlR6Z0VFUy1pdlBVUEc5OGNKcHo0RUVYT1hUNFV6cmdDTmRzdGZ4YnJuRDBpZmNJS2R5SkNuT0NjSVFtUG9sdXhCREJtVU93eVpWRXBtbWZpS29acERNMWhHckRiZHJPakZyNnNlMGU3S1VzUlBKSDd1MlE0NWQ5YjhBUzJucVdsblZnbk4zc2llXzFv?oc=5",
+   "published": "2027-01-02T08:13+09:00",
    "holdings": [
-    "kodex-nasdaq100",
-    "qqqm",
-    "tqqq"
+    "dram",
+    "ram",
+    "samsung"
    ],
    "moves": [
     {
-     "symbol": "AMZN",
-     "name": "아마존",
-     "chgPct": -0.67,
-     "asOf": "2026-12-31"
-    },
+     "symbol": "000660.KS",
+     "name": "SK하이닉스",
+     "chgPct": -2.85,
+     "asOf": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUxnZVhtRnZ6Zy03eWR0Z1NGa3NiVklmTVVtYkMtZXRPSXhJUVVWQTJjMDFoMmpuM205TWVEQTU3WExmQ3ZPTDRCbURkaGMyZWFrTDExOV9ZR2NXR2I5dk1kd0h2dkl6MjhfYXhWLUNSc3A2T1lpQldqbW5zVGlaV0pqYi16ZFAwREREd2tjWnZja2lGLVllYkJGWVJ4Rmt6M1hXUmQ4QQ?oc=5",
+   "published": "2027-01-02T02:05+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
     {
-     "symbol": "^IXIC",
-     "name": "나스닥",
-     "chgPct": -0.96,
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -1.33,
      "asOf": "2026-12-31"
     }
    ]
@@ -133,92 +207,6 @@
      "symbol": "NVDA",
      "name": "엔비디아",
      "chgPct": -1.33,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-   "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb0hIcHhFd0dmYnFGOURnQndPN200YTc2c0ZrVFVSUXp2aW16N056WHpvQURwRE4yMUp6MDNRZnFpWXlCcGZtVTlKdW94TFEwd21MU3FCSEpBSDFTSWVWeThWaENIZHZiMFI1aEpGRUF4dVc0X2RRbjZVU3FIUUxNclRIeHMzWVlmeUJWSXQtdG9EYUxL?oc=5",
-   "published": "2027-01-02T01:07+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.61,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
-   "title": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHRzZU52T0RsSFpkYzNNVzdLdnRucm51TS1fOEM4ZTBnSjVKc1pucWJxNUpNdmp3UmRNYUdpTE5yUU1wRDV6WG03WFFQaUloY3UwX090MENORlBfbndDR3l5VVRBaXR0VEEzRTlsRVlDS29RbWdxaFV0c2xNdXc2WTdJdWtBU2xOVVpQN0Z0X0VzSmdybmZn?oc=5",
-   "published": "2027-01-02T00:57+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "NVDA",
-     "name": "엔비디아",
-     "chgPct": -1.33,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
-   "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNG5GYlNhcVU3b01mQUtlV3NndHVuTGhyZG9LQ0VpMDhSZk9mZjl5WmpUMlFIQ3Y1WHFReENyVFdndTJpaFR4QVVvS1Y1M1NtMGYyZVZ1WVhvZDducFpFLVlwTnJiOGpSYUJpQlVPUl9DaU9wRnpMQXZjVmVoNlAyN0ZpWWVieUM5Ni1HOXdrSkxZQUs1ZnBzaU1CclNWMFZIYnlRa0thUk4?oc=5",
-   "published": "2027-01-02T00:45+09:00",
-   "holdings": [
-    "soxl"
-   ],
-   "moves": [
-    {
-     "symbol": "TSM",
-     "name": "TSMC",
-     "chgPct": -0.67,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
-   "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdS1rYzhMempSY1RxQXhKUExmbW52MmVFUnQtMTBFUzVaOVpiSk9veno1OGRQU20xcnp3VFZtM1dRc0VNcllsclhVNF93M3pTWFl3NV9aTnNBRkhuVVJ3OE1EeFVnZjV3UnhIN2ZUbzhid3REc2NJZm1rWVR5R2FKYnhkbGpwNUVZbUdLZmtBYmJZZDVicHlmT010QmprZw?oc=5",
-   "published": "2027-01-01T23:51+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.61,
-     "asOf": "2026-12-31"
-    },
-    {
-     "symbol": "SNDK",
-     "name": "샌디스크",
-     "chgPct": -2.08,
      "asOf": "2026-12-31"
     }
    ]
