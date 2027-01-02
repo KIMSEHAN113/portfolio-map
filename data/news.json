@@ -1,13 +1,13 @@
 {
- "updatedAt": "2027-01-02T11:00:21+09:00",
+ "updatedAt": "2027-01-02T22:11:48+09:00",
  "items": [
   {
    "category": "미국 지수",
-   "summary": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
-   "title": "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+   "summary": "Berkshire Hathaway 주식 포트폴리오의 65%는 5개 회사에 속해 있으며, 그 중 2개 회사가 2026년에 S&P 500을 능가했습니다. 지금 가장 좋은 주식은 어느 것인가요?",
+   "title": "65% of Berkshire Hathaway's Stock Portfolio Sits in 5 Companies, and 2 of Them Beat the S&P 500 in 2026. Which One Is the Best Buy Now?",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZzhzMjVnODFjWVowdXpvQjY4SVhaZVNQWmpPbXgxUWdWT2ZBc0NsS3gyLTdGYWpqM3U1QkhEeG9xc3N6MzUwc19FZ21XTEpPOWJiTGlWUl9YaWxTaWxNX1JnTFpRZGk4dENwYV90UE9vY2xnX2g0VnY0MjRyUjVlSHdlUHg5R1V6QWR5dTlSUzhVUlpJVVRNSHRXd08wVXNB?oc=5",
-   "published": "2027-01-02T10:42+09:00",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTdwM0U4QVlxSXdFeW5DcUlXRk5UVmNnX3V2WTJRTkZUalpuaW1RSnhJanZTQTNMX0gwaHVXOUN0enNvSVZmM3NaWXBLQzB3clMwWUdobkh5cmFtX0xia3A3SzdqZmt3RnNaa2dLWUcyVllZb0xLa3N3bmxQYmJKOE44Q0phaGhPOG1xNnJBZVlpSnJkeVo1SGVVVHhPV0xMd0ZweF9n?oc=5",
+   "published": "2027-01-02T20:30+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -24,32 +24,11 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
-   "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeW0xVVJPTVlKbTNzUU5OVU9VaUVaUW9VaTVsc2hhcmxqME1CUVR3d2xtTEhOdGtVMFBvZFplUS1tNWFlTFZ1UWxEZHZObkFPNUVaSjU4ME9OVWN2RnhmcHAwekpyVWIwSWl5RmdVZkF2c01yNU1ZcXVndjFfSlBuaG1LZ3RTbHZSRFBTaDNkRnM?oc=5",
-   "published": "2027-01-02T03:05+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "미국 지수",
-   "summary": "Wall Street Mocked GameStop for Five Straight Years—The Quiet Balance-Sheet Shift Keeping Me Buying",
-   "title": "Wall Street Mocked GameStop for Five Straight Years—The Quiet Balance-Sheet Shift Keeping Me Buying",
+   "summary": "2027년에도 주식시장에 투자하는 것이 안전한가요? 여기 내 솔직한 의견이 있습니다.",
+   "title": "Is It Still Safe to Invest in the Stock Market in 2027? Here's My Honest Opinion.",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1Q4dEFkaUhsRVpWazd6Vko3LVl0a2x0aGxZVVpnU3VhRl83Q1hNTjlzZlVVWXN1aThReHBWeThkYVE2MmtrS0h4MFFVSUJQR2RmVGJpVWZKZDJ2bGxZXzJ5YjB0UUE3cHdBUlZ1UmdBU3dKeU9rX09USXNzOUFWazF6VW15X29KZ3BoZVZZZ1JRbE5mMHpFLS1hMFA3UQ?oc=5",
-   "published": "2027-01-02T02:37+09:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQREdQWXNmTTYtRmRXVC1BT3lad2R5WnNaSUEtWjRia0Y1TFlUdnJZS1pzYlRLM3NUZjFCS1hQSmxHTWlaSWZrNnlrSHVwRjNOM0llRnFKdFhpeFloYTB6ZmpDbVNhNXlZWUN4SG9qS3lwVEl3a0g0YlJVQXY0M01xeThGejJweHdoajZuMVR4SjhPazdaTm9zZGhhTQ?oc=5",
+   "published": "2027-01-02T19:04+09:00",
    "holdings": [
     "rise-sp500",
     "irp-kodex-sp500",
@@ -66,7 +45,49 @@
   },
   {
    "category": "미국 지수",
-   "summary": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
+   "summary": "엔비디아 주가는 2027년에 240달러로 돌아갈까? 월스트리트 분석가는 이렇게 말합니다. 더 크게 생각하십시오.",
+   "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmJKWG53NS1IbEVtM0toSWk4cDVJZzFwOWc3OGZHNjFCQnhaR25BanhJOWtWR3BmYWg4eWNub0RJTU1SYkZaZmNDSFFPZjVIWlBBZXZPZEw5ZHJOLVNGZmZFTlZWVG84bWJVSWlXZHVvcVZmU3RDaHpyWTZjYmFUdkxpTElWR3JxdEZ2Z3h3aGY2RFh1T0E?oc=5",
+   "published": "2027-01-02T17:50+09:00",
+   "holdings": [
+    "soxl",
+    "rise-sp500",
+    "irp-kodex-sp500"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -1.33,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "S&P 500이 4개월 연속 하락해 연말을 마감했습니다. 1941년 이후 그런 일은 일어나지 않았다",
+   "title": "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTExUXlYQm4teklvdU1BMnFZaHg0TS14U2JYV21IYkFYbGtWbDgwRy0tRHhZVlVzaWs4ZF9lWHJ6Z2tSdXgyT1R5RFdldEhaLTdyYmJVeEhYSmVFd2tlckZiS3l4UTNwaFFvdHNTYi00cUVuS0pPTkVoUkhIV3FrdFFJcWN5bGpGUkE?oc=5",
+   "published": "2027-01-02T05:12+09:00",
+   "holdings": [
+    "rise-sp500",
+    "irp-kodex-sp500",
+    "schd"
+   ],
+   "moves": [
+    {
+     "symbol": "^GSPC",
+     "name": "S&P 500",
+     "chgPct": -0.9,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "미국 지수",
+   "summary": "월스트리트는 2026년 최악의 주식 중 하나인 ServiceNow의 84% 상승 여력을 확인했습니다.",
    "title": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEZRam03UGV4NzFPZm9pQnRUR25nQ0d5aDJYNDE0eGw2Y3hqeXNKeGdBczdfdmczRndURzh6UkNILUlqYlF2VEhBbXhqMk5jaVoxQVpLdGZZU2JIaGJxWlkxNnhZeW5kbVg5S2NmVlRyLVVmWFV1d3E1ZktmeHZ4di14ZGhNRUJTMkJCTmVLRWRiSEVfRkE?oc=5",
@@ -86,56 +107,8 @@
    ]
   },
   {
-   "category": "미국 지수",
-   "summary": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-   "title": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjZTbEZTcjduZnpnTnVyODZNMXlpT2M1MzJEbkdzX25sT1RNU1hIR2VZUmNsZ0JhM19BRVYyU0NMd0E5dW14NW9EUTZqMU9iel9fMUdGbXBSS3VQTHAzYkIwc3NBcGEyMm1aOTl6aUJEUldGYWhxaUN3S0otMm1LWE5MUFE4TlAyWnNybm8xblBHM2xCV2lv?oc=5",
-   "published": "2027-01-02T01:26+09:00",
-   "holdings": [
-    "rise-sp500",
-    "irp-kodex-sp500",
-    "schd"
-   ],
-   "moves": [
-    {
-     "symbol": "^GSPC",
-     "name": "S&P 500",
-     "chgPct": -0.9,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
    "category": "반도체 · 메모리",
-   "summary": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
-   "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFF5SUhQdDVUYTVFSHJwemFqa3NSTkptMVhkSmlsMWF0elJ2aURHZnNBZE5LWUR6ajV0LWZ3M3Vzb1BmZ2dqX2NNODBxekJ6ZVBnRGlibXotczJZUmlKU1RkQktPMXB3a3FCX2NjMTlSdDJfTVdQUjQtUGVUOWd2bDFocUQxUjF3T01abmpUbnZzU3BDNWNOOURXZENuanpVdmFR?oc=5",
-   "published": "2027-01-02T10:53+09:00",
-   "holdings": [
-    "dram",
-    "ram",
-    "samsung"
-   ],
-   "moves": [
-    {
-     "symbol": "MU",
-     "name": "마이크론",
-     "chgPct": -2.61,
-     "asOf": "2026-12-31"
-    },
-    {
-     "symbol": "MSFT",
-     "name": "마이크로소프트",
-     "chgPct": -1.05,
-     "asOf": "2026-12-31"
-    }
-   ]
-  },
-  {
-   "category": "반도체 · 메모리",
-   "summary": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+   "summary": "세금 싸움 후 NVIDIA 주식 및 캘리포니아 기술 주식",
    "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV21VdmlrNXJiUFppQ2p4WGEzMUFEbFRYTEtJOUJyS19sb0Vhdzh0ajE1Z0R0bzBqQXZfejRSazU0YXRDM1lfUHVGeWVaU2JCNk9SZlY0SFV4WWd4Sm5KUXA2WmQ2a200dzVsb2pkaDZSamdEVmFmZjBCQ2ZaWnRzdHNhSW5hUVE1SW5UbWpsWlptRTZuRWRTemhRTkg?oc=5",
@@ -154,7 +127,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
+   "summary": "SK하이닉스(KOSE:A000660) 주식은 애널리스트의 견해가 엇갈리면서 적정 가치가 소폭 하락할 것으로 예상",
    "title": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNE5xYlR6Z0VFUy1pdlBVUEc5OGNKcHo0RUVYT1hUNFV6cmdDTmRzdGZ4YnJuRDBpZmNJS2R5SkNuT0NjSVFtUG9sdXhCREJtVU93eVpWRXBtbWZpS29acERNMWhHckRiZHJPakZyNnNlMGU3S1VzUlBKSDd1MlE0NWQ5YjhBUzJucVdsblZnbk4zc2llXzFv?oc=5",
@@ -175,7 +148,26 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+   "summary": "Nvidia 투자자를 위한 경고: Cameron Dawson에 따르면 “단 한 명의 분석가도” 2028년 수익 예측을 삭감했습니다.",
+   "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd19RbGJkN0lGcEFNMlctSm45Z2VJZkp4cm5UdzZTMkRXTlFSbTNPOTFPNElLUDIzWGlCTXhTQUZ1OE1QQUl5TFdsbmlfd2pMWVNhRVBNbUZoamdLMDVaNWZaYXpUQ0tBMm5YTURNTFRxVXhUZHJkYUlHLWM2cjVxTGVNZGYxYktaalBlcFl3cjUwa3I2UGY3NVJud2NpSFIzN1E?oc=5",
+   "published": "2027-01-02T07:50+09:00",
+   "holdings": [
+    "soxl"
+   ],
+   "moves": [
+    {
+     "symbol": "NVDA",
+     "name": "엔비디아",
+     "chgPct": -1.33,
+     "asOf": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "category": "반도체 · 메모리",
+   "summary": "Elon Musk는 'NVIDIA는 일관된 가격 정책을 엄격히 준수합니다.'라고 말합니다. NVDA는 2026년에 27% 하락했습니다. NVIDIA에서 200,000달러를 보유한 64세 노인에게 의미하는 바는 다음과 같습니다.",
    "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUxnZVhtRnZ6Zy03eWR0Z1NGa3NiVklmTVVtYkMtZXRPSXhJUVVWQTJjMDFoMmpuM205TWVEQTU3WExmQ3ZPTDRCbURkaGMyZWFrTDExOV9ZR2NXR2I5dk1kd0h2dkl6MjhfYXhWLUNSc3A2T1lpQldqbW5zVGlaV0pqYi16ZFAwREREd2tjWnZja2lGLVllYkJGWVJ4Rmt6M1hXUmQ4QQ?oc=5",
@@ -194,7 +186,7 @@
   },
   {
    "category": "반도체 · 메모리",
-   "summary": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+   "summary": "Elon Musk는 Nvidia 주식 투자자들에게 환상적인 소식을 전했습니다.",
    "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmtjeHpad2RaRVdUS0o4M1ctclFUUzM0bF9JbmVZcVhiVWp1WHM0Z01BOE1VVjllVW81RVZkT0VVUkhFTXFuZm5wVXduekctdDZ1aXRLZlJ5WUNpTzlFMkp1eW80R24xYzRrVUc3czZILVNCVmpHS0U2dTJSUzM4T1czbjdaNktwem9MaFJTOW9PQnF4WE5yU2ltWVE4Nlhp?oc=5",
